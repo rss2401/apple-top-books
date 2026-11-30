@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        714708460
+      ],
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "artistId": 714708460,
+      "artistName": "Penelope Douglas",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "releaseDate": "2022-09-01T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>»Wir waren perfekt füreinander. Bis wir uns trafen«</b><br /><br /><b>Wir waren perfekt füreinander – bis wir uns trafen</b><br /><br /><b>Das Warten hat ein Ende: Die TikTok-Sensation der New-York-Times-Bestsellerautorin Penelope Douglas endlich auf Deutsch!</b><br /><br />Misha und Ryen sind Brieffreunde. Sie haben sich über Jahre hinweg all ihre Geheimnisse, Sorgen und Wünsche anvertraut – und sie haben drei Regeln: kein Kontakt im echten Leben, keine sozialen Medien und keine Bilder. Denn das, was sie miteinander haben, ist perfekt. Warum es also ruinieren? Als Misha sich dennoch über die Abmachung hinwegsetzt und Ryen aufsucht, steht vor ihm nicht die nerdige Außenseiterin mit Brille und Gedichtbänden im Rucksack, für die er sie hielt, sondern eine blonde Cheerleaderin, die den anderen Schülern das Leben zur Hölle macht. Misha ist schockiert, enttäuscht, wütend, und er hasst Ryen sofort – leidenschaftlich!",
+      "trackCensoredName": "Punk 57",
+      "artistViewUrl": "https://books.apple.com/de/artist/penelope-douglas/714708460?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/punk-57/id1617676512?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/57/b0/8c/57b08c4a-07a4-888d-2a05-d398f3e7f636/9783492602372.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/57/b0/8c/57b08c4a-07a4-888d-2a05-d398f3e7f636/9783492602372.jpg/100x100bb.jpg",
+      "trackId": 1617676512,
+      "trackName": "Punk 57",
+      "price": 4.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 179,
+      "country": "DEU"
+    }
+  ]
+}

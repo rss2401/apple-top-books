@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£9.99",
+      "artistIds": [
+        1382622193
+      ],
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Fairy Tales, Myths & Fables",
+        "Historical Fiction",
+        "Historical Romance",
+        "Family Fiction & Literature"
+      ],
+      "artistId": 1382622193,
+      "artistName": "Harry Whittaker",
+      "price": 9.99,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9031",
+        "11049",
+        "10047",
+        "10059",
+        "11050"
+      ],
+      "releaseDate": "2026-11-05T08:00:00Z",
+      "trackId": 6759911014,
+      "trackName": "Orlando",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>YOU THOUGHT THE STORY WAS COMPLETE. BUT THE STARS STILL HAVE SECRETS TO SHARE . . .</b><br /><br /><b>Step back into the world of Lucinda Riley’s internationally bestselling Seven Sisters series. This is Orlando’s story . . . </b><br /><br /><b>2009, Kent.</b> Eccentric antiquarian bookseller Orlando Forbes is at his happiest working alongside Star D’Aplièse. But a mysterious visitor’s request for a copy of <i>A Christmas Carol</i> sets in motion a long-buried literary mystery that the pair cannot resist investigating . . .<br /><br />Who is orchestrating the trail of clues from the shadows?<br /><br />What explosive secret is hidden within the pages of the rare first edition?<br /><br />And what devastating act of revenge is planned against the Seven Sisters’ legacy?<br /><br /><b>1835, London.</b> Eliza Wetherill possesses a brilliant talent for writing, but the strict conventions of nineteenth-century society stand in the way of her ambition. When she is recognised and invited into the world of publishing by none other than Charles Dickens, she must choose between the safety of duty and the peril of her true calling – a choice with consequences that will echo across centuries.<br /><br />As Orlando races to piece together the truth hidden within the book’s pages, he and Star realise there are still many of her family’s secrets left to uncover . . .<br /><br /><b>From Harry Whittaker, the co-author of No. 1 international bestseller <i>Atlas: The Story of Pa Salt, </i>comes an epic mystery set in the world of the Seven Sisters.</b><br /><br /><b>Praise for The Seven Sisters series:</b><br /><br /><b>‘The Seven Sisters is heart-wrenching, uplifting and utterly enthralling’ </b>– Lucy Foley<br /><br /><b>‘Addictive storytelling’</b> – <i>Woman &amp; Home</i>",
+      "trackCensoredName": "Orlando",
+      "artistViewUrl": "https://books.apple.com/gb/artist/harry-whittaker/1382622193?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/orlando/id6759911014?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/48/25/ad/4825ade9-9ab6-ed30-b636-4b17dffd0c9b/9781037405570.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/48/25/ad/4825ade9-9ab6-ed30-b636-4b17dffd0c9b/9781037405570.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 11,
+      "country": "GBR"
+    }
+  ]
+}

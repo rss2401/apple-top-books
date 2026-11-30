@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        421351544
+      ],
+      "genres": [
+        "Historische Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime",
+        "Weibliche Spürnasen"
+      ],
+      "artistId": 421351544,
+      "artistName": "C.J. Archer",
+      "genreIds": [
+        "10051",
+        "38",
+        "9032",
+        "11259",
+        "10055"
+      ],
+      "releaseDate": "2026-04-01T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Skandale, Geheimnisse und pikante Fotos kommen ans Licht, als die Ehefrau eines Politikers ermordet wird. Entwirren Sie mit Cleo und ihren Freunden das Lügengeflecht und entlarven Sie den Täter.\n\nAls Harry Armitage einen Fall von Ehebruch an Cleo abtritt, glauben beide, dass dies in einer Scheidung münden wird. Doch dann wird die Frau des Klienten in ihrem eigenen Salon erstochen aufgefunden und es stellt sich heraus, dass Eheprobleme wohl nur ein Aspekt der gesamten Situation sind. Widerwillig tun Cleo und Harry sich zusammen und erkennen, dass man die falsche Person ins Visier genommen hat. Die Polizei glaubt allerdings, den Mörder dingfest gemacht zu haben und lehnt es ab, anderen Spuren nachzugehen. \n\nDie beiden übernehmen selbst die Ermittlungen, schälen Lüge um Lüge ab und enthüllen die schäbigen Einzelheiten einer zerstörten Ehe. Hautnah erleben sie mit, wie Klatsch und politische Intrigen die Machenschaften der High Society befeuern. \n\nDerweil stehen im Mayfair Hotel Erweiterungen auf dem Plan, die in der Küche zu Spannungen zwischen dem Chefkoch und Cleos Onkel führen. Zu allem Übel bemerkt Cleos Familie außerdem, dass sie immer weniger Zeit im Hotel verbringt und stattdessen mehr Zeit den Ermittlungen widmet—was einigen Familienmitgliedern gegen den Strich geht.",
+      "trackCensoredName": "Mord im Salon",
+      "artistViewUrl": "https://books.apple.com/de/artist/c-j-archer/421351544?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/mord-im-salon/id6751374445?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/be/5e/93/be5e93d0-bd93-28e3-18a9-5ff64e899b3d/39476c18-5660-4861-9930-55a4ef1496ea_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/be/5e/93/be5e93d0-bd93-28e3-18a9-5ff64e899b3d/39476c18-5660-4861-9930-55a4ef1496ea_cover_image.jpg/100x100bb.jpg",
+      "trackId": 6751374445,
+      "trackName": "Mord im Salon",
+      "price": 4.99,
+      "averageUserRating": 5,
+      "userRatingCount": 9,
+      "country": "DEU"
+    }
+  ]
+}

@@ -42,28 +42,28 @@
       "artistIds": [
         1101564107
       ],
-      "price": 8.49,
-      "artistId": 1101564107,
-      "artistName": "Freida McFadden",
-      "genreIds": [
-        "9032",
-        "38",
-        "9031"
-      ],
-      "releaseDate": "2023-10-04T07:00:00Z",
+      "formattedPrice": "8,49 €",
       "trackId": 6467242209,
       "trackName": "Les secrets de la femme de ménage",
-      "kind": "ebook",
-      "currency": "EUR",
-      "description": "C’est une chance inespérée pour Millie d’avoir décroché un nouveau travail. Chez les Garrick, un couple fortuné qui possède un somptueux appartement avec vue sur New York, elle fait le ménage et prépare les repas dans la magnifique cuisine.<br /><br />Cela paraît trop beau pour être vrai. Et effectivement, la femme de ménage ne tarde pas à déceler quelques ombres au tableau… Son patron, Douglas Garrick, est d’humeur de plus en plus changeante. Et pourquoi sa femme Wendy reste-t-elle toujours enfermée dans la chambre d’amis&#xa0; ?<br /><br />Le jour où Millie découvre du sang sur une chemise de nuit, elle ne peut plus rester les bras croisés. Quelque chose se trame dans cette maison. Une situation à laquelle Millie n’est pas préparée et qui pourrait bien se retourner contre elle si elle continue de vouloir découvrir les secrets des autres…",
-      "formattedPrice": "8,49 €",
       "genres": [
         "Policier et suspense",
         "Livres",
         "Romans et littérature"
       ],
+      "artistId": 1101564107,
+      "artistName": "Freida McFadden",
+      "releaseDate": "2023-10-04T07:00:00Z",
+      "price": 8.49,
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "C’est une chance inespérée pour Millie d’avoir décroché un nouveau travail. Chez les Garrick, un couple fortuné qui possède un somptueux appartement avec vue sur New York, elle fait le ménage et prépare les repas dans la magnifique cuisine.<br /><br />Cela paraît trop beau pour être vrai. Et effectivement, la femme de ménage ne tarde pas à déceler quelques ombres au tableau… Son patron, Douglas Garrick, est d’humeur de plus en plus changeante. Et pourquoi sa femme Wendy reste-t-elle toujours enfermée dans la chambre d’amis&#xa0; ?<br /><br />Le jour où Millie découvre du sang sur une chemise de nuit, elle ne peut plus rester les bras croisés. Quelque chose se trame dans cette maison. Une situation à laquelle Millie n’est pas préparée et qui pourrait bien se retourner contre elle si elle continue de vouloir découvrir les secrets des autres…",
       "averageUserRating": 4.5,
-      "userRatingCount": 1440,
+      "userRatingCount": 1448,
       "country": "FRA"
     }
   ]

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "trackCensoredName": "Meditations",
+      "artistViewUrl": "https://books.apple.com/de/artist/marcus-aurelius/66479186?uo=4",
+      "artistIds": [
+        66479186
+      ],
+      "trackViewUrl": "https://books.apple.com/de/book/meditations/id6741898880?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/63/42/ac/6342ac3f-186f-016e-9471-2f243e32864d/Meditations.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/63/42/ac/6342ac3f-186f-016e-9471-2f243e32864d/Meditations.jpg/100x100bb.jpg",
+      "artistId": 66479186,
+      "artistName": "Marcus Aurelius",
+      "genres": [
+        "Sozialwissenschaft",
+        "Bücher",
+        "Sachbücher"
+      ],
+      "price": 0,
+      "trackId": 6741898880,
+      "trackName": "Meditations",
+      "genreIds": [
+        "10120",
+        "38",
+        "9002"
+      ],
+      "releaseDate": "2025-02-13T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "\"Meditations\" by Marcus Aurelius is a series of personal writings by the Roman Emperor and Stoic philosopher, where he reflects on the nature of the self, the universe, and how to live a good life. Written in Greek while on military campaigns, these private notes were not intended for publication but serve as a guide to Stoic philosophy, emphasizing virtues like wisdom, justice, courage, and moderation. The text explores themes of duty, mortality, and the pursuit of virtue in the face of life's adversities, offering timeless advice on how to achieve inner peace and moral integrity.",
+      "country": "DEU"
+    }
+  ]
+}

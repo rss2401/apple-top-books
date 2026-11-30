@@ -2,15 +2,16 @@
   "resultCount": 1,
   "results": [
     {
-      "artistIds": [
-        1758423300
-      ],
-      "formattedPrice": "Gratis",
       "trackViewUrl": "https://books.apple.com/de/book/absolute-chaos-eine-dark-mafia-romance/id6835379053?uo=4",
-      "trackCensoredName": "Absolute Chaos: Eine Dark Mafia Romance",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/3e/95/263e9546-0d06-253b-8fad-bc3784809bb1/6610001539030.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/3e/95/263e9546-0d06-253b-8fad-bc3784809bb1/6610001539030.jpg/100x100bb.jpg",
       "artistViewUrl": "https://books.apple.com/de/artist/daisy-bloom/1758423300?uo=4",
+      "trackCensoredName": "Absolute Chaos: Eine Dark Mafia Romance",
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        1758423300
+      ],
+      "price": 0,
       "genres": [
         "Romantische Thriller",
         "Bücher",
@@ -18,7 +19,6 @@
       ],
       "artistId": 1758423300,
       "artistName": "Daisy Bloom",
-      "price": 0,
       "releaseDate": "2026-11-15T08:00:00Z",
       "genreIds": [
         "10061",

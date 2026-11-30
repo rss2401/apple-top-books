@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/fr/artist/erik-orsenna/373295991?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f0/e6/1e/f0e61e81-eda0-2596-5dbd-d06fb38c3a34/9782221289860.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f0/e6/1e/f0e61e81-eda0-2596-5dbd-d06fb38c3a34/9782221289860.jpg/100x100bb.jpg",
+      "trackCensoredName": "Les derniers rois de la République",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-derniers-rois-de-la-r%C3%A9publique/id6811239851?uo=4",
+      "artistIds": [
+        373295991
+      ],
+      "artistId": 373295991,
+      "artistName": "Erik Orsenna",
+      "price": 14.99,
+      "trackId": 6811239851,
+      "trackName": "Les derniers rois de la République",
+      "releaseDate": "2026-11-05T08:00:00Z",
+      "genreIds": [
+        "9034",
+        "38",
+        "11010",
+        "11013",
+        "11264"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Érik Orsenna a connu six Présidents de la République, intimement, quotidiennement. Au plus près des vanités engendrées par le pouvoir, il en tire un récit essentiel à la veille des élections à venir.<br /><br />Valéry Giscard d'Estaing, François Mitterrand, Jacques Chirac, Nicolas Sarkozy, François Hollande, Emmanuel Macron... il se trouve que, de près ou de loin, j'ai connu nos derniers<i>souverains</i>. Car tous nos Présidents, sitôt élus, se sont pris pour des rois.<br />Aujourd'hui, je raconte.<br />En toute liberté, faites-moi confiance.<br />Mais, chemin faisant, je m'interroge : pourquoi, ayant tous plutôt bien commencé, ont-ils, tous, échoué à redresser notre pays ?<br />À peu de semaines d'une élection cruciale, cette promenade insolente dans le secret des palais pourra peut-être vous aider dans votre choix.<br />Gardons espoir.<br />Car vive la France !",
+      "formattedPrice": "14,99 €",
+      "genres": [
+        "Politique et actualité",
+        "Livres",
+        "Communication et médias",
+        "Journalisme",
+        "Science politique"
+      ],
+      "country": "FRA"
+    }
+  ]
+}

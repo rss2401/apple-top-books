@@ -47,7 +47,6 @@
     },
     {
       "trackCensoredName": "The Stranger",
-      "formattedPrice": "Gratuit",
       "artistViewUrl": "https://books.apple.com/fr/artist/albert-camus/57528162?uo=4",
       "trackViewUrl": "https://books.apple.com/fr/book/the-stranger/id6444053859?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/35/8c/38/358c38a4-25af-cb50-02dd-8cee66d08684/Hum-Books-Cover.jpg/60x60bb.jpg",
@@ -55,8 +54,9 @@
       "artistIds": [
         57528162
       ],
-      "artistId": 57528162,
-      "artistName": "Albert Camus",
+      "formattedPrice": "Gratuit",
+      "trackId": 6444053859,
+      "trackName": "The Stranger",
       "genres": [
         "Classiques",
         "Livres",
@@ -68,10 +68,10 @@
         "Essais et sciences humaines",
         "Philosophie"
       ],
-      "price": 0,
-      "trackId": 6444053859,
-      "trackName": "The Stranger",
+      "artistId": 57528162,
+      "artistName": "Albert Camus",
       "releaseDate": "2023-08-14T07:00:00Z",
+      "price": 0,
       "genreIds": [
         "10042",
         "38",

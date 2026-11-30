@@ -35,7 +35,6 @@
     },
     {
       "trackCensoredName": "Notre-Dame de Paris",
-      "formattedPrice": "Gratuit",
       "artistViewUrl": "https://books.apple.com/fr/artist/victor-hugo/2684161?uo=4",
       "trackViewUrl": "https://books.apple.com/fr/book/notre-dame-de-paris/id511080555?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/01/9a/42/019a4252-5765-325a-db3c-2b88a862722e/coverArt.086385.jpg/60x60bb.jpg",
@@ -43,17 +42,18 @@
       "artistIds": [
         2684161
       ],
-      "artistId": 2684161,
-      "artistName": "Victor Hugo",
+      "formattedPrice": "Gratuit",
+      "trackId": 511080555,
+      "trackName": "Notre-Dame de Paris",
       "genres": [
         "Romance historique",
         "Livres",
         "Romance"
       ],
-      "price": 0,
-      "trackId": 511080555,
-      "trackName": "Notre-Dame de Paris",
+      "artistId": 2684161,
+      "artistName": "Victor Hugo",
       "releaseDate": "1885-01-01T07:00:00Z",
+      "price": 0,
       "genreIds": [
         "10059",
         "38",

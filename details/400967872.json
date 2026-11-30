@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/fr/artist/philippe-claudel/208849860?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/06/a0/30/06a030ff-001c-8b43-8559-7b7c09b26131/9782234067844-X.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/06/a0/30/06a030ff-001c-8b43-8559-7b7c09b26131/9782234067844-X.jpg/100x100bb.jpg",
+      "trackCensoredName": "La petite fille de Monsieur Linh",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-petite-fille-de-monsieur-linh/id400967872?uo=4",
+      "artistIds": [
+        208849860
+      ],
+      "artistId": 208849860,
+      "artistName": "Philippe Claudel",
+      "price": 5.99,
+      "trackId": 400967872,
+      "trackName": "La petite fille de Monsieur Linh",
+      "releaseDate": "2005-08-23T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Monsieur Linh est un vieil homme. Il a quitté son village dévasté par la guerre, n’emportant avec lui qu’une petite valise contenant quelques vêtements usagés, une photo jaunie, une poignée de terre de son pays. Dans ses bras, repose un nouveau-né. Les parents de l’enfant sont morts et Monsieur Linh a décidé de partir avec Sang diû, sa petite fille. Après un long voyage en bateau, ils débarquent dans une ville froide et grise, avec des centaines de réfugiés. Monsieur Linh a tout perdu. Il partage désormais un dortoir avec d’autres exilés qui se moquent de sa maladresse. Dans cette ville inconnue où les gens s’ignorent, il va pourtant se faire un ami, Monsieur Bark, un gros homme solitaire. Ils ne parlent pas la même langue, mais ils comprennent la musique des mots et la pudeur des gestes. Monsieur Linh est un cœur simple, brisé par les guerres et les deuils, qui ne vit plus que pour sa petite fille. Philippe Claudel accompagne ses personnages avec respect et délicatesse. Il célèbre les thèmes universels de l’amitié et de la compassion. Ce roman possède la grâce et la limpidité des grands classiques.",
+      "formattedPrice": "5,99 €",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "userRatingCount": 109,
+      "averageUserRating": 4.5,
+      "country": "FRA"
+    }
+  ]
+}

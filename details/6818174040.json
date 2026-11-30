@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/71/86/5d/71865dbd-5094-2ddf-7282-46b9a118a96b/9791021063846.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/71/86/5d/71865dbd-5094-2ddf-7282-46b9a118a96b/9791021063846.jpg/100x100bb.jpg",
+      "trackCensoredName": "Les gauloises",
+      "artistViewUrl": "https://books.apple.com/fr/artist/laurent-olivier/453447516?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-gauloises/id6818174040?uo=4",
+      "artistIds": [
+        453447516
+      ],
+      "formattedPrice": "17,99 €",
+      "artistId": 453447516,
+      "artistName": "Laurent Olivier",
+      "trackId": 6818174040,
+      "trackName": "Les gauloises",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Elles ne dépendent de personne et leur corps n'appartient qu'à elles : puissantes et respectées, les Gauloises nous présentent une forme de liberté qui étonne encore aujourd'hui. Elles peuvent être souveraines, telle la Dame de Vix, prophétesses, comme Veleda, ou encore guerrières, à l'image de Boudicca.<br /><br />Au moment où César mène ses troupes en Gaule, les Romaines, elles, sont cantonnées au foyer et placées sous tutelle perpétuelle par la loi. Elles incarnent le modèle que Rome finit par imposer aux terres conquises, faisant du corps et de la place des femmes l'enjeu d'une guerre de domination.<br /><br />Dans ce livre, où se croisent histoire, archéologie et anthropologie, Laurent Olivier sort enfin les femmes gauloises de l'oubli dans lequel l'histoire de France les avait reléguées.",
+      "genreIds": [
+        "9015",
+        "38"
+      ],
+      "price": 17.99,
+      "releaseDate": "2026-10-29T07:00:00Z",
+      "genres": [
+        "Histoire",
+        "Livres"
+      ],
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "14,99 €",
+      "artistIds": [
+        1442847774
+      ],
+      "genres": [
+        "Fantasy",
+        "Bücher",
+        "Science-Fiction und Fantasy"
+      ],
+      "artistId": 1442847774,
+      "artistName": "Ayla Dade",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020"
+      ],
+      "releaseDate": "2026-11-27T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Das Spiel um Macht und Liebe geht in die finale Runde.</b><br /><br />Inez hat das Unmögliche gewagt: Sie ist tiefer in die dunkle Welt des Royal Clair Clubs eingetaucht und hat die Grenzen des Möglichen verschoben. Doch der Preis für ihre Nähe zu den X-Boys ist hoch – und Calix van Schmitt Barclay ist gefährlicher denn je. Zwischen knisternder Leidenschaft und tödlichen Intrigen muss Inez entscheiden, wem sie vertrauen kann. Denn hinter jeder Maske lauert Verrat, und die Schatten von Monclair werden länger.<br />Während Inez versucht, ihre Vergangenheit hinter sich zu lassen, droht die Wahrheit über die X-Boys alles zu zerstören. Ihr Blut birgt ein düsteres Geheimnis, das nicht nur Inez' Leben, sondern die gesamte Elite des St. Clair College ins Wanken bringt. Die Spiele werden brutaler, die Gegner skrupelloser – und Inez steht vor der letzten, alles entscheidenden Jagd.<br /><i>Wer wird am Ende als Sieger hervorgehen – und wer zahlt den höchsten Preis?<br /></i><br />Mehrfache <b>Platz-1-SPIEGEL-Bestseller-Autorin</b> Ayla Dade<b>Tropes</b>: Dark Academia Fantasy, Morally Grey Romance, Royal Vibes, Bully Thrill, Hidden Agenda&#xa0;Roh, wild und unberechenbar. Die <b>fesselnd geschriebene</b> Paranormal Romance ist voller&#xa0;unvorhersehbarer Twists und dunkler ZärtlichkeitHinweis: »Royal Clair Club« ist eine <b>spicy Romance</b> mit direkter Sprache und expliziten Szenen.Die <b>Dark Romance Fantasy-Dilogie</b> ist zusammenhängend und die beiden Bände können nicht unabhängig voneinander gelesen werden.<br /><b>Dark Romantasy am Elite-College: Macht, Obsession und gefährliche Spiele – eine unwiderstehliche Mischung für Leser*innen, die dunklere Romance lieben.</b>",
+      "trackCensoredName": "Royal Clair Club 2: His Last Bite",
+      "artistViewUrl": "https://books.apple.com/de/artist/ayla-dade/1442847774?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/royal-clair-club-2-his-last-bite/id6755794430?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a2/4f/ad/a24fad48-473d-5b6a-56a6-a79bec69ea53/9783646612769.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a2/4f/ad/a24fad48-473d-5b6a-56a6-a79bec69ea53/9783646612769.jpg/100x100bb.jpg",
+      "trackId": 6755794430,
+      "trackName": "Royal Clair Club 2: His Last Bite",
+      "price": 14.99,
+      "country": "DEU"
+    }
+  ]
+}

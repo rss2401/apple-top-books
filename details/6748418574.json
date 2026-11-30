@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/f7/84/d2f7846a-95e5-85d6-eb86-0a1974440781/9782385297855.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/f7/84/d2f7846a-95e5-85d6-eb86-0a1974440781/9782385297855.jpg/100x100bb.jpg",
+      "trackCensoredName": "La bibliothèque secrète de Noël",
+      "artistViewUrl": "https://books.apple.com/fr/artist/jenny-colgan-laure-motet/276578850?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-biblioth%C3%A8que-secr%C3%A8te-de-no%C3%ABl/id6748418574?uo=4",
+      "artistIds": [
+        276578850,
+        830565917
+      ],
+      "formattedPrice": "5,99 €",
+      "artistId": 276578850,
+      "artistName": "Jenny Colgan & Laure Motet",
+      "trackId": 6748418574,
+      "trackName": "La bibliothèque secrète de Noël",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Mirren Sutherland a toujours été obsédée par les livres. Elle adore partir à l’aventure, écumer toutes les librairies du Royaume-Uni pour dénicher des exemplaires rarissimes. Et pour sa plus grande joie, à l’approche de Noël, Mirren est engagée par Jamie McKinnon, le jeune et séduisant Laird d’un clan des Highlands, héritier d’un vaste château en faillite, pour retrouver un mystérieux livre. Selon la légende familiale, la collection des McKinnon renfermerait un ouvrage tellement précieux qu’il pourrait sauver le domaine. Mais dans le train pour les Highlands, Mirren tombe sur Theo Palliser, un vendeur de livres anciens. Elle connaît trop bien le charme de Theo, ses belles paroles... et sa capacité à surgir de nulle part dès qu’un trésor est en jeu. À peine Mirren et Theo arrivent-ils au château qu’une épaisse couche de neige recouvre les Highlands, les coupant du monde extérieur.<br /><br /><b>Entre secrets et énigmes, une véritable chasse au trésor s’annonce pour retrouver le livre caché.</b><br /><br />« UNE LECTURE DOUCE, LUDIQUE ET ENVOÛTANTE DANS UN DÉCOR FÉERIQUE À L’AMBIANCE PRESQUE MAGIQUE. » -&#xa0;<b>Mélanie, @teabooksandyou</b><br /><br />Née en 1972 à Prestwick, <b>Jenny Colgan</b> est une romancière écossaise. Depuis 2000, elle connaît un succès fulgurant avec ses séries qui séduisent des millions de lecteurs à travers le monde, notamment La Petite Boulangerie du bout du monde, Le Cupcake Café et Au bord de l’eau. Elle vit en Écosse avec son mari et leurs trois enfants.",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "price": 5.99,
+      "releaseDate": "2026-10-01T07:00:00Z",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 17,
+      "country": "FRA"
+    }
+  ]
+}

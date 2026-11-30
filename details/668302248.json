@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackViewUrl": "https://books.apple.com/de/book/faust-der-tragoedie-zweiter-teil/id668302248?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/35/01/6a/35016af3-2c3a-a542-2b30-711c88aa38bd/PDDE004693.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/35/01/6a/35016af3-2c3a-a542-2b30-711c88aa38bd/PDDE004693.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/johann-wolfgang-von-goethe/14236141?uo=4",
+      "trackCensoredName": "Faust: Der Tragoedie Zweiter Teil",
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        14236141
+      ],
+      "price": 0,
+      "genres": [
+        "Theater",
+        "Bücher",
+        "Kultur und Unterhaltung"
+      ],
+      "artistId": 14236141,
+      "artistName": "Johann Wolfgang von Goethe",
+      "releaseDate": "2013-06-29T07:00:00Z",
+      "genreIds": [
+        "10036",
+        "38",
+        "9007"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Faust: Der zweite Teil der Tragödie ist der zweite Teil von Goethes Faust. Es wurde im Jahre 1832 das Jahr der Goethes Tod veröffentlicht. Aufgrund seiner Komplexität in Form und Inhalt, ist es in der Regel nicht an deutschen Schulen zu lesen, auch wenn der erste Teil allgemein ist. Es kann als eine der schwierigsten Werke der Weltliteratur zu sehen ist, ein umfangreiches Wissen über die griechische Mythologie erfordern. Komplexität des Textes ist schon sprichwörtlich, dass es zu einem Sprichwort gegeben hat: \"Sie in die Bibliothek gehen nicht auf Faust II ohne Notwendigkeit zu lesen.<br />\nNur ein Teil des Faust I wird direkt an die Legende von Johann Faust, die zumindest zu Beginn des 16. Jahrhunderts zurückgeht bezogene (also älter als Marlowe Spiel). Die \"Gretchen\" -PLOT, obwohl jetzt die weit bekannte Episode der Faust-Legende, war Goethes eigene Erfindung. In Faust II, die Legende (zumindest in einer Version aus dem 18. Jahrhundert, die zu Goethes Aufmerksamkeit kam) bereits Fausts Ehe mit Helen und eine Begegnung mit einem Kaiser enthalten. Aber sicherlich Goethe beschäftigt sich mit der legendären Material sehr frei in beiden Teilen.",
+      "trackId": 668302248,
+      "trackName": "Faust: Der Tragoedie Zweiter Teil",
+      "userRatingCount": 24,
+      "averageUserRating": 3,
+      "country": "DEU"
+    }
+  ]
+}

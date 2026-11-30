@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        17506452
+      ],
+      "formattedPrice": "$1.99",
+      "artistId": 17506452,
+      "artistName": "Lee Child",
+      "releaseDate": "1998-07-20T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Jack Reacher finds himself in bad company in the second novel in Lee Child’s #1 <i>New York Times</i> bestselling series.<br /><br /></b>DON'T MISS <i>REACHER</i> ON PRIME VIDEO!<br /><br />Jack Reacher is an innocent bystander when he witnesses a woman kidnapped off a Chicago street in broad daylight. In the wrong place at the wrong time, he’s kidnapped with her. Chained together, locked in the back of a stifling van, and racing across America to an unknown destination for an unknown purpose, they’re at the mercy of a group of men demanding an impossible ransom. Because this mysterious woman is worth more than Reacher ever suspected. Now he has to save them both—from the inside out—or die trying....",
+      "trackCensoredName": "Die Trying",
+      "artistViewUrl": "https://books.apple.com/us/artist/lee-child/17506452?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/die-trying/id357925184?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/ed/1e/d9/ed1ed9b3-3f10-0663-21b2-d3b938b167dc/9781440625725.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/ed/1e/d9/ed1ed9b3-3f10-0663-21b2-d3b938b167dc/9781440625725.d.jpg/100x100bb.jpg",
+      "price": 1.99,
+      "trackId": 357925184,
+      "trackName": "Die Trying",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 4136,
+      "country": "USA"
+    }
+  ]
+}

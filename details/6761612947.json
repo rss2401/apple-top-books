@@ -13,9 +13,9 @@
         "Cosy Crime"
       ],
       "price": 15.99,
-      "trackName": "Provenzalische Kälte",
-      "trackId": 6761612947,
       "releaseDate": "2026-10-07T07:00:00Z",
+      "trackId": 6761612947,
+      "trackName": "Provenzalische Kälte",
       "genreIds": [
         "9032",
         "38",
@@ -31,7 +31,7 @@
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6f/c8/c8/6fc8c8f9-d1cc-b3aa-a45a-3b4a15332212/9783641347666.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6f/c8/c8/6fc8c8f9-d1cc-b3aa-a45a-3b4a15332212/9783641347666.jpg/100x100bb.jpg",
       "averageUserRating": 4.5,
-      "userRatingCount": 19,
+      "userRatingCount": 39,
       "country": "DEU"
     }
   ]

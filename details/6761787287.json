@@ -2,17 +2,17 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "9,99 €",
       "artistIds": [
         368149611
       ],
-      "artistId": 368149611,
-      "artistName": "Andreas Winkelmann",
       "genres": [
         "Krimis und Thriller",
         "Bücher",
         "Belletristik und Literatur"
       ],
-      "price": 9.99,
+      "artistId": 368149611,
+      "artistName": "Andreas Winkelmann",
       "genreIds": [
         "9032",
         "38",
@@ -27,11 +27,11 @@
       "trackViewUrl": "https://books.apple.com/de/book/moorland-die-braut/id6761787287?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/dc/d4/9fdcd4a9-8a5b-403a-cd16-6039958ea727/1065013946.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/dc/d4/9fdcd4a9-8a5b-403a-cd16-6039958ea727/1065013946.jpg/100x100bb.jpg",
-      "formattedPrice": "9,99 €",
-      "trackName": "Moorland. Die Braut",
       "trackId": 6761787287,
+      "trackName": "Moorland. Die Braut",
+      "price": 9.99,
       "averageUserRating": 4.5,
-      "userRatingCount": 6,
+      "userRatingCount": 22,
       "country": "DEU"
     }
   ]

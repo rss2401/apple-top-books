@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£5.99",
+      "artistIds": [
+        555658221
+      ],
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Hard-Boiled Mysteries"
+      ],
+      "artistId": 555658221,
+      "artistName": "Robert Galbraith",
+      "price": 5.99,
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10050"
+      ],
+      "releaseDate": "2023-09-26T07:00:00Z",
+      "trackId": 6448333508,
+      "trackName": "The Running Grave",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "'The work of a <b>master storyteller</b>'<br /><i>Daily Telegraph</i><br /><br />'One of crime's <b>most engaging</b> duos'<br /><i>Guardian</i><br /><br /><b>THE <i>SUNDAY TIMES </i>CRIME NOVEL OF THE YEAR 2023</b><br /><b>________</b><br /><br />Private Detective Cormoran Strike is contacted by a worried father whose son, Will, has gone to join a religious cult in the depths of the Norfolk countryside.<br /><br />The Universal Humanitarian Church is, on the surface, a peaceable organisation that campaigns for a better world. Yet Strike discovers that beneath the surface there are deeply sinister undertones, and unexplained deaths.<br /><br />In order to try to rescue Will, Strike's business partner Robin Ellacott decides to infiltrate the cult and she travels to Norfolk to live incognito amongst them. But in doing so, she is unprepared for the dangers that await her there or for the toll it will take on her . . .<br /><br /><b>Utterly page-turning, </b><i><b>The Running Grave</b></i><b> moves Strike and Robin's story forward in the epic, unforgettable seventh instalment of the series.</b><br /><b>________</b><br /><br />PRAISE FOR THE <i>STRIKE</i> NOVELS<br /><br /> 'A <b>blistering</b> piece of crime writing'<br /><i>Sunday Times</i><br /><br /> '<b>Unputdownable</b>'<br /><i>Daily Express</i><br /><br />'A page-turner that will <b>keep you up all night</b>'<br /><i>Observer</i><br /><br /> 'Superb . . . an<b> ingenious </b>whodunnit'<br /><i>Sunday Mirror</i><br /><br /> 'Strike and Robin are just as <b>magnetic</b> as ever'<br /><i>New York Times</i><br /><br /> '<b>Outrageously entertaining</b>'<br /><i>Financial Times</i>",
+      "trackCensoredName": "The Running Grave",
+      "artistViewUrl": "https://books.apple.com/gb/artist/robert-galbraith/555658221?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-running-grave/id6448333508?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ae/65/be/ae65be99-a365-5784-bfe6-f544a95eb8cc/9781408730966.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ae/65/be/ae65be99-a365-5784-bfe6-f544a95eb8cc/9781408730966.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 1049,
+      "country": "GBR"
+    }
+  ]
+}

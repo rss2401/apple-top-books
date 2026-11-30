@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        275649968
+      ],
+      "formattedPrice": "$6.99",
+      "artistId": 275649968,
+      "artistName": "Rick Riordan",
+      "releaseDate": "2009-05-02T07:00:00Z",
+      "genreIds": [
+        "11186",
+        "38",
+        "11165",
+        "11177",
+        "11185"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "When the goddess Artemis goes missing, she is believed to have been kidnapped. And now it's up to Percy and his friends to find out what happened. Who is powerful enough to kidnap a goddess?",
+      "trackCensoredName": "Percy Jackson and the Olympians, Book Three: The Titan's Curse",
+      "artistViewUrl": "https://books.apple.com/us/artist/rick-riordan/275649968?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/percy-jackson-and-the-olympians-book-three-the-titans-curse/id365824741?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fa/f0/27/faf027bd-5cd5-2a10-bddf-a4d45bb4fff6/1056002692.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fa/f0/27/faf027bd-5cd5-2a10-bddf-a4d45bb4fff6/1056002692.jpg/100x100bb.jpg",
+      "price": 6.99,
+      "trackId": 365824741,
+      "trackName": "Percy Jackson and the Olympians, Book Three: The Titan's Curse",
+      "genres": [
+        "Fairy Tales, Myths & Fables for Young Adults",
+        "Books",
+        "Young Adult",
+        "Fiction for Young Adults",
+        "Fantasy for Young Adults"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 4680,
+      "country": "USA"
+    }
+  ]
+}
