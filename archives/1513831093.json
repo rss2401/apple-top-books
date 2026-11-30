@@ -1,0 +1,63 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 95,
+      "artistName": "Morgan Rice",
+      "id": "1513831093",
+      "name": "L'Anneau du Sorcier (Tomes 1 et 2)",
+      "releaseDate": "2020-05-17",
+      "kind": "books",
+      "artistId": "417552527",
+      "artistUrl": "https://books.apple.com/fr/author/morgan-rice/id417552527",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/d0/dc/cf/d0dccfde-6343-6830-7fbf-148e69646a4e/Sorcerer_s_Ring_1-2_--French--Cover.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11002",
+          "name": "Épopées fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id11002"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id10044"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Fiction pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11177"
+        },
+        {
+          "genreId": "11196",
+          "name": "Passage à l’âge adulte pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11196"
+        },
+        {
+          "genreId": "11185",
+          "name": "Fantasy pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11185"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/lanneau-du-sorcier-tomes-1-et-2/id1513831093"
+    }
+  ]
+}

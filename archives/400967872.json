@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 58,
+      "artistName": "Philippe Claudel",
+      "id": "400967872",
+      "name": "La petite fille de Monsieur Linh",
+      "releaseDate": "2005-08-23",
+      "kind": "books",
+      "artistId": "208849860",
+      "artistUrl": "https://books.apple.com/fr/author/philippe-claudel/id208849860",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/06/a0/30/06a030ff-001c-8b43-8559-7b7c09b26131/9782234067844-X.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/la-petite-fille-de-monsieur-linh/id400967872"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 91,
+      "artistName": "Mark Greaney",
+      "id": "577078308",
+      "name": "On Target",
+      "releaseDate": "2012-11-15",
+      "kind": "books",
+      "artistId": "577078216",
+      "artistUrl": "https://books.apple.com/gb/author/mark-greaney/id577078216",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/76/62/31/766231bf-a6b7-e377-f399-a0da62a3cd35/9780349001111.jpg/100x166bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "10039",
+          "name": "Action & Adventure",
+          "url": "https://itunes.apple.com/gb/genre/id10039"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/on-target/id577078308"
+    }
+  ]
+}

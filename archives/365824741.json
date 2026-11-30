@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 98,
+      "artistName": "Rick Riordan",
+      "id": "365824741",
+      "name": "Percy Jackson and the Olympians, Book Three: The Titan's Curse",
+      "releaseDate": "2009-05-02",
+      "kind": "books",
+      "artistId": "275649968",
+      "artistUrl": "https://books.apple.com/us/author/rick-riordan/id275649968",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fa/f0/27/faf027bd-5cd5-2a10-bddf-a4d45bb4fff6/1056002692.jpg/100x148bb.png",
+      "genres": [
+        {
+          "genreId": "11186",
+          "name": "Fairy Tales, Myths & Fables for Young Adults",
+          "url": "https://itunes.apple.com/us/genre/id11186"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Young Adult",
+          "url": "https://itunes.apple.com/us/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Fiction for Young Adults",
+          "url": "https://itunes.apple.com/us/genre/id11177"
+        },
+        {
+          "genreId": "11185",
+          "name": "Fantasy for Young Adults",
+          "url": "https://itunes.apple.com/us/genre/id11185"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/percy-jackson-and-the-olympians-book-three-the-titans-curse/id365824741"
+    }
+  ]
+}

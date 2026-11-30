@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 74,
+      "artistName": "Johann Wolfgang von Goethe",
+      "id": "668302248",
+      "name": "Faust: Der Tragoedie Zweiter Teil",
+      "releaseDate": "2013-06-29",
+      "kind": "books",
+      "artistId": "14236141",
+      "artistUrl": "https://books.apple.com/de/author/johann-wolfgang-von-goethe/id14236141",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/35/01/6a/35016af3-2c3a-a542-2b30-711c88aa38bd/PDDE004693.jpg/100x143bb.png",
+      "genres": [
+        {
+          "genreId": "10036",
+          "name": "Theater",
+          "url": "https://itunes.apple.com/de/genre/id10036"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9007",
+          "name": "Kultur und Unterhaltung",
+          "url": "https://itunes.apple.com/de/genre/id9007"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/faust-der-tragoedie-zweiter-teil/id668302248"
+    }
+  ]
+}

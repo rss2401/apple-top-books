@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "Laurent Olivier",
+      "id": "6818174040",
+      "name": "Les gauloises",
+      "releaseDate": "2026-10-29",
+      "kind": "books",
+      "artistId": "453447516",
+      "artistUrl": "https://books.apple.com/fr/author/laurent-olivier/id453447516",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/71/86/5d/71865dbd-5094-2ddf-7282-46b9a118a96b/9791021063846.jpg/100x148bb.png",
+      "genres": [
+        {
+          "genreId": "9015",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id9015"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-gauloises/id6818174040"
+    }
+  ]
+}

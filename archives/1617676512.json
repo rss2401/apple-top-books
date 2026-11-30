@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 60,
+      "artistName": "Penelope Douglas",
+      "id": "1617676512",
+      "name": "Punk 57",
+      "releaseDate": "2022-09-01",
+      "kind": "books",
+      "artistId": "714708460",
+      "artistUrl": "https://books.apple.com/de/author/penelope-douglas/id714708460",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/57/b0/8c/57b08c4a-07a4-888d-2a05-d398f3e7f636/9783492602372.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/punk-57/id1617676512"
+    }
+  ]
+}

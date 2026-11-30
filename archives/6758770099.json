@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 76,
+      "artistName": "Jason Rekulak",
+      "id": "6758770099",
+      "name": "L'Invité de dernière minute - Le nouveau thriller domestique addictif ! - Best-seller du New York Times",
+      "releaseDate": "2026-03-12",
+      "kind": "books",
+      "artistId": "1128640438",
+      "artistUrl": "https://books.apple.com/fr/author/jason-rekulak/id1128640438",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/61/b2/27/61b2273d-42db-3634-abbe-3e45af5992ef/9782386980336.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/linvit%C3%A9-de-derni%C3%A8re-minute-le-nouveau-thriller/id6758770099"
+    }
+  ]
+}

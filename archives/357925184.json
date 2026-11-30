@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 100,
+      "artistName": "Lee Child",
+      "id": "357925184",
+      "name": "Die Trying",
+      "releaseDate": "1998-07-20",
+      "kind": "books",
+      "artistId": "17506452",
+      "artistUrl": "https://books.apple.com/us/author/lee-child/id17506452",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/ed/1e/d9/ed1ed9b3-3f10-0663-21b2-d3b938b167dc/9781440625725.d.jpg/100x179bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/die-trying/id357925184"
+    }
+  ]
+}

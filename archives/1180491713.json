@@ -74,7 +74,7 @@
       "country": "us",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 88,
+      "rank": 40,
       "artistName": "Karin Slaughter",
       "id": "1180491713",
       "name": "The Good Daughter",
@@ -120,6 +120,11 @@
           "url": "https://itunes.apple.com/us/genre/id10049"
         },
         {
+          "genreId": "10048",
+          "name": "Horror",
+          "url": "https://itunes.apple.com/us/genre/id10048"
+        },
+        {
           "genreId": "9003",
           "name": "Romance",
           "url": "https://itunes.apple.com/us/genre/id9003"
@@ -128,11 +133,6 @@
           "genreId": "10061",
           "name": "Romantic Suspense",
           "url": "https://itunes.apple.com/us/genre/id10061"
-        },
-        {
-          "genreId": "10048",
-          "name": "Horror",
-          "url": "https://itunes.apple.com/us/genre/id10048"
         }
       ],
       "url": "https://books.apple.com/us/book/the-good-daughter/id1180491713"

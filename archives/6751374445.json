@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 84,
+      "artistName": "C.J. Archer",
+      "id": "6751374445",
+      "name": "Mord im Salon",
+      "releaseDate": "2026-04-01",
+      "kind": "books",
+      "artistId": "421351544",
+      "artistUrl": "https://books.apple.com/de/author/c-j-archer/id421351544",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/be/5e/93/be5e93d0-bd93-28e3-18a9-5ff64e899b3d/39476c18-5660-4861-9930-55a4ef1496ea_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10051",
+          "name": "Historische Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10051"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        },
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/mord-im-salon/id6751374445"
+    }
+  ]
+}
