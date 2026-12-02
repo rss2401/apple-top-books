@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 68,
+      "artistName": "Robert Crais",
+      "id": "698768828",
+      "name": "Voodoo River",
+      "releaseDate": "2013-07-16",
+      "kind": "books",
+      "artistId": "2025078",
+      "artistUrl": "https://books.apple.com/us/author/robert-crais/id2025078",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d6/9c/e7/d69ce791-0564-5ac5-e517-ef6357176b60/9781401306113.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/voodoo-river/id698768828"
+    }
+  ]
+}

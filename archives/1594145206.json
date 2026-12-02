@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 100,
+      "artistName": "David Baldacci",
+      "id": "1594145206",
+      "name": "The 6:20 Man",
+      "releaseDate": "2022-07-12",
+      "kind": "books",
+      "artistId": "2091351",
+      "artistUrl": "https://books.apple.com/us/author/david-baldacci/id2091351",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/c9/01/cc/c901cce6-1f9b-f92c-e650-a74f358cbb71/9781538719879.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10039",
+          "name": "Action & Adventure",
+          "url": "https://itunes.apple.com/us/genre/id10039"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-6-20-man/id1594145206"
+    }
+  ]
+}

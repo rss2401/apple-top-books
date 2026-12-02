@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 86,
+      "artistName": "Kristin Beck",
+      "id": "1524210963",
+      "name": "Courage, My Love",
+      "releaseDate": "2021-04-13",
+      "kind": "books",
+      "artistId": "909210841",
+      "artistUrl": "https://books.apple.com/us/author/kristin-beck/id909210841",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/b7/70/82/b7708213-b2a1-b888-298a-0e39b34592f3/9780593101575.d.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "10059",
+          "name": "Historical Romance",
+          "url": "https://itunes.apple.com/us/genre/id10059"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/courage-my-love/id1524210963"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 75,
+      "artistName": "Sabine Weiß",
+      "id": "6754760041",
+      "name": "Stürmische Klippe",
+      "releaseDate": "2026-02-02",
+      "kind": "books",
+      "artistId": "433145522",
+      "artistUrl": "https://books.apple.com/de/author/sabine-wei%C3%9F/id433145522",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cf/2c/26/cf2c26f3-e205-0b3c-776d-c05b919f54bb/9783751791663.jpg/100x148bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        },
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/st%C3%BCrmische-klippe/id6754760041"
+    }
+  ]
+}

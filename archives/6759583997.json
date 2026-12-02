@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 73,
+      "artistName": "Yukinobu Tatsu",
+      "id": "6759583997",
+      "name": "Dandadan, Vol. 22",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1610390872",
+      "artistUrl": "https://books.apple.com/us/author/yukinobu-tatsu/id1610390872",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/f5/ee/60f5eeb6-3e01-edaa-aeee-80f89b136164/9781974771141.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10016",
+          "name": "Manga",
+          "url": "https://itunes.apple.com/us/genre/id10016"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "Comics & Graphic Novels",
+          "url": "https://itunes.apple.com/us/genre/id9026"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/dandadan-vol-22/id6759583997"
+    }
+  ]
+}

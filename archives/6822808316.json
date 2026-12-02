@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 39,
+      "artistName": "Pamela M. Kelley",
+      "id": "6822808316",
+      "name": "Nantucket Holidays",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "797245578",
+      "artistUrl": "https://books.apple.com/us/author/pamela-m-kelley/id797245578",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/55/8c/35558c03-3477-3d05-f990-51d52ab7f1da/7ad9e168-4e05-46e1-ab00-1e592fd8efab_cover_image.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/nantucket-holidays/id6822808316"
+    }
+  ]
+}

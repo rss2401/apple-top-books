@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 81,
+      "artistName": "Peter Strzok",
+      "id": "6479655854",
+      "name": "Compromised",
+      "releaseDate": "2020-09-08",
+      "kind": "books",
+      "artistId": "1525309881",
+      "artistUrl": "https://books.apple.com/gb/author/peter-strzok/id1525309881",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/0e/ec/230eeccd-7d95-4b97-e3f5-3a7069d172cc/1058106244.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11264",
+          "name": "Political Science",
+          "url": "https://itunes.apple.com/gb/genre/id11264"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9034",
+          "name": "Politics & Current Affairs",
+          "url": "https://itunes.apple.com/gb/genre/id9034"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/compromised/id6479655854"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 53,
+      "artistName": "Bernard Werber",
+      "id": "1435485098",
+      "name": "La Boîte de Pandore",
+      "releaseDate": "2018-10-02",
+      "kind": "books",
+      "artistId": "49402429",
+      "artistUrl": "https://books.apple.com/fr/author/bernard-werber/id49402429",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/9d/b2/87/9db28790-1416-f3a3-1d31-dae3e846eb19/9782226431295-001-X.jpeg/100x145bb.png",
+      "genres": [
+        {
+          "genreId": "9020",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id9020"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/la-bo%C3%AEte-de-pandore/id1435485098"
+    }
+  ]
+}

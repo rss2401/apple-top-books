@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 42,
+      "artistName": "Mary Higgins Clark & Lee Child",
+      "id": "6814686262",
+      "name": "Manhattan Mayhem",
+      "releaseDate": "2015-06-02",
+      "kind": "books",
+      "artistId": "2070352",
+      "artistUrl": "https://books.apple.com/gb/author/mary-higgins-clark/id2070352",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/3d/eb/123debe4-db18-d01e-9aa6-b163add03344/1068829397.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10053",
+          "name": "Mystery Short Stories",
+          "url": "https://itunes.apple.com/gb/genre/id10053"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/manhattan-mayhem/id6814686262"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 49,
+      "artistName": "Mary Higgins Clark & Lee Child",
+      "id": "6814686262",
+      "name": "Manhattan Mayhem",
+      "releaseDate": "2015-06-02",
+      "kind": "books",
+      "artistId": "2070352",
+      "artistUrl": "https://books.apple.com/us/author/mary-higgins-clark/id2070352",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/3d/eb/123debe4-db18-d01e-9aa6-b163add03344/1068829397.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10053",
+          "name": "Mystery Short Stories",
+          "url": "https://itunes.apple.com/us/genre/id10053"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/manhattan-mayhem/id6814686262"
+    }
+  ]
+}

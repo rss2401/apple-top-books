@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 24,
+      "artistName": "James Rollins",
+      "id": "6761375635",
+      "name": "A Fist of Molten Fire",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "17439993",
+      "artistUrl": "https://books.apple.com/us/author/james-rollins/id17439993",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/96/bd/4796bdab-3470-b5b0-1c99-bc18a70ec488/9781250768209.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "11002",
+          "name": "Epic Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id11002"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id10044"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/a-fist-of-molten-fire/id6761375635"
+    }
+  ]
+}

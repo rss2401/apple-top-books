@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 71,
+      "artistName": "DK",
+      "id": "6760924518",
+      "name": "Civilizations Map by Map",
+      "releaseDate": "2026-08-25",
+      "kind": "books",
+      "artistId": "1088013460",
+      "artistUrl": "https://books.apple.com/us/author/dk/id1088013460",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1b/54/40/1b544028-3073-91a6-81eb-574d19a5d19c/9798217316618.d.jpg/100x119bb.png",
+      "genres": [
+        {
+          "genreId": "9015",
+          "name": "History",
+          "url": "https://itunes.apple.com/us/genre/id9015"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10072",
+          "name": "Ancient History",
+          "url": "https://itunes.apple.com/us/genre/id10072"
+        },
+        {
+          "genreId": "9033",
+          "name": "Reference",
+          "url": "https://itunes.apple.com/us/genre/id9033"
+        },
+        {
+          "genreId": "10096",
+          "name": "Atlases & Maps",
+          "url": "https://itunes.apple.com/us/genre/id10096"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/civilizations-map-by-map/id6760924518"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 75,
+      "artistName": "J. R. R. Tolkien & Christopher Tolkien",
+      "id": "1602671153",
+      "name": "The Silmarillion",
+      "releaseDate": "2012-02-15",
+      "kind": "books",
+      "artistId": "2078613",
+      "artistUrl": "https://books.apple.com/us/author/j-r-r-tolkien/id2078613",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/dc/cf/ae/dccfaea1-6ac0-e247-a2e3-1ffde5451a2b/9780547951980.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "11049",
+          "name": "Fairy Tales, Myths & Fables",
+          "url": "https://itunes.apple.com/us/genre/id11049"
+        },
+        {
+          "genreId": "10042",
+          "name": "Classics",
+          "url": "https://itunes.apple.com/us/genre/id10042"
+        },
+        {
+          "genreId": "9020",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id10044"
+        },
+        {
+          "genreId": "11002",
+          "name": "Epic Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id11002"
+        },
+        {
+          "genreId": "11003",
+          "name": "Historical Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id11003"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        },
+        {
+          "genreId": "10065",
+          "name": "Short Stories",
+          "url": "https://itunes.apple.com/us/genre/id10065"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health, Mind & Body",
+          "url": "https://itunes.apple.com/us/genre/id9025"
+        },
+        {
+          "genreId": "10004",
+          "name": "Spirituality",
+          "url": "https://itunes.apple.com/us/genre/id10004"
+        },
+        {
+          "genreId": "10039",
+          "name": "Action & Adventure",
+          "url": "https://itunes.apple.com/us/genre/id10039"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-silmarillion/id1602671153"
+    }
+  ]
+}

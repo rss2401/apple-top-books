@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 10,
+      "artistName": "新川直司, 宮島礼吏, 硬梨菜, 不二涼介, 久世蘭, 金城宗幸, ノ村優介, 瀬尾公治, 上条明峰, 吉河美希, エーテン, 川崎りゅうが, ヒロユキ, 鈴木央, 福地カミオ, 奈須きのこ, 真木蛍五, こやまひろかず, 五十嵐正邦, 安田剛士, むちまろ, スズモトコウ, 江戸翔一朗, 柏木香乃, 大暮維人, 澤田コウ, 御手元, Nonco, 裏那圭, 瀬川モア & 真島ヒロ",
+      "id": "6840936153",
+      "name": "週刊少年マガジン 2027年1号[2026年12月2日発売]",
+      "releaseDate": "2026-12-02",
+      "kind": "books",
+      "artistId": "608937768",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%96%B0%E5%B7%9D%E7%9B%B4%E5%8F%B8/id608937768",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/86/45/8c86459d-1496-2dd9-5bb4-0aa77d909606/BT000029585357657601900206.jpg/100x144bb.png",
+      "genres": [
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "11337",
+          "name": "少年",
+          "url": "https://itunes.apple.com/jp/genre/id11337"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%80%B1%E5%88%8A%E5%B0%91%E5%B9%B4%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3-2027%E5%B9%B41%E5%8F%B7-2026%E5%B9%B412%E6%9C%882%E6%97%A5%E7%99%BA%E5%A3%B2/id6840936153"
+    }
+  ]
+}

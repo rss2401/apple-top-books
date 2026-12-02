@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202611",
+      "month": "202612",
       "country": "de",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 47,
+      "rank": 95,
       "artistName": "Rebecca Yarros",
       "id": "6797562872",
       "name": "Peculiar Stars – Zwischen uns die Welt",
@@ -14,7 +14,7 @@
       "kind": "books",
       "artistId": "802770747",
       "artistUrl": "https://books.apple.com/de/author/rebecca-yarros/id802770747",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/91/89/7e/91897e44-158a-46ea-914d-d0cca22e48f5/1067797819.jpg/100x154bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/77/c9/1c/77c91cee-8fae-bc4b-9b7c-3333e3ad7e95/1067797819.jpg/100x154bb.png",
       "genres": [
         {
           "genreId": "9003",

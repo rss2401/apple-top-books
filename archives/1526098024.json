@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 79,
+      "artistName": "Nathan Harris",
+      "id": "1526098024",
+      "name": "The Sweetness of Water (Oprah's Book Club)",
+      "releaseDate": "2021-06-15",
+      "kind": "books",
+      "artistId": "1513228175",
+      "artistUrl": "https://books.apple.com/us/author/nathan-harris/id1513228175",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/ff/26/b4/ff26b4ec-bbc1-0495-b900-597c47b0c719/9780316461269.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10040",
+          "name": "Black Literature",
+          "url": "https://itunes.apple.com/us/genre/id10040"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10045",
+          "name": "LGBTQIA+ Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10045"
+        },
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10047"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-sweetness-of-water-oprahs-book-club/id1526098024"
+    }
+  ]
+}

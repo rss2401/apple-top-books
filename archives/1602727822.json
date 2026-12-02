@@ -1,0 +1,73 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 32,
+      "artistName": "Maggie O'Farrell",
+      "id": "1602727822",
+      "name": "The Vanishing Act Of Esme Lennox",
+      "releaseDate": "2008-06-02",
+      "kind": "books",
+      "artistId": "203150427",
+      "artistUrl": "https://books.apple.com/us/author/maggie-ofarrell/id203150427",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/91/46/5a/91465aa2-2b4b-1317-d871-b4c6e8512589/9780547350677.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id11050"
+        },
+        {
+          "genreId": "9002",
+          "name": "Nonfiction",
+          "url": "https://itunes.apple.com/us/genre/id9002"
+        },
+        {
+          "genreId": "10120",
+          "name": "Social Science",
+          "url": "https://itunes.apple.com/us/genre/id10120"
+        },
+        {
+          "genreId": "11076",
+          "name": "Society",
+          "url": "https://itunes.apple.com/us/genre/id11076"
+        },
+        {
+          "genreId": "10051",
+          "name": "Historical Mysteries",
+          "url": "https://itunes.apple.com/us/genre/id10051"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-vanishing-act-of-esme-lennox/id1602727822"
+    }
+  ]
+}

@@ -228,5 +228,55 @@
     "Name": "us_books_top-paid.json",
     "RelativePath": "rankings/202611/us_books_top-paid.json",
     "Length": 127558
+  },
+  {
+    "Name": "de_books_top-free.json",
+    "RelativePath": "rankings/202612/de_books_top-free.json",
+    "Length": 126094
+  },
+  {
+    "Name": "de_books_top-paid.json",
+    "RelativePath": "rankings/202612/de_books_top-paid.json",
+    "Length": 120391
+  },
+  {
+    "Name": "fr_books_top-free.json",
+    "RelativePath": "rankings/202612/fr_books_top-free.json",
+    "Length": 113925
+  },
+  {
+    "Name": "fr_books_top-paid.json",
+    "RelativePath": "rankings/202612/fr_books_top-paid.json",
+    "Length": 108562
+  },
+  {
+    "Name": "gb_books_top-free.json",
+    "RelativePath": "rankings/202612/gb_books_top-free.json",
+    "Length": 122232
+  },
+  {
+    "Name": "gb_books_top-paid.json",
+    "RelativePath": "rankings/202612/gb_books_top-paid.json",
+    "Length": 139423
+  },
+  {
+    "Name": "jp_books_top-free.json",
+    "RelativePath": "rankings/202612/jp_books_top-free.json",
+    "Length": 138417
+  },
+  {
+    "Name": "jp_books_top-paid.json",
+    "RelativePath": "rankings/202612/jp_books_top-paid.json",
+    "Length": 165434
+  },
+  {
+    "Name": "us_books_top-free.json",
+    "RelativePath": "rankings/202612/us_books_top-free.json",
+    "Length": 119291
+  },
+  {
+    "Name": "us_books_top-paid.json",
+    "RelativePath": "rankings/202612/us_books_top-paid.json",
+    "Length": 127596
   }
 ]

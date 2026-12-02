@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 100,
+      "artistName": "Lisa Renee",
+      "id": "6749544940",
+      "name": "Weihnachten in Clear Creek",
+      "releaseDate": "2025-08-04",
+      "kind": "books",
+      "artistId": "334424449",
+      "artistUrl": "https://books.apple.com/de/author/lisa-renee/id334424449",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/41/8b/37/418b3785-5502-0202-e85a-24b3dce0f74d/0003079607.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "11231",
+          "name": "Urlaubsliebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11231"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/weihnachten-in-clear-creek/id6749544940"
+    }
+  ]
+}

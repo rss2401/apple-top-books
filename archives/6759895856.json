@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "Lana Ferguson",
+      "id": "6759895856",
+      "name": "The Soul Mate",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1634126775",
+      "artistUrl": "https://books.apple.com/us/author/lana-ferguson/id1634126775",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ee/09/9d/ee099d13-9f29-b694-6e3c-84ed05f73ae3/9780593953747.d.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/us/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/us/genre/id11042"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-soul-mate/id6759895856"
+    }
+  ]
+}

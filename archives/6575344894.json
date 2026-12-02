@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 74,
+      "artistName": "Kai Pannen",
+      "id": "6575344894",
+      "name": "Du spinnst wohl!",
+      "releaseDate": "2024-08-01",
+      "kind": "books",
+      "artistId": "401450954",
+      "artistUrl": "https://books.apple.com/de/author/kai-pannen/id401450954",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/f6/5c/38f65cd9-df78-88d9-ff01-15b4509a7cdd/9783641329952.jpg/100x144bb.png",
+      "genres": [
+        {
+          "genreId": "11138",
+          "name": "Weihnachten für Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11138"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11086",
+          "name": "Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11086"
+        },
+        {
+          "genreId": "11136",
+          "name": "Feiertage und Festivitäten für Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11136"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/du-spinnst-wohl/id6575344894"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 69,
+      "artistName": "MaryAnn Jordan",
+      "id": "6790468324",
+      "name": "Trevor's Legacy",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "976545821",
+      "artistUrl": "https://books.apple.com/us/author/maryann-jordan/id976545821",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/11/12/5411126c-f5a1-798c-f524-1bcad86e0a52/0004342558.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/trevors-legacy/id6790468324"
+    }
+  ]
+}

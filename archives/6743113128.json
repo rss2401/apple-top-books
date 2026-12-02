@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202610",
+      "month": "202612",
       "country": "gb",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 57,
+      "rank": 44,
       "artistName": "Lucy Foley",
       "id": "6743113128",
       "name": "Murder at the Grand Alpine Hotel",
@@ -17,9 +17,9 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c6/b5/06/c6b506cc-09dc-0d22-8957-43f885251280/9780008694845.jpg/100x154bb.png",
       "genres": [
         {
-          "genreId": "10055",
-          "name": "Women Sleuths",
-          "url": "https://itunes.apple.com/gb/genre/id10055"
+          "genreId": "11259",
+          "name": "Cosy Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id11259"
         },
         {
           "genreId": "38",
@@ -30,6 +30,11 @@
           "genreId": "9032",
           "name": "Crime & Thrillers",
           "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
         },
         {
           "genreId": "9031",

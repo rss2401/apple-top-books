@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 63,
+      "artistName": "Cleo Sternberg",
+      "id": "6761787323",
+      "name": "Die den Tod nicht fürchten",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1807620053",
+      "artistUrl": "https://books.apple.com/de/author/cleo-sternberg/id1807620053",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9f/c5/8f/9fc58f9d-09c7-da02-b930-8d585fc4a64b/1065013706.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "10051",
+          "name": "Historische Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10051"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-den-tod-nicht-f%C3%BCrchten/id6761787323"
+    }
+  ]
+}

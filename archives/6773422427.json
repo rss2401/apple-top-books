@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 38,
+      "artistName": "Kris Michaels",
+      "id": "6773422427",
+      "name": "Cole",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1017087372",
+      "artistUrl": "https://books.apple.com/us/author/kris-michaels/id1017087372",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/37/a1/0337a1cf-4834-13ee-153c-acdb2b01d30e/dfe9680f-236c-4792-9f28-382d5f92aaef_cover_image.jpg/100x165bb.png",
+      "genres": [
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/cole/id6773422427"
+    }
+  ]
+}

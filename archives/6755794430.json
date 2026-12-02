@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202611",
@@ -7,6 +7,39 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 79,
+      "artistName": "Ayla Dade",
+      "id": "6755794430",
+      "name": "Royal Clair Club 2: His Last Bite",
+      "releaseDate": "2026-11-27",
+      "kind": "books",
+      "artistId": "1442847774",
+      "artistUrl": "https://books.apple.com/de/author/ayla-dade/id1442847774",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a2/4f/ad/a24fad48-473d-5b6a-56a6-a79bec69ea53/9783646612769.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id10044"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/royal-clair-club-2-his-last-bite/id6755794430"
+    },
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 77,
       "artistName": "Ayla Dade",
       "id": "6755794430",
       "name": "Royal Clair Club 2: His Last Bite",
