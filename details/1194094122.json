@@ -37,16 +37,13 @@
     },
     {
       "trackCensoredName": "Bevor er tötet (ein Mackenzie White Krimi – Buch 1)",
+      "artistViewUrl": "https://books.apple.com/de/artist/blake-pierce/1061299863?uo=4",
       "trackViewUrl": "https://books.apple.com/de/book/bevor-er-t%C3%B6tet-ein-mackenzie-white-krimi-buch-1/id1194094122?uo=4",
-      "releaseDate": "2017-01-11T08:00:00Z",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication111/v4/28/68/86/286886cf-0e8e-4519-8fdb-f7b156d30fd0/Before_He_Kills--German.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication111/v4/28/68/86/286886cf-0e8e-4519-8fdb-f7b156d30fd0/Before_He_Kills--German.jpg/100x100bb.jpg",
       "artistIds": [
         1061299863
       ],
-      "artistViewUrl": "https://books.apple.com/de/artist/blake-pierce/1061299863?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication111/v4/28/68/86/286886cf-0e8e-4519-8fdb-f7b156d30fd0/Before_He_Kills--German.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication111/v4/28/68/86/286886cf-0e8e-4519-8fdb-f7b156d30fd0/Before_He_Kills--German.jpg/100x100bb.jpg",
-      "trackId": 1194094122,
-      "trackName": "Bevor er tötet (ein Mackenzie White Krimi – Buch 1)",
       "artistId": 1061299863,
       "artistName": "Blake Pierce",
       "genres": [
@@ -56,6 +53,9 @@
         "Polizeiromane"
       ],
       "price": 0,
+      "releaseDate": "2017-01-11T08:00:00Z",
+      "trackName": "Bevor er tötet (ein Mackenzie White Krimi – Buch 1)",
+      "trackId": 1194094122,
       "genreIds": [
         "10055",
         "38",

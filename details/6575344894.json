@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "11,99 €",
+      "artistId": 401450954,
+      "artistName": "Kai Pannen",
+      "genres": [
+        "Weihnachten für Kinder",
+        "Bücher",
+        "Kinder",
+        "Feiertage und Festivitäten für Kinder"
+      ],
+      "price": 11.99,
+      "artistIds": [
+        401450954
+      ],
+      "genreIds": [
+        "11138",
+        "38",
+        "11086",
+        "11136"
+      ],
+      "releaseDate": "2024-08-01T07:00:00Z",
+      "trackId": 6575344894,
+      "trackName": "Du spinnst wohl!",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Dein SPIEGEL Bestseller</b><br /><b>Ein witziges Vorlesebuch über die Fliege Bisy, die der Spinne Karl-Heinz am 1. Dezember ins Netz geht und an Heiligabend als Weihnachtsbraten enden soll ... </b><br /><br />Eines schönen Dezembermorgens geht der grummeligen Spinne Karl-Heinz die Fliege Bisy ins Netz: ein vorzüglicher Festtagsbraten, der, nach Spinnenart zum Paket verschnürt, bis Heiligabend im Netz baumeln soll. Bisy bleiben 24 Tage, um Karl-Heinz von seinen Festtagsplänen abzubringen. 24 Tage, um der Spinne so richtig auf die Nerven zu gehen. Und auf einmal stellt sich die Frage, wer hier eigentlich Opfer und wer Täter ist.<br /><br /><b>Band 1 der Reihe, der aber auch gesondert gelesen werden kann!</b>",
+      "trackCensoredName": "Du spinnst wohl!",
+      "artistViewUrl": "https://books.apple.com/de/artist/kai-pannen/401450954?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/du-spinnst-wohl/id6575344894?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/f6/5c/38f65cd9-df78-88d9-ff01-15b4509a7cdd/9783641329952.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/f6/5c/38f65cd9-df78-88d9-ff01-15b4509a7cdd/9783641329952.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

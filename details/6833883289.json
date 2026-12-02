@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "¥800",
       "artistIds": [
         583294491
       ],
@@ -17,6 +18,8 @@
       ],
       "price": 800,
       "releaseDate": "2026-11-20T08:00:00Z",
+      "trackName": "社外取締役 島耕作(9)",
+      "trackId": 6833883289,
       "genreIds": [
         "11052",
         "38",
@@ -25,12 +28,9 @@
         "50000082",
         "11338"
       ],
-      "trackId": 6833883289,
-      "trackName": "社外取締役 島耕作(9)",
       "kind": "ebook",
       "currency": "JPY",
       "description": "会長の死、剣持の退任騒動…。激動の末、新社長・圭介の下で再スタートを切ったUEMATSU。新たなビジョンを掲げ改革が進む中、目下の問題となったのは女王様・高倉アツ子の“お取り扱い”!?他方、島は四谷嵐子のツテで、千歳にある最先端の半導体工場へ!国を挙げたプロジェクトに圧倒される島たち。だが、すぐ側には不審な影がちらついておりーー。",
-      "formattedPrice": "¥800",
       "trackCensoredName": "社外取締役 島耕作(9)",
       "artistViewUrl": "https://books.apple.com/jp/artist/%E5%BC%98%E5%85%BC%E6%86%B2%E5%8F%B2/583294491?uo=4",
       "trackViewUrl": "https://books.apple.com/jp/book/%E7%A4%BE%E5%A4%96%E5%8F%96%E7%B7%A0%E5%BD%B9-%E5%B3%B6%E8%80%95%E4%BD%9C-9/id6833883289?uo=4",

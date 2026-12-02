@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1610390872
+      ],
+      "artistId": 1610390872,
+      "artistName": "Yukinobu Tatsu",
+      "genres": [
+        "Manga",
+        "Books",
+        "Comics & Graphic Novels"
+      ],
+      "price": 6.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Rin and Yukishiro were reduced to nothing but heads by the severed-head dribblers, but thanks to Aira and Kawabanga’s quick thinking, they manage to get their bodies back! Yukishiro is now able to remember that the person who’d been threatening students and providing them with knives was their teacher Mr. Murakami. Meanwhile, as their classmate Hase launches an attack alongside aliens from outer space, Okarun and Kinta find themselves on the defensive, unable to do anything but hold the line!",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/f5/ee/60f5eeb6-3e01-edaa-aeee-80f89b136164/9781974771141.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/f5/ee/60f5eeb6-3e01-edaa-aeee-80f89b136164/9781974771141.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/yukinobu-tatsu/1610390872?uo=4",
+      "trackCensoredName": "Dandadan, Vol. 22",
+      "formattedPrice": "$6.99",
+      "trackViewUrl": "https://books.apple.com/us/book/dandadan-vol-22/id6759583997?uo=4",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "10016",
+        "38",
+        "9026"
+      ],
+      "trackId": 6759583997,
+      "trackName": "Dandadan, Vol. 22",
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "artistIds": [
+        1634126775
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ee/09/9d/ee099d13-9f29-b694-6e3c-84ed05f73ae3/9780593953747.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ee/09/9d/ee099d13-9f29-b694-6e3c-84ed05f73ae3/9780593953747.d.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/lana-ferguson/1634126775?uo=4",
+      "trackCensoredName": "The Soul Mate",
+      "formattedPrice": "$10.99",
+      "trackViewUrl": "https://books.apple.com/us/book/the-soul-mate/id6759895856?uo=4",
+      "genres": [
+        "Paranormal Romance",
+        "Books",
+        "Romance",
+        "Romantic Comedies",
+        "Contemporary Romance"
+      ],
+      "artistId": 1634126775,
+      "artistName": "Lana Ferguson",
+      "price": 10.99,
+      "genreIds": [
+        "10058",
+        "38",
+        "9003",
+        "11042",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Two wolf shifters reunite after a steamy night they thought was in the past&#xa0;in this spicy omegaverse romance by <i>USA Today</i> bestselling author Lana Ferguson.</b><br /><br />Single mom and omega Ada Langley has been trying—and failing—to forget the sexy alpha from the bar that she went home with six months ago. So when a trip to the tattoo shop means being surprised by none other than that same alpha, she’s understandably thrown for a loop. Afraid to risk her feelings on an alpha again after one left her heart shattered, Ada wants to keep that night a secret—and in the past.<br /><br />After years of apprenticing in New York, alpha wolf Levi Madden has moved back to his hometown to open a tattoo shop. He’s done his best to let go of that night with the omega from the bar, but he can’t shake the lasting impression she left before disappearing the morning after. When Levi’s aunt recruits his artist alter ego to help save her gallery—the very same one where Ada works—fate gives him a chance to get to know Ada for real this time and, if he’s lucky, win her over.<br /><br />Working together while trying to avoid the growing feelings that took root all those months ago proves difficult, but with every moment spent together, it becomes obvious that Levi is perfect for Ada in every way. Even as guarded as Ada is, it’s not long before they both start to wonder if their chance encounter has led them to their soul mate.",
+      "trackId": 6759895856,
+      "trackName": "The Soul Mate",
+      "country": "USA"
+    }
+  ]
+}

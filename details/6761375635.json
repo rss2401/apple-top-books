@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        17439993
+      ],
+      "artistId": 17439993,
+      "artistName": "James Rollins",
+      "genres": [
+        "Epic Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Fantasy"
+      ],
+      "price": 16.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>The final book in the <i>New York Times</i> bestselling Moonfall series from thriller master James Rollins, a sweeping tale of relentless adventure and survival in a world on the brink of annihilation.<br /></b><br /><i>The world is ending.<br /></i><br />As earthquakes shatter continents and storms ravage the skies, the moon descends—its burning face growing larger each day. Impact is imminent. Extinction is certain.<br /><br />Nyx and her allies have one last hope: two colossal engines buried deep within the planet’s core, capable of restoring the world’s spin and casting the moon back into orbit. But such power requires a lost key—one sought by others.<br /><br />An undying figure of bronze rises to claim it: an ancient enemy of unmatched strength and cunning, determined to turn moonfall into a weapon of total annihilation.<br /><br />As war engulfs the Crown, Nyx and her companions must fight their way toward the Fist, a deadly volcanic stronghold hidden beyond the Mýr swamps. Here, alliances fracture, wills are broken, and hope fades amid wonders that defy the imagination and horrors that threaten sanity.<br /><br />Because the truth behind the key is more dangerous than anyone imagined.<br /><br />To save the world, Nyx must make an impossible choice—one that will decide if she becomes its savior… or its destroyer.<br /><br />The Moonfall Series:<br /> <i>The Starless Crown<br /> The Cradle of Ice</i><br /> <i>A Dragon of Black Glass</i><br /> <i>A Fist of Molten Fire</i><br /><br />At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/96/bd/4796bdab-3470-b5b0-1c99-bc18a70ec488/9781250768209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/96/bd/4796bdab-3470-b5b0-1c99-bc18a70ec488/9781250768209.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/james-rollins/17439993?uo=4",
+      "trackCensoredName": "A Fist of Molten Fire",
+      "formattedPrice": "$16.99",
+      "trackViewUrl": "https://books.apple.com/us/book/a-fist-of-molten-fire/id6761375635?uo=4",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "11002",
+        "38",
+        "9020",
+        "10044"
+      ],
+      "trackId": 6761375635,
+      "trackName": "A Fist of Molten Fire",
+      "country": "USA"
+    }
+  ]
+}

@@ -2,16 +2,17 @@
   "resultCount": 1,
   "results": [
     {
-      "trackViewUrl": "https://books.apple.com/de/book/the-great-gatsby/id1611007841?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/72/19/02/721902ae-5411-c869-4c03-87297c7d5b14/The_Great_Gatsby_Cover_1925_Retouched.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/72/19/02/721902ae-5411-c869-4c03-87297c7d5b14/The_Great_Gatsby_Cover_1925_Retouched.jpg/100x100bb.jpg",
       "artistViewUrl": "https://books.apple.com/de/artist/f-scott-fitzgerald/2037135?uo=4",
       "trackCensoredName": "The Great Gatsby",
       "formattedPrice": "Gratis",
+      "trackViewUrl": "https://books.apple.com/de/book/the-great-gatsby/id1611007841?uo=4",
       "artistIds": [
         2037135
       ],
-      "price": 0,
+      "artistId": 2037135,
+      "artistName": "F. Scott Fitzgerald",
       "genres": [
         "Klassiker",
         "Bücher",
@@ -25,9 +26,7 @@
         "New Adult-Liebesromane",
         "Historische Liebesromane"
       ],
-      "artistId": 2037135,
-      "artistName": "F. Scott Fitzgerald",
-      "releaseDate": "2024-02-03T08:00:00Z",
+      "price": 0,
       "genreIds": [
         "10042",
         "38",
@@ -41,13 +40,14 @@
         "11040",
         "10059"
       ],
+      "releaseDate": "2024-02-03T08:00:00Z",
+      "trackId": 1611007841,
+      "trackName": "The Great Gatsby",
       "kind": "ebook",
       "currency": "EUR",
       "description": "<i>The Great Gatsby</i> is a 1925 novel by American writer F. Scott Fitzgerald. Set in the Jazz Age on Long Island, the novel depicts narrator Nick Carraway's interactions with mysterious millionaire Jay Gatsby and Gatsby's obsession to reunite with his former lover, Daisy Buchanan.",
-      "trackId": 1611007841,
-      "trackName": "The Great Gatsby",
-      "userRatingCount": 9,
       "averageUserRating": 4,
+      "userRatingCount": 9,
       "country": "DEU"
     }
   ]

@@ -33,16 +33,13 @@
     },
     {
       "trackCensoredName": "Absolute Bedrohung (Ein Jake Mercer Politthriller — Band 1)",
+      "artistViewUrl": "https://books.apple.com/de/artist/jack-mars/1061297233?uo=4",
       "trackViewUrl": "https://books.apple.com/de/book/absolute-bedrohung-ein-jake-mercer-politthriller-band-1/id6503454986?uo=4",
-      "releaseDate": "2024-05-29T07:00:00Z",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/63/f1/31/63f1318d-6a94-ea05-1cc8-a2fa1e01ebb5/Absolute_Threat--German--Cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/63/f1/31/63f1318d-6a94-ea05-1cc8-a2fa1e01ebb5/Absolute_Threat--German--Cover.jpg/100x100bb.jpg",
       "artistIds": [
         1061297233
       ],
-      "artistViewUrl": "https://books.apple.com/de/artist/jack-mars/1061297233?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/63/f1/31/63f1318d-6a94-ea05-1cc8-a2fa1e01ebb5/Absolute_Threat--German--Cover.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/63/f1/31/63f1318d-6a94-ea05-1cc8-a2fa1e01ebb5/Absolute_Threat--German--Cover.jpg/100x100bb.jpg",
-      "trackId": 6503454986,
-      "trackName": "Absolute Bedrohung (Ein Jake Mercer Politthriller — Band 1)",
       "artistId": 1061297233,
       "artistName": "Jack Mars",
       "genres": [
@@ -50,6 +47,9 @@
         "Bücher"
       ],
       "price": 0,
+      "releaseDate": "2024-05-29T07:00:00Z",
+      "trackName": "Absolute Bedrohung (Ein Jake Mercer Politthriller — Band 1)",
+      "trackId": 6503454986,
       "genreIds": [
         "9032",
         "38"

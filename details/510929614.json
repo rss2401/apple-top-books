@@ -10,28 +10,28 @@
       "artistIds": [
         49949629
       ],
-      "price": 0,
+      "formattedPrice": "Gratuit",
+      "artistName": "Fédor Dostoïevski",
+      "artistId": 49949629,
+      "trackId": 510929614,
+      "trackName": "Les possédés",
+      "releaseDate": "1881-02-09T07:00:00Z",
       "genreIds": [
         "10049",
         "38",
         "9031"
       ],
-      "releaseDate": "1881-02-09T07:00:00Z",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Il raconte l'histoire de jeunes révolutionnaires voulant renverser l'ordre établi, et dont le chef, Piotr Stépanovitch Verkhovensky, souhaite que Nicolaï Vsévolodovitch Stavroguine, aristocrate fascinant toutes les personnes qu'il rencontre, prenne sa place à la tête du groupe.",
-      "formattedPrice": "Gratuit",
-      "trackId": 510929614,
-      "trackName": "Les possédés",
-      "artistId": 49949629,
-      "artistName": "Fédor Dostoïevski",
       "genres": [
         "Fiction et littérature",
         "Livres",
         "Romans et littérature"
       ],
-      "averageUserRating": 4,
+      "price": 0,
       "userRatingCount": 16,
+      "averageUserRating": 4,
       "country": "FRA"
     }
   ]

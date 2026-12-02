@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1017087372
+      ],
+      "artistId": 1017087372,
+      "artistName": "Kris Michaels",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance"
+      ],
+      "price": 5.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Whatever it takes. As long as it takes.®\nThe world depends on cables buried beneath the ocean floor.\nMost people never think about them.\nUntil someone starts stealing what may be flowing through them.\nWhen fragments of transmissions begin surfacing on criminal networks, Darkwater Security Initiative uncovers evidence of the covert use of information directing major shipping lanes.\nThe act should be impossible.\nAs a Darkwater operative and a brilliant cyber specialist race to uncover who is directing global shipping, they find themselves pulled into a hidden war fought far below the public’s eye, where silence is deadly, and trust is fragile.\nBecause somewhere in the darkness beneath the waves, someone is listening to the entire world.\nAnd they are already preparing for what comes next.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/37/a1/0337a1cf-4834-13ee-153c-acdb2b01d30e/dfe9680f-236c-4792-9f28-382d5f92aaef_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/37/a1/0337a1cf-4834-13ee-153c-acdb2b01d30e/dfe9680f-236c-4792-9f28-382d5f92aaef_cover_image.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/kris-michaels/1017087372?uo=4",
+      "trackCensoredName": "Cole",
+      "formattedPrice": "$5.99",
+      "trackViewUrl": "https://books.apple.com/us/book/cole/id6773422427?uo=4",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "trackId": 6773422427,
+      "trackName": "Cole",
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1751676322
+      ],
+      "artistId": 1751676322,
+      "releaseDate": "2026-10-22T07:00:00Z",
+      "trackId": 6756526776,
+      "trackName": "All I Want for Christmas Is Hugh",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "A laugh-out-loud festive romance novel, full of fun and Christmas joy!<br/>\n<br/>\nWhen Henrietta Whitaker moves from New Jersey to the beautiful cobbled streets of Chelsea, it is with one goal; to find the Englishman of her dreams and live out her very own rom-com.<br/>\n<br/>\nHenrietta grew up obsessing over 90&#39;s movies, especially those starring the quintessential British actor Hugh Grant. Now she&#39;s fully convinced that what she needs in her life is her own floppy-haired Brit. With his eloquent speech, sparkling wit and gentlemanly manners, what girl wouldn&#39;t want to date a man like that?<br/>\n<br/>\nIn her local café Henrietta sets eyes on Albert – outrageously dapper and irresistibly charming – and knows that her dreams are coming true. But before she has the chance to sweep Albert off his feet, in lopes a gruff American man – from New Jersey, no less – who seems intent on stealing all of her attention and throwing her rulebook for the perfect romance right out the window.<br/>\n<br/>\nAll I Want for Christmas is Hugh is as funny and feel-good as any Richard Curtis movie. It&#39;s a glorious celebration of unlikely love affairs, British rom coms and the joy of finding love in unexpected places.<br/>\n<br/>\nREADERS LOVE ALL I WANT FOR CHRISTMAS IS HUGH:<br/>\n&#39;Fun, warm, Christmas joy!&#39; *****<br/>\n&#39;I was hooked&#39; *****<br/>\n&#39;The perfect rom-com!&#39; *****<br/>\n&#39;A Christmassy hug of a book&#39; *****",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/b7/a1/dfb7a12a-b6d9-88ed-3845-c1332bf89155/1063202046.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/b7/a1/dfb7a12a-b6d9-88ed-3845-c1332bf89155/1063202046.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/gb/artist/julia-boggio/1751676322?uo=4",
+      "trackCensoredName": "All I Want for Christmas Is Hugh",
+      "formattedPrice": "£0.99",
+      "trackViewUrl": "https://books.apple.com/gb/book/all-i-want-for-christmas-is-hugh/id6756526776?uo=4",
+      "price": 0.99,
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Holiday Romance"
+      ],
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "11231"
+      ],
+      "artistName": "Julia Boggio",
+      "country": "GBR"
+    }
+  ]
+}

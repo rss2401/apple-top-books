@@ -1,0 +1,50 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        374205826
+      ],
+      "trackCensoredName": "Children of Radium",
+      "artistViewUrl": "https://books.apple.com/gb/artist/joe-dunthorne/374205826?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/children-of-radium/id6596810744?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/93/16/41/931641bb-a998-a8dd-99a3-9ae8a16bc3a9/9780241517482.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/93/16/41/931641bb-a998-a8dd-99a3-9ae8a16bc3a9/9780241517482.jpg/100x100bb.jpg",
+      "artistId": 374205826,
+      "artistName": "Joe Dunthorne",
+      "genres": [
+        "Biography",
+        "Books",
+        "History",
+        "Historical Bios & Memoirs",
+        "Non-Fiction",
+        "Family & Relationships",
+        "Social Science",
+        "Society",
+        "European History",
+        "Military History"
+      ],
+      "price": 0.99,
+      "trackName": "Children of Radium",
+      "trackId": 6596810744,
+      "releaseDate": "2025-04-03T07:00:00Z",
+      "genreIds": [
+        "9008",
+        "38",
+        "9015",
+        "11031",
+        "9002",
+        "10038",
+        "10120",
+        "11076",
+        "10075",
+        "10078"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Off-beat, irreverent and subversive – a Jewish family memoir about convenient delusions and unsayable truths, from the acclaimed author of the cult classic novel, <i>Submarine</i></b><br /><br /><b>'The best book I’ve read in the past year . . . A masterpiece' <i>Financial Times</i></b><br /><br /><b>‘A slippery marvel [and] a quixotic voyage into the heart of 20th-century darkness’ <i>Observer</i></b><br /><br /><b>‘Poignant and profound, comic and unconventional – and genuinely, searingly meaningful’ <i>The New York Times</i></b><br /><br />Joe Dunthorne had always wanted to write about his great-grandfather, Siegfried: an eccentric scientist who invented radioactive toothpaste and a Jewish refugee from the Nazis who returned to Germany under cover of the Berlin Olympics to pull off a heist on his own home.<br /><br />The only problem was that Siegfried had already written the book of his life – an unpublished, two-thousand page memoir so dry and rambling that none of his living descendants had managed to read it. And, as it turned out when Joe finally read the manuscript himself, it told a very different story from the one he thought he knew…<br /><br />Thus begins a mystery which stretches across the twentieth century and around the world, from Berlin to Ankara, New York, Glasgow and eventually London – a mystery about the production of something much more sinister than toothpaste. On the trail of one ‘jolly grandpa’ with a patchy psychiatric history and an encyclopaedic knowledge of poison gases, Joe Dunthorne is forced to confront the uncomfortable questions that lie at the heart of every family. Can we ever understand where we come from? Is every family in the end a work of fiction? And even if the truth can be found – will we be able to live with it?<br /><br /><i>Children of Radium</i> is a remarkable, searching meditation on individual and collective inheritance. Witty and wry, deeply humane and endlessly surprising, it considers the long half-life of trauma, the weight of guilt and the ever-evasive nature of the truth.<br /><br /><b>SHORTLISTED FOR WALES BOOK OF THE YEAR 2026</b>",
+      "country": "GBR"
+    }
+  ]
+}

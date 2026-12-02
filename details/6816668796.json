@@ -10,30 +10,30 @@
       "artistIds": [
         6817010427
       ],
-      "price": 8.99,
+      "formattedPrice": "8,99 €",
+      "artistName": "Willa Everwick",
+      "artistId": 6817010427,
+      "trackId": 6816668796,
+      "trackName": "Tout sauf te perdre",
+      "releaseDate": "2026-09-27T07:00:00Z",
       "genreIds": [
         "9003",
         "38",
         "10057",
         "10056"
       ],
-      "releaseDate": "2026-09-27T07:00:00Z",
       "kind": "ebook",
       "currency": "EUR",
       "description": "<b>Elle lui avait accordé une nuit. Pas le droit de décider de son avenir.</b><br /><br />À vingt-quatre ans, Delilah West a gagné sa place dans un cabinet d'architecture à force de travail. Alors, quand son petit ami la quitte, elle s'offre une parenthèse : une nuit avec un inconnu. Aucun engagement. Aucun lendemain.<br /><br />Un mois plus tard, il est assis à la table de réunion où se joue sa carrière.<br /><br />Cole King. Milliardaire. Arrogant. Et dirigeant du groupe qui pourrait confier à son cabinet un projet décisif.<br /><br />Delilah veut être jugée sur ses idées, pas sur le souvenir de leur nuit. Cole, lui, soupçonne une femme prête à tout pour obtenir ce qu'elle veut. Leurs échanges deviennent aussi tendus que leur attirance est difficile à ignorer.<br /><br />Quand ils cèdent de nouveau au désir, les règles semblent simples : une liaison sans engagement, qui prendra fin quand l'un d'eux le décidera. Mais Delilah découvre, derrière l'assurance de Cole, une solitude qu'il refuse de montrer. Et lui s'attache à cette femme qui lui tient tête, bien plus qu'il ne veut l'admettre.<br /><br />Dans la vie de Cole King, l'empire familial passe avant tout. Jusqu'où Delilah peut-elle lui faire confiance sans renoncer à elle-même ?<br /><br /><i>Premier tome de L'Empire des King. Une romance contemporaine à deux voix, avec des scènes sexuelles explicites, destinée à un lectorat adulte.</i>",
-      "formattedPrice": "8,99 €",
-      "trackId": 6816668796,
-      "trackName": "Tout sauf te perdre",
-      "artistId": 6817010427,
-      "artistName": "Willa Everwick",
       "genres": [
         "Romance",
         "Livres",
         "Romance contemporaine",
         "Romance érotique"
       ],
+      "price": 8.99,
+      "userRatingCount": 68,
       "averageUserRating": 4.5,
-      "userRatingCount": 66,
       "country": "FRA"
     }
   ]

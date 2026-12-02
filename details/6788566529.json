@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1136976039,
+        1660928871
+      ],
+      "artistId": 1136976039,
+      "artistName": "Natasha Madison & Margaux Polzer",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "price": 7.99,
+      "releaseDate": "2026-11-25T08:00:00Z",
+      "trackId": 6788566529,
+      "trackName": "Made for us",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Une seule nuit peut suffire à bouleverser toute une vie...</b><br /><br />L’heure était à la fête, Abigail a décroché son diplôme en étant major de promo. Les vacances en famille étaient l’occasion idéale de relâcher la pression... jusqu’à ce qu’elle le voie monter dans le même avion. Tristan. L’homme qu’elle a toujours désiré sans jamais pouvoir l’avoir.<br /><br />Entre eux, il n’y a eu qu’une seule nuit – une nuit qui pourrait tout changer. Face à deux petites lignes rouges, Abigail se demande désormais si elle doit lui révéler la vérité.<br />Six ans plus tôt, Tristan menait une vie égoïste, jusqu’à ce qu’il découvre l’existence de sa fille de deux ans. Depuis, il s’est construit un équilibre entre sa fille et le hockey. Et malgré la distance qu’il a prise, Abigail n’a jamais quitté ses pensées.<br /><br />Elle est la seule en qui il ait assez confiance pour lui confier sa fille. Ils n’auraient jamais dû franchir cette limite.<br /><b>Mais maintenant que c’est fait, une évidence s’impose : certains liens sont impossibles à ignorer... et peut-être encore plus impossibles à fuir. </b>",
+      "trackCensoredName": "Made for us",
+      "formattedPrice": "7,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/made-for-us/id6788566529?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9d/d4/e0/9dd4e029-b58c-dc5d-8c14-03b5953dfb24/9791038143524.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9d/d4/e0/9dd4e029-b58c-dc5d-8c14-03b5953dfb24/9791038143524.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/natasha-madison-margaux-polzer/1136976039?uo=4",
+      "country": "FRA"
+    }
+  ]
+}

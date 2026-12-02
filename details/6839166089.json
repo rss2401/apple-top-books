@@ -10,26 +10,26 @@
       "artistIds": [
         17465679
       ],
-      "price": 0,
+      "formattedPrice": "Gratuit",
+      "artistName": "Stefan Zweig",
+      "artistId": 17465679,
+      "trackId": 6839166089,
+      "trackName": "Lettre d’une inconnue",
+      "releaseDate": "1922-01-01T08:00:00Z",
       "genreIds": [
         "10042",
         "38",
         "9031"
       ],
-      "releaseDate": "1922-01-01T08:00:00Z",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Un écrivain célèbre reçoit la lettre d&#39;une femme qui l&#39;a aimé toute sa vie et qui lui est pourtant restée inconnue. La nouvelle de Stefan Zweig explore la mémoire, la solitude et un amour sans retour. Le texte intégral est accompagné de vingt illustrations narratives interactives.",
-      "formattedPrice": "Gratuit",
-      "trackId": 6839166089,
-      "trackName": "Lettre d’une inconnue",
-      "artistId": 17465679,
-      "artistName": "Stefan Zweig",
       "genres": [
         "Classiques",
         "Livres",
         "Romans et littérature"
       ],
+      "price": 0,
       "country": "FRA"
     }
   ]

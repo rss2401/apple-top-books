@@ -35,16 +35,13 @@
     },
     {
       "trackCensoredName": "Silo 1",
+      "artistViewUrl": "https://books.apple.com/de/artist/hugh-howey/474997772?uo=4",
       "trackViewUrl": "https://books.apple.com/de/book/silo-1/id581931138?uo=4",
-      "releaseDate": "2012-12-06T08:00:00Z",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/22/54/74225498-37fe-db25-0b47-b4b7e910044d/9783492961431.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/22/54/74225498-37fe-db25-0b47-b4b7e910044d/9783492961431.jpg/100x100bb.jpg",
       "artistIds": [
         474997772
       ],
-      "artistViewUrl": "https://books.apple.com/de/artist/hugh-howey/474997772?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/22/54/74225498-37fe-db25-0b47-b4b7e910044d/9783492961431.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/22/54/74225498-37fe-db25-0b47-b4b7e910044d/9783492961431.jpg/100x100bb.jpg",
-      "trackId": 581931138,
-      "trackName": "Silo 1",
       "artistId": 474997772,
       "artistName": "Hugh Howey",
       "genres": [
@@ -53,6 +50,9 @@
         "Belletristik und Literatur"
       ],
       "price": 0,
+      "releaseDate": "2012-12-06T08:00:00Z",
+      "trackName": "Silo 1",
+      "trackId": 581931138,
       "genreIds": [
         "10049",
         "38",

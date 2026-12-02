@@ -1,0 +1,59 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2078613,
+        375022890
+      ],
+      "artistId": 2078613,
+      "artistName": "J. R. R. Tolkien & Christopher Tolkien",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Fairy Tales, Myths & Fables",
+        "Classics",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Epic Fantasy",
+        "Historical Fantasy",
+        "Literary Fiction",
+        "Short Stories",
+        "Health, Mind & Body",
+        "Spirituality",
+        "Action & Adventure"
+      ],
+      "price": 14.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>The #1 <i>New York Times</i> Bestseller</b><br /><br /><b><i>The Silmarillion</i> is the core of J.R.R. Tolkien’s imaginative writing, a work whose origins stretch back to a time long before <i>The Hobbit</i>. This mythopoetic masterpiece is a must-read before you watch <i>The Lord of the Rings</i> on Amazon.</b><br /><br /><b>“Majestic! ... Readers of <i>The Hobbit</i> and <i>The Lord of the Rings</i> will find in <i>The Silmarillion</i> a cosmology to call their own, medieval romances, fierce fairy tales, and fiercer wars that ring with heraldic fury... It overwhelms the reader.”—<i>Time</i></b><br /><br />The story of the creation of the world and of the First Age of Middle-earth, this foundational epic fantasy is the ancient drama to which the characters in <i>The Lord of the Rings</i> look back and in whose events some of them, such as Elrond and Galadriel, took part. The three Silmarils were jewels created by Fëanor, most gifted of the Elves. Within them was imprisoned the Light of the Two Trees of Valinor before the Trees themselves were destroyed by Morgoth, the first Dark Lord. Thereafter, the unsullied Light of Valinor lived on only in the Silmarils, but they were seized by Morgoth and set in his crown, which was guarded in the impenetrable fortress of Angband in the north of Middle-earth.<br /><br /><i>The Silmarillion</i> is the history of the rebellion of Fëanor and his kindred against the gods, their exile from Valinor and return to Middle-earth, and their war, hopeless despite all their heroism, against the great Enemy. As a cornerstone of the fantasy genre, this work is the bedrock of Tolkien’s entire legendarium.<br /><br />“A creation of singular beauty ... magnificent in its best moments.”—<i>The Washington Post</i><br /><br />“Heart-lifting ... a work of power, eloquence and noble vision... Superb!”—<i>The Wall Street Journal</i>",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/dc/cf/ae/dccfaea1-6ac0-e247-a2e3-1ffde5451a2b/9780547951980.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/dc/cf/ae/dccfaea1-6ac0-e247-a2e3-1ffde5451a2b/9780547951980.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/j-r-r-tolkien-christopher-tolkien/2078613?uo=4",
+      "trackCensoredName": "The Silmarillion",
+      "formattedPrice": "$14.99",
+      "trackViewUrl": "https://books.apple.com/us/book/the-silmarillion/id1602671153?uo=4",
+      "releaseDate": "2012-02-15T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "11049",
+        "10042",
+        "9020",
+        "10044",
+        "11002",
+        "11003",
+        "10049",
+        "10065",
+        "9025",
+        "10004",
+        "10039"
+      ],
+      "trackId": 1602671153,
+      "trackName": "The Silmarillion",
+      "averageUserRating": 4.5,
+      "userRatingCount": 338,
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1513228175
+      ],
+      "artistId": 1513228175,
+      "artistName": "Nathan Harris",
+      "genres": [
+        "Black Literature",
+        "Books",
+        "Fiction & Literature",
+        "LGBTQIA+ Fiction",
+        "Historical Fiction"
+      ],
+      "price": 11.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>AN INSTANT </b><i><b>NEW YORK TIMES</b></i><b> BESTSELLER · AN OPRAH'S BOOK CLUB PICK</b><br /><br /><b>In the spirit of </b><i><b>The Known World </b></i><b>and </b><i><b>The Underground Railroad</b></i><b>, an award-winning novel about the unlikely bond between two freedmen who are brothers and the Georgia farmer whose alliance will alter their lives, and his, forever</b><br /><br />In the waning days of the Civil War, brothers Prentiss and Landry—freed by the Emancipation Proclamation—seek refuge on the homestead of George Walker and his wife, Isabelle. The Walkers, wracked by the loss of their only son to the war, hire the brothers to work their farm, hoping through an unexpected friendship to stanch their grief. Prentiss and Landry, meanwhile, plan to save money for the journey north and a chance to reunite with their mother, who was sold away when they were boys.<br /><br />Parallel to their story runs a forbidden romance between two Confederate soldiers. The young men, recently returned from the war to the town of Old Ox, hold their trysts in the woods. But when their secret is discovered, the resulting chaos, including a murder, unleashes convulsive repercussions on the entire community. In the aftermath of so much turmoil, it is Isabelle who emerges as an unlikely leader, proffering a healing vision for the land and for the newly free citizens of Old Ox.<br /><br />With candor and sympathy, debut novelist Nathan Harris creates an unforgettable cast of characters, depicting Georgia in the violent crucible of Reconstruction. Equal parts beauty and terror, as gripping as it is moving,<i> The Sweetness of Water</i> is an epic whose grandeur locates humanity and love amid the most harrowing circumstances.<br /><br /><b>One of President Obama's Favorite Books of 2021</b><br /><br /><b>Winner of the Ernest J. Gaines Award for Literary Excellence</b><br /><br /><b>Winner of the Willie Morris Award for&#xa0;Southern Fiction</b><br /><br /><b>Winner of the Writers’ League of Texas Book Award for Fiction</b><br /><br /><b>Longlisted for the Man Booker Prize</b><br /><br /><b>Shortlisted for the Dylan Thomas Prize</b><br /><br /><b>Shortlisted for the VCU Cabell First Novelist Award</b><br /><br /><b>Longlisted for the 2022 Carnegie Medal for Excellence</b><br /><br /><b>Longlisted for the Center for Fiction First Novel Prize</b><br /><br /><b>Longlisted for the Crook’s Corner Book Prize</b><br /><br /><b>A Best Book of the Year: </b><i><b>Oprah Daily, NPR, Washington Post, Time, Boston Globe</b></i><b>, Smithsonian, Chicago Public Library, BookBrowse, and the Oregonian</b><br /><br /><b>A N</b><i><b>ew York Times Book Review </b></i><b>Editors' Choice</b><br /><br /><b>An Indie Next Pick</b>",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/ff/26/b4/ff26b4ec-bbc1-0495-b900-597c47b0c719/9780316461269.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/ff/26/b4/ff26b4ec-bbc1-0495-b900-597c47b0c719/9780316461269.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/nathan-harris/1513228175?uo=4",
+      "trackCensoredName": "The Sweetness of Water (Oprah's Book Club)",
+      "formattedPrice": "$11.99",
+      "trackViewUrl": "https://books.apple.com/us/book/the-sweetness-of-water-oprahs-book-club/id1526098024?uo=4",
+      "releaseDate": "2021-06-15T07:00:00Z",
+      "genreIds": [
+        "10040",
+        "38",
+        "9031",
+        "10045",
+        "10047"
+      ],
+      "trackId": 1526098024,
+      "trackName": "The Sweetness of Water (Oprah's Book Club)",
+      "averageUserRating": 3.5,
+      "userRatingCount": 2091,
+      "country": "USA"
+    }
+  ]
+}

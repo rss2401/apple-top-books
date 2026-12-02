@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        709229549
+      ],
+      "artistName": "The Bible in English",
+      "genreIds": [
+        "10003",
+        "38",
+        "9018"
+      ],
+      "genres": [
+        "Bibles",
+        "Books",
+        "Religion & Spirituality"
+      ],
+      "trackId": 6479053832,
+      "trackName": "Bible",
+      "releaseDate": "2013-09-19T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "This project on the book community \"BookRix\" shall contribute to spread the message of Jesus Christ in a very original way. God's Word - the Bible - will be made available for reading and downloading as licence free e-books in as many languages and translations as possible. The aim and vision of the foundation “Helfen aus Dank” (\"Helping out of gratitude\") is to offer an own translation of the Bible, also to people who speak only a very rare language, so that they understand the message and can read it, for example, on their mobile phone.",
+      "trackCensoredName": "Bible",
+      "formattedPrice": "Free",
+      "trackViewUrl": "https://books.apple.com/us/book/bible/id6479053832?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/8e/e1/ea/8ee1ea9f-6cd8-ec78-c366-25fb53199365/9783730949771.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/8e/e1/ea/8ee1ea9f-6cd8-ec78-c366-25fb53199365/9783730949771.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/the-bible-in-english/709229549?uo=4",
+      "price": 0,
+      "artistId": 709229549,
+      "averageUserRating": 4,
+      "userRatingCount": 30,
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1783889777
+      ],
+      "artistName": "Jesus Bible Foundation",
+      "genreIds": [
+        "10107",
+        "38",
+        "9018"
+      ],
+      "genres": [
+        "Christianity",
+        "Books",
+        "Religion & Spirituality"
+      ],
+      "trackId": 6836131296,
+      "trackName": "Free Daily Devotional December 2026 Edition",
+      "releaseDate": "2026-11-18T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Celebrate Christmas with renewed hope, lasting peace, and a deeper relationship with Jesus Christ.\nDiscover the true meaning of Christmas with the December 2026 edition of Free Daily Devotional, themed Christ Our Hope: Preparing Our Hearts for His Coming.\nThis inspiring 31-day Christian devotional invites you to reflect on the birth of Jesus Christ, strengthen your faith in God's promises, and prepare your heart for His coming. Through Scripture, prayer, and practical reflections, rediscover the hope, love, peace, and joy that only Christ can bring.\nWhat You'll Find Inside:\n•\t31 daily Bible-based devotionals for December 2026.\n•\tInspiring Scripture readings and meaningful reflections.\n•\tPractical action plans and heartfelt daily prayers.\n•\tChristmas and Advent reflections focused on Jesus Christ.\n•\tEncouragement for spiritual growth, gratitude, and renewed faith.\n•\tYear-end reflections to prepare your heart for 2027.\nWhether you're seeking a Christmas devotional, daily spiritual encouragement, or a meaningful Advent Bible study, this book will help you draw closer to God during the festive season and beyond.\nFinish 2026 with gratitude, welcome 2027 with faith, and embrace the everlasting hope found in Jesus Christ.",
+      "trackCensoredName": "Free Daily Devotional December 2026 Edition",
+      "formattedPrice": "Free",
+      "trackViewUrl": "https://books.apple.com/us/book/free-daily-devotional-december-2026-edition/id6836131296?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/b6/98/f9b69814-20b9-981a-2156-82675da2a807/28d024ce-d70f-4bb7-8310-999fc7b7c4d1_cover_image.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/b6/98/f9b69814-20b9-981a-2156-82675da2a807/28d024ce-d70f-4bb7-8310-999fc7b7c4d1_cover_image.png/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/jesus-bible-foundation/1783889777?uo=4",
+      "price": 0,
+      "artistId": 1783889777,
+      "country": "USA"
+    }
+  ]
+}

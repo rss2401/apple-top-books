@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "releaseDate": "2007-06-11T07:00:00Z",
+      "artistIds": [
+        2123191
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/44/71/65/44716502-ed70-e54a-4ffb-32d43177fe4c/1059175008.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/44/71/65/44716502-ed70-e54a-4ffb-32d43177fe4c/1059175008.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/pete-hamill/2123191?uo=4",
+      "trackCensoredName": "North River",
+      "formattedPrice": "$1.99",
+      "trackViewUrl": "https://books.apple.com/us/book/north-river/id6714450504?uo=4",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Historical Fiction"
+      ],
+      "artistId": 2123191,
+      "artistName": "Pete Hamill",
+      "price": 1.99,
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "10047"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>A disillusioned doctor in Depression-era Manhattan endures family troubles and threats from the mob in this novel by the author of </b><i><b>Forever</b></i><b>.</b><br /><br /><b>\"Hamill . . . has crafted a beautiful novel, rich in New York City detail and ambience, that showcases the power of human goodness and how love, in its many forms, can prevail in an unfair world.\"—</b><i><b>Publishers Weekly</b></i><b> (starred review)</b><br /><br />\n   It is 1934, and New York City is in the icy grip of the Great Depression. Dr. James Delaney tends to his hurt, sick, and poor neighbors—gangsters and Tammany chieftains, veterans and prostitutes—with enormous compassion. But privately, Delaney's heart is frozen; he is haunted by the slaughters of the Great War and the departures of his wife and grown daughter.<br /><br />Then, on a snowy New Year's Day, the doctor returns home to find his three-year-old grandson on his doorstep. To cope with this unexpected arrival, Delaney enlists the help of Rose, a tough, decent Sicilian woman with a secret in her past. As Rose and the boy begin to infuse the good doctor's home with new life, the numbness in Delaney slowly begins to melt.<br /><br />Recreating 1930s New York with vibrancy and rich detail, Pete Hamill weaves a story of honor, family, and one man's simple courage that no reader will soon forget.<br /><br /><b>\"</b><i><b>North River</b></i><b> might be the best book Hamill has written since </b><i><b>A Drinking Life</b></i><b>. It is about New York, and the '30s, about parents and children and grandchildren and friendship and love and honor. Buy it as soon as you can.\" —</b><i><b>New York Daily News</b></i><br /><br /><b>\"A wonderfully old-fashioned, big, wet cinematic kiss of a novel.\" —</b><i><b>Los Angeles Times</b></i><br /><br /><b>\"Hamill is not ordinarily thought of as a historical novelist, but if, as the saying goes, the shoe fits, wear it. It is an extremely good fit here.\" —</b><i><b>Booklist</b></i><b> (starred review)</b><br /><br /><b>\"Hamill tells a good yarn and has a knack for drawing empathetic portraits of rogues and rule benders.\" —</b><i><b>San Francisco Chronicle</b></i>",
+      "trackId": 6714450504,
+      "trackName": "North River",
+      "averageUserRating": 4.5,
+      "userRatingCount": 43,
+      "country": "USA"
+    }
+  ]
+}

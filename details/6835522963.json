@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6835522981
+      ],
+      "artistId": 6835522981,
+      "artistName": "Ludovic Olive",
+      "genres": [
+        "Histoire militaire",
+        "Livres",
+        "Histoire",
+        "Biographies et mémoires"
+      ],
+      "price": 15.99,
+      "releaseDate": "2026-11-25T08:00:00Z",
+      "trackId": 6835522963,
+      "trackName": "Sous la surface",
+      "genreIds": [
+        "10078",
+        "38",
+        "9015",
+        "9008"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ludovic Olive, ancien commando marine du prestigieux Commando Hubert, pointe de diamant de l’armée française, raconte près de trois décennies passées au sein de la Marine nationale. Il livre le témoignage d’un métier sous les radars, fait d’opérations spéciales qui exigent une discrétion totale et une empreinte minimale. Un monde sous la surface où chaque action est millimétrée dans le seul but d’accomplir la mission. Sabotage, neutralisation, exfiltration, libération d’otage sont autant d’objectifs qu’il a eu à atteindre dans le plus grand silence.<br /><br />Avec force anecdotes, il nous entraîne à ses côtés à la conquête du béret vert et raconte cette voie difficile qui mène aux Forces spéciales et au métier de nageur de combat. Cette spécialité ne lui a pas seulement appris à évoluer en milieu marin. Envoyé dans les zones les plus sensibles du globe, en Afghanistan, au Liban, en ex-Yougoslavie, etc., il sert le drapeau, sur terre, en mer ou dans les airs, avec une grande fierté. En 2011, à 43 ans, il quitte la Marine et retourne à la vie civile. Il met à profit son expérience dans les Forces spéciales et devient expert dans la sûreté des grands groupes.<br /><br />Aujourd’hui, ses missions sont aussi passionnantes que celles de ses années dans les Forces spéciales. Il est notamment amené à former des forces de Défense et de Sécurité à l’international ainsi qu’à intervenir en management de transition dans les grandes entreprises.<br /><br />Cet ouvrage captivant est le récit d’un homme de l’ombre, vivant depuis toujours au contact de l’aventure.",
+      "trackCensoredName": "Sous la surface",
+      "formattedPrice": "15,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/sous-la-surface/id6835522963?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a6/cd/ee/a6cdeead-b362-331f-3035-e967c35303c0/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a6/cd/ee/a6cdeead-b362-331f-3035-e967c35303c0/cover.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/ludovic-olive/6835522981?uo=4",
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2025078
+      ],
+      "artistId": 2025078,
+      "artistName": "Robert Crais",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Fiction & Literature"
+      ],
+      "price": 7.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Elvis Cole finds himself deep in the bayou of Louisiana searching for the estranged parents of a television star -- but something deadly is looking for him.</b><br /><br /> L.A. private eye Elvis Cole is hired by popular television star Jodie Taylor to delve into her past and identify the biological parents who gave her up for adoption thirty-six years before. Cole's assignment is to find out their biological history and report back.<br /><br /> It seems all too clear cut. But when he gets to Louisiana and begins his search, he finds that there's something much darker going on. Other people are also looking for Taylor's parents, and some are ending up dead.<br /><br /> And when Cole realizes that his employer knew more than she was telling, <i>Voodoo River</i> becomes a twisting tale of identity, secrets, and murder.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d6/9c/e7/d69ce791-0564-5ac5-e517-ef6357176b60/9781401306113.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d6/9c/e7/d69ce791-0564-5ac5-e517-ef6357176b60/9781401306113.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/robert-crais/2025078?uo=4",
+      "trackCensoredName": "Voodoo River",
+      "formattedPrice": "$7.99",
+      "trackViewUrl": "https://books.apple.com/us/book/voodoo-river/id698768828?uo=4",
+      "releaseDate": "2013-07-16T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "trackId": 698768828,
+      "trackName": "Voodoo River",
+      "averageUserRating": 4.5,
+      "userRatingCount": 1000,
+      "country": "USA"
+    }
+  ]
+}

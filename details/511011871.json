@@ -10,28 +10,28 @@
       "artistIds": [
         2718686
       ],
-      "price": 0,
+      "formattedPrice": "Gratuit",
+      "artistName": "Léon Tolstoï",
+      "artistId": 2718686,
+      "trackId": 511011871,
+      "trackName": "La guerre et la paix, Tome I",
+      "releaseDate": "1910-01-01T07:00:00Z",
       "genreIds": [
         "10047",
         "38",
         "9031"
       ],
-      "releaseDate": "1910-01-01T07:00:00Z",
       "kind": "ebook",
       "currency": "EUR",
       "description": "« - Ah ! enlevez ces… enlevez donc ces… (Elle désignait les lunettes. ) Pierre les enleva. Son regard n'était pas seulement étrange comme l'est d'ordinaire celui des gens qui enlèvent leurs lunettes, il était apeuré et interrogateur. Pierre voulut se pencher sur la main d'Hélène et la baiser, mais d'un mouvement rapide et brutal de la tête, elle s'empara de ses lèvres et y appuya les siennes. Le visage d'Hélène frappa désagréablement Pierre par son expression égarée».",
-      "formattedPrice": "Gratuit",
-      "trackId": 511011871,
-      "trackName": "La guerre et la paix, Tome I",
-      "artistId": 2718686,
-      "artistName": "Léon Tolstoï",
       "genres": [
         "Fiction historique",
         "Livres",
         "Romans et littérature"
       ],
-      "averageUserRating": 4,
+      "price": 0,
       "userRatingCount": 84,
+      "averageUserRating": 4,
       "country": "FRA"
     }
   ]

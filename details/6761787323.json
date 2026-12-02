@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistId": 1807620053,
+      "artistName": "Cleo Sternberg",
+      "genres": [
+        "Historische Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Belletristik und Literatur"
+      ],
+      "price": 4.99,
+      "artistIds": [
+        1807620053
+      ],
+      "genreIds": [
+        "10051",
+        "38",
+        "9032",
+        "9031"
+      ],
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "trackId": 6761787323,
+      "trackName": "Die den Tod nicht fürchten",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Jetzt das eBook zum Einführungsangebot sichern!<br /><br /><b>Der Tod ist ihr ständiger Begleiter – doch sie kämpfen für das Leben</b><br /><br />Im <b>historischen Kriminalroman</b> »Die den Tod nicht fürchten« lösen Gerichtsmedizinerin Perdita Menke und Leichenbestatter Charon Czerny ihren <b>2. Fall im düsteren Berlin des 1. Weltkriegs</b>.<br /><br />Berlin im Kriegswinter 1914/1915. Auf dem Seziertisch der unangepassten Gerichtsmedizinerin Perdita Menke landen Deserteure und Selbstmörder, ihr bleibt kaum Zeit zum Schlafen und Essen. Dann erhält sie auch noch grauenvolle Post: Der anonyme Absender nennt sich »ein Kriegsgegner« und schickt Perdita Leichenteile, die angeblich aus den Schützengräben stammen. Von offizieller Seite heißt es, der Täter sei ein Vaterlandsverräter, doch Perdita hat Zweifel. Heimlich beginnt sie zu ermitteln.<br /><br />Schließlich nimmt Perdita widerwillig Kontakt zum ebenso charmanten wie undurchsichtigen Leichenbestatter Charon Czerny auf. Er hat ebenfalls Leichenteile per Post erhalten. Zwischen Hass und Liebe stößt das ungleiche Ermittler-Paar auf eine tödliche Familientragödie und die Grausamkeit einer erstarrten Moral&#xa0;…<br /><br /><b>Geschickt konstruierter Krimi rund um medizinische Kuriositäten Anfang des 20. Jahrhunderts</b><br /><br />Cleo Sternberg holt sich die Inspiration für ihre <b>historische Krimi-Reihe</b> von <b>wahren Begebenheiten und mysteriösen historischen Mordfällen</b>. Ihre atmosphärischen Krimis sind ein echtes Highlight für Leser*innen von René Anour und Anne Stern.<br /><br />Perdita Menke und Charon Czerny mussten bereits im historischen Kriminalroman <b>»Die an den Tod nicht glauben«</b> zusammenarbeiten, um den vermeintlichen Selbstmord einer bitterarmen ledigen Mutter aufzuklären. Dabei entdeckten sie nicht nur ein grausames Verbrechen, sondern auch die widersprüchlichen Gefühle, die sie \"widerwillig\" füreinander empfinden und doch nicht wahrhaben wollen.",
+      "trackCensoredName": "Die den Tod nicht fürchten",
+      "artistViewUrl": "https://books.apple.com/de/artist/cleo-sternberg/1807620053?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-den-tod-nicht-f%C3%BCrchten/id6761787323?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9f/c5/8f/9fc58f9d-09c7-da02-b930-8d585fc4a64b/1065013706.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9f/c5/8f/9fc58f9d-09c7-da02-b930-8d585fc4a64b/1065013706.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

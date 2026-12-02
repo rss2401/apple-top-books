@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Flora & Joséphine",
+      "artistViewUrl": "https://books.apple.com/fr/artist/clarisse-sabard/1183381285?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/flora-jos%C3%A9phine/id6478354203?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/df/21/31df219e-da64-857c-7a65-72cd51bc54c2/9782385291457.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/df/21/31df219e-da64-857c-7a65-72cd51bc54c2/9782385291457.jpg/100x100bb.jpg",
+      "artistIds": [
+        1183381285
+      ],
+      "formattedPrice": "5,99 €",
+      "artistId": 1183381285,
+      "artistName": "Clarisse Sabard",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "price": 5.99,
+      "trackId": 6478354203,
+      "trackName": "Flora & Joséphine",
+      "releaseDate": "2025-04-24T07:00:00Z",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Flora, Stella et Morgane sont cousines ; leurs grand-mères étaient sœurs.</b> Lorsque Juliette, la dernière sœur de la lignée, décède, elle lègue sa maison en Normandie et la librairie attenante aux trois jeunes femmes. <br />Flora, galeriste d’art à Los Angeles reçoit un carton contenant des affaires ayant appartenu à sa grand-mère, Joséphine, qui a quitté son village normand au début des années 1920 pour devenir peintre... <br /><br /><b>Pour reconstituer son histoire, Flora devra se rendre en Normandie, mais aussi en Grèce, sur les traces d’un tableau disparu.</b><br /><br /><b>Clarisse Sabard</b> est née en 1984 dans une petite ville située en plein cœur du Berry. Après un bac littéraire, elle s’oriente vers le commerce. Lorsqu’un AVC la rattrape, elle décide de réaliser enfin son rêve : écrire. Elle est depuis l’autrice de douze romans, tous publiés aux éditions Charleston. Son premier roman, Les Lettres de Rose, a reçu le Prix du livre romantique en 2016.",
+      "averageUserRating": 4.5,
+      "userRatingCount": 52,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1131161310
+      ],
+      "artistId": 1131161310,
+      "artistName": "Anna Pitoniak",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "price": 14.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>A <i>NEW YORK TIMES</i> MOST ANTICIPATED BOOK</b><br /><br /> <b>In the next novel from the author of <i>The Helsinki Affair</i>, CIA officials Amanda Cole and Kath Frost must work together to untangle a global bribery scheme involving murder, wealthy oligarchs, and high-level Swiss bankers—unless Kath’s mysterious past tears them apart first.</b><br /><br />Amanda Cole’s posting as the CIA station chief in Rome is normally too quiet for her liking. But when a chef’s body washes ashore on Capri, and Amanda learns he worked for a Russian oligarch with deep Kremlin ties, her alarm bells start ringing. Even more suspicious is the fact that the oligarch had hosted a private dinner with NATO’s deputy secretary general the night the chef died.<br /><br /> To get answers, Amanda calls on her former partner Kath Frost, a semi-retired CIA legend who is as brilliant as she is unpredictable. As they dig deeper, they discover a web of corruption that stretches from Moscow to Geneva to Washington, eventually uncovering a Kremlin-backed scheme to bribe NATO officials and tip the global balance of power.<br /><br /> But when a suave Swiss banker named Julian Schmidt emerges at the center of the scheme, it becomes clear that Kath shares an intimate history with him and that she may know more than she’s letting on. It turns out that Kath’s past is full of shadows, and the choices she made decades ago, in the gray borderlands of the Soviet collapse, are resurfacing now with devastating consequences. Amanda must uncover the truth about Kath—and whether she can really be trusted at all—before it’s too late.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/af/26/23af26e2-c1d0-db9b-2bd5-7c9f82574cb0/9781668066485.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/af/26/23af26e2-c1d0-db9b-2bd5-7c9f82574cb0/9781668066485.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/anna-pitoniak/1131161310?uo=4",
+      "trackCensoredName": "The Swiss Agent",
+      "formattedPrice": "$14.99",
+      "trackViewUrl": "https://books.apple.com/us/book/the-swiss-agent/id6759481498?uo=4",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "trackId": 6759481498,
+      "trackName": "The Swiss Agent",
+      "country": "USA"
+    }
+  ]
+}

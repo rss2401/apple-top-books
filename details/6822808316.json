@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        797245578
+      ],
+      "artistId": 797245578,
+      "artistName": "Pamela M. Kelley",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance"
+      ],
+      "price": 5.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Come home to Nantucket for the holidays…\n\nChristmas is coming to the Beach Plum Cove Inn, and Lisa Hodges is looking forward to her favorite time of year—Christmas Stroll, family traditions, and a house full of the people she loves. But this year feels bittersweet. Her youngest daughter, Abby, may soon be leaving Nantucket with her husband and children, and Lisa is determined to make the most of what could be their last holiday with the whole family living on the island.\n\nTrixie O’Hara has returned to the inn for her third Christmas Stroll in a row. Widowed three years ago at age 60, she’s ready for a fresh start and has made a surprising decision—she’s moving to Nantucket permanently. She’s even beginning to wonder if her lifelong love of painting could become something more.\n\nBut there’s another reason Trixie keeps returning to Lisa’s inn.\n\nShe’s been keeping a secret—one that could change both of their lives.\n\nAs Trixie begins building a new life on the island, she finds friendship in unexpected places, encouragement to pursue her painting, and a growing sense that Nantucket may be more than simply the fresh start she was looking for.\n\nFull of friendship, family, delicious food, and the magic of Nantucket at Christmas, Nantucket Holidays is a warm, uplifting story about new beginnings, unexpected connections, and finding your way home.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/55/8c/35558c03-3477-3d05-f990-51d52ab7f1da/7ad9e168-4e05-46e1-ab00-1e592fd8efab_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/55/8c/35558c03-3477-3d05-f990-51d52ab7f1da/7ad9e168-4e05-46e1-ab00-1e592fd8efab_cover_image.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/pamela-m-kelley/797245578?uo=4",
+      "trackCensoredName": "Nantucket Holidays",
+      "formattedPrice": "$5.99",
+      "trackViewUrl": "https://books.apple.com/us/book/nantucket-holidays/id6822808316?uo=4",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003"
+      ],
+      "trackId": 6822808316,
+      "trackName": "Nantucket Holidays",
+      "country": "USA"
+    }
+  ]
+}

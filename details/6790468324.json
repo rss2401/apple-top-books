@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        976545821
+      ],
+      "artistId": 976545821,
+      "artistName": "MaryAnn Jordan",
+      "genres": [
+        "Romance",
+        "Books",
+        "Contemporary Romance",
+        "Fiction & Literature",
+        "Romantic Suspense"
+      ],
+      "price": 5.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Trevor Coates is finally coming home.<br /><br />Returning to Virginia's Eastern Shore as a detective means more time with family and reconnecting with the friends he left behind when he boarded a bus for boot camp all those years ago.<br /><br />What he doesn't expect is Laura Drummond.<br /><br />The quiet girl who was the last face he saw on the day he left Baytown for the Marines.<br /><br />Laura has built deep roots in the community she never wanted to leave. She never imagined the boy she'd quietly admired in high school would come back into her life. Or that spending evenings talking on neighboring balconies could become the highlight of her day.<br /><br />As friendship turns into something more, Trevor and Laura discover that coming home sometimes means finding exactly what was missing all along.<br /><br />But when one of Laura's students begins showing signs that something is terribly wrong, Trevor's new job becomes more than a career—it becomes a race to protect a vulnerable girl before she's pulled into a dangerous world.<br /><br />Trevor and Laura must trust their hearts as they fight for a future worth protecting.<br /><br />Trevor's Legacy is a heartwarming small-town romantic suspense filled with family bonds, friendship, community, danger, and a love story years in the making.<br /><br />Baytown Legacies brings readers back to the Eastern Shore—where the children you once watched grow up have returned home as adults.<br /><br />Raised by heroes. Shaped by sacrifice. Driven to protect.<br />The sons and daughters of the Baytown Boys and Baytown Heroes are no longer on the sidelines. They've come home carrying their own scars, their own secrets, and the same unshakable instinct to protect the people and place they love.<br />In a town where the water runs deep and danger never stays buried, these men and women must navigate careers rooted in service, threats that hit too close to home, and romances that challenge everything they thought they knew about love.<br />And sometimes, coming home is the most dangerous—and rewarding—choice of all.<br />Welcome back to Baytown… where legacy isn't inherited—it's earned.<br /><br />Perfect for readers who love:<br />✔ Small-town romantic suspense<br />✔ Protective detective hero<br />✔ Neighbors to lovers<br />✔ Coming home romance<br />✔ Friends-to-lovers romance<br />✔ Slow-burn romance<br />✔ Found family and close-knit community<br />✔ Family bonds and lifelong friendships<br />✔ Emotional suspense<br />✔ Heroine protecting vulnerable teens<br />✔ Strong, mature characters<br />✔ Happily Ever After",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/11/12/5411126c-f5a1-798c-f524-1bcad86e0a52/0004342558.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/11/12/5411126c-f5a1-798c-f524-1bcad86e0a52/0004342558.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/maryann-jordan/976545821?uo=4",
+      "trackCensoredName": "Trevor's Legacy",
+      "formattedPrice": "$5.99",
+      "trackViewUrl": "https://books.apple.com/us/book/trevors-legacy/id6790468324?uo=4",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057",
+        "9031",
+        "10061"
+      ],
+      "trackId": 6790468324,
+      "trackName": "Trevor's Legacy",
+      "country": "USA"
+    }
+  ]
+}

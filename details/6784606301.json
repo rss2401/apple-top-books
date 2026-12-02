@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1550029745
+      ],
+      "artistId": 1550029745,
+      "artistName": "Emilie May",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "price": 6.99,
+      "releaseDate": "2026-10-14T07:00:00Z",
+      "trackId": 6784606301,
+      "trackName": "Don't kiss the boss at Christmas",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Après avoir quitté Maplewood pour un célèbre cabinet d’architecture à New York, <b>Ava McDouglas revient dans sa ville natale pour les mythiques Olympiades de Noël.</b> Mais alors qu’elle pensait emporter seulement un peu de travail en vacances, <b>voilà que son patron débarque en personne !</b><br /><br />Vasco Kingsbird, architecte de renom farouchement allergique à tout ce qui ressemble à une tradition familiale, <b>est contraint de séjourner dans une auberge vieillotte avec une collaboratrice transformée en véritable lutin du Père Noël.&#xa0;</b>Pourtant, entre deux défis enneigés, il va devoir affronter les fêtes à ses côtés, tout en luttant contre cette attirance qu’ils ont toujours ignorée.<br /><br /><b>Et si Maplewood permettait de faire tomber toutes leurs barrières ?</b>",
+      "trackCensoredName": "Don't kiss the boss at Christmas",
+      "formattedPrice": "6,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/dont-kiss-the-boss-at-christmas/id6784606301?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7f/ad/7e/7fad7ea7-82b8-9ca6-a83f-41eb70ee57eb/9791042908720-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7f/ad/7e/7fad7ea7-82b8-9ca6-a83f-41eb70ee57eb/9791042908720-001-x.jpeg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/emilie-may/1550029745?uo=4",
+      "country": "FRA"
+    }
+  ]
+}

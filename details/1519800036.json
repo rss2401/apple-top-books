@@ -37,16 +37,13 @@
     },
     {
       "trackCensoredName": "Auf diese Art zusammen",
+      "artistViewUrl": "https://books.apple.com/de/artist/jojo-moyes/252160838?uo=4",
       "trackViewUrl": "https://books.apple.com/de/book/auf-diese-art-zusammen/id1519800036?uo=4",
-      "releaseDate": "2020-06-20T07:00:00Z",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/29/95/8b2995d1-d426-6b31-5d25-64524ca2ae39/1031701624.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/29/95/8b2995d1-d426-6b31-5d25-64524ca2ae39/1031701624.jpg/100x100bb.jpg",
       "artistIds": [
         252160838
       ],
-      "artistViewUrl": "https://books.apple.com/de/artist/jojo-moyes/252160838?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/29/95/8b2995d1-d426-6b31-5d25-64524ca2ae39/1031701624.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/29/95/8b2995d1-d426-6b31-5d25-64524ca2ae39/1031701624.jpg/100x100bb.jpg",
-      "trackId": 1519800036,
-      "trackName": "Auf diese Art zusammen",
       "artistId": 252160838,
       "artistName": "Jojo Moyes",
       "genres": [
@@ -56,6 +53,9 @@
         "Belletristik und Literatur"
       ],
       "price": 0,
+      "releaseDate": "2020-06-20T07:00:00Z",
+      "trackName": "Auf diese Art zusammen",
+      "trackId": 1519800036,
       "genreIds": [
         "10057",
         "38",

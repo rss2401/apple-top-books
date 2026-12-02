@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1088013460
+      ],
+      "artistId": 1088013460,
+      "artistName": "DK",
+      "genres": [
+        "History",
+        "Books",
+        "Ancient History",
+        "Reference",
+        "Atlases & Maps"
+      ],
+      "price": 2.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Witness the rise and fall of ancient empires and forgotten cultures—and their epic stories—with this unique map-led history.</b><br /><br />From Mesopotamia’s thriving trade hubs to the spectacular cities of the Inca, such as Machu Picchu, <i>Civilizations Map By Map</i> charts the rise and fall of more than 90 pioneering early societies. A combination of specially commissioned storytelling maps and contemporary examples offer a window into the pivotal events, key innovations, cultural cornerstones, and enduring legacies of these ancient worlds.<br /><br />Travel through 6,000 years of history—from the first recorded war between Elam and Sumer, through Alexander the Great’s conquests across three continents, to the rapid expansion of the Aztec Empire. Discover the birth of writing, the calendar, coinage, and urban planning, along with the spread of early scientific knowledge, and religious, philosophical, and political ideas. Marvel at colossal Olmec stone heads, the exquisite gold artifacts of ancient Korea’s Silla Kingdom, the rock-hewn churches of the Zagwe dynasty, and many more artistic and architectural triumphs.<br /><br />Written and authenticated by a panel of expert historians, <i>Civilizations Map By Map</i> uncovers the incredible stories of our shared past, one map at a time.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1b/54/40/1b544028-3073-91a6-81eb-574d19a5d19c/9798217316618.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1b/54/40/1b544028-3073-91a6-81eb-574d19a5d19c/9798217316618.d.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/dk/1088013460?uo=4",
+      "trackCensoredName": "Civilizations Map by Map",
+      "formattedPrice": "$2.99",
+      "trackViewUrl": "https://books.apple.com/us/book/civilizations-map-by-map/id6760924518?uo=4",
+      "releaseDate": "2026-08-25T07:00:00Z",
+      "genreIds": [
+        "9015",
+        "38",
+        "10072",
+        "9033",
+        "10096"
+      ],
+      "trackId": 6760924518,
+      "trackName": "Civilizations Map by Map",
+      "country": "USA"
+    }
+  ]
+}

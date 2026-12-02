@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1395496089
+      ],
+      "artistId": 1395496089,
+      "artistName": "Steve Berry",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Action & Adventure"
+      ],
+      "price": 11.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>From celebrated <i>New York Times</i> bestselling author Steve Berry comes the latest Cotton Malone adventure, a tale of mystery and intrigue stretching back over four centuries.  </b><br /><br /> Former Justice Department operative, Cotton Malone, is called to Sweden when the younger sister of King Wilhelm I is kidnapped. The ransom demand? Hand over an 800-year-old book, the Codex Gigas—the largest illuminated medieval manuscript in the world. Claimed as war loot from Bohemia in 1648, it’s been kept in Stockholm for nearly 400 years.&#xa0; Along the way it also acquired another more mysterious moniker ... The Devil’s Bible.<br /><br /> Now the Czech Republic wants the codex back, and Sweden has agreed to return it, but forces are at work to stop that deal from happening. The likely instigator? Russia. Who is also top of the list for possible kidnappers. It’s up to Cotton and Cassiopeia Vitt to locate the king’s sister, secure the codex, and thwart the Russians. Yet nothing is as it seems.<br /><br /> Trusted allies become hostile enemies. Long-standing enemies suddenly shift into partners. Making matters worse, an array of conflicting personalities re-emerge from Cotton’s past, transforming an already chaotic international situation into something far more personal and deadly.<br /><br /> From the cobbled streets of Stockholm with its placid waterways and picturesque islands, to the hostile skies over the Baltic Sea, and finally onto a fabled 16th century Swedish warship, Cotton and Cassiopeia come face-to-face with the unthinkable—changing both of their lives forever.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/ae/64/3fae64c4-02c4-a230-bd7f-afd9cc469036/9781538770634.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/ae/64/3fae64c4-02c4-a230-bd7f-afd9cc469036/9781538770634.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/steve-berry/1395496089?uo=4",
+      "trackCensoredName": "The Devil's Bible",
+      "formattedPrice": "$11.99",
+      "trackViewUrl": "https://books.apple.com/us/book/the-devils-bible/id6747330478?uo=4",
+      "releaseDate": "2026-02-17T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10039"
+      ],
+      "trackId": 6747330478,
+      "trackName": "The Devil's Bible",
+      "averageUserRating": 4.5,
+      "userRatingCount": 453,
+      "country": "USA"
+    }
+  ]
+}

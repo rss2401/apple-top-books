@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistId": 433145522,
+      "artistName": "Sabine Weiß",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Polizeiromane",
+        "Weibliche Spürnasen"
+      ],
+      "price": 4.99,
+      "artistIds": [
+        433145522
+      ],
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "10055"
+      ],
+      "releaseDate": "2026-02-02T08:00:00Z",
+      "trackId": 6754760041,
+      "trackName": "Stürmische Klippe",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Eine Villa. Ein Mordanschlag. Und der Täter ist einer von ihnen<br /><br />Sylt im Herbst. In Rantum wird ein Anschlag auf eine ehemalige Ministerin verübt, die zahlreiche Gäste aus Politik und Wirtschaft zu ihrer Geburtstagsfeier geladen hat. Die Ministerin überlebt. Doch die Angelegenheit ist brisant, und die politischen Beratungen am Rande der Feier dürfen nicht gestört werden. Hilke Hasselbrecht, Chefin der Mordkommission, ist mit dem Opfer befreundet und ohnehin vor Ort. Die Nachforschungen kann sie allerdings unmöglich allein bewerkstelligen. So bittet sie Kriminaloberkommissarin Liv Lammers, sie zu unterstützen. Während ein heftiger Sturm aufzieht, mischen sich die Ermittlerinnen unter Politiker, Security und Personal. Bald ist klar, dass nur jemand aus dem inneren Kreis den Anschlag verübt haben kann. Wird er oder sie erneut versuchen, die Ministerin zu töten?<br /><br /><i>Liv Lammers‘ zehnter Fall ist brisanter denn je und hält die erfahrene Ermittlerin auf dem sturmumtosten Sylt gefangen.</i>",
+      "trackCensoredName": "Stürmische Klippe",
+      "artistViewUrl": "https://books.apple.com/de/artist/sabine-wei%C3%9F/433145522?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/st%C3%BCrmische-klippe/id6754760041?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cf/2c/26/cf2c26f3-e205-0b3c-776d-c05b919f54bb/9783751791663.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cf/2c/26/cf2c26f3-e205-0b3c-776d-c05b919f54bb/9783751791663.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 43,
+      "country": "DEU"
+    }
+  ]
+}

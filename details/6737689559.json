@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2023891
+      ],
+      "trackCensoredName": "Die Legende",
+      "formattedPrice": "4,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/die-legende/id6737689559?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/b4/22/80b42240-384d-5d6d-b463-4b40934aebe1/9783641266264.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/b4/22/80b42240-384d-5d6d-b463-4b40934aebe1/9783641266264.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/john-grisham/2023891?uo=4",
+      "artistId": 2023891,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "artistName": "John Grisham",
+      "price": 4.99,
+      "trackId": 6737689559,
+      "trackName": "Die Legende",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "releaseDate": "2025-03-26T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Die Schriftstellerin Mercer Mann sucht nach einer packenden Geschichte für ihren nächsten Roman. Da macht sie Bruce Cable, der charmante Buchhändler von Camino Island, auf ein Drama aufmerksam, das sich quasi direkt vor ihren Augen abspielt: Ein skrupelloses Bauunternehmen will sich eine verlassene Insel zwischen Florida und Georgia unter den Nagel reißen. Nur die letzte Bewohnerin der Insel, Lovely Jackson, stellt sich ihm in den Weg. Sie ist die Nachfahrin entflohener Sklaven, die dort seit Jahrhunderten gelebt haben, und will die Insel niemals profitgierigen Weißen überlassen. Mit Bruce Cables Hilfe nimmt sie den Kampf vor Gericht auf. Und vielleicht hilft ihr ja auch die alte Legende, dass jeder Weiße, der die Insel böswillig betritt, mit einem tödlichen Fluch belegt ist. Denn schon bald gibt es die ersten Toten …",
+      "userRatingCount": 35,
+      "averageUserRating": 4.5,
+      "country": "DEU"
+    }
+  ]
+}

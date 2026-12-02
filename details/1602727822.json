@@ -1,0 +1,52 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        203150427
+      ],
+      "artistId": 203150427,
+      "artistName": "Maggie O'Farrell",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction",
+        "Mysteries & Thrillers",
+        "Family Fiction & Literature",
+        "Nonfiction",
+        "Social Science",
+        "Society",
+        "Historical Mysteries"
+      ],
+      "price": 1.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>From the <i>New York Times</i> best-selling author of <i>Hamnet</i> and <i>The Marriage Portrait</i> comes a gothic, intricate work of historical fiction about family secrets, lost lives, and the freedom brought by truth.</b><br /><br />“I found this actually unputdownable . . . Reminiscent of classic writers like Rebecca West and Daphne du Maurier.”—<b>Ali Smith, author of <i>Autumn</i></b><br /><br />In the middle of tending to the everyday business at her vintage-clothing shop in Edinburgh and sidestepping her married boyfriend’s attempts at commitment, Iris Lockhart receives a stunning phone call: Her great-aunt Esme, whom she never knew existed, is being released from Cauldstone Hospital—where she has been locked away for more than sixty-one years.&#xa0;<br /><br />Iris’s grandmother Kitty always claimed to be an only child. But Esme’s papers prove she is Kitty’s sister, and Iris can see the shadow of her dead father in Esme’s face.&#xa0;<br /><br />Esme has been labeled harmless—sane enough to coexist with the rest of the world. But she's still basically a stranger, a family member never mentioned by the family, and one who is sure to bring life-altering secrets with her when she leaves the ward in this compelling family saga. If Iris takes her in, what dangerous truths might she inherit?&#xa0;<br /><br />&#xa0;“Think Kate Chopin’s <i>The Awakening, </i>Charlotte Gilman’s ‘The Yellow Wallpaper’ or Jean Rhys’s <i>Wide Sargasso Sea </i>. . . It’s a breathtaking, heart-breaking creation.”—<b><i>The Washington Post Book World</i></b>",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/91/46/5a/91465aa2-2b4b-1317-d871-b4c6e8512589/9780547350677.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/91/46/5a/91465aa2-2b4b-1317-d871-b4c6e8512589/9780547350677.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/maggie-ofarrell/203150427?uo=4",
+      "trackCensoredName": "The Vanishing Act Of Esme Lennox",
+      "formattedPrice": "$1.99",
+      "trackViewUrl": "https://books.apple.com/us/book/the-vanishing-act-of-esme-lennox/id1602727822?uo=4",
+      "releaseDate": "2008-06-02T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "10049",
+        "9032",
+        "11050",
+        "9002",
+        "10120",
+        "11076",
+        "10051"
+      ],
+      "trackId": 1602727822,
+      "trackName": "The Vanishing Act Of Esme Lennox",
+      "averageUserRating": 4,
+      "userRatingCount": 140,
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        820920913
+      ],
+      "artistName": "Harley Christensen",
+      "genreIds": [
+        "9032",
+        "38",
+        "10055",
+        "11259"
+      ],
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Women Sleuths",
+        "Cozy Mysteries"
+      ],
+      "trackId": 1440937203,
+      "trackName": "Gemini Rising",
+      "releaseDate": "2018-10-31T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>There's a body in your alley...</b><br /><br />Arianna Jackson—AJ to her friends—and her occasionally well-behaved Alaskan Malamute, Nicoh, live a normal, uneventful, admittedly mundane existence, where nothing out of the ordinary ever happens.<br /><br />Until it does.<br /><br />Early one morning, AJ stumbles upon a horrifying scene—a girl's body lies broken in the dumpster behind her home, her face beaten and mutilated.<br /><br /><b>A secret reveals you're living a lie...</b><br /><br />As if that weren't enough to upset the balance of normal, things go from bad to worse when she learns of her connection to the murdered girl. Suddenly, AJ realizes her entire life has been filled with secrets and lies.<br /><br /><b>A killer hunts for you...</b><br /><br />Together with her trusty sidekick, Nicoh, and BFF, Leah, AJ must search for answers. But can she, when finding the truth proves to be more deadly than living the lie?&#xa0;<br /><br /><b>Would you search for the truth if you knew it could kill you?</b><br /><br />Join AJ and her pals as they race to unravel the mystery of her past, where the pieces of the puzzle bring more questions than answers and the only certainty is the killer's end game—AJ's life.<br /><br /><b>Find your truth...</b><br /><br />Grab your copy of Gemini Rising TODAY and join others who've enjoyed this suspense-filled page-turner that keeps you guessing to the end...and beyond.",
+      "trackCensoredName": "Gemini Rising",
+      "formattedPrice": "Free",
+      "trackViewUrl": "https://books.apple.com/us/book/gemini-rising/id1440937203?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a3/d9/05/a3d90554-d32c-dca6-0af6-39aeea44a169/0000384333.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a3/d9/05/a3d90554-d32c-dca6-0af6-39aeea44a169/0000384333.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/harley-christensen/820920913?uo=4",
+      "price": 0,
+      "artistId": 820920913,
+      "averageUserRating": 4.5,
+      "userRatingCount": 93,
+      "country": "USA"
+    }
+  ]
+}

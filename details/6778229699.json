@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        713342715
+      ],
+      "artistId": 713342715,
+      "artistName": "Matt Dinniman",
+      "genres": [
+        "Fantasy",
+        "Livres",
+        "SF et fantasy"
+      ],
+      "price": 8.99,
+      "releaseDate": "2026-11-05T08:00:00Z",
+      "trackId": 6778229699,
+      "trackName": "Opération Bounce House",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>RÉSUMÉ D'OPÉRATION BOUNCE HOUSE :</b><br /><br />Oliver menait une vie simple et paisible sur New Sonora, une planète colonie sans importance, où il n'aspire qu'à s'occuper de sa ferme et maintenir en état ses robots. Tout bascule alors lorsque la Terre envoie un \" avis d'expulsion \" dont l'objectif est clair : annihiler les locaux et piller les ressources de ce monde.<br />Pour y arriver, une méthode : donner aux terriens la possibilité de créer et piloter à distance leur propre machine de guerre, des robots géants, et en faire un jeu : l'Opération Bounce House.<br />Dans un coin du ring : Une armée de sales gosses nourris aux FPS pilotant à distance des mechas surarmés.<br />Dans l'autre : Une poignée de fermiers et de bricoleurs. Et Oliver, qui compte bien devenir la plus grande épine dans le pied que la Terre n'a jamais connue.",
+      "trackCensoredName": "Opération Bounce House",
+      "formattedPrice": "8,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/op%C3%A9ration-bounce-house/id6778229699?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/bc/bc/20/bcbc206b-20bf-03b9-d70c-02ed10deb5b0/9782387220165.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/bc/bc/20/bcbc206b-20bf-03b9-d70c-02ed10deb5b0/9782387220165.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/matt-dinniman/713342715?uo=4",
+      "userRatingCount": 5,
+      "averageUserRating": 4.5,
+      "country": "FRA"
+    }
+  ]
+}

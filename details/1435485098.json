@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        49402429
+      ],
+      "artistId": 49402429,
+      "artistName": "Bernard Werber",
+      "genres": [
+        "SF et fantasy",
+        "Livres"
+      ],
+      "price": 9.49,
+      "releaseDate": "2018-10-02T07:00:00Z",
+      "trackId": 1435485098,
+      "trackName": "La Boîte de Pandore",
+      "genreIds": [
+        "9020",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Savez-vous qui vous êtes vraiment ?<br /><br />Êtes-vous sûr de ne pas avoir vécu d'autres vies ?<br /><br />Bernard Werber est un des romanciers les plus lus en France, traduit dans le monde entier, notamment en Russie et en Corée du Sud, où il est un véritable auteur-culte, vendu à plusieurs millions d'exemplaires.",
+      "trackCensoredName": "La Boîte de Pandore",
+      "formattedPrice": "9,49 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-bo%C3%AEte-de-pandore/id1435485098?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/9d/b2/87/9db28790-1416-f3a3-1d31-dae3e846eb19/9782226431295-001-X.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/9d/b2/87/9db28790-1416-f3a3-1d31-dae3e846eb19/9782226431295-001-X.jpeg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/bernard-werber/49402429?uo=4",
+      "userRatingCount": 166,
+      "averageUserRating": 4.5,
+      "country": "FRA"
+    }
+  ]
+}

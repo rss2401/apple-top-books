@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        1692557432
+      ],
+      "trackCensoredName": "How to be You",
+      "artistViewUrl": "https://books.apple.com/gb/artist/ellie-middleton/1692557432?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/how-to-be-you/id6473989700?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/32/c2/8d/32c28d8d-1e72-d311-494c-206da5fb1796/9781405968850.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/32/c2/8d/32c28d8d-1e72-d311-494c-206da5fb1796/9781405968850.jpg/100x100bb.jpg",
+      "artistId": 1692557432,
+      "artistName": "Ellie Middleton",
+      "genres": [
+        "Self Help",
+        "Books",
+        "Health & Well-Being",
+        "Psychology",
+        "Health & Fitness",
+        "Non-Fiction",
+        "Family & Relationships"
+      ],
+      "price": 0.99,
+      "trackName": "How to be You",
+      "trackId": 6473989700,
+      "releaseDate": "2024-09-05T07:00:00Z",
+      "genreIds": [
+        "10119",
+        "38",
+        "9025",
+        "10094",
+        "10069",
+        "9002",
+        "10038"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The feel-good book packed with practical tips, hacks and habits to learn how to work <i>with</i> your neurodivergent brain, not against it - from the author of the smash-hit book on ADHD, autism and neurodivergence, UNMASKED.</b><br /><br /> ‘<b>The</b> <b>book truly changed my life</b>… a must read for newly diagnosed neurodivergent people!’   5-star reader review  <br /><br /> Following on from her acclaimed book, <i>UNMASKED</i>, autistic and ADHD creator, writer and consultant Ellie Middleton returns with the empowering and practical guide to break free from expectation and be more you.<br /><br /> In each chapter, she writes about the <b>eight executive functions</b> that neurodivergent people struggle with including <b>working memory</b>, <b>prioritisation</b> and <b>emotional regulation</b>.<br /><br /> Written in easy-to-read, bite-sized chunks whizzy brains like hers, Ellie shares <b>40 simple tips</b> for readers to try out, including:<br /><br />·       Creating a launch pad to <b>remember the essentials</b> when you leave the house<br /><br />·       Drawing a car park of ideas to help <b>visualise your thoughts</b> and manage impulse control<br /><br />·       The<b> 5, 4, 3, 2, 1 mindfulness </b>technique to prevent spiralling and regulate emotions<br /><br />·       <b>Breaking up each day into Four Quadrants</b> to approach every day with more flexibility<br /><br />This isn’t another journal or planner that claims to organize your entire life (Ellie is the first to admit that she doesn’t have things under control 100% of the time). This also is <b>not a book about how to fit into the neurotypical way of doing things</b> (aka masking).<br /><br /> Instead, Ellie reveals why society tells us that we ‘should’ do things (read: patriarchy, ableism, White supremacy) and shows us <b>how we can all free ourselves of those expectations, feel empowered and, ultimately, be more YOU.</b><br /><br /> Praise for Ellie Middleton and <i>How to Be You:</i><br /><br /><b>'This book will change lives</b>! A cracking read and a must for folks with brains who do things differently' Heidi Mavir, bestselling author of <i>Your Child is Not Broken</i><br /><br /> 'I loved it. I'm so impressed by Ellie's courage and wisdom, this book is <b>comforting and clever, but most of all kind'</b> Daisy Buchanan, author of <i>Insatiable</i> and <i>Careering</i><br /><br />‘<b>Reassuring</b><b>, liberating and empowering</b>’ Emma Reed Turrell, psychotherapist and author of<i> Please Yourself</i><br /><br />‘An <b>excellent</b> antidote to all the ‘shoulds’ that neurodivergent people get from society’ 5-star reader review<br /><br /> ‘<b>Massively validating and educational’</b> 5-star reader review<br /><br /> ‘<b>Inspiring and insightful’</b> 5-star reader review<br /><br /> ‘A book that <b>everyone should read’ </b>5-star reader review",
+      "country": "GBR"
+    }
+  ]
+}

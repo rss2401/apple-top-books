@@ -35,16 +35,13 @@
     },
     {
       "trackCensoredName": "Mein erstes iPhone",
+      "artistViewUrl": "https://books.apple.com/de/artist/anton-ochsenk%C3%BChn/388312600?uo=4",
       "trackViewUrl": "https://books.apple.com/de/book/mein-erstes-iphone/id6445655228?uo=4",
-      "releaseDate": "2023-02-08T08:00:00Z",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/64/ff/71/64ff7168-e4b6-60a6-baa7-c612a43d9098/9783954314102.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/64/ff/71/64ff7168-e4b6-60a6-baa7-c612a43d9098/9783954314102.jpg/100x100bb.jpg",
       "artistIds": [
         388312600
       ],
-      "artistViewUrl": "https://books.apple.com/de/artist/anton-ochsenk%C3%BChn/388312600?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/64/ff/71/64ff7168-e4b6-60a6-baa7-c612a43d9098/9783954314102.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/64/ff/71/64ff7168-e4b6-60a6-baa7-c612a43d9098/9783954314102.jpg/100x100bb.jpg",
-      "trackId": 6445655228,
-      "trackName": "Mein erstes iPhone",
       "artistId": 388312600,
       "artistName": "Anton Ochsenkühn",
       "genres": [
@@ -53,6 +50,9 @@
         "Computer und Internet"
       ],
       "price": 0,
+      "releaseDate": "2023-02-08T08:00:00Z",
+      "trackName": "Mein erstes iPhone",
+      "trackId": 6445655228,
       "genreIds": [
         "10017",
         "38",

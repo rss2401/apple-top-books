@@ -1,18 +1,10 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
-      "formattedPrice": "$9.99",
       "artistIds": [
         110188933
       ],
-      "trackCensoredName": "Mockingjay (Hunger Games, Book Three)",
-      "artistViewUrl": "https://books.apple.com/us/artist/suzanne-collins/110188933?uo=4",
-      "trackViewUrl": "https://books.apple.com/us/book/mockingjay-hunger-games-book-three/id739216319?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/100x100bb.jpg",
-      "artistId": 110188933,
-      "artistName": "Suzanne Collins",
       "genres": [
         "Dystopian Fiction for Young Adults",
         "Books",
@@ -22,10 +14,8 @@
         "Action & Adventure Fiction for Young Adults",
         "Coming of Age for Young Adults"
       ],
-      "price": 9.99,
-      "releaseDate": "2010-08-24T07:00:00Z",
-      "trackId": 739216319,
-      "trackName": "Mockingjay (Hunger Games, Book Three)",
+      "artistId": 110188933,
+      "artistName": "Suzanne Collins",
       "genreIds": [
         "11183",
         "38",
@@ -35,11 +25,21 @@
         "11178",
         "11223"
       ],
+      "releaseDate": "2010-08-24T07:00:00Z",
       "kind": "ebook",
       "currency": "USD",
       "description": "The greatly anticipated final book in the New York Times bestselling Hunger Games trilogy by Suzanne Collins.The Capitol is angry. The Capitol wants revenge. Who do they think should pay for the unrest? Katniss Everdeen. The final book in The Hunger Games trilogy by Suzanne Collins will have hearts racing, pages turning, and everyone talking about one of the biggest and most talked-about books and authors in recent publishing history!",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/suzanne-collins/110188933?uo=4",
+      "trackCensoredName": "Mockingjay (Hunger Games, Book Three)",
+      "formattedPrice": "$9.99",
+      "trackViewUrl": "https://books.apple.com/us/book/mockingjay-hunger-games-book-three/id739216319?uo=4",
+      "price": 9.99,
+      "trackId": 739216319,
+      "trackName": "Mockingjay (Hunger Games, Book Three)",
       "averageUserRating": 4.5,
-      "userRatingCount": 8163,
+      "userRatingCount": 8167,
       "country": "USA"
     },
     {
@@ -82,6 +82,47 @@
       "averageUserRating": 4.5,
       "userRatingCount": 66,
       "country": "DEU"
+    },
+    {
+      "artistIds": [
+        110188933
+      ],
+      "artistId": 110188933,
+      "artistName": "Suzanne Collins",
+      "genres": [
+        "Dystopie pour jeunes adultes",
+        "Livres",
+        "Jeunes adultes",
+        "Fiction pour jeunes adultes",
+        "Passage à l’âge adulte pour jeunes adultes",
+        "Action et aventure pour jeunes adultes",
+        "Passage à l’âge adulte pour jeunes adultes"
+      ],
+      "price": 6.49,
+      "releaseDate": "2010-08-24T07:00:00Z",
+      "trackId": 739216319,
+      "trackName": "Mockingjay (Hunger Games, Book Three)",
+      "genreIds": [
+        "11183",
+        "38",
+        "11165",
+        "11177",
+        "11196",
+        "11178",
+        "11223"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "The greatly anticipated final book in the New York Times bestselling Hunger Games trilogy by Suzanne Collins.The Capitol is angry. The Capitol wants revenge. Who do they think should pay for the unrest? Katniss Everdeen. The final book in The Hunger Games trilogy by Suzanne Collins will have hearts racing, pages turning, and everyone talking about one of the biggest and most talked-about books and authors in recent publishing history!",
+      "trackCensoredName": "Mockingjay (Hunger Games, Book Three)",
+      "formattedPrice": "6,49 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/mockingjay-hunger-games-book-three/id739216319?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/suzanne-collins/110188933?uo=4",
+      "userRatingCount": 18,
+      "averageUserRating": 4.5,
+      "country": "FRA"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        441211686
+      ],
+      "trackCensoredName": "Troja, später Nachmittag",
+      "formattedPrice": "5,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/troja-sp%C3%A4ter-nachmittag/id6761612463?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/49/3f/3f/493f3ffe-8c81-91cb-a6c3-180f18cd2377/9783641347062.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/49/3f/3f/493f3ffe-8c81-91cb-a6c3-180f18cd2377/9783641347062.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/gregor-sander/441211686?uo=4",
+      "artistId": 441211686,
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Historische Romane"
+      ],
+      "artistName": "Gregor Sander",
+      "price": 5.99,
+      "trackId": 6761612463,
+      "trackName": "Troja, später Nachmittag",
+      "genreIds": [
+        "9031",
+        "38",
+        "10047"
+      ],
+      "releaseDate": "2026-08-01T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein Roman wie eine große Reise und ein ideales Geschenk für alle, die Geschichte, Abenteuer und die Macht der Literatur lieben</b><br /><br />Von Ankershagen in die Welt: Als der junge Heinrich in seinem mecklenburgischen Heimatdorf zum ersten Mal von der \"Ilias\" hört, ahnt er noch nicht, dass dieses Buch sein Leben entscheidend prägen wird. Doch aus dem Pfarrerssohn, der sich vor den Schlägen des Vaters in Träumereien flüchtet, wird einmal der Weltstar Heinrich Schliemann werden, der Entdecker des mutmaßlichen Troja und Begründer der modernen Archäologie. Als Kaufmann häufig auf Reisen, verschlägt es ihn von Amsterdam über Sankt Petersburg, Sacramento und Panama bis nach Griechenland, wo sich Schliemann auf die fieberhafte Suche nach dem Palast des Odysseus begibt. Halt findet er stets im Austausch mit seiner Kindheitsfreundin und großen Liebe Minna Meincke – Minna, die einen anderen Mann geheiratet hat und zu der trotz vieler Kilometer Entfernung die Nähe nie abreißt.<br />Ein packender, psychologisch nuanciert erzählter Roman über den Aufstieg Heinrich Schliemanns zum Star-Archäologen.<br /><br />\"In rasantem Tempo und voller Witz zeichnet Gregor Sander das bewegte Leben der Ausnahmeerscheinung Heinrich Schliemann nach. Ein opulenter, sinnlicher und spannungsreicher Roman über das Suchen und Finden.\" <b>Frankfurter Rundschau</b>",
+      "userRatingCount": 9,
+      "averageUserRating": 4,
+      "country": "DEU"
+    }
+  ]
+}

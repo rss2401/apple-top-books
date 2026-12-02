@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        264798537
+      ],
+      "artistId": 264798537,
+      "artistName": "Sarah Morgan",
+      "genres": [
+        "Romance",
+        "Livres",
+        "Romance contemporaine"
+      ],
+      "price": 3.49,
+      "releaseDate": "2025-10-08T07:00:00Z",
+      "trackId": 6752026356,
+      "trackName": "Le cottage de Noël",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Les Costwolds n’ont jamais été aussi enchanteurs !</b><br />Aux yeux de tous, Imogen est un génie du marketing. Seulement, si son image de professionnelle accomplie est réelle, les histoires d'enfance heureuse qu'elle raconte sont aussi fausses que son prétendu enthousiasme pour Noël. Travailler 24 heures sur 24 et 7 jours sur 7 a toujours été sa solution pour survivre aux fêtes de fin d'année, jusqu'à ce que l'épuisement professionnel la conduise à commettre une erreur catastrophique. Et voilà Imogen obligée d’accepter un congé. C'est alors que Dorothy, sa cliente préférée, l'invite à séjourner dans sa maison d'hôtes dans les Cotswolds. Du toit de chaume à la cheminée confortable, le cottage est un havre de paix parfait... à moins que la neige, un golden retriever remuant et un séduisant vétérinaire ne viennent faire voler en éclats toutes les règles et les attentes d’Imogen !<br /><br /><i>Tropes : </i>#slow burn.<br /><i>Niveau d’intensité : 1/4<br />Traduit de l’anglais (Royaume-Uni) par AUDREY HAROS. <br /><br />« Est-ce que j'ai pleuré au cours de ma lecture ? Oui. Est-ce que j'ai eu le sourire ? </i>É<i>galement. C'est un roman où Noël a pleinement sa place et ça fait du bien. » @car0le94p<br />« Le Cottage de Noël est un roman qui réconforte, qui parle de reconstruction, d'amour et de famille. Un cocon parfait pour la saison hivernale, et une belle preuve, une fois encore, du talent de l'autrice. » @kimysmile</i><br /><br /><b>À propos de l’autrice :</b><br />Autrice fréquemment citée par <i>USA Today</i>, la Londonienne<b> Sarah Morgan </b>a conquis ses nombreux fans grâce à ses histoires finement tissées d’humour et d’émotion intemporelle. Elle a vendu plus de 21 millions de livres à travers le monde. Enfant, Sarah rêvait de devenir écrivain et, bien qu’elle ait pris des détours avant d’y parvenir, elle vit à présent son rêve.",
+      "trackCensoredName": "Le cottage de Noël",
+      "formattedPrice": "3,49 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-cottage-de-no%C3%ABl/id6752026356?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/b9/58/95b958db-47f5-2ba0-b781-1b1a82fbdd10/9791033921288-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/b9/58/95b958db-47f5-2ba0-b781-1b1a82fbdd10/9791033921288-001-x.jpeg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sarah-morgan/264798537?uo=4",
+      "userRatingCount": 15,
+      "averageUserRating": 4,
+      "country": "FRA"
+    }
+  ]
+}

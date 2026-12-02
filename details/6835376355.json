@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Le Choc libéral-égalitaire",
+      "artistViewUrl": "https://books.apple.com/fr/artist/david-spector/1130013896?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-choc-lib%C3%A9ral-%C3%A9galitaire/id6835376355?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/39/ff/3439ff8a-ea7e-f529-6a7d-79568da77fd6/9782415017330.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/39/ff/3439ff8a-ea7e-f529-6a7d-79568da77fd6/9782415017330.jpg/100x100bb.jpg",
+      "artistIds": [
+        1130013896
+      ],
+      "formattedPrice": "17,99 €",
+      "artistId": 1130013896,
+      "artistName": "David Spector",
+      "genres": [
+        "Économie",
+        "Livres",
+        "Entreprise et management"
+      ],
+      "price": 17.99,
+      "trackId": 6835376355,
+      "trackName": "Le Choc libéral-égalitaire",
+      "releaseDate": "2026-11-12T08:00:00Z",
+      "genreIds": [
+        "10011",
+        "38",
+        "9009"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Quand un employeur français paie 100 euros, la part qui reste au salarié est la plus basse du monde développé. Pourtant, les services publics se dégradent car une grande partie de l’argent prélevé finance des avantages catégoriels et des prestations sociales massives – retraites et santé en tête. Chaque dépense trouve ses défenseurs, son coût n’indigne personne et rien ne change : les enseignants débutants gagnent à peine le SMIC et la dette est hors de contrôle.<br />\nPour sortir de ce blocage, ce livre part d’une idée simple : il est plus facile de supprimer cent dépenses inutiles qu’une seule si les ressources libérées servent à rallier une majorité.<br />\nD’où un plan radical : 10 % de salaire net en plus pour tous, payés par le démantèlement des dispositifs clientélistes, un compromis entre actifs et retraités et une taxe sur le sol, dont la valeur a quintuplé en trente ans.<br />\nC’est la prudence qui est dangereuse et l’audace qui est réaliste si l’on veut que la France cesse d’être « l’homme malade de l’Europe ».<br /><br />\nProfesseur associé à l’École d’économie de Paris, David Spector est l’auteur de <i>La Gauche, la Droite et le Marché</i> (Odile Jacob, 2017).",
+      "country": "FRA"
+    }
+  ]
+}

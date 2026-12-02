@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2086874,
+        373666050
+      ],
+      "trackCensoredName": "The Rising Sea",
+      "artistViewUrl": "https://books.apple.com/gb/artist/clive-cussler-graham-brown/2086874?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-rising-sea/id1345133479?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/53/af/f1/53aff118-5498-b709-2ff3-9fee2a636912/9781405930727.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/53/af/f1/53aff118-5498-b709-2ff3-9fee2a636912/9781405930727.jpg/100x100bb.jpg",
+      "price": 0.99,
+      "genres": [
+        "Action & Adventure",
+        "Books",
+        "Fiction & Literature",
+        "Sci-Fi & Fantasy",
+        "Science Fiction",
+        "Science Fiction",
+        "Adventure Sci‑Fi",
+        "Crime & Thrillers"
+      ],
+      "artistId": 2086874,
+      "artistName": "Clive Cussler & Graham Brown",
+      "releaseDate": "2018-03-22T07:00:00Z",
+      "genreIds": [
+        "10039",
+        "38",
+        "9031",
+        "9020",
+        "10063",
+        "10064",
+        "11006",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>DISCOVER THE EXPLOSIVE NEW KURT AUSTIN ADVENTURE FROM UK NO. 1 BESTSELLER CLIVE CUSSLER</b><br /><br /><b>Kurt and his crew are in a deadly race against time to stop the sea rising. A mission deep inside the swirling Pacific. Their objective? To save the world.</b><br /><br />The world's sea levels are rising at an alarming rate. So fast that nobody can explain it.<br /><br />It's up to Kurt and the NUMA team to find out why, before it's too late.<br /><br />Their search for answers sends them racing around the world, from the high-tech streets of Tokyo, to a forbidden secret island.<br /><br />But it's in the East China Sea that they discover a secret underwater mining operation, and a plot more dangerous than they could have ever imagined . . .<br /><br /><i>The world is drowning and fast - but has Kurt Austin arrived in time to save the day? </i><br /><br /><b>Praise for Clive Cussler:</b><br /><br /><b>'The Adventure King' </b><i>Sunday Express</i><br /><br /><b>'Just about the best in the business' </b><i>New York Post</i><br /><br /><b>'Cussler is hard to beat'</b> <i>Daily Mail</i>",
+      "formattedPrice": "£0.99",
+      "trackId": 1345133479,
+      "trackName": "The Rising Sea",
+      "userRatingCount": 81,
+      "averageUserRating": 4.5,
+      "country": "GBR"
+    }
+  ]
+}

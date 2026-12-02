@@ -1,0 +1,56 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        66423302
+      ],
+      "trackCensoredName": "The Shadow of the Wind",
+      "artistViewUrl": "https://books.apple.com/gb/artist/carlos-ruiz-zaf%C3%B3n/66423302?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-shadow-of-the-wind/id388157708?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a1/74/c1/a174c132-06d7-0863-98e3-0c8c1cd35bac/9780297857136.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a1/74/c1/a174c132-06d7-0863-98e3-0c8c1cd35bac/9780297857136.jpg/100x100bb.jpg",
+      "price": 0.99,
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "History",
+        "European History",
+        "Action & Adventure",
+        "Lifestyle & Home",
+        "Antiques & Collectibles",
+        "Travel & Adventure",
+        "Travel in Europe",
+        "Crime & Thrillers",
+        "Historical Mysteries",
+        "Literary Fiction"
+      ],
+      "artistId": 66423302,
+      "artistName": "Carlos Ruiz Zafón",
+      "releaseDate": "2009-04-16T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "9015",
+        "10075",
+        "10039",
+        "9024",
+        "10001",
+        "9004",
+        "10146",
+        "9032",
+        "10051",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>THE MODERN CLASSIC: OVER 20 MILLION COPIES SOLD<br /></b><b><br />A <i>Sunday Times</i> bestseller and a Richard &amp; Judy book club pick</b><br /><br />'The real deal: one gorgeous read' <b>Stephen King<br /></b><br />'This book will change your life. An instant classic' <b><i>Daily Telegraph</i></b><br /><br />'A book lover's dream' <i><b>The Times</b></i>       <br /><br />Hidden in the heart of the old city of Barcelona is the 'Cemetery of Lost Books', a labyrinthine library of obscure and forgotten titles that have long gone out of print. To this library, a man brings his 10-year-old son Daniel one cold morning in 1945. Daniel is allowed to choose one book from the shelves and pulls out 'The Shadow of the Wind' by Julian Carax.<br /><br />But as he grows up, several people seem inordinately interested in his find. <br /><br />Then, one night, as he is wandering the old streets once more, Daniel is approached by a figure who reminds him of a character from the book, a character who turns out to be the devil. This man is tracking down every last copy of Carax's work in order to burn them. <br /><br />What begins as a case of literary curiosity turns into a race to find out the truth behind the life and death of Julian Carax and to save those he left behind...<br /><br />'Marvellous' <i><b>Sunday Times</b></i><br /><br />'A hymn of praise to all the joys of reading' <i><b>Independent</b></i><br /><br />'Gripping and instantly atmospheric' <b><i>Mail on Sunday</i></b><br /><br />'Irresistibly readable'<b> <i>Guardian</i></b><br /><br />'Diabolically good' <b><i>Elle</i></b>",
+      "formattedPrice": "£0.99",
+      "trackId": 388157708,
+      "trackName": "The Shadow of the Wind",
+      "userRatingCount": 340,
+      "averageUserRating": 4.5,
+      "country": "GBR"
+    }
+  ]
+}

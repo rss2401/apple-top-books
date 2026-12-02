@@ -1,0 +1,69 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "artistIds": [
+        2070352,
+        17506452
+      ],
+      "artistId": 2070352,
+      "artistName": "Mary Higgins Clark & Lee Child",
+      "genres": [
+        "Mystery Short Stories",
+        "Books",
+        "Mysteries & Thrillers"
+      ],
+      "price": 0.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "From the streets of Harlem to the winding paths of Central Park to the high-rise towers of Wall Street, Manhattan is brimming with motivation, opportunity, means—and unsolved mysteries. In this new collection of stories, brought together by Mystery Writers of America and edited by bestselling suspense author Mary Higgins Clark, neighborhoods in the borough come to life—or death—with their own cases to be cracked.&#xa0;<br />\n   &#xa0;<br />\n   In Lee Child's exclusive Jack Reacher story,&#xa0;\"The Picture of the Lonely Diner,\" the legendary drifter interrupts a curious stand-off in the shadow of the Flatiron Building.&#xa0;<br />\n   In Jeffery Deaver's&#xa0;\"The Baker of Bleecker Street,\" an Italian immigrant becomes ensnared in WWII espionage.&#xa0;<br />\n   And in \"The Five-Dollar Dress,\" Mary Higgins Clark unearths the contents of a mysterious hope chest found in an apartment on Union Square.&#xa0;<br />\n   With additional stories from T. Jefferson Parker, S. J. Rozan, Nancy Pickard, Ben H. Winters, Brendan DuBois, Persia Walker, Jon L. Breen, N. J. Ayres, Angela Zeman, Thomas H. Cook, Judith Kelman, Margaret Maron, Justin Scott,&#xa0;and Julie Hyzy, <i>Manhattan Mayhem</i> is teeming with red herrings, likely suspects, and thoroughly satisfying mysteries.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/3d/eb/123debe4-db18-d01e-9aa6-b163add03344/1068829397.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/3d/eb/123debe4-db18-d01e-9aa6-b163add03344/1068829397.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/mary-higgins-clark-lee-child/2070352?uo=4",
+      "trackCensoredName": "Manhattan Mayhem",
+      "formattedPrice": "$0.99",
+      "trackViewUrl": "https://books.apple.com/us/book/manhattan-mayhem/id6814686262?uo=4",
+      "releaseDate": "2015-06-02T07:00:00Z",
+      "genreIds": [
+        "10053",
+        "38",
+        "9032"
+      ],
+      "trackId": 6814686262,
+      "trackName": "Manhattan Mayhem",
+      "country": "USA"
+    },
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        2070352,
+        17506452
+      ],
+      "trackCensoredName": "Manhattan Mayhem",
+      "artistViewUrl": "https://books.apple.com/gb/artist/mary-higgins-clark-lee-child/2070352?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/manhattan-mayhem/id6814686262?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/3d/eb/123debe4-db18-d01e-9aa6-b163add03344/1068829397.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/3d/eb/123debe4-db18-d01e-9aa6-b163add03344/1068829397.jpg/100x100bb.jpg",
+      "artistId": 2070352,
+      "artistName": "Mary Higgins Clark & Lee Child",
+      "genres": [
+        "Mystery Short Stories",
+        "Books",
+        "Crime & Thrillers"
+      ],
+      "price": 0.99,
+      "trackName": "Manhattan Mayhem",
+      "trackId": 6814686262,
+      "releaseDate": "2015-06-02T07:00:00Z",
+      "genreIds": [
+        "10053",
+        "38",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "From the streets of Harlem to the winding paths of Central Park to the high-rise towers of Wall Street, Manhattan is brimming with motivation, opportunity, means—and unsolved mysteries. In this new collection of stories, brought together by Mystery Writers of America and edited by bestselling suspense author Mary Higgins Clark, neighborhoods in the borough come to life—or death—with their own cases to be cracked.&#xa0;<br />\n   &#xa0;<br />\n   In Lee Child's exclusive Jack Reacher story,&#xa0;\"The Picture of the Lonely Diner,\" the legendary drifter interrupts a curious stand-off in the shadow of the Flatiron Building.&#xa0;<br />\n   In Jeffery Deaver's&#xa0;\"The Baker of Bleecker Street,\" an Italian immigrant becomes ensnared in WWII espionage.&#xa0;<br />\n   And in \"The Five-Dollar Dress,\" Mary Higgins Clark unearths the contents of a mysterious hope chest found in an apartment on Union Square.&#xa0;<br />\n   With additional stories from T. Jefferson Parker, S. J. Rozan, Nancy Pickard, Ben H. Winters, Brendan DuBois, Persia Walker, Jon L. Breen, N. J. Ayres, Angela Zeman, Thomas H. Cook, Judith Kelman, Margaret Maron, Justin Scott,&#xa0;and Julie Hyzy, <i>Manhattan Mayhem</i> is teeming with red herrings, likely suspects, and thoroughly satisfying mysteries.",
+      "country": "GBR"
+    }
+  ]
+}

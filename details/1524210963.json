@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        909210841
+      ],
+      "artistId": 909210841,
+      "artistName": "Kristin Beck",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Romance",
+        "Historical Romance"
+      ],
+      "price": 1.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>When the Nazi occupation of Rome begins, two courageous young women are plunged deep into the Italian Resistance to fight for their freedom in this captivating debut novel.</b><br /><br /> <b><i>Rome, 1943</i></b><br /><br /> Lucia Colombo has had her doubts about fascism for years, but as a single mother in an increasingly unstable country, politics are for other people--she needs to focus on keeping herself and her son alive. Then the Italian government falls and the German occupation begins, and suddenly, Lucia finds that complacency is no longer an option.&#xa0;<br /><br /> Francesca Gallo has always been aware of injustice and suffering. A polio survivor who lost her father when he was arrested for his anti-fascist politics, she came to Rome with her fiancé to start a new life. But when the Germans invade and her fiancé is taken by the Nazis, Francesca decides she has only one option: to fight back.<br /><br /> As Lucia and Francesca are pulled deeper into the struggle against the Nazi occupation, both women learn to resist alongside the partisans to drive the Germans from Rome. But as winter sets in, the occupation tightens its grip on the city, and the resistance is in constant danger.&#xa0;<br /><br /> In the darkest days, Francesca and Lucia face their pasts, find the courage to love, and maintain hope for a future that is finally free.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/b7/70/82/b7708213-b2a1-b888-298a-0e39b34592f3/9780593101575.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/b7/70/82/b7708213-b2a1-b888-298a-0e39b34592f3/9780593101575.d.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/kristin-beck/909210841?uo=4",
+      "trackCensoredName": "Courage, My Love",
+      "formattedPrice": "$1.99",
+      "trackViewUrl": "https://books.apple.com/us/book/courage-my-love/id1524210963?uo=4",
+      "releaseDate": "2021-04-13T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "9003",
+        "10059"
+      ],
+      "trackId": 1524210963,
+      "trackName": "Courage, My Love",
+      "averageUserRating": 4.5,
+      "userRatingCount": 57,
+      "country": "USA"
+    }
+  ]
+}

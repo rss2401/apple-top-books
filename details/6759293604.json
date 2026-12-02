@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1820986739
+      ],
+      "artistId": 1820986739,
+      "releaseDate": "2026-07-30T07:00:00Z",
+      "trackId": 6759293604,
+      "trackName": "The Unselected Journals of Emma M. Lion, vol. 1",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "&#39;I hoovered up these books in a matter of days. I am obsessed&#39; JENNIE GODFREY, author of The List of Suspicious Things<br/>\n<br/>\n&#39;Bridget Jones meets every classic novel you&#39;ve ever loved ... This is like finding an unearthed Jane Austen book you never knew about&#39; STYLIST<br/>\n<br/>\n&#39;I&#39;ve arrived in London without incident. There are few triumphs in my recent life, but I count this as one. My existence of the last three years has been nothing but incident.&#39;<br/>\n<br/>\nThe year is 1883 and Emma M. Lion has returned to her London neighbourhood of St. Crispian&#39;s. But Emma&#39;s plans for a charmed and studious life are sabotaged by her eccentric Cousin Archibald, her formidable Aunt Eugenia, and the slightly odd denizens of St. Crispian&#39;s.<br/>\n<br/>\nEmma M. Lion offers up her Unselected Journals, however self-incriminating they may be. Armed with wit and a sideways amusement, Emma documents the curious realities of her life at Lapis Lazuli House.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/f1/51/54f1513b-eb52-4489-913e-3aa04278eb65/1064442823.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/f1/51/54f1513b-eb52-4489-913e-3aa04278eb65/1064442823.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/gb/artist/beth-brower/1820986739?uo=4",
+      "trackCensoredName": "The Unselected Journals of Emma M. Lion, vol. 1",
+      "formattedPrice": "£1.99",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-unselected-journals-of-emma-m-lion-vol-1/id6759293604?uo=4",
+      "price": 1.99,
+      "genres": [
+        "Historical Romance",
+        "Books",
+        "Romance",
+        "Fiction & Literature"
+      ],
+      "genreIds": [
+        "10059",
+        "38",
+        "9003",
+        "9031"
+      ],
+      "artistName": "Beth Brower",
+      "country": "GBR"
+    }
+  ]
+}

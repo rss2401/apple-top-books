@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        14907223
+      ],
+      "artistId": 14907223,
+      "artistName": "Jodi Picoult",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Literary Fiction"
+      ],
+      "price": 2.99,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>The #1 <i>New York Times</i> bestselling author of <i>My Sister's Keeper</i>&#xa0;examines the fault lines of a troubled marriage in this “unfailingly intelligent…undeniably literary psychological drama”(<i>Booklist</i>).</b><i><br /><br /></i>To the outside world, they seem to have it all. Cassie Barrett, a renowned anthropologist, and Alex Rivers, one of Hollywood's hottest actors, met on the set of a motion picture in Africa. They shared childhood tales, toasted the future, and declared their love in a fairy-tale wedding. But when they return to California, something alters the picture of their perfect marriage. A frightening pattern is taking shape—a cycle of hurt, denial, and promises, thinly veiled by glamour. Torn between fear and something that resembles love, Cassie wrestles with questions she never dreamed she would face: How can she leave? Then again, how can she stay?",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication/c1/ac/da/mzi.uddzelou.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/c1/ac/da/mzi.uddzelou.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/jodi-picoult/14907223?uo=4",
+      "trackCensoredName": "Picture Perfect",
+      "formattedPrice": "$2.99",
+      "trackViewUrl": "https://books.apple.com/us/book/picture-perfect/id357928098?uo=4",
+      "releaseDate": "1995-03-21T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10049"
+      ],
+      "trackId": 357928098,
+      "trackName": "Picture Perfect",
+      "averageUserRating": 4,
+      "userRatingCount": 914,
+      "country": "USA"
+    }
+  ]
+}

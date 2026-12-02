@@ -37,18 +37,15 @@
     },
     {
       "trackCensoredName": "Selbstbetrachtungen - Mark Aurels Meisterwerk",
+      "artistViewUrl": "https://books.apple.com/de/artist/marc-aurel-klassiker-der-weltgeschichte-philosophie/42377942?uo=4",
       "trackViewUrl": "https://books.apple.com/de/book/selbstbetrachtungen-mark-aurels-meisterwerk/id6477541494?uo=4",
-      "releaseDate": "2024-02-06T08:00:00Z",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/1d/c5/2c/1dc52c11-1290-16e8-f4ae-7837ffb78b40/1044171245.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/1d/c5/2c/1dc52c11-1290-16e8-f4ae-7837ffb78b40/1044171245.jpg/100x100bb.jpg",
       "artistIds": [
         42377942,
         1730068410,
         1729612244
       ],
-      "artistViewUrl": "https://books.apple.com/de/artist/marc-aurel-klassiker-der-weltgeschichte-philosophie/42377942?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/1d/c5/2c/1dc52c11-1290-16e8-f4ae-7837ffb78b40/1044171245.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/1d/c5/2c/1dc52c11-1290-16e8-f4ae-7837ffb78b40/1044171245.jpg/100x100bb.jpg",
-      "trackId": 6477541494,
-      "trackName": "Selbstbetrachtungen - Mark Aurels Meisterwerk",
       "artistId": 42377942,
       "artistName": "Marc Aurel, Klassiker der Weltgeschichte & Philosophie Bücher",
       "genres": [
@@ -57,6 +54,9 @@
         "Sachbücher"
       ],
       "price": 0,
+      "releaseDate": "2024-02-06T08:00:00Z",
+      "trackName": "Selbstbetrachtungen - Mark Aurels Meisterwerk",
+      "trackId": 6477541494,
       "genreIds": [
         "10091",
         "38",
