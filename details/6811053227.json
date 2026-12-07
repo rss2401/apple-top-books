@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        486049165,
+        407226596,
+        516551784,
+        495115691
+      ],
+      "artistId": 486049165,
+      "artistName": "René Goscinny, Albert Uderzo, Olivier Gay & Fabrice Tarrin",
+      "genres": [
+        "Comics und Graphic Novels",
+        "Bücher"
+      ],
+      "price": 7.99,
+      "trackId": 6811053227,
+      "trackName": "Asterix - Das Königreich Nubien",
+      "genreIds": [
+        "9026",
+        "38"
+      ],
+      "releaseDate": "2026-12-03T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein neues Asterix-Abenteuer wartet - im Kino und als Buch!</b><br /><br />Asterix und Obelix staunen nicht schlecht, als sie von ihrer Wildschweinjagd zurückkommen. Ein geheimnisvolles Jungbrunnenelixier hat alle Bewohner ihres Dorfes in Kleinkinder verwandelt! Miraculix kennt nur ein Mittel, um den Zauber umzukehren: die Samen des Baobab, der nur in Nubien wächst, einem weit, sehr weit entfernten Königreich in Afrika. In Begleitung von Duplikatha, einem alten Freund, machen sich Asterix und Obelix auf zur nubischen Hauptstadt Meroe ...<br /><br /><b>Zum Kinostart des neuen Animationsfilms am 3. Dezember: ein illustriertes Album, das die Geschichte nacherzählt und mit wunderschönen handgezeichneten Bildern im klassischen Asterix-Stil aufwartet!<br /></b><br /><br />Dieser Titel wird im sog. Fixed-Layout-Format angeboten und ist daher nur auf Geräten und Leseprogrammen nutzbar, die die Darstellung von Fixed-Layout-eBooks im epub- oder mobi/KF8-Format unterstützen. Wir empfehlen in jedem Fall die Darstellung auf Tablets und anderen Geräten mit Farbbildschirm.",
+      "formattedPrice": "7,99 €",
+      "trackCensoredName": "Asterix - Das Königreich Nubien",
+      "artistViewUrl": "https://books.apple.com/de/artist/ren%C3%A9-goscinny-albert-uderzo-olivier-gay-fabrice-tarrin/486049165?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b1/29/f2/b129f25e-be1b-77cd-73e9-a9d2142620e4/1066961473.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b1/29/f2/b129f25e-be1b-77cd-73e9-a9d2142620e4/1066961473.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/asterix-das-k%C3%B6nigreich-nubien/id6811053227?uo=4",
+      "country": "DEU"
+    }
+  ]
+}

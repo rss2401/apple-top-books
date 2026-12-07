@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1798378169
+      ],
+      "artistId": 1798378169,
+      "artistName": "でんぱゆっくり",
+      "genres": [
+        "ホラー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "ミステリー",
+        "青年",
+        "ノンフィクション"
+      ],
+      "price": 0,
+      "genreIds": [
+        "50000089",
+        "38",
+        "9026",
+        "10016",
+        "50000081",
+        "11338",
+        "50000082"
+      ],
+      "trackId": 6759944649,
+      "trackName": "復讐の多い料理店～あなたの憎しみ調理します1",
+      "releaseDate": "2026-03-06T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "『復讐の多い料理店へようこそ──どうぞご注文下さい──」…デザイナーの綾瀬は、激務の中、上司の御堂に成果を横取りされ、過酷なパワハラを受けていた。一縷の望みをかけて社長に告発するが、裏切った同僚にハメられて告発は隠蔽…。さらなるセクハラや人格否定を受け、自殺を考えるほど追い詰められてしまう。 絶望の中、謎の女性シェフに導かれた先は「復讐の多い料理店」。そこでは悪人が「食材」として無残に制裁されていた。シェフは綾瀬の抱く深い憎しみを「最高のスパイス」に変えるべく、壮絶な復讐劇へと誘う。",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/ee/c8/f6eec8c3-5fc5-ee5b-fb64-d45a5d7c1b78/BT000219460500100101900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/ee/c8/f6eec8c3-5fc5-ee5b-fb64-d45a5d7c1b78/BT000219460500100101900209.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%A7%E3%82%93%E3%81%B1%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A/1798378169?uo=4",
+      "trackCensoredName": "復讐の多い料理店～あなたの憎しみ調理します1",
+      "formattedPrice": "無料",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%BE%A9%E8%AE%90%E3%81%AE%E5%A4%9A%E3%81%84%E6%96%99%E7%90%86%E5%BA%97-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%86%8E%E3%81%97%E3%81%BF%E8%AA%BF%E7%90%86%E3%81%97%E3%81%BE%E3%81%991/id6759944649?uo=4",
+      "country": "JPN"
+    }
+  ]
+}

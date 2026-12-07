@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "5,99 €",
+      "artistIds": [
+        1841193637
+      ],
+      "trackCensoredName": "Weihnachten im Café am alten Bahnhof",
+      "artistViewUrl": "https://books.apple.com/de/artist/clara-morgenfeld/1841193637?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/weihnachten-im-caf%C3%A9-am-alten-bahnhof/id6832701517?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/55/1a/5c/551a5c18-8e1b-bf98-d6c3-8a43c1a40c9e/9783696942755.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/55/1a/5c/551a5c18-8e1b-bf98-d6c3-8a43c1a40c9e/9783696942755.jpg/100x100bb.jpg",
+      "genres": [
+        "Action und Abenteuer",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Liebesromane"
+      ],
+      "price": 5.99,
+      "artistId": 1841193637,
+      "artistName": "Clara Morgenfeld",
+      "genreIds": [
+        "10039",
+        "38",
+        "9031",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Weihnachten im Café am alten Bahnhof Manchmal ist das schönste Geschenk ein Mensch, der bleibt Ein zauberhafter Weihnachtsroman über zweite Chancen, alte Familienwunden und die Menschen, die unser Herz wieder wärmen. Eigentlich möchte Tessa Voss mit ihrem neunjährigen Sohn Mika nur rechtzeitig zu Weihnachten an ihrem Reiseziel ankommen. Doch ein heftiger Schneesturm bringt den Zugverkehr zum Erliegen. Ausgerechnet in Westermarsch, dem kleinen Küstenort, den Tessa vor vielen Jahren hinter sich gelassen hat, endet ihre Reise. Was als unfreiwilliger Zwischenstopp beginnt, verändert ihr Leben. Im gemütlichen Café am alten Bahnhof finden Tessa und Mika heißen Kakao, duftende Weihnachtsplätzchen und eine herzliche Gemeinschaft. Cafébesitzerin Mara Lindholm hat hier einen besonderen Ort geschaffen, an dem Fremde zu Freunden werden und niemand mit seinen Sorgen allein bleiben muss. Während Mika begeistert die Welt der Eisenbahn entdeckt und den eigenwilligen Benno ins Herz schließt, wird Tessa mit ihrer Vergangenheit konfrontiert. Ihr Vater Arne lebt noch immer in Westermarsch. Seit dem Tod ihrer Mutter haben Schweigen, Enttäuschungen und verletzte Gefühle die beiden voneinander entfernt. Tessa wollte nie wieder zurückkehren. Doch ihr Sohn hat einen ganz besonderen Weihnachtswunsch: Er möchte seinen Großvater kennenlernen und seine Mama wieder glücklich sehen. Als der Wintersturm immer heftiger wird, Züge ausfallen und sogar die Lichter im Bahnhofscafé erlöschen, rücken die Menschen enger zusammen. Zwischen Kerzenschein, alten Weihnachtsfotos und liebevoll zubereitetem Essen entstehen Gespräche, die längst überfällig sind. Aber können wenige Tage im Weihnachtszauber wirklich heilen, was über Jahre zerbrochen ist? Und findet Tessa den Mut, ihrem Vater eine zweite Chance zu geben? Ein herzerwärmender Wohlfühlroman voller norddeutschem Charme, liebenswerter Charaktere, leiser Hoffnung und wunderschöner Weihnachtsatmosphäre. Für alle, die Geschichten über Familie, Freundschaft, Versöhnung und Neuanfänge lieben – und daran glauben, dass die schönsten Geschenke manchmal gar nicht unter dem Weihnachtsbaum liegen. Denn manchmal ist das schönste Geschenk ein Mensch, der bleibt.",
+      "trackId": 6832701517,
+      "trackName": "Weihnachten im Café am alten Bahnhof",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

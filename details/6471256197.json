@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1508884456
+      ],
+      "formattedPrice": "1,99 €",
+      "artistId": 1508884456,
+      "artistName": "Ashley Audrain",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 1.99,
+      "releaseDate": "2024-03-01T08:00:00Z",
+      "trackName": "Das Geflüster",
+      "trackId": 6471256197,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Das Geflüster begann lange vor dem Unfall in der Harlow Street. Denn wo Rauch ist, ist auch Feuer. Wo Freundschaft, Neid. Und hinter jeder Lüge verbirgt sich eine verheerende Wahrheit.</b><br /><br />Bevor der Sommer zu Ende geht, versammelt sich die Nachbarschaft der Harlow Street zu einem Gartenfest. Getränke fließen bis spät in die Nacht und alles scheint perfekt – vor allem die Gastgeberin. Bis zu dem Moment, als Whitney vor aller Augen die Fassung verliert, weil ihr neunjähriger Sohn Xavier nicht gehorchen möchte. Die emotionale Entgleisung sorgt für Getuschel hinter vorgehaltener Hand. Als Xavier nur wenige Monate später aus seinem Kinderzimmerfenster stürzt, ist der Skandal unvermeidbar und das Urteil schnell gefällt. Doch in dieser Nachbarschaft ist niemand so vollkommen, wie er vorgibt zu sein. Im Laufe einer Woche spitzen die Dinge sich zu: Während Xavier zwischen Leben und Tod schwebt, müssen sich die Frauen in der Harlow Street ihren eigenen Abgründen stellen.<br />\"Das Geflüster\" ist ein mitreißenden Pageturner über vier Frauen, deren Leben sich verändert, als das Undenkbare passiert – und über das, was zerbricht, wenn gute Menschen unverzeihliche Entscheidungen treffen. <br /><br /><i>\"Das Ende dieses Romans ist ein derartiger Hammer, dass Sie es zweimal lesen müssen, um es zu glauben.\" New York Times</i>",
+      "trackCensoredName": "Das Geflüster",
+      "artistViewUrl": "https://books.apple.com/de/artist/ashley-audrain/1508884456?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-gefl%C3%BCster/id6471256197?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/8a/0b/1a/8a0b1ab9-de29-3dae-46a4-6bb4f812149f/9783641281182.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/8a/0b/1a/8a0b1ab9-de29-3dae-46a4-6bb4f812149f/9783641281182.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 33,
+      "country": "DEU"
+    }
+  ]
+}

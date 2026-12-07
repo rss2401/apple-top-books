@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "16,99 €",
+      "artistIds": [
+        341249606,
+        488708622,
+        1527545207
+      ],
+      "trackCensoredName": "Tote Seelen singen nicht",
+      "artistViewUrl": "https://books.apple.com/de/artist/jussi-adler-olsen-stine-bolther-line-holm/341249606?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/tote-seelen-singen-nicht/id6741540349?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/49/8e/43/498e4386-fe1d-beae-be2e-614e688ed222/9783641319526.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/49/8e/43/498e4386-fe1d-beae-be2e-614e688ed222/9783641319526.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 16.99,
+      "artistId": 341249606,
+      "artistName": "Jussi Adler-Olsen, Stine Bolther & Line Holm",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Eine der erfolgreichsten Thrillerserien der Welt geht in die zweite Staffel</b><br /><br />Carl Mørck ist raus! Nachdem er eine Weile unschuldig im Gefängnis war, quittiert er den Dienst im Sonderdezernat Q. Als Nachfolgerin taucht die toughe, <b>geheimnisvolle Französin Helena Henry </b>aus Lyon im Keller der Kopenhagener Polizei auf und legt die Füße auf Carls Tisch. Rose hasst die neue Kollegin vom ersten Augenblick an, Assad ist einigermaßen verwirrt von dieser faszinierenden Frau. Dass Helena ein dunkles Geheimnis mit sich herumträgt, macht es nicht leichter, ihr als neuer Kollegin zu trauen. <b>Doch eine grausame Mordserie lässt keinen Raum für solche Überlegungen. </b>Das Team muss handeln, und zwar schnell, denn das Motiv des Mörders liegt weit zurück in der Vergangenheit. Und es ist stark. <b>Doch ausgerechnet Carl liefert dem Team die erste heiße Spur</b> – die Jahrzehnte zurück führt, in ein Sängerinternat, in dem Entsetzliches geschehen ist …<br /><b>\"Tote Seelen singen nicht\": Der elfte Fall für das Sonderdezernat Q in Kopenhagen ist ein atemberaubender Thriller über die toxische Macht von Demütigungen und den langen Atem der Rache.</b><br /><br />Netflix-Neuverfilmung Department Q von Scott Frank",
+      "trackId": 6741540349,
+      "trackName": "Tote Seelen singen nicht",
+      "releaseDate": "2025-10-01T07:00:00Z",
+      "averageUserRating": 4.5,
+      "userRatingCount": 138,
+      "country": "DEU"
+    }
+  ]
+}

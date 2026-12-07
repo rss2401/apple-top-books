@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        343206142
+      ],
+      "genreIds": [
+        "9026",
+        "38"
+      ],
+      "artistId": 343206142,
+      "artistName": "David Ratté",
+      "releaseDate": "2023-01-18T08:00:00Z",
+      "trackId": 6469721096,
+      "trackName": "Bamboo Mag - 80",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Chers lecteurs,\n\n2023 pointe le bout de son nez. Toutes les équipes Bamboo, Grand Angle, Drakoo, Doki-Doki et Fluide glacial se joignent à la rédaction de Bamboo Mag pour vous souhaiter une très belle et très heureuse année, pleine de BD, d’aventures, de rires et d’émotion.\n\nComme vous le constaterez, cette année, votre magazine va changer. En effet, en raison de la hausse des coûts du papier, nous ne sommes plus en mesure de publier 5 magazines par an. Nous avons donc choisi de retrouver un rythme de publication trimestrielle. Mais votre magazine reste le même ! Car nous ne voulions pas d’un Bamboo Mag réduit. Nous tenions à garder votre magazine tel que vous l’aimez, avec ses 80 pages, ses nombreuses planches de BD, ses articles et ses interviews.\n\nAinsi, dans ce premier numéro de 2023, vous retrouverez un dossier spécial sur la série Mes Cop’s, de nouvelles séries hilarantes, comme Jean-Mowgli, une interview exceptionnelle avec le scénariste Philippe Charlot, une excursion fantastique sur la planète Equinox, une rencontre impayable avec Les Mémés et des séries manga qui vont, une fois encore, faire battre votre coeur.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b4/61/73/b4617345-4f6e-ae06-c4a2-4bc92efdfa7b/9791041101733.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b4/61/73/b4617345-4f6e-ae06-c4a2-4bc92efdfa7b/9791041101733.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/david-ratt%C3%A9/343206142?uo=4",
+      "trackCensoredName": "Bamboo Mag - 80",
+      "formattedPrice": "Gratuit",
+      "trackViewUrl": "https://books.apple.com/fr/book/bamboo-mag-80/id6469721096?uo=4",
+      "price": 0,
+      "genres": [
+        "BD et mangas",
+        "Livres"
+      ],
+      "averageUserRating": 3.5,
+      "userRatingCount": 72,
+      "country": "FRA"
+    }
+  ]
+}

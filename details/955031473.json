@@ -8,30 +8,30 @@
       "trackCensoredName": "Woyzeck",
       "formattedPrice": "Gratis",
       "trackViewUrl": "https://books.apple.com/de/book/woyzeck/id955031473?uo=4",
-      "artistIds": [
-        79228509
-      ],
-      "artistId": 79228509,
-      "artistName": "Georg Büchner",
       "genres": [
         "Theater",
         "Bücher",
         "Kultur und Unterhaltung"
       ],
+      "artistName": "Georg Büchner",
+      "artistId": 79228509,
       "price": 0,
-      "trackId": 955031473,
-      "trackName": "Woyzeck",
       "releaseDate": "2014-12-31T21:27:52Z",
       "genreIds": [
         "10036",
         "38",
         "9007"
       ],
+      "trackId": 955031473,
+      "trackName": "Woyzeck",
+      "artistIds": [
+        79228509
+      ],
       "kind": "ebook",
       "currency": "EUR",
       "description": "HAUPTMANN: Langsam, Woyzeck, langsam; eins nach dem andern! Er macht mir ganz schwindlig. Was soll ich dann mit den 10 Minuten anfangen, die Er heut zu früh fertig wird? Woyzeck, bedenk Er, Er hat noch seine schönen dreißig Jahr zu leben, dreißig Jahr! Macht dreihundertsechzig Monate! und Tage! Stunden! Minuten! Was will Er denn mit der ungeheuren Zeit all anfangen? Teil Er sich ein, Woyzeck!",
       "averageUserRating": 3,
-      "userRatingCount": 276,
+      "userRatingCount": 277,
       "country": "DEU"
     }
   ]

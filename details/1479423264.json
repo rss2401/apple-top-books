@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        110188933
+      ],
+      "artistId": 110188933,
+      "artistName": "Suzanne Collins",
+      "genres": [
+        "Dystopische Romane für Jugendliche",
+        "Bücher",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Belletristik und Literatur"
+      ],
+      "price": 12.99,
+      "trackId": 1479423264,
+      "trackName": "Die Tribute von Panem X. Das Lied von Vogel und Schlange",
+      "genreIds": [
+        "11183",
+        "38",
+        "11165",
+        "11177",
+        "9031"
+      ],
+      "releaseDate": "2020-05-19T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Wie wurde Snow zum kaltblütigen Präsidenten?</b><br /><br />Ehrgeiz treibt ihn an. Rivalität beflügelt ihn. Aber Macht hat ihren Preis. Es ist der Morgen der Ernte der zehnten Hungerspiele. Im Kapitol macht sich der 18-jährige Coriolanus Snow bereit, als Mentor bei den Hungerspielen zu Ruhm und Ehre zu gelangen. Die einst mächtige Familie Snow durchlebt schwere Zeiten und ihr Schicksal hängt davon ab, ob es Coriolanus gelingt, seine Konkurrenten zu übertrumpfen und auszustechen und Mentor des siegreichen Tributs zu werden. Die Chancen stehen jedoch schlecht. Er hat die demütigende Aufgabe bekommen, ausgerechnet dem weiblichen Tribut aus dem heruntergekommenen Distrikt 12 als Mentor zur Seite zu stehen - tiefer kann man nicht fallen. Von da an ist ihr Schicksal untrennbar miteinander verbunden. Jede Entscheidung, die Coriolanus trifft, könnte über Erfolg oder Misserfolg, über Triumph oder Niederlage bestimmen. Innerhalb der Arena ist es ein Kampf um Leben und Tod, außerhalb der Arena kämpft Coriolanus gegen die aufkeimenden Gefühle für sein dem Untergang geweihtes Tribut. Er muss sich entscheiden: Folgt er den Regeln oder dem Wunsch zu überleben - um jeden Preis.<br /><br /><b>Was davor geschah: Das Prequel zum Mega-Erfolg \"Die Tribute von Panem\". </b><br /><b>Erschreckend. Packend. Faszinierend:</b> Wir wird ein Mensch zum Monster?Erfahre, wie <b>Präsident Snow</b> selbst Teil der Hungerspiele war.Tauche ein in das Panem vor der Zeit von <b>Katniss Everdeen</b>.Wie würdest du dich entscheiden? Auch <b>Panem X</b> wirft wieder viele ethische und moralische Fragen auf.<b>Gut oder Böse</b> - hast du wirklich eine Wahl?<br />Wie schon die Panem&#xa0;Bücher&#xa0;1 bis 3 wird auch das Panem Prequel verfilmt. Regie führt Francis Lawrence. Geplanter <b>Panem X Kinostart</b> ist im November 2023.",
+      "formattedPrice": "12,99 €",
+      "trackCensoredName": "Die Tribute von Panem X. Das Lied von Vogel und Schlange",
+      "artistViewUrl": "https://books.apple.com/de/artist/suzanne-collins/110188933?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a9/f7/d4/a9f7d4bc-7ab7-f13b-ed26-d9a478ee636d/1029771480.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a9/f7/d4/a9f7d4bc-7ab7-f13b-ed26-d9a478ee636d/1029771480.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/die-tribute-von-panem-x-das-lied-von-vogel-und-schlange/id1479423264?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 224,
+      "country": "DEU"
+    }
+  ]
+}

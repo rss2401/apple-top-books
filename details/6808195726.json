@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1764025209
+      ],
+      "artistId": 1764025209,
+      "artistName": "Docteur Catherine Lacrosnière",
+      "genres": [
+        "Santé et bien-être",
+        "Livres"
+      ],
+      "price": 13.99,
+      "trackId": 6808195726,
+      "trackName": "Et si c'était inflammatoire ?",
+      "releaseDate": "2026-09-10T07:00:00Z",
+      "genreIds": [
+        "9025",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Fatigue chronique, prise de poids, troubles digestifs, douleurs inexpliquées… Et si c’était inflammatoire ?<br /><br />L'inflammation est une réaction naturelle de votre organisme pour se protéger face aux agressions. Mais lorsqu'elle se prolonge ou se répète sans cesse, elle peut perturber l'équilibre du corps et favoriser de nombreux symptômes et maladies chroniques.&#xa0; <br /><br />Bonne nouvelle : il est possible d’agir ! Pionnière de l’alimentation anti-inflammatoire en France, la Dre Catherine Lacrosnière vous aide à comprendre ce qui se joue dans votre corps et vous livre les clés pour réduire durablement l’inflammation chronique. Elle vous propose :<br />Un test pour déterminer si vos symptômes sont inflammatoires, et identifier votre profil parmi trois grands types d’inflammation.Un protocole de quatre semaines avec des menus, un programme d’activité physique et des conseils pour limiter votre exposition aux toxiques environnementaux.Des recettes aussi gourmandes que bonnes pour votre santé.<br />Apaisez l'inflammation à sa source et retrouvez toute votre énergie et votre vitalité !",
+      "trackCensoredName": "Et si c'était inflammatoire ?",
+      "formattedPrice": "13,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/et-si-c%C3%A9tait-inflammatoire/id6808195726?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/61/dd/b0/61ddb046-3c06-6a1f-548c-cca7a193c4f0/9782501206341-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/61/dd/b0/61ddb046-3c06-6a1f-548c-cca7a193c4f0/9782501206341-001-x.jpeg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/docteur-catherine-lacrosni%C3%A8re/1764025209?uo=4",
+      "country": "FRA"
+    }
+  ]
+}

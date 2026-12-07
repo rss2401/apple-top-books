@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        979861598
+      ],
+      "artistId": 979861598,
+      "artistName": "Sophie Hénaff",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "price": 8.49,
+      "trackId": 1096856222,
+      "trackName": "Rester groupés",
+      "releaseDate": "2016-04-01T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "ça bouge au 36 Quai des Orfèvres. De nouvelles recrues rejoignent les rangs de la brigade maudite du commissaire Anne Capestan, dont Saint-Lô, sorti de l'hôpital psychiatrique dans la peau de d'Artagnan et Ratafia, rat policier.<br /><br />Sale affaire pour l'équipe de bras cassés : trois assassinats éparpillés sur le territoire. Un point commun : le tueur a prévenu ses victimes. Cerise sur le gâteau : l'ex beau-père de Capestan est l'une d'elles.<br /><br />Humour, dérision, suspense... après le succès de <i>Poulets grillés</i>, prix Polar en séries, Sophie Hénaff récidive !",
+      "trackCensoredName": "Rester groupés",
+      "formattedPrice": "8,49 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/rester-group%C3%A9s/id1096856222?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/0b/a4/55/0ba455df-a708-5e46-32f3-25b8dc2cc0b3/9782226389572-001-X.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/0b/a4/55/0ba455df-a708-5e46-32f3-25b8dc2cc0b3/9782226389572-001-X.jpeg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sophie-h%C3%A9naff/979861598?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 87,
+      "country": "FRA"
+    }
+  ]
+}

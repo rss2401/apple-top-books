@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        41828779
+      ],
+      "artistId": 41828779,
+      "artistName": "Ken Follett",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Historische Romane"
+      ],
+      "price": 4.99,
+      "trackId": 374951599,
+      "trackName": "Die Nadel",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10047"
+      ],
+      "releaseDate": "2009-03-17T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "April 1944. Die Invasion steht unmittelbar bevor. Um den Deutschen eine Landung bei Calais zu suggerieren, haben die Briten mit Gummipanzern, Pappflugzeugen und potemkinschen Kasernen das größte Täuschungsmanöver aller Zeiten in Südostengland inszeniert. Diese Geisterarmee ist so geschickt in das Funk- und Meldesystem der alliierten Streitkräfte eingewoben, dass selbst Canaris' Abwehrapparat sie für echt hält. Denn was Canaris nicht weiß: Seine Spione in England sitzen hinter Gittern und funken nur Spielmaterial - bis auf einen: Henry Faber, genannt \"die Nadel\". Lange vor dem Krieg nach England eingeschleust, hat er es verstanden, unentdeckt zu bleiben. Und ihm gelingt das Unmögliche: Er kommt den Engländern auf die Schliche und enttarnt das Unternehmen \"Fortitude\". Aber das Schwierigste steht ihm noch bevor: Er muss sein Beweismaterial in die Hände des deutschen Generalstabs bringen. Sein Fluchtweg quer durch Großbritannien wird zur blutigen Spur ...",
+      "formattedPrice": "4,99 €",
+      "trackCensoredName": "Die Nadel",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett/41828779?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/17/d1/ca/17d1cad7-5284-fdef-606e-35bc96d15a04/9783838700601.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/17/d1/ca/17d1cad7-5284-fdef-606e-35bc96d15a04/9783838700601.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/die-nadel/id374951599?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 469,
+      "country": "DEU"
+    }
+  ]
+}

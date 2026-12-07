@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1734145425
+      ],
+      "artistId": 1734145425,
+      "artistName": "Alessa Steel",
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance"
+      ],
+      "price": 3.99,
+      "trackId": 6827061223,
+      "trackName": "Silent Sins: Mafia et Dark Romance",
+      "releaseDate": "2026-10-21T07:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>IVANA</b><br /><br />Dans trois semaines, j'épouse l'homme qui veut voir ma famille six pieds sous terre.<br /><br />Je porte sa bague. Je dors dans son lit. J'ai fixé des règles : pas de baisers, interdiction de rester jusqu'au matin, ne jamais oublier ce qu'il est.<br /><br />Il a accepté chacune d'elles.<br /><br /><b>Il les enfreint quand même. Et moi aussi.</b><br /><br />Autour de mon cou, dans un petit cœur en argent auquel il a juré de ne jamais toucher, je porte la seule chose capable de le détruire.<br /><br />Mon père la veut. La liberté de ma sœur en dépend.<br /><br />Et l'homme que je suis censée détester ne cesse de me regarder comme si j'étais la seule lueur restante dans sa ville.<br /><br />Je dois choisir. La famille qui m'a façonnée, ou le monstre qui fait de moi la sienne.<br /><br /><b>Dans les deux cas, quelqu'un que j'aime va saigner.</b><br /><br /><b>VASCO</b><br /><br />J'ai passé cinq ans à anéantir son père, morceau par morceau, en silence.<br /><br />L'épouser était censé être le dernier clou du cercueil.<br /><br />Au lieu de ça, elle s'est glissée sous ma peau. Dans mon garage à minuit, les mains pleines de cambouis. Dans ma tête, chaque seconde où elle est hors de ma vue.<br /><br />Elle cache quelque chose. Je le vois chaque fois que sa main monte à sa gorge.<br /><br />Et je suis déjà bien trop perdu pour lui demander.<br /><br /><b>Je réduirais cette ville en cendres pour elle. Et je devrai peut-être le faire.</b><br /><br /><b>Elle peut me mentir. Elle peut me trahir. Elle ne peut pas me quitter.</b><br /><br /><i>Ceci est le deuxième tome de la série The Silent Desire. Ordre de lecture :</i><br /><br /><i>Silent Fury.</i><br /><br /><i>Silent Sins.</i>",
+      "trackCensoredName": "Silent Sins: Mafia et Dark Romance",
+      "formattedPrice": "3,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/silent-sins-mafia-et-dark-romance/id6827061223?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/d6/28/3fd6282e-8990-04c2-3eff-adefaf82b806/6610001489403.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/d6/28/3fd6282e-8990-04c2-3eff-adefaf82b806/6610001489403.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/alessa-steel/1734145425?uo=4",
+      "country": "FRA"
+    }
+  ]
+}

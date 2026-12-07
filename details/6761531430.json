@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1252093130
+      ],
+      "artistId": 1252093130,
+      "artistName": "Piper Rayne",
+      "genres": [
+        "Romantische Komödien",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "price": 6.99,
+      "trackId": 6761531430,
+      "trackName": "Single And Ready To Jingle",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003"
+      ],
+      "releaseDate": "2026-12-07T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Was passiert, wenn die größte Weihnachtsfanatikerin auf den größten Weihnachtsmuffel trifft?</b><br /><br />Weihnachtszauber, Herzklopfen und ein Deal, der alles verändert.<br /><br />Dass ihr Blind Date eine Katastrophe wird, hätte Kenzie nie davon abgehalten, das Beste aus dem Abend zu machen – auch wenn ihr Gegenüber der größte Weihnachtsmuffel ist, dem sie je begegnet ist. Andrew, attraktiver Brite und überzeugter Grinch, steht kurz davor, an der Organisation der Firmen-Weihnachtsfeier zu scheitern, und Kenzie, die den Dezember am liebsten in Lichterketten verbringen würde, hat eine Idee: Sie übernimmt die Planung, und er begleitet sie im Gegenzug zu drei festlichen Events, bei denen sie ihm zeigen will, was er seit Jahren verpasst.<br /><br />Ein Deal, der auf dem Papier nach einer unmöglichen Mission klingt und sich doch bald nach etwas ganz anderem anfühlt. Denn je mehr Kenzie über den Grund erfährt, warum Andrew mit Weihnachten nichts anfangen kann, desto näher kommen sich die beiden, und desto komplizierter wird es, sich ausgerechnet in den besten Freund des eigenen Bruders zu verlieben.<br /><br />Eine romantische Komödie voller Herz, Humor und Lichterglanz.",
+      "formattedPrice": "6,99 €",
+      "trackCensoredName": "Single And Ready To Jingle",
+      "artistViewUrl": "https://books.apple.com/de/artist/piper-rayne/1252093130?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/d6/17/5fd61760-26be-9959-95d2-b88605fd40b4/9783989781085.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/d6/17/5fd61760-26be-9959-95d2-b88605fd40b4/9783989781085.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/single-and-ready-to-jingle/id6761531430?uo=4",
+      "country": "DEU"
+    }
+  ]
+}

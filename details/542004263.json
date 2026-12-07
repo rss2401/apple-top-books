@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "War and Peace",
+      "trackViewUrl": "https://books.apple.com/gb/book/war-and-peace/id542004263?uo=4",
+      "artistIds": [
+        2718686
+      ],
+      "artistViewUrl": "https://books.apple.com/gb/artist/leo-tolstoy/2718686?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/54/13/8f/54138f22-3a6f-e53e-c5b7-e23d4ae22590/war_and_peace_cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/54/13/8f/54138f22-3a6f-e53e-c5b7-e23d4ae22590/war_and_peace_cover.jpg/100x100bb.jpg",
+      "trackId": 542004263,
+      "trackName": "War and Peace",
+      "artistId": 2718686,
+      "artistName": "Leo Tolstoy",
+      "price": 0,
+      "genres": [
+        "Classics",
+        "Books",
+        "Fiction & Literature"
+      ],
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
+      "releaseDate": "2012-07-03T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "This is a classic title that is world renown and has been made the text of choice for many literature classes. Come read it today in digital form for free.",
+      "formattedPrice": "Free",
+      "averageUserRating": 4,
+      "userRatingCount": 68,
+      "country": "GBR"
+    }
+  ]
+}

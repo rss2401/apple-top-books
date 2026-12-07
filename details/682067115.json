@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        151840987
+      ],
+      "artistId": 151840987,
+      "artistName": "Arthur Schopenhauer",
+      "genres": [
+        "Philosophie",
+        "Livres",
+        "Essais et sciences humaines",
+        "Romans et littérature",
+        "Classiques"
+      ],
+      "price": 2.99,
+      "trackId": 682067115,
+      "trackName": "Le Monde comme volonté et comme représentation",
+      "releaseDate": "2013-07-31T07:00:00Z",
+      "genreIds": [
+        "10091",
+        "38",
+        "9002",
+        "9031",
+        "10042"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Le Monde comme volonté et comme représentation<br />\nArthur Schopenhauer, philosophe allemand (1788-1860)<br /><br />\nCe livre numérique présente «Le Monde comme volonté et comme représentation», de Arthur Schopenhauer, édité en texte intégral. Une table des matières dynamique permet d'accéder directement aux différentes sections.<br /><br />\nTable des Matières<br />\n-01- Présentation<br />\n-02- Préface de la première édition (1818)<br />\n-03- Préface de la deuxième édition (1844)<br />\n-04- Préface de la troisième édition (1859)<br />\n-05- Préface de la quatrième édition, par Frauenstædt (1873)<br />\n-06- Livre premier. Le Monde comme représentation, premier point de vue. La représentation soumise au principe de raison suffisante - l’objet de l’expérience et de la science<br />\n-07- Livre deuxième. Le monde comme volonté, premier point de vue. L’objectivation de la volonté<br />\n-08- Livre troisième. Le monde comme représentation, second point de vue. La représentation, considérée independamment du principe de raison, l’idée platonicienne. L’objet de l’art<br />\n-09- Livre quatrième. Le monde comme volonté, second point de vue. Arrivant à se connaître elle-même, la volonté de vivre s’affirme, puis se nie.",
+      "trackCensoredName": "Le Monde comme volonté et comme représentation",
+      "formattedPrice": "2,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-monde-comme-volont%C3%A9-et-comme-repr%C3%A9sentation/id682067115?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/46/5b/b5/465bb5cf-8a5b-ef60-405b-58387e84e7f3/Default_2x.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/46/5b/b5/465bb5cf-8a5b-ef60-405b-58387e84e7f3/Default_2x.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/arthur-schopenhauer/151840987?uo=4",
+      "country": "FRA"
+    }
+  ]
+}

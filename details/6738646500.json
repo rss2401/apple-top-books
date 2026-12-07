@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1506741019
+      ],
+      "artistId": 1506741019,
+      "artistName": "Charlotte McGregor",
+      "genres": [
+        "Kurzgeschichten",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane",
+        "Märchen, Mythen und Fabeln"
+      ],
+      "price": 0.99,
+      "releaseDate": "2024-11-25T08:00:00Z",
+      "trackName": "Highland Christmas – sieben schottische Weihnachtsgeschichten",
+      "trackId": 6738646500,
+      "genreIds": [
+        "10065",
+        "38",
+        "9031",
+        "9003",
+        "10057",
+        "11049"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<i><b>Willkommen im weihnachtlichen Schottland, wo sich in der magischsten Zeit des Jahres außergewöhnliche Geschichten ereignen!</b></i><br /><br />Von Edinburgh bis in die verschneiten Dörfer der Highlands verzaubern sieben romantische, ein wenig skurrile und manchmal sogar leicht magische Erzählungen mit ihrem ganz besonderen Charme: Ein Drache schlüpft aus einem Fabergé-Ei, geheimnisvolle Mistelzweige entfalten ihren Zauber, und während der längsten Nacht des Jahres kreuzen sich die Wege von Liebenden.&#xa0;<br />Zwischen alten Herrenhäusern und gemütlichen Pubs, traditionellen Festen und modernen Überraschungen finden Paare zueinander – manchmal mit Hilfe eines winterlichen Wunders, manchmal einfach, weil die Zeit reif ist für die große Liebe.<br /><br />Dieser Sammelband enthält folgende Geschichten:<br /><br />&#xa0; &#xa0;• Weihnachten in Kirkby (2020)<br />&#xa0; &#xa0;• All I Want For Christmas (2021)<br />&#xa0; &#xa0;• Drei Haselnüsse für Harriet (2022)<br />&#xa0; &#xa0;• Mistelzweig-Magie (2023)<br />&#xa0; &#xa0;• Wintersonnwende in Kirkby (2024)<br />&#xa0; &#xa0;• Magic Pie &amp; Poldi (2024)<br />&#xa0; &#xa0;• Der Drache im Fabergé-Ei (2024)<br /><br />Transparenzhinweis: Die Geschichten in diesem Sammelband sind über einige Jahre hinweg allesamt als kostenloses Dankeschön für meine treuen Fans entstanden. Viele haben jedoch den Wunsch geäußert, lieber ein \"richtiges\" Buch zu bekommen, daher habe ich mich dazu entschlossen, diesen Band zusammenzustellen. Sämtliche Geschichten sind jedoch weiterhin kostenlos bei mir auf der Webseite nachzulesen! Dieses Buch ist einfach für all jene, die es gerne bequem an einem Platz oder gedruckt haben wollen – oder mich einfach unterstützen möchten.",
+      "formattedPrice": "0,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/highland-christmas-sieben-schottische-weihnachtsgeschichten/id6738646500?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/40/ee/5b/40ee5bee-4c5d-a858-14bc-c9603012807b/0002437314.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/40/ee/5b/40ee5bee-4c5d-a858-14bc-c9603012807b/0002437314.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/charlotte-mcgregor/1506741019?uo=4",
+      "trackCensoredName": "Highland Christmas – sieben schottische Weihnachtsgeschichten",
+      "country": "DEU"
+    }
+  ]
+}

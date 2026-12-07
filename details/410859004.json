@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        330920309
+      ],
+      "artistId": 330920309,
+      "artistName": "Frank Schätzing",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Literarische Belletristik"
+      ],
+      "price": 5.99,
+      "trackId": 410859004,
+      "trackName": "Der Schwarm",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "releaseDate": "1611-01-01T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Das Meer schlägt zurück – in Frank Schätzings meisterhaftem Thriller erwächst der Menschheit eine unvorstellbare Bedrohung aus den Ozeanen.</b><br /><br />Frank Schätzing inszeniert die weltweite Auflehnung der Natur gegen den Menschen. Ein globales Katastrophenszenario zwischen Norwegen, Kanada, Japan und Deutschland, und ein Roman voller psychologischer und politischer Dramen mit einem atemberaubenden Schluss. Ein Fischer verschwindet vor Peru, spurlos. Ölbohrexperten stoßen in der norwegischen See auf merkwürdige Organismen, die hunderte Quadratkilometer Meeresboden in Besitz genommen haben. Währenddessen geht mit den Walen entlang der Küste British Columbias eine unheimliche Veränderung vor. Nichts von alledem scheint miteinander in Zusammenhang zu stehen. Doch Sigur Johanson, norwegischer Biologe und Schöngeist, glaubt nicht an Zufälle. Auch der indianische Walforscher Leon Anawak gelangt zu einer beunruhigenden Erkenntnis: Eine Katastrophe bahnt sich an. Doch wer oder was löst sie aus? Während die Welt an den Abgrund gerät, kommen die Wissenschaftler zusammen mit der britischen Journalistin Karen Weaver einer ungeheuerlichen Wahrheit auf die Spur.<br /><br />Das globale Katastrophenszenario, das Frank Schätzing Schritt für Schritt mit beklemmender Logik entfaltet, ist von erschreckender Wahrscheinlichkeit. Es basiert auf so genauen naturwissenschaftlichen und ökologischen Recherchen, dass dieser Roman weit mehr ist als ein großartig geschriebener, spannungsgeladener Thriller. Das Buch stellt mit großer Dringlichkeit die Frage nach der Rolle des Menschen in der Schöpfung. Mit Der Schwarm, seinem sechsten Buch, hat sich der Kölner Bestsellerautor Frank Schätzing in die erste Reihe großer internationaler Thriller-Autoren geschrieben. Ein seltenes Ereignis in der deutschsprachigen Gegenwartsliteratur.",
+      "formattedPrice": "5,99 €",
+      "trackCensoredName": "Der Schwarm",
+      "artistViewUrl": "https://books.apple.com/de/artist/frank-sch%C3%A4tzing/330920309?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/b2/0c/0bb20c4a-f60a-aa66-69c2-74780479c86d/1019219045.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/b2/0c/0bb20c4a-f60a-aa66-69c2-74780479c86d/1019219045.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/der-schwarm/id410859004?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 752,
+      "country": "DEU"
+    }
+  ]
+}

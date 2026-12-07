@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        435890018
+      ],
+      "artistId": 435890018,
+      "artistName": "Paul O'Grady",
+      "genres": [
+        "Biography",
+        "Books",
+        "Arts & Entertainment",
+        "Performing Arts",
+        "Humour",
+        "Non-Fiction",
+        "Family & Relationships",
+        "Arts & Entertainment"
+      ],
+      "price": 0.99,
+      "releaseDate": "2008-10-27T07:00:00Z",
+      "genreIds": [
+        "9008",
+        "38",
+        "9007",
+        "10089",
+        "9012",
+        "9002",
+        "10038",
+        "11027"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>THE MILLION COPY BESTSELLER, REISSUED WITH A NEW INTRODUCTION BY PAUL'S HUSBAND, ANDRE PORTASIO.</b><br /><br /><b>'Warmly funny, dry and mischievous . . . Genuine and brilliant.' </b>Daily Mail<br /><br />Paul O'Grady is one of Britain's very best loved entertainers. He is known and adored by millions, whether as the creator of the acid-tongued Blonde Bombsite, Lily Savage, the presenter of the fantastically successful, award-winning Paul O'Grady Show on Channel 4 or the massive hit ITV show, For the Love of Dogs.<br /><br />Now, in his own unique voice, Paul O'Grady tells story of his early life in Irish Catholic Birkenhead that started him on the long and winding road from mischievous altar boy to national treasure. It is a brilliantly evoked, hilarious and often moving tale of gossip in the back yard, bragging in the corner shop and slanging matches on the front doorstep, populated by larger-than-life characters with hearts of gold and tongues as sharp as razors.<br /><br />At My Mother's Knee features an unforgettable cast of rogues, rascals, lovers, fighters, saints and sinners - and one iconic bus conductress. It's a book which really does have something for everyone and which reminds us that, when all's said and done, there's a bit of savage in all of us...<br /><br /><b>*NOW AVAILABLE IN AUDIO FOR THE FIRST TIME, READ BY DANNY BEARD.*</b><br /><br /><b>Readers love At My Mother's Knee:</b><br /><br /><b>'I laughed, I cried, I couldn't put it down and the characters really just jumped out of the page.' *****</b><br /><b>'Candid, heart warming and also hilarious.' *****</b><br /><b>'Wonderfully written, laugh out loud funny and poignant by turns.' *****</b>",
+      "trackCensoredName": "At My Mother's Knee...And Other Low Joints",
+      "artistViewUrl": "https://books.apple.com/gb/artist/paul-ogrady/435890018?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/at-my-mothers-knee-and-other-low-joints/id435889952?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ff/45/fe/ff45fea9-f704-d704-a933-3320751e7e57/9781407038216.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ff/45/fe/ff45fea9-f704-d704-a933-3320751e7e57/9781407038216.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackId": 435889952,
+      "trackName": "At My Mother's Knee...And Other Low Joints",
+      "averageUserRating": 4.5,
+      "userRatingCount": 108,
+      "country": "GBR"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "9,99 €",
+      "artistIds": [
+        303540126
+      ],
+      "trackCensoredName": "The Soulmate Equation – Sie glaubt an die Macht der Zahlen, bis er ihr Ergebnis ist",
+      "artistViewUrl": "https://books.apple.com/de/artist/christina-lauren/303540126?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-soulmate-equation-sie-glaubt-an-die-macht-der/id6469047868?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/c7/c9/97/c7c9976a-fdb2-f35f-5003-8ae67b71d7bc/9783492606509.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/c7/c9/97/c7c9976a-fdb2-f35f-5003-8ae67b71d7bc/9783492606509.jpg/100x100bb.jpg",
+      "genres": [
+        "Romantische Komödien",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "price": 9.99,
+      "artistId": 303540126,
+      "artistName": "Christina Lauren",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Zahlen lügen nicht, aber Liebe ist unberechenbar</b><br /><br />Die begnadete Datenanalystin Jess Davis glaubt an Zahlen und Statistiken. Den Glauben an die große Liebe hat sie längst verloren. Doch dann wird sie von ihrer besten Freundin dazu überredet, eine neue Dating-Agentur auszuprobieren, die wie für Jess gemacht scheint. GeneticAlly behauptet, mit Hilfe eines DNA-Tests für jeden den perfekten Partner zu finden – den Seelenverwandten. Jess steht den Versprechungen von GeneticAlly zunächst skeptisch gegenüber, doch dann siegt die Neugier. Als ihr Test aber eine unglaubliche 98%-ige Übereinstimmung mit einem der Gründer von GeneticAlly ausspuckt, erklärt Jess das Experiment für gescheitert. Denn sie kennt Dr. River Peña, und er ist mit 100%-iger Sicherheit nicht ihr Seelenverwandter! Oder etwa doch?",
+      "trackId": 6469047868,
+      "trackName": "The Soulmate Equation – Sie glaubt an die Macht der Zahlen, bis er ihr Ergebnis ist",
+      "releaseDate": "2024-03-14T07:00:00Z",
+      "averageUserRating": 4,
+      "userRatingCount": 31,
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        41828779
+      ],
+      "artistId": 41828779,
+      "artistName": "Ken Follett",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Polizeiromane",
+        "Belletristik und Literatur"
+      ],
+      "price": 4.99,
+      "trackId": 374944092,
+      "trackName": "Dreifach",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "9031"
+      ],
+      "releaseDate": "2009-03-17T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Polit-Piraten auf hoher See. 1968. Der Kalte Krieg ist auf seinem Höhepunkt. In einem ägyptischen Atomkraftwerk arbeiten Forscher an einer Bombe. In dieser Lage schickt Israel seine besten Agenten aus, eine Ladung Uranerz zu besorgen.Nat Dickstein hat schon einmal ein Transportschiff gekapert. Er will es wieder tun. Doch diesmal wird er dreifach gejagt: Vom russischen KGB. Vom ägyptischen Geheimdienst. Und von den Palästinensern, die ihm einen Schritt voraus sind.Und eine dieser drei Gruppen hat Nats Geliebte Suza in ihrer Gewalt.\"Ken Follett versteht es meisterhaft, brillante Erzählkunst und fundierte Sachkenntnis zu kombinieren.\" Time Magazine",
+      "formattedPrice": "4,99 €",
+      "trackCensoredName": "Dreifach",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett/41828779?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5e/fd/58/5efd581b-8980-2edc-2da5-cbb0662856af/9783838700618.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5e/fd/58/5efd581b-8980-2edc-2da5-cbb0662856af/9783838700618.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/dreifach/id374944092?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 944,
+      "country": "DEU"
+    }
+  ]
+}

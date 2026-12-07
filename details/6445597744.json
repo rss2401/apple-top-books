@@ -13,9 +13,9 @@
         "Romans et littérature"
       ],
       "price": 2.99,
-      "releaseDate": "2020-03-05T08:00:00Z",
       "trackId": 6445597744,
       "trackName": "Ceux qui voulaient voir la mer",
+      "releaseDate": "2020-03-05T08:00:00Z",
       "genreIds": [
         "10049",
         "38",
@@ -30,8 +30,8 @@
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/33/e4/06/33e4063e-5513-cc44-cfbb-f0874e358b1d/9782368124123.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/33/e4/06/33e4063e-5513-cc44-cfbb-f0874e358b1d/9782368124123.jpg/100x100bb.jpg",
       "artistViewUrl": "https://books.apple.com/fr/artist/clarisse-sabard/1183381285?uo=4",
-      "userRatingCount": 34,
       "averageUserRating": 4,
+      "userRatingCount": 34,
       "country": "FRA"
     }
   ]

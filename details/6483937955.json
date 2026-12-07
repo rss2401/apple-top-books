@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "9,99 €",
+      "artistIds": [
+        214582879
+      ],
+      "trackCensoredName": "Böse Herzen",
+      "artistViewUrl": "https://books.apple.com/de/artist/karen-rose/214582879?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/b%C3%B6se-herzen/id6483937955?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/02/09/da020921-bc4a-e98c-78a7-a9fb98c77bc0/1044703351.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/02/09/da020921-bc4a-e98c-78a7-a9fb98c77bc0/1044703351.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 9.99,
+      "artistId": 214582879,
+      "artistName": "Karen Rose",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Perfide Täuschung, kaltblütige Morde und atemberaubende Twists<br /><br /><b>Im Thriller »Böse Herzen« von Bestseller-Autorin Karen Rose bringen die Ermittlungen in einer luxuriösen Wohnanlage voller dunkler Geheimnisse die toughe Polizistin Kit McKittrick und den Psychologen Sam Reeves erneut zusammen.</b><br /><br />Detective Kit McKittrick vom Morddezernat des San Diego Police Department wird in die Seniorenwohnanlage Shady Oaks gerufen. Man hat die Leiche eines fünfundachtzigjährigen Bewohners gefunden, der erstochen wurde. Der Mann hat sich offensichtlich gegen seinen Angreifer gewehrt, und seine Wohnung ist völlig verwüstet worden. Wer hatte es auf Frankie, einen ehemaligen Cop, abgesehen – und vor allem, warum? War Frankie ein einmaliges Opfer, oder sind die anderen Bewohner von Shady Oaks ebenfalls in Gefahr?<br /><br />Kit McKittrick beginnt mit den Zeugenbefragungen, wird aber schnell ausgebremst. Die meisten Bewohner zeigen sich alles andere als kooperativ. Shady Oaks, so kann Kit erahnen, scheint so einige Leichen im Keller zu haben, doch sie kommt nicht weiter.<br /><br />Um den Fall zu lösen, muss Kit wohl oder übel ein weiteres Mal mit Dr. Sam Reeves zusammenarbeiten, der ehrenamtlich in Shady Oaks tätig ist und gute Beziehungen zu Bewohnern und Angestellten pflegt. Dabei weckt der Psychologe Gefühle in ihr, die sie lieber ignorieren würde …<br /><br /><b>Packender Pageturner mit reichlich Twists und einem Hauch Romantik</b><br /><br />In der Thriller-Reihe aus San Diego zeigt Karen Rose wieder ihr ganzes Können als vielfache Bestseller-Autorin: Dramatische Twists und lebensechte Figuren, die einem ans Herz wachsen, sorgen für Nervenkitzel der Extraklasse.<br /><br />Auch der erste Thriller der San-Diego-Reihe, »Kaltblütige Lügen«, ist ein <i>SPIEGEL</i>-Bestseller.",
+      "trackId": 6483937955,
+      "trackName": "Böse Herzen",
+      "releaseDate": "2024-11-04T08:00:00Z",
+      "averageUserRating": 4.5,
+      "userRatingCount": 41,
+      "country": "DEU"
+    }
+  ]
+}

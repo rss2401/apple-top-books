@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        951648828
+      ],
+      "artistId": 951648828,
+      "artistName": "Patricia Wolf",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 4.99,
+      "trackId": 6761611990,
+      "trackName": "Paradise Coast – Unter der Sonne lauert der Tod",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein schrecklicher Mord erschüttert die australische Gold Coast. Die einzige Zeugin liegt im Koma und kämpft um ihr Leben...</b><br /><br />Australiens Gold Coast – kilometerlange Sandstrände und türkisblaues Wasser. DS Lucas Walker ist gerade an der Küste angekommen und soll sich von den Verletzungen seines letzten Falls erholen, als er für die Ermittlungen bei einem Mord angefordert wird. Eine junge Mutter wurde bei einem Raubüberfall brutal getötet, ihre kleine Tochter Gabby liegt seit dem Angriff im Koma. Walker setzt alles daran, den Täter zu fassen, denn Gabbys Leben schwebt in größter Gefahr. Sollte sie aus dem Koma erwachen, ist sie die einzige Zeugin. Walker taucht tief in die Schattenseiten der Gold Coast ein und folgt den Spuren des Mörders in die dunklen Abgründe des Surferparadieses ...",
+      "formattedPrice": "4,99 €",
+      "trackCensoredName": "Paradise Coast – Unter der Sonne lauert der Tod",
+      "artistViewUrl": "https://books.apple.com/de/artist/patricia-wolf/951648828?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/b1/fc/4ab1fcae-aec4-8b43-b8e6-613a3c5b584b/9783641347505.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/b1/fc/4ab1fcae-aec4-8b43-b8e6-613a3c5b584b/9783641347505.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/paradise-coast-unter-der-sonne-lauert-der-tod/id6761611990?uo=4",
+      "country": "DEU"
+    }
+  ]
+}

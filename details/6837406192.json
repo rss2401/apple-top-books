@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "0,99 €",
+      "artistIds": [
+        1109078875
+      ],
+      "trackCensoredName": "The Syndicate's Boss",
+      "artistViewUrl": "https://books.apple.com/de/artist/mia-kingsley/1109078875?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-syndicates-boss/id6837406192?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/99/2f/df/992fdf81-86a9-0cf3-6fca-6705a181d1f3/1070093735.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/99/2f/df/992fdf81-86a9-0cf3-6fca-6705a181d1f3/1070093735.jpg/100x100bb.jpg",
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Romantische Thriller"
+      ],
+      "price": 0.99,
+      "artistId": 1109078875,
+      "artistName": "Mia Kingsley",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Statt meinem Bruder zu helfen, falle ich unserem größten Feind in die Hände …&#xa0;</b><br /><br />Mein Plan war so simpel: In das Haus der Redlakes einbrechen und so viele Informationen wie möglich über ihr Business stehlen, damit mein Bruder mich endlich an seiner Seite arbeiten lässt.<br />Eigentlich sollte niemand zu Hause sein, doch statt ungesehen wieder zu verschwinden, falle ich ausgerechnet dem Boss unserer größten Feinde in die Hände – Dorian Redlake persönlich.<br />Exakt der Dorian Redlake, der eine verbitterte Feindschaft mit meinem Bruder pflegt und noch eine offene Rechnung mit ihm hat. Und so, wie er mich ansieht, ahne ich, wer diese Rechnung begleichen darf …<br /><br />Willkommen in der Welt der Redlakes. Blutige Mafiadeals, skrupellose Männer und unbezwingbare Frauen.<br />Dark Mafia Romance. Düstere Themen. Eindeutige Szenen. Deutliche Sprache. Alle Teile der Reihe sind in sich abgeschlossen und durch wiederkehrende Figuren verbunden.&#xa0;",
+      "trackId": 6837406192,
+      "trackName": "The Syndicate's Boss",
+      "releaseDate": "2026-11-19T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

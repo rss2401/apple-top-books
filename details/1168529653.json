@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        41828779,
+        394620092,
+        374944810,
+        214021100
+      ],
+      "artistId": 41828779,
+      "artistName": "Ken Follett, Markus Weber, Dietmar Schmidt & Rainer Schumacher",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Geschichte",
+        "Europäische Geschichte",
+        "Action und Abenteuer",
+        "Militärgeschichte"
+      ],
+      "price": 14.99,
+      "releaseDate": "2017-09-12T07:00:00Z",
+      "trackName": "Das Fundament der Ewigkeit",
+      "trackId": 1168529653,
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "9015",
+        "10075",
+        "10039",
+        "10078"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Nach DIE SÄULEN DER ERDE und DIE TORE DER WELT der neue große historische KINGSBRIDGE-Roman des internationalen Bestsellerautors: <br /><br />1558. Noch immer wacht die altehrwürdige Kathedrale von Kingsbridge über die Stadt. Doch die ist im Widerstreit zwischen Katholiken und Protestanten zutiefst gespalten. Freundschaft, Loyalität, Liebe ... nichts scheint mehr von Bedeutung zu sein. Die wahren Feinde sind dabei nicht die rivalisierenden Konfessionen. Der eigentliche Kampf wird zwischen denen ausgefochten, die an Toleranz und Verständigung glauben, und den Tyrannen, die ihre Ideen den anderen aufzwingen wollen - koste es, was es wolle. <br /><br />Ned Willard wünscht sich nichts sehnlicher, als Margery Fitzgerald zu heiraten. Doch der Konflikt entzweit auch sie, und Ned verlässt Kingsbridge, um für die protestantische Prinzessin Elizabeth Tudor zu arbeiten. Als diese wenig später Königin wird, wendet sich ganz Europa gegen England. Um in dieser heiklen Situation früh vor Mordkomplotten, Aufständen und Angriffen der konkurrierenden Mächte gewarnt zu sein, baut die scharfsinnige Monarchin mit Neds Hilfe den ersten Geheimdienst des Landes auf. Die kleine Gruppe geschickter Spione und mutiger Geheimagenten ermöglicht es Elizabeth I. in den nächsten fünfzig Jahren, an ihrem Thron und ihren Prinzipien festzuhalten. Die Liebe zwischen Ned und Margery scheint verloren zu sein, denn von Edinburgh bis Genf steht ganz Europa in Flammen ...",
+      "formattedPrice": "14,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/das-fundament-der-ewigkeit/id1168529653?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3b/a9/d1/3ba9d187-dd07-e62e-07b8-dcfc3b474bef/9783732542826.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3b/a9/d1/3ba9d187-dd07-e62e-07b8-dcfc3b474bef/9783732542826.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett-markus-weber-dietmar-schmidt-rainer-schumacher/41828779?uo=4",
+      "trackCensoredName": "Das Fundament der Ewigkeit",
+      "userRatingCount": 359,
+      "averageUserRating": 4.5,
+      "country": "DEU"
+    }
+  ]
+}

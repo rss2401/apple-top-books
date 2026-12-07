@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        583556200
+      ],
+      "artistId": 583556200,
+      "artistName": "Julian Hans",
+      "genres": [
+        "Politologie",
+        "Bücher",
+        "Politik und Zeitgeschehen",
+        "Sachbücher",
+        "Sozialwissenschaft"
+      ],
+      "price": 23.99,
+      "releaseDate": "2026-12-04T08:00:00Z",
+      "trackName": "Putins Hofstaat",
+      "trackId": 6761517674,
+      "genreIds": [
+        "11264",
+        "38",
+        "9034",
+        "9002",
+        "10120"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Von Machtträgern und Kriegstreibern</b><br /><br /><b>Wer trägt das System Putin und was treibt diese Menschen an? </b>Der Russland-Kenner Julian Hans schildert, wie Ehrgeiz, Resentiment und Gier Russlands Eliten zu Mittätern im Krieg machen und porträtiert <b>Akteure aus Politik, Pop-Kultur, Wissenschaft, Finanz- und Medienwelt</b>. Als Manager der Macht, Handwerker des Hasses, Unterhalter der Massen und Bannerträger im Kreuzzug gegen den Westen sind sie zugleich <b>Profiteure und Gefangene eines Systems, das willkürlich belohnt und straft</b>. Ein hochaktuelles, investigatives Buch über die Menschen und Mechanismen, mit denen Putin seine Herrschaft sichert.",
+      "formattedPrice": "23,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/putins-hofstaat/id6761517674?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/45/5e/8b/455e8bae-ad7b-2dc4-509f-525b9a36e4f2/9783492614177.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/45/5e/8b/455e8bae-ad7b-2dc4-509f-525b9a36e4f2/9783492614177.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/julian-hans/583556200?uo=4",
+      "trackCensoredName": "Putins Hofstaat",
+      "country": "DEU"
+    }
+  ]
+}

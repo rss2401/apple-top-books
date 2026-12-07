@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2671774
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 2671774,
+      "artistName": "Charles Dickens",
+      "genres": [
+        "Horror, Monster und Geister",
+        "Bücher",
+        "Jugend",
+        "Belletristik für Jugendliche"
+      ],
+      "price": 0,
+      "releaseDate": "1870-01-01T07:00:00Z",
+      "trackName": "A Christmas carol. German",
+      "trackId": 492186096,
+      "genreIds": [
+        "11190",
+        "38",
+        "11165",
+        "11177"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Marley war tot, damit wollen wir anfangen. Ein Zweifel darüber kann nicht stattfinden. Der Schein über seine Bestattung wurde von dem Geistlichen, dem Küster, dem Leichenbesorger und den vornehmsten Leidtragenden unterschrieben. Scrooge unterschrieb ihn und Scrooges Name wurde auf der Börse respektiert, wo er ihn nur hinschrieb. Der alte Marley war so tot wie ein Thürnagel. Merkt wohl auf! Ich will nicht etwa sagen, daß ein Thürnagel etwas besonders Totes für mich hätte. Ich selbst möchte fast zu der Meinung geneigt sein, ein Sargnagel sei das toteste Stück Eisenwerk auf der Welt. Aber die Weisheit unsrer Altvordern liegt in dem Gleichnisse und meine unheiligen Hände sollen sie dort nicht stören, sonst wäre es um das Vaterland geschehen. Man wird mir daher erlauben, mit besonderem Nachdruck zu wiederholen, daß Marley so tot wie ein Thürnagel war.",
+      "trackCensoredName": "A Christmas carol. German",
+      "artistViewUrl": "https://books.apple.com/de/artist/charles-dickens/2671774?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/a-christmas-carol-german/id492186096?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/83/d3/da/83d3da04-4dc2-f909-e1f6-e7131ee23567/coverArt.5a19b6.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/83/d3/da/83d3da04-4dc2-f909-e1f6-e7131ee23567/coverArt.5a19b6.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 12,
+      "country": "DEU"
+    }
+  ]
+}

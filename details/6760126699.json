@@ -6,10 +6,12 @@
         535404063
       ],
       "trackCensoredName": "A Court of Forgotten Melody",
-      "artistViewUrl": "https://books.apple.com/us/artist/sarah-j-maas/535404063?uo=4",
       "trackViewUrl": "https://books.apple.com/us/book/a-court-of-forgotten-melody/id6760126699?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/96/25/50/9625501b-3790-786b-a617-960147cf6f06/1064696139.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/96/25/50/9625501b-3790-786b-a617-960147cf6f06/1064696139.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/sarah-j-maas/535404063?uo=4",
+      "artistId": 535404063,
+      "artistName": "Sarah J. Maas",
       "genres": [
         "Paranormal Romance",
         "Books",
@@ -17,11 +19,9 @@
         "Sci-Fi & Fantasy",
         "Fantasy"
       ],
-      "artistId": 535404063,
-      "artistName": "Sarah J. Maas",
       "trackName": "A Court of Forgotten Melody",
-      "trackId": 6760126699,
       "releaseDate": "2027-01-12T08:00:00Z",
+      "trackId": 6760126699,
       "genreIds": [
         "10058",
         "38",

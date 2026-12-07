@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1497474192
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 1497474192,
+      "artistName": "Michelle L.",
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Zeitgenössische Liebesromane",
+        "Romantische Thriller"
+      ],
+      "price": 0,
+      "releaseDate": "2026-11-13T08:00:00Z",
+      "trackName": "Milliardärswagnis: Ein Milliardärs- und Bad-Boy-Liebesroman",
+      "trackId": 6834580945,
+      "genreIds": [
+        "9003",
+        "38",
+        "10057",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ich wollte nie einen reichen Mann.</b><br /><br />Schon gar keinen, der mit einem Lächeln alles bekommt, was er will.<br /><br />Doch dann steht er vor mir.<br /><br />Charmant. Selbstbewusst. Unverschämt attraktiv.<br /><br />Und für einen Moment vergesse ich, dass ich Männern wie ihm niemals vertrauen wollte.<br /><br />Unser erstes Date fühlt sich überraschend echt an. Keine Luxusrestaurants. Keine großen Gesten. Nur wir beide und eine Anziehung, die mit jedem Treffen stärker wird.<br /><br />Bis ich herausfinde, wer er wirklich ist.<br /><br />Ein Milliardär.<br /><br />Plötzlich wirkt alles, was zwischen uns passiert ist, wie eine Lüge.<br /><br /><i><b>Denn wie soll ich einem Mann vertrauen, dessen Welt so weit von meiner entfernt ist?</b></i><br /><br /><i><b>Und warum kann ich trotzdem nicht aufhören, ihn zu wollen?</b></i>",
+      "trackCensoredName": "Milliardärswagnis: Ein Milliardärs- und Bad-Boy-Liebesroman",
+      "artistViewUrl": "https://books.apple.com/de/artist/michelle-l/1497474192?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/milliard%C3%A4rswagnis-ein-milliard%C3%A4rs-und-bad-boy-liebesroman/id6834580945?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9c/7e/90/9c7e90ed-29ed-ef19-1d31-b07e7c73de0b/0004507253.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9c/7e/90/9c7e90ed-29ed-ef19-1d31-b07e7c73de0b/0004507253.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

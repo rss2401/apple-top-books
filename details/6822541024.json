@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/39/b0/dd39b06b-0587-16e5-6c26-c9ed9310a0c9/9782130895992.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/39/b0/dd39b06b-0587-16e5-6c26-c9ed9310a0c9/9782130895992.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/andr%C3%A9-comte-sponville/137656548?uo=4",
+      "trackCensoredName": "Philosopher à la française",
+      "formattedPrice": "23,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/philosopher-%C3%A0-la-fran%C3%A7aise/id6822541024?uo=4",
+      "artistIds": [
+        137656548
+      ],
+      "artistId": 137656548,
+      "artistName": "André Comte-Sponville",
+      "genres": [
+        "Philosophie",
+        "Livres",
+        "Essais et sciences humaines"
+      ],
+      "price": 23.99,
+      "releaseDate": "2026-10-22T07:00:00Z",
+      "trackId": 6822541024,
+      "trackName": "Philosopher à la française",
+      "genreIds": [
+        "10091",
+        "38",
+        "9002"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ce volume rassemble l’intégralité des études publiées par André Comte-Sponville en quatre recueils successifs, dont la parution s’est étalée sur près de quarante ans : Une éducation philosophique, Valeur et vérité, Du tragique au matérialisme (et retour), L’opportunité de vivre.</b><br /><br />Tous ces textes, qui portent le plus souvent sur l’histoire de la philosophie, n’en dessinent que mieux un itinéraire éminemment actuel et singulier. L’auteur s’y confronte à ceux qu’il s’est choisis comme maîtres (Montaigne, Spinoza, Pascal, Camus, Marcel Conche), comme adversaires (Platon, Nietzsche) ou comme objets d’étude (La Rochefoucauld, La Mettrie, Vauvenargues, Alain, Simone Weil). C’est comme l’atelier du philosophe, où s’invente « une philosophie tout uniment vivante et vécue » (comme l’écrit Francis Wolff dans la préface). C’est aussi une façon de renouer – par la clarté, le style et la subjectivité – avec une certaine tradition française, génialement inaugurée par Montaigne : celle d’une philosophie à la première personne, qui s’adresse à tous et veut aider chacun à « penser sa vie, et vivre sa pensée ».",
+      "country": "FRA"
+    }
+  ]
+}

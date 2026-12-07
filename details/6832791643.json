@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        606172415
+      ],
+      "artistId": 606172415,
+      "artistName": "井上をんあ",
+      "genres": [
+        "恋愛／ロマンス",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "ノンフィクション",
+        "青年"
+      ],
+      "price": 0,
+      "genreIds": [
+        "50000084",
+        "38",
+        "9026",
+        "10016",
+        "50000082",
+        "11338"
+      ],
+      "trackId": 6832791643,
+      "trackName": "【フルカラー】モバイルカノジョ～今夜、どの娘とイチャイチャする?1",
+      "releaseDate": "2026-11-13T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「今夜はウチらで”充電”してかない?」レンタル充電器のように女の子を借りられる世界。あなたは、どの娘をカノジョにする?――お手軽に女の子とのデートを楽しめるサービス「モバイルカノジョ」。中でもナンバーワンのカノジョ・桜良さんは、人気すぎてなかなか借りられない…だけど俺は、ついに桜良さんをレンタルすることに成功した!「無料クーポンの時間だけでも、楽しんでくださいね」サービス精神旺盛すぎる桜良さんと、身も心もとことん充電!?疲れた現代人に届け!これは元気をチャージできる、夢のいちゃいちゃスポット!!",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/ff/76/dfff76d0-77c3-6a3f-6d3f-938141ddba5e/BT000252073100100101900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/ff/76/dfff76d0-77c3-6a3f-6d3f-938141ddba5e/BT000252073100100101900209.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E4%BA%95%E4%B8%8A%E3%82%92%E3%82%93%E3%81%82/606172415?uo=4",
+      "trackCensoredName": "【フルカラー】モバイルカノジョ～今夜、どの娘とイチャイチャする?1",
+      "formattedPrice": "無料",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%83%95%E3%83%AB%E3%82%AB%E3%83%A9%E3%83%BC-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%8E%E3%82%B8%E3%83%A7-%E4%BB%8A%E5%A4%9C-%E3%81%A9%E3%81%AE%E5%A8%98%E3%81%A8%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E3%81%99%E3%82%8B-1/id6832791643?uo=4",
+      "country": "JPN"
+    }
+  ]
+}

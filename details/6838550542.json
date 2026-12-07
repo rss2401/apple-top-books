@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1050560327
+      ],
+      "artistId": 1050560327,
+      "artistName": "OTOSAMA",
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 1000,
+      "trackId": 6838550542,
+      "trackName": "戦姫サバイバルサガ (6) -異世界の運命をかけた無人島フジュン異性交遊-",
+      "releaseDate": "2026-12-07T08:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "ついに第2の島到着!そこで待ち受けるのは未知の食と、新たな魔物!?<br/>\nイシュアとのわだかまりも解け、新たな島の探索開始!!しかしそこに待ち受けるのはキケンな触手魔物で…!?大空のサバイバルグルメや知識も新たな島に入ってパワーアップ!ラブもコメディも盛りだくさんの第6巻!",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/81/e4/6081e41a-aa43-df16-f37e-9e95555502c3/04972311A27007500000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/81/e4/6081e41a-aa43-df16-f37e-9e95555502c3/04972311A27007500000.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/otosama/1050560327?uo=4",
+      "trackCensoredName": "戦姫サバイバルサガ (6) -異世界の運命をかけた無人島フジュン異性交遊-",
+      "formattedPrice": "¥1,000",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E6%88%A6%E5%A7%AB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%E3%82%B5%E3%82%AC-6-%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%AE%E9%81%8B%E5%91%BD%E3%82%92%E3%81%8B%E3%81%91%E3%81%9F%E7%84%A1%E4%BA%BA%E5%B3%B6%E3%83%95%E3%82%B8%E3%83%A5%E3%83%B3%E7%95%B0%E6%80%A7%E4%BA%A4%E9%81%8A/id6838550542?uo=4",
+      "country": "JPN"
+    }
+  ]
+}

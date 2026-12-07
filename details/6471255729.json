@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2024192
+      ],
+      "artistId": 2024192,
+      "artistName": "Bill Bryson",
+      "genres": [
+        "Natur",
+        "Bücher",
+        "Wissenschaft und Natur"
+      ],
+      "price": 4.99,
+      "releaseDate": "2024-05-22T07:00:00Z",
+      "trackName": "Eine kurze Geschichte von fast allem",
+      "trackId": 6471255729,
+      "genreIds": [
+        "10088",
+        "38",
+        "9019"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Jubiläumsausgabe des internationalen Bestsellers</b><br /><br />Wie groß ist eigentlich das Universum? Was wiegt unsere Erde? Und wie ist das überhaupt möglich – die Erde zu wiegen? Auf diese und viele andere Fragen hat Bestsellerautor Bill Bryson in der Schule nie Antworten erhalten. Um das für zukünftige Schüler zu ändern, hat er sich selbst auf die Suche nach ihnen gemacht und dabei eine atemberaubende Reise durch Raum und Zeit angetreten. Dabei entstand ein faktenreiches, kluges und höchst vergnügliches Buch über die Wunder der Welt – geschrieben mit all dem Witz und Charme, die Bryson zu einem der beliebtesten Sachbuchautoren unserer Zeit gemacht haben! Nach einer Erfolgsgeschichte von 20 Jahren ist der Weltbestseller nun in der Jubiläumsausgabe mit neuem Vorwort erhältlich.<br />\"Eine Enzyklopädie für den Lustleser.\" – <i>Stern</i>",
+      "formattedPrice": "4,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/eine-kurze-geschichte-von-fast-allem/id6471255729?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/63/fb/f7/63fbf78a-47e9-5234-479d-bd2865629936/9783641317256.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/63/fb/f7/63fbf78a-47e9-5234-479d-bd2865629936/9783641317256.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/bill-bryson/2024192?uo=4",
+      "trackCensoredName": "Eine kurze Geschichte von fast allem",
+      "userRatingCount": 5,
+      "averageUserRating": 3.5,
+      "country": "DEU"
+    }
+  ]
+}

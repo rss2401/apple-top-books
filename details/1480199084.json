@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cf/0c/be/cf0cbe69-ff15-9744-a2ff-8a62b0fb6214/9782374481357.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cf/0c/be/cf0cbe69-ff15-9744-a2ff-8a62b0fb6214/9782374481357.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/nicolas-beuglet/1152383438?uo=4",
+      "trackCensoredName": "L'île du Diable",
+      "formattedPrice": "4,49 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/l%C3%AEle-du-diable/id1480199084?uo=4",
+      "artistIds": [
+        1152383438
+      ],
+      "artistId": 1152383438,
+      "artistName": "Nicolas Beuglet",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "price": 4.49,
+      "releaseDate": "2019-09-19T07:00:00Z",
+      "trackId": 1480199084,
+      "trackName": "L'île du Diable",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "La vengeance est affaire de mémoire<br />\r\nLe corps recouvert d’une étrange poudre blanche…<br />\r\nDes extrémités gangrenées…<br />\r\nUn visage figé dans un rictus de douleur…<br />\r\nEn observant le cadavre de son père, Sarah Geringën est saisie d’épouvante. Et quand le médecin légiste lui tend la clé retrouvée au fond de son estomac, l’effroi la paralyse.<br />\r\nEt si son père n’était pas l’homme qu’il prétendait être ?<br />\r\nDes forêts obscures de Norvège aux plaines glaciales de Sibérie, l’ex-inspectrice des forces spéciales s’apprête à affronter un secret de famille terrifiant.<br />\r\nQue découvrira-t-elle dans ce vieux manoir perdu dans les bois ? Osera-t-elle se rendre jusqu’à l’île du Diable ?<br />\r\nAprès&#xa0;<i>Le cri</i>&#xa0;et&#xa0;<i>Complot</i>, Nicolas Beuglet nous livre un thriller glaçant,&#xa0; exhumant des profondeurs de l’histoire un événement aussi effrayant que méconnu. Il nous confronte à une question vertigineuse : quelle part de nos ancêtres vit en nous, pour le meilleur et pour le pire ?",
+      "averageUserRating": 4,
+      "userRatingCount": 157,
+      "country": "FRA"
+    }
+  ]
+}

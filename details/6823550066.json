@@ -2,15 +2,12 @@
   "resultCount": 1,
   "results": [
     {
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a6/a7/e1/a6a7e14b-b7a3-9799-0ae9-6a78c7e62233/0004467103.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a6/a7/e1/a6a7e14b-b7a3-9799-0ae9-6a78c7e62233/0004467103.jpg/100x100bb.jpg",
-      "artistViewUrl": "https://books.apple.com/de/artist/zirkel-der-lust/6817049917?uo=4",
       "trackCensoredName": "Der Ex meiner besten Freundin",
       "formattedPrice": "Gratis",
       "trackViewUrl": "https://books.apple.com/de/book/der-ex-meiner-besten-freundin/id6823550066?uo=4",
-      "artistIds": [
-        6817049917
-      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a6/a7/e1/a6a7e14b-b7a3-9799-0ae9-6a78c7e62233/0004467103.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a6/a7/e1/a6a7e14b-b7a3-9799-0ae9-6a78c7e62233/0004467103.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/zirkel-der-lust/6817049917?uo=4",
       "artistId": 6817049917,
       "artistName": "ZIRKEL DER LUST",
       "genres": [
@@ -23,9 +20,12 @@
         "Erotische Romane"
       ],
       "price": 0,
+      "releaseDate": "2026-10-16T07:00:00Z",
+      "artistIds": [
+        6817049917
+      ],
       "trackId": 6823550066,
       "trackName": "Der Ex meiner besten Freundin",
-      "releaseDate": "2026-10-16T07:00:00Z",
       "genreIds": [
         "10057",
         "38",

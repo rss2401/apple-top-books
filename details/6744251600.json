@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "5,49 €",
+      "artistIds": [
+        276578850
+      ],
+      "trackCensoredName": "Die geheime Weihnachtsbibliothek",
+      "artistViewUrl": "https://books.apple.com/de/artist/jenny-colgan/276578850?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-geheime-weihnachtsbibliothek/id6744251600?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/a1/1c/caa11c28-75cf-4add-4c42-57d025367aa4/9783492611060.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/a1/1c/caa11c28-75cf-4add-4c42-57d025367aa4/9783492611060.jpg/100x100bb.jpg",
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Familienbelletristik und Literatur"
+      ],
+      "price": 5.49,
+      "artistId": 276578850,
+      "artistName": "Jenny Colgan",
+      "genreIds": [
+        "9003",
+        "38",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Weihnachtsstimmung garantiert! Jenny Colgans Weihnachts-Romane sind wie eine warme Umarmung an einem winterkalten Tag.</b><br /><br /><b>Weihnachtsstimmung garantiert! Jenny Colgans Weihnachts-Romane sind wie eine warme Umarmung an einem winterkalten Tag.</b><br /><br />Wirbelnder Schnee, knisternde Kamine und romantischer Funkenflug zwischen den Romanfiguren: In »Die geheime Weihnachtsbibliothek« erzählt SPIEGEL-Bestsellerautorin Jenny Colgan von einem schottischen Schloss voller Bücher und Erinnerungen, von einer spannenden Schatzsuche, einer Frau zwischen zwei attraktiven Männern und dem Zauber der Weihnachtszeit.<br /><br /><b>&#xa0;»Ein weihnachtlicher Pageturner, der glücklich macht.« Daily Express</b><br /><br />Weihnachten liegt bereits in der Luft, als Mirren Sutherland von Jamie McPherson, einem attraktiven schottischen Gutsherrn, engagiert wird. Seit dem Fund eines seltenen Buches gilt sie als Antiquitätenjägerin. Angeblich befindet sich auch im Besitz der McPhersons ein wertvolles Buch, das ihr baufälliges Schloss vor dem drohenden Verkauf retten könnte. Doch niemand weiß, wo es sich befindet. Denn das Anwesen der Familie gleicht einem Labyrinth voller Bücher. Dort angekommen, untersuchen Jamie, Mirren und der ebenso charmante wie zwielichtige Antiquar Theo zahllose Räume, entschlüsseln Hinweise und lüften nach und nach die Geheimnisse des Hauses. Während draußen Schneeflocken tanzen, knistern drinnen die Kamine, und Weihnachten rückt immer näher …<br /><br /><b>Jenny Colgan ist die »Queen of Christmas«!</b><br /><br />Ihre stimmungsvollen Romane wärmen selbst am kältesten Wintertag das Herz. Wie schon ihre internationalen Bestseller »Weihnachten in der kleinen Buchhandlung« und »Winterträume in der kleinen Buchhandlung« wird auch »Die geheime Weihnachtsbibliothek« alle Bücherliebhaber:innen, alle Schatzsucher:innen und alle Weihnachtsfans begeistern.",
+      "trackId": 6744251600,
+      "trackName": "Die geheime Weihnachtsbibliothek",
+      "releaseDate": "2025-10-02T07:00:00Z",
+      "averageUserRating": 5,
+      "userRatingCount": 6,
+      "country": "DEU"
+    }
+  ]
+}

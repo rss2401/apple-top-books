@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1552521389
+      ],
+      "artistId": 1552521389,
+      "artistName": "Nina Belle",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance",
+        "Romance jeunes adultes"
+      ],
+      "price": 7.99,
+      "trackId": 6840268684,
+      "trackName": "Un Jeu si Malsain",
+      "releaseDate": "2026-11-27T08:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "11040"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Et si l'ennemi qui vous possède le jour et le tueur qui vous traque la nuit étaient le même monstre&#xa0;?</b><br /><i>«&#xa0;Trente jours, trente nuits, tu es à moi. Et pour toujours après ça.&#xa0;»</i><br /><br />La chasse d'Halloween est terminée. Et Ava Denali a perdu.<br /><br />Trente jours, trente nuits&#xa0;: elle appartient désormais à Hunter Forthwood.<br /><br />Un manoir. Un lit. Une cage dorée.<br /><br />Et un pari des plus malsains.<br /><br />Il la provoque. Elle lui résiste. Il la brûle. Elle en redemande.<br /><br />Mais Hunter n'est pas le seul monstre dans sa vie.<br /><br />Ghost, le tueur masqué des réseaux sociaux, n'a rien oublié de leur pacte. Ses messages la trouvent partout. Il sait ce qu'elle fait, où elle dort. Avec qui.<br /><br />Et plus les nuits passent, plus le doute la ronge. Un détail la persuade. Le suivant la détrompe.<br /><br /><b>Mensonge.</b> <i>Vérité.</i> <b>Mensonge.</b> <i>Vérité.</i><br /><br />Piégée entre celui qui la garde et celui qui la traque, Ava découvre en elle une part d'ombre qu'elle n'aurait jamais voulu connaître.<br /><br />Et le plus terrifiant, c'est qu'au fond de ses ténèbres…<br /><br /><b>Elle n'a plus aucune envie qu'on vienne la sauver.</b>",
+      "trackCensoredName": "Un Jeu si Malsain",
+      "formattedPrice": "7,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/un-jeu-si-malsain/id6840268684?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a5/f6/b9/a5f6b9d3-bdaf-867f-b9be-c2822302484f/0004528484.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a5/f6/b9/a5f6b9d3-bdaf-867f-b9be-c2822302484f/0004528484.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/nina-belle/1552521389?uo=4",
+      "country": "FRA"
+    }
+  ]
+}

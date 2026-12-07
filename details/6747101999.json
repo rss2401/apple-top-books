@@ -38,13 +38,16 @@
       "artistIds": [
         593368752
       ],
-      "artistName": "尾崎士郎",
+      "price": 0,
       "artistId": 593368752,
+      "artistName": "尾崎士郎",
       "genres": [
         "小説／文学",
         "ブック",
         "名作"
       ],
+      "trackId": 6747101999,
+      "trackName": "現代語訳 平家物語",
       "genreIds": [
         "9031",
         "38",
@@ -59,9 +62,6 @@
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/d1/db/4d/d1db4d3e-2725-c0c1-596e-a672ac4f4aa2/mza_10332229241112289408.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/d1/db/4d/d1db4d3e-2725-c0c1-596e-a672ac4f4aa2/mza_10332229241112289408.png/100x100bb.jpg",
       "releaseDate": "2025-06-11T07:00:00Z",
-      "trackId": 6747101999,
-      "trackName": "現代語訳 平家物語",
-      "price": 0,
       "averageUserRating": 4.5,
       "userRatingCount": 27,
       "country": "JPN"

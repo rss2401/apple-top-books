@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1730207136
+      ],
+      "formattedPrice": "£6.99",
+      "artistId": 1730207136,
+      "artistName": "Harriet F. Townson",
+      "genres": [
+        "Cosy Mysteries",
+        "Books",
+        "Crime & Thrillers",
+        "Historical Mysteries",
+        "Women Sleuths",
+        "Fiction & Literature",
+        "Historical Fiction"
+      ],
+      "price": 6.99,
+      "trackId": 6766743223,
+      "genreIds": [
+        "11259",
+        "38",
+        "9032",
+        "10051",
+        "10055",
+        "9031",
+        "10047"
+      ],
+      "trackName": "Murder on the Royal Crescent",
+      "releaseDate": "2026-10-29T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Miss Marple meets Nancy Mitford in this glittering new Christmas murder mystery set in Bath, from the bestselling and award-winning author of <i>D is for Death</i>.</b><br /><br /><b>'A welcome addition to any Christmas stocking' </b>Joanna Miller, author of <i>The Eights</i><br /><b>'I love this series of Golden Age crime-style murder mysteries'</b> <i>Good Housekeeping</i><br /><b>'Charming, murder-y and romantic . . . Margery Allingham meets the Mitfords'</b> Marian Keyes, author of <i>My Favourite Mistake</i><br /><br />On a frosty day in December 1936, librarian and part-time detective Dora Wildwood is summoned to Bath. She has no idea what will unfold but she is glad to go; recent events have left her longing to disappear.<br /><br />Arriving on the world-famous Royal Crescent, Dora quickly learns of Daisy Palmer, whose unsolved murder looms large over the Georgian city. Daisy’s fiancé, Lord Frank Meroe, lives on as an eccentric recluse, his house full of clutter and abandoned treasures, as labyrinthine as it is magnificent.<br /><br />Then, on the twentieth anniversary of Daisy’s death, murder is committed once more. As Christmas trees are lit and carol singers gather, Dora is drawn into a tangle of feuding families, suspicious antiquarian dealings and a conspicuous silence from everyone involved. For in the city of Jane Austen, loyalties run deep… and dangerously so.<br /><br /><b>A charming and unputdownable whodunnit and the perfect Christmas read for fans of classic crime.</b><br /><br /><b>READERS LOVE<i> MURDER ON THE ROYAL CRESCENT</i>!</b><br /><br />'My first foray into<b> the world of Dora Wildwood</b> and most definitely not my last!' <b>5-star reader review</b><br /><b>'Fantastic.</b> Definitely one to <b>cosy up by the fireside</b> with this winter' <b>5-star reader review</b><br />'Dora is my new <b>favourite character</b> ever. #MoreDora' <b>5-star reader review</b><br />'<b>Charming and clever</b> . . . perfect for a <b>cosy Christmas</b> read' <b>5-star reader review</b><br />'Such a fun story set in <b>1930’s Bath</b>, on no less than the Royal Crescent' <b>5-star reader review</b>",
+      "trackCensoredName": "Murder on the Royal Crescent",
+      "artistViewUrl": "https://books.apple.com/gb/artist/harriet-f-townson/1730207136?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/murder-on-the-royal-crescent/id6766743223?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/9f/48/099f4852-6f66-4da0-8981-c9e6a18e2c4a/9781405987325.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/9f/48/099f4852-6f66-4da0-8981-c9e6a18e2c4a/9781405987325.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

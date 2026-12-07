@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1560753162
+      ],
+      "artistId": 1560753162,
+      "artistName": "Emily McIntire",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "price": 4.99,
+      "trackId": 6761517730,
+      "trackName": "Beneath the Stars",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "releaseDate": "2026-12-04T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Willkommen in Sugarlake!</b><br /><br />Die herzzerreißende Second Chance Romance der New-York-Times-Bestsellerautorin<br /><br />Ich war elf, als ich Chase Adams kennenlernte. Ich liebte ihn, bevor ich wusste, was Liebe ist.<br />Ich gab – er nahm.<br />Ich liebte – und ich verlor.<br />Jetzt ist er zurück. Erwachsen. Und verdammt heiß.<br />Aber während er weg war, hat sich alles verändert.<br />Er kann seine Grübchen zeigen und seine Muskeln spielen lassen, so viel er will. Es wird nichts ändern.<br />Chase Adams ist nichts weiter als eine bittersüße Erinnerung. Und ich werde alles tun, damit das so bleibt.<br /><br />Die Jugendliebe von Alina und Chase zerbricht an seinen Dämonen. Kann er sie Jahre später davon überzeugen, dass er eine zweite Chance verdient hat?",
+      "formattedPrice": "4,99 €",
+      "trackCensoredName": "Beneath the Stars",
+      "artistViewUrl": "https://books.apple.com/de/artist/emily-mcintire/1560753162?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/fb/84/83fb84de-6bd2-e7e4-c59e-0c6e30a5b4c8/9783492612715.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/fb/84/83fb84de-6bd2-e7e4-c59e-0c6e30a5b4c8/9783492612715.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/beneath-the-stars/id6761517730?uo=4",
+      "country": "DEU"
+    }
+  ]
+}

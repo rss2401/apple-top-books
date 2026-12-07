@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "5,99 €",
+      "artistIds": [
+        375644852
+      ],
+      "trackCensoredName": "Ostseefinsternis",
+      "artistViewUrl": "https://books.apple.com/de/artist/eva-almst%C3%A4dt/375644852?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/ostseefinsternis/id6470908685?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1d/87/d3/1d87d3cf-63df-04da-b7b8-f4136f2988b9/9783751755887.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1d/87/d3/1d87d3cf-63df-04da-b7b8-f4136f2988b9/9783751755887.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Weibliche Spürnasen",
+        "Polizeiromane"
+      ],
+      "price": 5.99,
+      "artistId": 375644852,
+      "artistName": "Eva Almstädt",
+      "genreIds": [
+        "9032",
+        "38",
+        "10055",
+        "10052"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Die blinde Helmgard Böttcher regiert ihre große Familie an der Ostsee mit fester Hand. Als ihre Enkelin auf dem Heimweg überfallen wird, lässt die Rache nicht lange auf sich warten: Ein junger Mann aus dem Nachbarort erleidet eine schwere Vergiftung und stirbt. Ausgerechnet eine Pflanze, die auch in Helmgards Garten wächst, war die Ursache dafür. Kommissarin Pia Korittki, die eigentlich ein entspanntes Wochenende mit ihrem Sohn Felix und ihrem Freund Marten in dessen neuem Haus an der Ostsee verbringen wollte, stößt bei den Ermittlungen in einen tödlichen Morast aus Hass, Lügen und alter Feindschaft ...",
+      "trackId": 6470908685,
+      "trackName": "Ostseefinsternis",
+      "releaseDate": "2024-03-28T07:00:00Z",
+      "averageUserRating": 4.5,
+      "userRatingCount": 117,
+      "country": "DEU"
+    }
+  ]
+}

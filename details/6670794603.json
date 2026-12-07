@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1484594273
+      ],
+      "artistId": 1484594273,
+      "artistName": "Anna Benning",
+      "genres": [
+        "Fantasy für Jugendliche",
+        "Bücher",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Science-Fiction und Fantasy",
+        "Fantasy"
+      ],
+      "price": 14.99,
+      "releaseDate": "2025-05-28T07:00:00Z",
+      "trackName": "To Tempt a God",
+      "trackId": 6670794603,
+      "genreIds": [
+        "11185",
+        "38",
+        "11165",
+        "11177",
+        "9020",
+        "10044"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>»Es heißt, nur diejenigen können unter den Göttern überleben, die ihr Herz zu Stein verwandeln. Doch diese Fähigkeit hast du mir genommen. Mein Herz schlägt für dich, und ich will dich deshalb hassen – aber ich kann es nicht.«</b><br />&#xa0;<br />In Silver City herrschen die Götter. Menschen dürfen in der Stadt des Lichts zwar leben, aber schon ein falscher Schritt kann für sie den Tod bedeuten. Als Aurora an den Hof der Götter berufen wird, muss sie sich plötzlich in einer Welt voller Grausamkeiten und Machtspiele behaupten. Denn ausgerechnet Colden, der Sohn des gefürchteten Herrschergotts<b>,</b> bindet sie als seine Dienerin für immer an sich. Doch anders als die anderen Götter will Colden Aurora nicht besitzen und verabscheut die barbarischen Regeln, die den Menschen auferlegt werden. Gefangen zwischen Misstrauen, unausgesprochenen Gefühlen und einer verbotenen Anziehung kommen sich Aurora und Colden näher – während die Welt der Götter auf einen Krieg zusteuert, der die fragile Ordnung Silver Citys ein für alle Mal in Stücke reißen könnte …<br />Endlich! Der packende<b> Auftakt der Götterlicht-Saga </b>von <b>Spiegel-Bestsellerautorin Anna Benning</b>. Perfekt für alle <b>Romantasy</b>-Fans und Liebhaber*innen von<b> Enemies to Lovers </b>und <b>Forced Proximity</b>. &#xa0;<br /><br /><b>Anna Bennings</b> <b>neue Trilogie</b>: so fesselnd, verführerisch und<b> </b>romantisch wie nie zuvor.<br />Eine <b>Götter-Fantasy</b>, wie du sie noch nie gelesen hast. Anna Benning erschafft mit der Lichtstadt Silver City <b>eine ganz neue, atemberaubende Welt</b>. &#xa0;Mit einer <b>starken Heldin</b>, die gegen alle Widerstände kämpft – für ihre eigene Freiheit in einer Welt der Unterdrückung und für ihre <b>große Liebe</b>.",
+      "formattedPrice": "14,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/to-tempt-a-god/id6670794603?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/40/ac/3f40ac8a-f4d6-4f9a-aa4b-4911e4023ff3/1047670615.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/40/ac/3f40ac8a-f4d6-4f9a-aa4b-4911e4023ff3/1047670615.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/anna-benning/1484594273?uo=4",
+      "trackCensoredName": "To Tempt a God",
+      "userRatingCount": 13,
+      "averageUserRating": 4.5,
+      "country": "DEU"
+    }
+  ]
+}

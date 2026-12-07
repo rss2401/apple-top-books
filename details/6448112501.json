@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1001710589,
+        373641614
+      ],
+      "artistId": 1001710589,
+      "artistName": "Ana Huang & Patricia Woitynek",
+      "genres": [
+        "New Adult-Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Belletristik und Literatur",
+        "Zeitgenössische Liebesromane"
+      ],
+      "price": 11.99,
+      "releaseDate": "2023-10-27T07:00:00Z",
+      "trackName": "King of Wrath",
+      "trackId": 6448112501,
+      "genreIds": [
+        "11040",
+        "38",
+        "9003",
+        "9031",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Sie ist die Frau, die er nie wollte - und seine größte Schwäche<br /><br />Dante Russo kontrolliert sowohl sein Unternehmen als auch sein Privatleben mit äußerster Sorgfalt. Für die Liebe hat der milliardenschwere Geschäftsmann keine Zeit. Doch dann zwingt ihn eine dreiste Erpressung dazu, sich mit einer Frau zu verloben, die er kaum kennt: Vivian Lau, Erbin eines Juwelenimperiums und Tochter seines größten Rivalen. Aus Pflichtgefühl ihrer Familie gegenüber erklärt sich Vivian einverstanden, auch wenn der arrogante CEO ganz gewiss nicht der Mann ihrer Träume ist. Was beide nicht haben kommen sehen, ist die ungeheure Anziehungskraft zwischen ihnen. Aber wie kann ihre Beziehung eine Chance haben, wenn Dante Vivians Familie zerstören will?<br /><br />»Was für eine fantastische Geschichte! Eine Arranged-Marriage-Romance voller Prickeln und Leidenschaft!« THE ESCAPIST BOOK BLOG<br /><br />Band 1 der neuen Reihe von SPIEGEL-Bestseller-Autorin Ana Huang",
+      "formattedPrice": "11,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/king-of-wrath/id6448112501?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3f/d2/5e/3fd25e3b-1b55-214b-81ed-e94f3a95e2c8/9783736320512.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3f/d2/5e/3fd25e3b-1b55-214b-81ed-e94f3a95e2c8/9783736320512.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/ana-huang-patricia-woitynek/1001710589?uo=4",
+      "trackCensoredName": "King of Wrath",
+      "userRatingCount": 203,
+      "averageUserRating": 4.5,
+      "country": "DEU"
+    }
+  ]
+}

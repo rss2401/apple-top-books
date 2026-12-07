@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        961017202
+      ],
+      "artistId": 961017202,
+      "artistName": "Stefanie Stahl",
+      "genres": [
+        "Selbstverwirklichung",
+        "Bücher",
+        "Gesundheit, Körper und Geist",
+        "Psychologie"
+      ],
+      "price": 16.99,
+      "trackId": 995777060,
+      "trackName": "Das Kind in dir muss Heimat finden",
+      "genreIds": [
+        "10119",
+        "38",
+        "9025",
+        "10094"
+      ],
+      "releaseDate": "2015-11-16T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Zweifache Auszeichnung als #BookTok Community Buch des Jahres 2023 und #BookTok Bestseller des Jahres 2023</b><br /><br />Jeder Mensch sehnt sich danach, angenommen und geliebt zu werden. Im Idealfall entwickeln wir während unserer Kindheit das nötige Urvertrauen, das uns als Erwachsene durchs Leben trägt. Doch auch die erfahrenen Kränkungen prägen sich ein und bestimmen unbewusst unser gesamtes Beziehungsleben. Erfolgsautorin Stefanie Stahl hat einen neuen, wirksamen Ansatz zur Arbeit mit dem \"inneren Kind\" entwickelt: Wenn wir Freundschaft mit ihm schließen, bieten sich erstaunliche Möglichkeiten, Konflikte zu lösen, Beziehungen glücklicher zu gestalten und auf (fast) jedes Problem eine Antwort zu finden.<br />Entdecken Sie auch das Arbeitsbuch zu \"Das Kind in dir muss Heimat finden\" von Stefanie Stahl mit einem vertiefenden Übungsprogramm.",
+      "formattedPrice": "16,99 €",
+      "trackCensoredName": "Das Kind in dir muss Heimat finden",
+      "artistViewUrl": "https://books.apple.com/de/artist/stefanie-stahl/961017202?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e0/60/aa/e060aa40-3ab6-530c-4a15-63e8c448d922/9783641164393.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e0/60/aa/e060aa40-3ab6-530c-4a15-63e8c448d922/9783641164393.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/das-kind-in-dir-muss-heimat-finden/id995777060?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 386,
+      "country": "DEU"
+    }
+  ]
+}

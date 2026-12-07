@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "32,99 €",
+      "artistIds": [
+        118459964
+      ],
+      "trackCensoredName": "Führen Leisten Leben",
+      "artistViewUrl": "https://books.apple.com/de/artist/fredmund-malik/118459964?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/f%C3%BChren-leisten-leben/id1441783458?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/6f/21/95/6f2195a7-2646-cd82-137c-61514118bb36/1036361218.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/6f/21/95/6f2195a7-2646-cd82-137c-61514118bb36/1036361218.jpg/100x100bb.jpg",
+      "genres": [
+        "Management und Mitarbeiterführung",
+        "Bücher",
+        "Business und Finanzen"
+      ],
+      "price": 32.99,
+      "artistId": 118459964,
+      "artistName": "Fredmund Malik",
+      "genreIds": [
+        "10014",
+        "38",
+        "9009"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Moderner kann ein Klassiker nicht sein!<br/>\n»Führen Leisten Leben« ist das unangefochtene Standardwerk für Management. Fredmund Malik zeigt darin, was alle Führungskräfte und Fachleute in führender Position immer und überall wissen müssen. Er gibt den Leserinnen und Lesern die Grundsätze, Aufgaben und Werkzeuge für effektive Führung und wirksames Selbstmanagement an die Hand. Die durchgesehene Neuausgabe dieses Klassikers, der zu den 100 besten Wirtschaftsbüchern aller Zeiten zählt, wird auch die neue Generation von Führungskräften begeistern.<br/>\n»Fredmund Malik ist der führende Managementexperte in Europa. Er ist die wichtigste Stimme – in Theorie und Praxis des Managements.« Peter F. Drucker<br/>\n»Wer sein Führungsverhalten und sein Führungssystem selbstkritisch überdenken will, kann keine anregendere Lektüre finden.« manager magazin<br/>\n»Prof. Dr. Fredmund Malik gehört zu den Managementvordenkern in Europa. Sein Standardwerk vermittelt konkret, praxinah und effektiv das entscheidende Wissen über wirksame Führung.« Profil<br/>\n»Malik polemisiert nach Herzenslust gegen die Mantras populärer Managmenttrainer.« Die Zeit",
+      "trackId": 1441783458,
+      "trackName": "Führen Leisten Leben",
+      "releaseDate": "2019-03-13T07:00:00Z",
+      "averageUserRating": 5,
+      "userRatingCount": 6,
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        461098010
+      ],
+      "artistId": 461098010,
+      "artistName": "Jean-Christophe Rufin",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "price": 8.99,
+      "trackId": 6742448947,
+      "trackName": "Le Revenant d'Albanie",
+      "releaseDate": "2025-04-02T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Pour la première fois dans sa calamiteuse carrière de petit consul, Aurel Timescu fait l’objet d’une promotion. Le voici en Europe ou presque. Il est nommé en Albanie.<br />&#xa0; <br />Cet État voisin de la Grèce et de l’Italie n’est pas un pays comme les autres. Son territoire somptueux entre mer et montagne donne une trompeuse apparence de paix. Mais il a subi au fil des siècles bien des invasions, souffert sous des dictatures terribles.<br />&#xa0; <br />Le peuple s’est protégé en se forgeant ses propres lois.<br />&#xa0; <br />Un code de l’honneur, surtout dans les campagnes, régit tous les aspects de la vie… jusqu’à la vengeance.<br />&#xa0; <br />Est-ce pour cela qu’on peut y mourir deux fois ? Comme un certain Marc Lumière, qui vient d’être assassiné à Chamonix mais est officiellement mort trente ans plus tôt en Albanie.<br />&#xa0; <br />Aurel, comme toujours, se saisit de l’enquête. Il va vite se rendre compte que rien n’est simple au pays des Aigles. Pour éclairer les mystères du présent, il lui faut plonger dans l’Histoire et comprendre quelles cicatrices elle a laissées dans les consciences",
+      "trackCensoredName": "Le Revenant d'Albanie",
+      "formattedPrice": "8,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-revenant-dalbanie/id6742448947?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/87/7a/1b/877a1b7b-1b91-847b-e1f3-33b13895e44a/9782702186589-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/87/7a/1b/877a1b7b-1b91-847b-e1f3-33b13895e44a/9782702186589-001-x.jpeg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/jean-christophe-rufin/461098010?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 61,
+      "country": "FRA"
+    }
+  ]
+}

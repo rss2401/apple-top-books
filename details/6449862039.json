@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        3413148
+      ],
+      "formattedPrice": "£4.99",
+      "artistId": 3413148,
+      "artistName": "Ian Fleming",
+      "genres": [
+        "Crime & Thrillers",
+        "Books"
+      ],
+      "price": 4.99,
+      "trackId": 6449862039,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "trackName": "Casino Royale",
+      "releaseDate": "2023-02-17T08:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Meet James Bond, the world&#39;s most famous spy.In the novel that introduced James Bond to the world, Ian Fleming&#39;s agent 007 is dispatched to a French casino in Royale-les-Eaux. His mission? Bankrupt a ruthless Russian agent who&#39;s been on a bad luck streak at the baccarat table. &#34;Le Chiffre,&#34; has been a prime target of the British Secret Service for years. If Bond can wipe out his bankroll, Le Chiffre will likely be &#34;retired&#34; by his paymasters in Moscow. But what if the cards won&#39;t cooperate?Taut, tense, and effortlessly stylish, Ian Fleming&#39;s inaugural James Bond adventure has all the hallmarks that made the series a touchstone for a generation of readers.",
+      "trackCensoredName": "Casino Royale",
+      "artistViewUrl": "https://books.apple.com/gb/artist/ian-fleming/3413148?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/casino-royale/id6449862039?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/17/2b/89/172b89a4-5ad2-2a48-3973-652695a484ac/1040082800.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/17/2b/89/172b89a4-5ad2-2a48-3973-652695a484ac/1040082800.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 31,
+      "country": "GBR"
+    }
+  ]
+}

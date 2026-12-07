@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        487626623,
+        1218218581
+      ],
+      "trackCensoredName": "Gefährten – Weg des Blutes",
+      "artistViewUrl": "https://books.apple.com/de/artist/jens-henrik-jensen-jeanette-varberg/487626623?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/gef%C3%A4hrten-weg-des-blutes/id6797562793?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/02/c1/8a/02c18aac-ee41-ae70-ce11-054b6f96cc72/1067797793.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/02/c1/8a/02c18aac-ee41-ae70-ce11-054b6f96cc72/1067797793.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Historische Romane"
+      ],
+      "price": 4.99,
+      "artistId": 487626623,
+      "artistName": "Jens Henrik Jensen & Jeanette Varberg",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10047"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Eine Wikinger-Kriegerin und ein versklavter Medicus im Kampf auf Leben und Tod</b><br /><br />Dänemark im Jahr 862. Für die junge Wikingerin Gunhild nimmt das große Opferfest am Königshof eine dramatische Wendung: Nach dem abendlichen Festmahl wird der Sohn eines mächtigen Jarls mit durchschnittener Kehle aufgefunden. Daneben liegt Gunhilds Bruder, schlafend, blutverschmiert, die Tatwaffe neben sich. War er der Mörder? Im letzten Moment gelingt es Gunhild mithilfe des arabischen Sklaven Faysal, der vor seiner Entführung nach Dänemark ein bekannter Medicus war, Zweifel an der Schuld ihres Bruders zu säen und die Hinrichtung aufzuschieben. Gunhild und Faysal bleiben neun Tage, um den wahren Mörder zu fassen. Eine rasante Jagd beginnt, bei der auch sie zu Verfolgten werden – denn vier Reiter sind ihnen dicht auf den Fersen …",
+      "trackId": 6797562793,
+      "trackName": "Gefährten – Weg des Blutes",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        41828779,
+        373651364,
+        373651376
+      ],
+      "artistId": 41828779,
+      "artistName": "Ken Follett, Till R. Lohmeyer & Christel Rost",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Krimis und Thriller",
+        "Historische Krimis",
+        "Liebesromane",
+        "Historische Liebesromane"
+      ],
+      "price": 4.99,
+      "trackId": 394749986,
+      "trackName": "Die Brücken der Freiheit",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "9032",
+        "10051",
+        "9003",
+        "10059"
+      ],
+      "releaseDate": "2010-07-13T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Vom alten England bis in die Neue Welt spannt sich der große Bogen des abenteuerlichen Lebens zweier Menschen auf der Suche nach Freiheit.   <br /><br />In den schottischen Kohlengruben herrscht das Gesetz der Sklaverei. Doch Mack McAsh, ein junger Bergmann, träumt davon, frei zu sein. Er flieht nach London - und gerät in eine andere Form von Knechtschaft: Als Aufrührer verurteilt, wird er in Ketten nach Virginia verschifft.   <br /><br />Dort trifft er auf Lizzie Jamisson, die Frau, die ihm einst zur Flucht verholfen hat und dabei ihr eigenes Glück als Preis zahlte...  <br /><br />Ein großer Auswandererroman aus der Feder von Großmeister Ken Follett",
+      "formattedPrice": "4,99 €",
+      "trackCensoredName": "Die Brücken der Freiheit",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett-till-r-lohmeyer-christel-rost/41828779?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c3/90/1b/c3901bc0-aed6-2436-4202-532d9296abd8/9783838703398.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c3/90/1b/c3901bc0-aed6-2436-4202-532d9296abd8/9783838703398.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/die-br%C3%BCcken-der-freiheit/id394749986?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 167,
+      "country": "DEU"
+    }
+  ]
+}

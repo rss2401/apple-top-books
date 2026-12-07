@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1003698216
+      ],
+      "genres": [
+        "スポーツ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "青年"
+      ],
+      "artistId": 1003698216,
+      "artistName": "小林有吾",
+      "genreIds": [
+        "50000087",
+        "38",
+        "9026",
+        "10016",
+        "11338"
+      ],
+      "trackId": 6835442179,
+      "trackName": "アオアシ 異邦のひと【単話】",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "U-18日本代表ヘッドコーチに就任した、伊達望の初任務とは…!?<br /><br />「アオアシ」本編に登場する大人気キャラ達の知られざるエピソード!!<br />今回は、エスペリオンユースで福田監督の右腕であった、伊達望コーチが登場!!<br />U-18日本代表のヘッドコーチに就任することとなった伊達。<br />市村丈U-18監督に呼ばれ、福島県Jヴィレッジの合宿地へ。<br />そこで、市村監督より託された最初の任務とは…!?",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6c/8f/e7/6c8fe7eb-43d5-adec-1bdb-4b0c55911bee/BT000251853800100101900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6c/8f/e7/6c8fe7eb-43d5-adec-1bdb-4b0c55911bee/BT000251853800100101900203.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%B0%8F%E6%9E%97%E6%9C%89%E5%90%BE/1003698216?uo=4",
+      "trackCensoredName": "アオアシ 異邦のひと【単話】",
+      "formattedPrice": "¥150",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E7%95%B0%E9%82%A6%E3%81%AE%E3%81%B2%E3%81%A8-%E5%8D%98%E8%A9%B1/id6835442179?uo=4",
+      "releaseDate": "2026-11-20T08:00:00Z",
+      "price": 150,
+      "country": "JPN"
+    }
+  ]
+}

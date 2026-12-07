@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        252160838
+      ],
+      "artistId": 252160838,
+      "artistName": "Jojo Moyes",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Belletristik und Literatur"
+      ],
+      "price": 4.99,
+      "trackId": 576975827,
+      "trackName": "Ein ganzes halbes Jahr",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9031"
+      ],
+      "releaseDate": "2013-03-21T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der Nr. 1-Bestseller, der alle Rekorde brach und weltweit die Herzen von&#xa0; über 16 Millionen Leser:innen eroberte. Eine Liebesgeschichte, anders als alle anderen. Die Liebesgeschichte von Lou und Will. Auch als Hollywood-Verfilmung ein großer Erfolg. </b><br /><br />Louisa Clark weiß, dass nicht viele in ihrer Heimatstadt ihren etwas schrägen Modegeschmack teilen. Sie weiß, dass sie gerne in dem kleinen Café arbeitet und dass sie ihren Freund Patrick eigentlich nicht liebt. Sie weiß nicht, dass sie schon bald ihren Job verlieren wird – und wie tief das Loch ist, in das sie dann fällt.<br /><br />Will Traynor weiß, dass es nie wieder so sein wird wie vor dem Unfall. Und er weiß, dass er dieses neue Leben nicht führen will. Er weiß nicht, dass er schon bald Lou begegnen wird.<br /><br /><b>Romantisch, bewegend und herzzerreißend. </b><b>Diese unvergessliche Liebesgeschichte von Bestsellerautorin Jojo Moyes hat ein ganzes Jahrzehnt geprägt. Wer Lou in sein Herz geschlossen hat, kann sich über die Fortsetzungen </b><b>«Ein ganz neues Leben</b><b>» und </b><b>«Mein Herz in zwei Welten» freuen.</b>",
+      "formattedPrice": "4,99 €",
+      "trackCensoredName": "Ein ganzes halbes Jahr",
+      "artistViewUrl": "https://books.apple.com/de/artist/jojo-moyes/252160838?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6d/92/49/6d9249f6-3df9-4e75-2c70-4d8a6c605b43/1019068111.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6d/92/49/6d9249f6-3df9-4e75-2c70-4d8a6c605b43/1019068111.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://books.apple.com/de/book/ein-ganzes-halbes-jahr/id576975827?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 1409,
+      "country": "DEU"
+    }
+  ]
+}

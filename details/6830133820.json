@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        416319297
+      ],
+      "formattedPrice": "£10.99",
+      "artistId": 416319297,
+      "artistName": "Chris Wraight",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Books"
+      ],
+      "price": 10.99,
+      "trackId": 6830133820,
+      "genreIds": [
+        "9020",
+        "38"
+      ],
+      "trackName": "Realm of Silence",
+      "releaseDate": "2026-12-05T08:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>A Warhammer 40,000 Novel</b><b></b><br /><br />\r\nThe fortress world of Sabatine is in ruins. The Lords of Silence have claimed it as a plague kingdom dedicated to Nurgle. But that victory is only the beginning… unrest and aggression threaten their stability from both inside and out.<br /><br />\r\n<b>READ IT BECAUSE</b><b></b><br />\r\nThe story of the Lords of Silence continues, as the divisions and tensions within the group become fractures large enough to threaten shattering the warband. This internecine strain is exacerbated by outside aggression. We once again get a glimpse into how the servants of the Dark Gods actually manage their empires, instead of just conquering new territory for glory and plunder.<br /><br />\r\n<b>THE STORY</b><br />\r\nConquered by the Lords of Silence, the ancient Astartes fortress world of Sabatine is no more. Now, the outlying planets have also fallen to the Death Guard. A new plague kingdom dedicated to the glory of Nurgle has formed.&#xa0;<br /><br />\r\nBut peace and stability rarely last long in the Dark Millennium. New enemies soon begin to circle, drawn by the nascent enclave’s vulnerability. Old resentments simmer within its borders too. Warlord Vorx’s desire to create a kingdom of his own clashes with his second-in-command Dragan’s thirst to take the fight to the wider Imperium. Can the fragile Realm of Silence survive the growing threats from both inside and out, or will the gathering tides of endless war sweep it away?<br /><br />\r\nWritten by Chris Wraight.",
+      "trackCensoredName": "Realm of Silence",
+      "artistViewUrl": "https://books.apple.com/gb/artist/chris-wraight/416319297?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/realm-of-silence/id6830133820?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a0/24/c5/a024c587-351f-b8c5-a049-871adbf69a96/Realm-Of-Silence-Cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a0/24/c5/a024c587-351f-b8c5-a049-871adbf69a96/Realm-Of-Silence-Cover.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

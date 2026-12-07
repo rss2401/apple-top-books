@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        486444138
+      ],
+      "trackCensoredName": "Glückstage im Leuchtturm",
+      "artistViewUrl": "https://books.apple.com/de/artist/beryl-kingston/486444138?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/gl%C3%BCckstage-im-leuchtturm/id6836400306?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/11/d4/ea11d4bc-8f94-abd1-b84f-cd3f8bcce3b4/1069214391.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/11/d4/ea11d4bc-8f94-abd1-b84f-cd3f8bcce3b4/1069214391.jpg/100x100bb.jpg",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "price": 4.99,
+      "artistId": 486444138,
+      "artistName": "Beryl Kingston",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Es ist Zeit, für sich selbst zu leben – und zu lieben?</b><br /><br />Viele Jahre lang hat Gwen McIvor nur für ihre Familie gelebt und ihre eigenen Bedürfnisse zurückgesteckt. Doch nach dem plötzlichen Tod ihres Mannes möchte Gwen sich nicht in Trauer verlieren, sondern ihr Glück lieber in einem Neuanfang suchen. Heimlich kauft sie einen gemütlichen Leuchtturm an der Küste von West Sussex und plant ihren Umzug – sehr zum Leidwesen ihrer Tochter Eleanor, die die Mutter längst als Babysitterin eingeplant hatte … Doch zum Glück ist ihre jüngere Tochter Lucy auf ihrer Seite und hilft, sodass Gwen sich schon bald in ihrem neuen Zuhause wohlfühlen kann – wäre da nur nicht dieser verflixte Nachbar Jeff, der ihren Seelenfrieden nicht nur mit ungebetenem Herzklopfen stört!<br /><br /><b>Ein bewegender Liebesroman für Fans von Maeve Binchy und Karin Koenecke.</b>",
+      "trackId": 6836400306,
+      "trackName": "Glückstage im Leuchtturm",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

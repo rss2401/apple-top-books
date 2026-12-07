@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1453149095
+      ],
+      "artistId": 1453149095,
+      "artistName": "Nelly Weaver",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance",
+        "Thriller romantique"
+      ],
+      "price": 7.99,
+      "trackId": 1482556937,
+      "trackName": "Toi. Moi. Et les étoiles T4",
+      "releaseDate": "2017-12-08T08:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Elle a bravé la tempête.</b> <br /><br /> <b>Je pensais avoir échappé à la mienne.</b> <br /> <br />Aujourd’hui, les rôles s’inversent.<br /><br />Livie veut comprendre, me pousse à affronter ce que j’ai toujours fui. Fouiller dans mon passé, exhumer des vérités que j’ai enterrées depuis trop longtemps.<br /><br />Mais certaines ombres ne disparaissent jamais vraiment.<br /><br />J’ai appris à survivre en fermant les yeux. À avancer sans jamais regarder en arrière. Alors, si elle ouvre cette porte... si elle m’oblige à affronter ce qui s’y cache...<br /> <br />Que restera-t-il de moi, une fois la vérité mise à nu ?",
+      "trackCensoredName": "Toi. Moi. Et les étoiles T4",
+      "formattedPrice": "7,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/toi-moi-et-les-%C3%A9toiles-t4/id1482556937?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ff/77/14/ff771478-cd39-6b1d-7373-f9cd1395e7f0/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ff/77/14/ff771478-cd39-6b1d-7373-f9cd1395e7f0/cover.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/nelly-weaver/1453149095?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 65,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        272145094,
+        1805186834
+      ],
+      "artistId": 272145094,
+      "artistName": "Rebecca Gablé & Jens M. Weber Dipl. Designer (FH)",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 7.99,
+      "releaseDate": "2025-08-18T07:00:00Z",
+      "trackName": "Rabenthron",
+      "trackId": 6743622707,
+      "genreIds": [
+        "10047",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "England im Herbst 1013: Um den dänischen Gefangenen Hakon bei Hofe abzuliefern, reist der junge Engländer Ælfric of Helmsby nach London. Die Stadt liegt in Trümmern, denn dem schwachen König Ethelred gelingt es nicht, sein Reich gegen die ständigen Wikingerüberfälle zu schützen.<br /><br />Doch anders als England und Dänemark sind Ælfric und Hakon keine Feinde - während der gefährlichen Reise sind sie zu Freunden geworden. Bald schon gehören sie zum inneren Kreis um die machtbewusste Königin Emma. Aber der Widerstand der Engländer droht zu brechen, und als der dänische König stirbt, steht bald ein noch gefährlicherer Feind vor den Toren ...<br /><br />Von der Bestseller-Autorin der Warringham-Saga",
+      "formattedPrice": "7,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/rabenthron/id6743622707?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/72/fb/bb/72fbbb48-f8ee-3764-0688-29e4d3340380/9783751783989.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/72/fb/bb/72fbbb48-f8ee-3764-0688-29e4d3340380/9783751783989.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/de/artist/rebecca-gabl%C3%A9-jens-m-weber-dipl-designer-fh/272145094?uo=4",
+      "trackCensoredName": "Rabenthron",
+      "userRatingCount": 67,
+      "averageUserRating": 4.5,
+      "country": "DEU"
+    }
+  ]
+}

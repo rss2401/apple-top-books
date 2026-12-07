@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "19,99 €",
+      "artistIds": [
+        411675784
+      ],
+      "trackCensoredName": "Hinter dem Nebel",
+      "artistViewUrl": "https://books.apple.com/de/artist/christoffer-carlsson/411675784?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/hinter-dem-nebel/id6754540513?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6f/08/9e/6f089ee3-0bd7-b824-613f-4abd71e176cd/1062494891.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6f/08/9e/6f089ee3-0bd7-b824-613f-4abd71e176cd/1062494891.jpg/100x100bb.jpg",
+      "genres": [
+        "Polizeiromane",
+        "Bücher",
+        "Krimis und Thriller",
+        "Belletristik und Literatur"
+      ],
+      "price": 19.99,
+      "artistId": 411675784,
+      "artistName": "Christoffer Carlsson",
+      "genreIds": [
+        "10052",
+        "38",
+        "9032",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der vierte Fall für Vidar Jörgensson: Selbstmord oder Mord?&#xa0;</b>Als man Johan Oskarsson erhängt auffindet, deuten alle Zeichen auf Selbstmord – der Schriftsteller war eine zerbrechliche Seele. Polizist Vidar will den Fall eigentlich zu den Akten legen, doch es gibt Anzeichen dafür, dass jemand ihn zum Schweigen bringen wollte. Denn die Biografie über die berühmte schwedische Autorin Ingrid Klinga, an der er vor seinem Tod schrieb, führt tief hinein in die dunklen 1950er-Jahre: in die Machenschaften der schwedischen Nachrichtendienste, gefährliche Loyalitäten, in Netzwerke, in denen Menschen ihre Seele verkauften, um sich selbst zu retten oder ihre Ziele zu erreichen. Wie heikel die Themen sind, mit denen sich Oskarsson beschäftigte, muss Vidar bei seinen Ermittlungen am eigenen Leib erfahren.<br /><br /><b>Zur Halland-Krimireihe:</b><br /><br /><b>Band 1</b>: Platz 1 der schwedischen Bestsellerliste. «Selten sind Menschen, Land und Natur Schwedens so einfühlsam dargestellt worden wie in diesem Kriminalroman über Schuld, Strafe und Versöhnung.»&#xa0;Tobias Gohlis, Deutschlandfunk Kultur<br /><br /><b>Band 2</b>: Platz 1 der schwedischen Bestsellerliste. «Der beste schwedische Kriminalroman seit 20 Jahren.» Krimibestenliste, Deutschlandfunk Kultur<br /><br /><b>Band 3</b>: Ausgezeichnet mit dem Schwedischen und dem Skandinavischen Krimipreis. «Die Geradlinigkeit des Erzählens und Gewissheit der Umstände und Motive raffiniert verschwimmen zu lassen, das ist die Kunst des Krimi-Autors Christoffer&#xa0;Carlsson.» Frankfurter Rundschau<br /><br /><b>Band 4</b>: «Es ist erst April, und ich habe wahrscheinlich schon den besten schwedischen Krimi des Jahres gelesen. Die Erwartungen an Christoffer Carlsson wachsen zweifellos mit jedem Teil der Halland-Krimis, aber irgendwie schafft er es, mit dem Druck umzugehen und sich diesmal sogar selbst zu übertreffen.» Göteborgsposten",
+      "trackId": 6754540513,
+      "trackName": "Hinter dem Nebel",
+      "releaseDate": "2026-04-17T07:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

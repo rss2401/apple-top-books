@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588128978
+      ],
+      "artistId": 588128978,
+      "artistName": "Roxane Dambre",
+      "genres": [
+        "Fantasy",
+        "Livres",
+        "SF et fantasy",
+        "Contemporain",
+        "Romance",
+        "Romance paranormale"
+      ],
+      "price": 5.99,
+      "trackId": 6780618866,
+      "trackName": "Serments et dragons - Alba Sloane T3",
+      "releaseDate": "2026-07-03T07:00:00Z",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11001",
+        "9003",
+        "10058"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<i><b>Le dernier tome de la série enfin disponible !</b></i><br /><br /><b>Certains secrets traversent les siècles. D'autres doivent être révélés...</b><br /><br />Cambrioler le château d'une sorcière multimilliardaire et mégalomane&#xa0;? Dire qu'à la base, ça semblait être une bonne idée&#xa0;!<br /><br />Avec Hugo, Lothar et Lénaïg, nous devions infiltrer la résidence de lady Typhaine Fitzroy en toute discrétion. Objectif : récupérer son collier maléfique avant qu'elle ne s'en serve contre les dragons.<br /><br />Simple et rapide, ni vu ni connu&#xa0;!<br /><br />Évidemment, rien ne se passe comme prévu.<br /><br />Déjà parce que Lénaïg profite du cambriolage pour voler à peu près tout ce qui n'est pas cloué au sol. Et surtout parce qu'une fois là-bas, nous tombons ni plus ni moins sur… l'Enfer.<br /><br />Entre Kerian qui rôde toujours dans l'ombre, plus déterminé que jamais à nous tuer, Typhaine Fitzroy et son pouvoir démesuré, et Lénaïg dont le secret pourrait bouleverser à jamais le monde des dragons, une chose devient certaine. Si je veux pouvoir protéger ceux que j'aime, moi, la spécialiste du Moyen Âge, je vais devoir apprendre à me battre pour de vrai.<br /><br />Pour le plus grand plaisir de mon beau chevalier…<br /><br /><b>Le dernier volet des aventures d'Alba Sloane : fantasy moderne, dragons, magie, humour et romance !</b>",
+      "trackCensoredName": "Serments et dragons - Alba Sloane T3",
+      "formattedPrice": "5,99 €",
+      "trackViewUrl": "https://books.apple.com/fr/book/serments-et-dragons-alba-sloane-t3/id6780618866?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0f/9e/86/0f9e8650-8dab-2490-dbb7-bf3d7014a886/0004273685.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0f/9e/86/0f9e8650-8dab-2490-dbb7-bf3d7014a886/0004273685.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/fr/artist/roxane-dambre/588128978?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 30,
+      "country": "FRA"
+    }
+  ]
+}

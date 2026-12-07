@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        999421708
+      ],
+      "artistId": 999421708,
+      "artistName": "石原ケイコ",
+      "genres": [
+        "恋愛／ロマンス",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "ファンタジー",
+        "少女"
+      ],
+      "price": 600,
+      "trackId": 6836216946,
+      "trackName": "偽りのフレイヤ 16巻",
+      "releaseDate": "2026-12-04T08:00:00Z",
+      "genreIds": [
+        "50000084",
+        "38",
+        "9026",
+        "10016",
+        "50000074",
+        "11339"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "王子を狙うバルドル将軍、その後ろにそびえる王妃の影。己が戦うものの輪郭を掴めないまま、フレイヤは追手から逃れるためユリウスたちと離れることを決意する。孤独と疲労の中で絶望の淵に立ったフレイヤが、一筋の希望を見出し飛び込んだ先とは――…?",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/80/fd/d4/80fdd41e-cdc0-5f5f-6c62-ecbd187fd689/BT000050943101601601900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/80/fd/d4/80fdd41e-cdc0-5f5f-6c62-ecbd187fd689/BT000050943101601601900209.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%9F%B3%E5%8E%9F%E3%82%B1%E3%82%A4%E3%82%B3/999421708?uo=4",
+      "trackCensoredName": "偽りのフレイヤ 16巻",
+      "formattedPrice": "¥600",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%81%BD%E3%82%8A%E3%81%AE%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A4-16%E5%B7%BB/id6836216946?uo=4",
+      "country": "JPN"
+    }
+  ]
+}

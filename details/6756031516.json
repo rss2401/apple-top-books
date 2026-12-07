@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "2,49 €",
+      "artistIds": [
+        467445177
+      ],
+      "trackCensoredName": "Perry Rhodan 3407: Legat Atlan",
+      "artistViewUrl": "https://books.apple.com/de/artist/olaf-brill/467445177?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/perry-rhodan-3407-legat-atlan/id6756031516?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/c2/33/88c23353-dec6-b3a1-2967-fd17c7365f58/1062888571.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/c2/33/88c23353-dec6-b3a1-2967-fd17c7365f58/1062888571.jpg/100x100bb.jpg",
+      "genres": [
+        "Science-Fiction und Fantasy",
+        "Bücher"
+      ],
+      "price": 2.49,
+      "artistId": 467445177,
+      "artistName": "Olaf Brill",
+      "genreIds": [
+        "9020",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Wir schreiben das Jahr 2266 Neuer Galaktischer Zeitrechnung, gut viertausend ­Jahre von unserer heutigen Zeit entfernt. Zehn Jahre sind vergangen, seit die Superintelligenz ES die Milchstraße verlassen hat. Damit ist eine Abfolge von Krisen zu Ende gegangen. <br/>\n<br/>\nDie aktuellen Zeichen stehen gut: Mit dem Elysion wird ein uralter Menschheitstraum für alle Völker der Milchstraße und der benachbarten Galaxien wahr. Ein wehrhaftes, demokratisches Bündnis auf politischer und ökonomischer Ebene entsteht, das von Austausch und Diplomatie lebt. <br/>\nDie ersten Gefahren sind gebannt, der Blick geht nach vorne. Mit Feuereifer forschen Wissenschaftler nach neuen Technologien, die in die Zukunft weisen können.<br/>\n<br/>\nAber die Zeit drängt: Die Legaten aus der Galaxis Andromeda haben dem Elysion einen vorläufigen und auf zehn Jahre befristeten Waffenstillstand gewährt. Zugleich hat sich der Arkonide Atlan ihnen offenbar angeschlossen. <br/>\n<br/>\nWie es dazu gekommen ist, dass Atlan für die Gegner der Milchstraße Partei ergriffen hat und wie es ihm in dieser Zeit ergangen ist, berichtet der LEGAT ATLAN …",
+      "trackId": 6756031516,
+      "trackName": "Perry Rhodan 3407: Legat Atlan",
+      "releaseDate": "2026-12-03T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

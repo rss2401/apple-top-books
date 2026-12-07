@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "2,49 €",
+      "artistIds": [
+        609482092
+      ],
+      "trackCensoredName": "G. F. Unger Western-Bestseller 2806",
+      "artistViewUrl": "https://books.apple.com/de/artist/g-f-unger/609482092?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/g-f-unger-western-bestseller-2806/id6834635502?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/42/e2/16/42e216e4-f126-5cc5-26ea-bae96dbb7ca0/9783819803659.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/42/e2/16/42e216e4-f126-5cc5-26ea-bae96dbb7ca0/9783819803659.jpg/100x100bb.jpg",
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Historische Romane",
+        "Klassiker",
+        "Krimis und Thriller",
+        "Action und Abenteuer"
+      ],
+      "price": 2.49,
+      "artistId": 609482092,
+      "artistName": "G. F. Unger",
+      "genreIds": [
+        "9031",
+        "38",
+        "10047",
+        "10042",
+        "9032",
+        "10039"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Als der Sonnenuntergang den Himmel mit einem flammenden Rot überzieht, kommt Ben McClellan nach Mesa City. Er kehrt zurück in die Stadt, aus der er einmal davongejagt wurde. Mesa City ist Kreuzungspunkt der Post  und Frachtlinien, und es gibt hier Kaufläden, Saloons, Hotels, einen Arzt - und auch einen Sheriff. Ben erkennt diesen Sheriff sofort wieder. Sheriff Mac Scoggings hat sich in den vergangenen zehn Jahren nicht verändert, und Ben fragt sich, ob auch der Sheriff ihn wiedererkennen wird. Als Ben dann wenig später mit seinem Bündel aus dem Mietstall kommt, steht der Sheriff vor dem Tor und sieht ihn fest an.<br /><br />»Ben, mein wilder Junge«, beginnt er sanft, »ich sagte dir doch damals vor zehn Jahren, dass du nicht wieder in dieses Land kommen solltest. Hast du vergessen, was ich dir sagte?«<br /><br />»Ich habe nichts vergessen, gar nichts«, erwidert Ben McClellan ruhig. »Doch das, was war, liegt lange zurück. Ich wurde begnadigt. Ich erhielt die Chance zur Bewährung. Nun, ich habe mich bewährt, und jetzt bin ich hierher in dieses Land zurückgekommen ...«",
+      "trackId": 6834635502,
+      "trackName": "G. F. Unger Western-Bestseller 2806",
+      "releaseDate": "2026-12-05T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

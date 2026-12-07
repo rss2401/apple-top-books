@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        990760976
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 990760976,
+      "artistName": "Victoria Pinder",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "price": 0,
+      "releaseDate": "2026-09-19T07:00:00Z",
+      "trackName": "Der Star-Spieler",
+      "trackId": 6813903074,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein geheimes Kind. Ein Star-Athlet. Und eine Scheinehe, die plötzlich echt wird.<br />\nFür Georgiana ist das Leben kein Film. Als alleinerziehende Mutter dreht sich ihre Welt nur um ihren sechsjährigen Sohn Jeremy und das ruhige Leben, das sie sich in Pittsburgh aufgebaut haben. Doch als Jeremy bettelt, ein professionelles Baseballspiel zu besuchen, rechnet Georgiana nicht damit, auf der riesigen Leinwand ein bekanntes Gesicht zu sehen.<br />\nMichael Irons ist nicht nur der wertvollste Shortstop der Liga – er ist der Vater ihres Kindes. Sieben Jahre lang hat Michael die Menschenmengen in den Stadien nach der Frau abgesucht, die spurlos aus seinem Leben verschwunden war. Jetzt, wo er sie endlich gefunden hat, wird er sie nicht noch einmal gehen lassen.",
+      "trackCensoredName": "Der Star-Spieler",
+      "artistViewUrl": "https://books.apple.com/de/artist/victoria-pinder/990760976?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/der-star-spieler/id6813903074?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/64/11/4e641149-085e-2a55-12d2-147fe4099392/Der-Star-Spieler-Apple.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/64/11/4e641149-085e-2a55-12d2-147fe4099392/Der-Star-Spieler-Apple.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

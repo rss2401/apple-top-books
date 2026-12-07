@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "19,99 €",
+      "artistIds": [
+        2025040
+      ],
+      "trackCensoredName": "Das letzte Ziel",
+      "artistViewUrl": "https://books.apple.com/de/artist/nora-roberts/2025040?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-letzte-ziel/id6761613436?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/54/55/3f/54553f60-4f1e-e9ec-0a57-70db5d50cb53/9783641351601.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/54/55/3f/54553f60-4f1e-e9ec-0a57-70db5d50cb53/9783641351601.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Liebesromane",
+        "Romantische Thriller"
+      ],
+      "price": 19.99,
+      "artistId": 2025040,
+      "artistName": "Nora Roberts",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "9003",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Unglaublich spannend und mit genau der richtigen Dosis Romantik – der neue große Roman von Nora Roberts!</b><br /><br />Arden Bowie ist eine junge, aufstrebende Autorin, die plötzlich mit den unangenehmen Seiten des Ruhms konfrontiert wird: Der vermeintlich harmlose Fan Dustin entpuppt sich schnell als Stalker. Nachdem er sie erst umschmeichelt hat, beginnt, ihr überall hinzufolgen und sie zu bedrängen. Als Arden schließlich einer seiner unablässigen Einladungen nachgibt und sich mit ihm auf einen Kaffee trifft, merkt sie, dass es ein fataler Fehler war, ihr inneres Warnsignal zu ignorieren. Erst die Flucht in die Einsamkeit Oregons ermöglicht ihr ein neues Leben – doch kann sie Dustin wirklich entkommen?<br /><br /><b>Nora Roberts ist die Queen des Romantic Thrill: Lesen Sie auch die spannenden SPIEGEL Bestseller \"Im Schutz der Nacht\" und \"Rache im Blick\".</b>",
+      "trackId": 6761613436,
+      "trackName": "Das letzte Ziel",
+      "releaseDate": "2026-11-18T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}
