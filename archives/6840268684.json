@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 89,
+      "artistName": "Nina Belle",
+      "id": "6840268684",
+      "name": "Un Jeu si Malsain",
+      "releaseDate": "2026-11-27",
+      "kind": "books",
+      "artistId": "1552521389",
+      "artistUrl": "https://books.apple.com/fr/author/nina-belle/id1552521389",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a5/f6/b9/a5f6b9d3-bdaf-867f-b9be-c2822302484f/0004528484.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        },
+        {
+          "genreId": "11040",
+          "name": "Romance jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/un-jeu-si-malsain/id6840268684"
+    }
+  ]
+}

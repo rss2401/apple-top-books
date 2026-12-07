@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 100,
+      "artistName": "仲地杏樹 & SORAJIMA",
+      "id": "6769330231",
+      "name": "夢だったマイホームは夫の不倫現場でした 第1話",
+      "releaseDate": "2026-09-28",
+      "kind": "books",
+      "artistId": "1896650373",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%BB%B2%E5%9C%B0%E6%9D%8F%E6%A8%B9/id1896650373",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/42/5d/20/425d20db-b329-248f-f1f7-bd4798fd2e9d/BT000228209200100101900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11052",
+          "name": "ヒューマンドラマ",
+          "url": "https://itunes.apple.com/jp/genre/id11052"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11340",
+          "name": "女性",
+          "url": "https://itunes.apple.com/jp/genre/id11340"
+        },
+        {
+          "genreId": "50000081",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000081"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%A4%A2%E3%81%A0%E3%81%A3%E3%81%9F%E3%83%9E%E3%82%A4%E3%83%9B%E3%83%BC%E3%83%A0%E3%81%AF%E5%A4%AB%E3%81%AE%E4%B8%8D%E5%80%AB%E7%8F%BE%E5%A0%B4%E3%81%A7%E3%81%97%E3%81%9F-%E7%AC%AC1%E8%A9%B1/id6769330231"
+    }
+  ]
+}

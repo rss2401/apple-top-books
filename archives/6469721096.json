@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 89,
+      "artistName": "David Ratté",
+      "id": "6469721096",
+      "name": "Bamboo Mag - 80",
+      "releaseDate": "2023-01-18",
+      "kind": "books",
+      "artistId": "343206142",
+      "artistUrl": "https://books.apple.com/fr/author/david-ratt%C3%A9/id343206142",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b4/61/73/b4617345-4f6e-ae06-c4a2-4bc92efdfa7b/9791041101733.jpg/100x133bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "BD et mangas",
+          "url": "https://itunes.apple.com/fr/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/bamboo-mag-80/id6469721096"
+    }
+  ]
+}

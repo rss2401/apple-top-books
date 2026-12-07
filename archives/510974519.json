@@ -1,5 +1,5 @@
 {
-  "resultCount": 7,
+  "resultCount": 8,
   "results": [
     {
       "month": "202607",
@@ -143,10 +143,38 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 49,
+      "artistName": "Charles Dickens",
+      "id": "510974519",
+      "name": "A Christmas Carol",
+      "releaseDate": "1869-12-31",
+      "kind": "books",
+      "artistId": "2671774",
+      "artistUrl": "https://books.apple.com/de/author/charles-dickens/id2671774",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/b7/a1/a5/b7a1a5a9-371c-8030-f3e1-8248c7447c1d/etext24022.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/a-christmas-carol/id510974519"
+    },
+    {
+      "month": "202612",
       "country": "gb",
       "mediaType": "books",
       "feed": "top-free",
-      "rank": 11,
+      "rank": 9,
       "artistName": "Charles Dickens",
       "id": "510974519",
       "name": "A Christmas Carol",
@@ -174,7 +202,7 @@
       "country": "us",
       "mediaType": "books",
       "feed": "top-free",
-      "rank": 25,
+      "rank": 19,
       "artistName": "Charles Dickens",
       "id": "510974519",
       "name": "A Christmas Carol",

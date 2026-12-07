@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 69,
+      "artistName": "Karen Rose",
+      "id": "6483937955",
+      "name": "Böse Herzen",
+      "releaseDate": "2024-11-04",
+      "kind": "books",
+      "artistId": "214582879",
+      "artistUrl": "https://books.apple.com/de/author/karen-rose/id214582879",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/02/09/da020921-bc4a-e98c-78a7-a9fb98c77bc0/1044703351.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/b%C3%B6se-herzen/id6483937955"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 99,
+      "artistName": "Marshall B. Rosenberg",
+      "id": "1443976238",
+      "name": "Les mots sont des fenêtres (ou bien ce sont des murs)",
+      "releaseDate": "2018-12-06",
+      "kind": "books",
+      "artistId": "271414815",
+      "artistUrl": "https://books.apple.com/fr/author/marshall-b-rosenberg/id271414815",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/48/48/40/4848409f-1a4c-ce22-b614-1ba45769f009/9782348042676.jpg/100x163bb.png",
+      "genres": [
+        {
+          "genreId": "10119",
+          "name": "Développement personnel",
+          "url": "https://itunes.apple.com/fr/genre/id10119"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id9025"
+        },
+        {
+          "genreId": "9002",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id9002"
+        },
+        {
+          "genreId": "10038",
+          "name": "Famille et relations",
+          "url": "https://itunes.apple.com/fr/genre/id10038"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-mots-sont-des-fen%C3%AAtres-ou-bien-ce-sont-des-murs/id1443976238"
+    }
+  ]
+}

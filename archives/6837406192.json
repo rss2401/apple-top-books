@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 88,
+      "artistName": "Mia Kingsley",
+      "id": "6837406192",
+      "name": "The Syndicate's Boss",
+      "releaseDate": "2026-11-19",
+      "kind": "books",
+      "artistId": "1109078875",
+      "artistUrl": "https://books.apple.com/de/author/mia-kingsley/id1109078875",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/99/2f/df/992fdf81-86a9-0cf3-6fca-6705a181d1f3/1070093735.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantische Thriller",
+          "url": "https://itunes.apple.com/de/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-syndicates-boss/id6837406192"
+    }
+  ]
+}

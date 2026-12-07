@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 56,
+      "artistName": "Olaf Brill",
+      "id": "6756031516",
+      "name": "Perry Rhodan 3407: Legat Atlan",
+      "releaseDate": "2026-12-03",
+      "kind": "books",
+      "artistId": "467445177",
+      "artistUrl": "https://books.apple.com/de/author/olaf-brill/id467445177",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/c2/33/88c23353-dec6-b3a1-2967-fd17c7365f58/1062888571.jpg/100x146bb.png",
+      "genres": [
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/perry-rhodan-3407-legat-atlan/id6756031516"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 84,
+      "artistName": "Charles Dickens",
+      "id": "492186096",
+      "name": "A Christmas carol. German",
+      "releaseDate": "1870-01-01",
+      "kind": "books",
+      "artistId": "2671774",
+      "artistUrl": "https://books.apple.com/de/author/charles-dickens/id2671774",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/83/d3/da/83d3da04-4dc2-f909-e1f6-e7131ee23567/coverArt.5a19b6.jpg/100x148bb.png",
+      "genres": [
+        {
+          "genreId": "11190",
+          "name": "Horror, Monster und Geister",
+          "url": "https://itunes.apple.com/de/genre/id11190"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/a-christmas-carol-german/id492186096"
+    }
+  ]
+}

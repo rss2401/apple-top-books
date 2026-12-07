@@ -6,15 +6,15 @@
       "country": "us",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 47,
+      "rank": 3,
       "artistName": "Katie Naymon",
       "id": "6759895892",
-      "name": "In Every Future, It's Us",
+      "name": "In Every Future, It's Us: Reese's Book Club",
       "releaseDate": "2026-12-01",
       "kind": "books",
       "artistId": "1749930457",
       "artistUrl": "https://books.apple.com/us/author/katie-naymon/id1749930457",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ed/11/9f/ed119f50-b882-b4b6-c81d-00d5ce893471/9798217189953.d.jpg/100x154bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
       "genres": [
         {
           "genreId": "9003",
@@ -37,7 +37,7 @@
           "url": "https://itunes.apple.com/us/genre/id10057"
         }
       ],
-      "url": "https://books.apple.com/us/book/in-every-future-its-us/id6759895892"
+      "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892"
     }
   ]
 }

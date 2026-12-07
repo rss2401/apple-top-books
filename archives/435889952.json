@@ -1,0 +1,63 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 97,
+      "artistName": "Paul O'Grady",
+      "id": "435889952",
+      "name": "At My Mother's Knee...And Other Low Joints",
+      "releaseDate": "2008-10-27",
+      "kind": "books",
+      "artistId": "435890018",
+      "artistUrl": "https://books.apple.com/gb/author/paul-ogrady/id435890018",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ff/45/fe/ff45fea9-f704-d704-a933-3320751e7e57/9781407038216.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "9008",
+          "name": "Biography",
+          "url": "https://itunes.apple.com/gb/genre/id9008"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9007",
+          "name": "Arts & Entertainment",
+          "url": "https://itunes.apple.com/gb/genre/id9007"
+        },
+        {
+          "genreId": "10089",
+          "name": "Performing Arts",
+          "url": "https://itunes.apple.com/gb/genre/id10089"
+        },
+        {
+          "genreId": "9012",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/gb/genre/id9012"
+        },
+        {
+          "genreId": "9002",
+          "name": "Non-Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id9002"
+        },
+        {
+          "genreId": "10038",
+          "name": "Family & Relationships",
+          "url": "https://itunes.apple.com/gb/genre/id10038"
+        },
+        {
+          "genreId": "11027",
+          "name": "Arts & Entertainment",
+          "url": "https://itunes.apple.com/gb/genre/id11027"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/at-my-mothers-knee-and-other-low-joints/id435889952"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 92,
+      "artistName": "Rebecca Gablé & Jens M. Weber Dipl. Designer (FH)",
+      "id": "6743622707",
+      "name": "Rabenthron",
+      "releaseDate": "2025-08-18",
+      "kind": "books",
+      "artistId": "272145094",
+      "artistUrl": "https://books.apple.com/de/author/rebecca-gabl%C3%A9/id272145094",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/72/fb/bb/72fbbb48-f8ee-3764-0688-29e4d3340380/9783751783989.jpg/100x148bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historische Romane",
+          "url": "https://itunes.apple.com/de/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/rabenthron/id6743622707"
+    }
+  ]
+}

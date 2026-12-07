@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 78,
+      "artistName": "Jean-Christophe Rufin",
+      "id": "6742448947",
+      "name": "Le Revenant d'Albanie",
+      "releaseDate": "2025-04-02",
+      "kind": "books",
+      "artistId": "461098010",
+      "artistUrl": "https://books.apple.com/fr/author/jean-christophe-rufin/id461098010",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/87/7a/1b/877a1b7b-1b91-847b-e1f3-33b13895e44a/9782702186589-001-x.jpeg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/le-revenant-dalbanie/id6742448947"
+    }
+  ]
+}

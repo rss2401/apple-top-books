@@ -1,0 +1,59 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 64,
+      "artistName": "でんぱゆっくり",
+      "id": "6759944649",
+      "name": "復讐の多い料理店～あなたの憎しみ調理します1",
+      "releaseDate": "2026-03-06",
+      "kind": "books",
+      "artistId": "1798378169",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%A7%E3%82%93%E3%81%B1%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A/id1798378169",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/ee/c8/f6eec8c3-5fc5-ee5b-fb64-d45a5d7c1b78/BT000219460500100101900209.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "50000089",
+          "name": "ホラー",
+          "url": "https://itunes.apple.com/jp/genre/id50000089"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000081",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000081"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        },
+        {
+          "genreId": "50000082",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000082"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%BE%A9%E8%AE%90%E3%81%AE%E5%A4%9A%E3%81%84%E6%96%99%E7%90%86%E5%BA%97-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%86%8E%E3%81%97%E3%81%BF%E8%AA%BF%E7%90%86%E3%81%97%E3%81%BE%E3%81%991/id6759944649"
+    }
+  ]
+}

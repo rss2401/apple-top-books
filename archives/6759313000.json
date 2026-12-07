@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 88,
+      "artistName": "Simon Kernick",
+      "id": "6759313000",
+      "name": "No One is Safe",
+      "releaseDate": "2026-11-19",
+      "kind": "books",
+      "artistId": "252161492",
+      "artistUrl": "https://books.apple.com/gb/author/simon-kernick/id252161492",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/1e/64/311e646d-af0e-c986-9ecd-87dbe9a3e38d/9781035436194.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/no-one-is-safe/id6759313000"
+    }
+  ]
+}

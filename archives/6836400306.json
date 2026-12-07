@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 64,
+      "artistName": "Beryl Kingston",
+      "id": "6836400306",
+      "name": "Glückstage im Leuchtturm",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "486444138",
+      "artistUrl": "https://books.apple.com/de/author/beryl-kingston/id486444138",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/11/d4/ea11d4bc-8f94-abd1-b84f-cd3f8bcce3b4/1069214391.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/gl%C3%BCckstage-im-leuchtturm/id6836400306"
+    }
+  ]
+}

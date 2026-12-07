@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 43,
+      "artistName": "André Comte-Sponville",
+      "id": "6822541024",
+      "name": "Philosopher à la française",
+      "releaseDate": "2026-10-22",
+      "kind": "books",
+      "artistId": "137656548",
+      "artistUrl": "https://books.apple.com/fr/author/andr%C3%A9-comte-sponville/id137656548",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/39/b0/dd39b06b-0587-16e5-6c26-c9ed9310a0c9/9782130895992.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "10091",
+          "name": "Philosophie",
+          "url": "https://itunes.apple.com/fr/genre/id10091"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9002",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id9002"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/philosopher-%C3%A0-la-fran%C3%A7aise/id6822541024"
+    }
+  ]
+}

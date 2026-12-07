@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 81,
+      "artistName": "Michelle L.",
+      "id": "6834580945",
+      "name": "Milliardärswagnis: Ein Milliardärs- und Bad-Boy-Liebesroman",
+      "releaseDate": "2026-11-13",
+      "kind": "books",
+      "artistId": "1497474192",
+      "artistUrl": "https://books.apple.com/de/author/michelle-l/id1497474192",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9c/7e/90/9c7e90ed-29ed-ef19-1d31-b07e7c73de0b/0004507253.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantische Thriller",
+          "url": "https://itunes.apple.com/de/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/milliard%C3%A4rswagnis-ein-milliard%C3%A4rs-und-bad-boy-liebesroman/id6834580945"
+    }
+  ]
+}

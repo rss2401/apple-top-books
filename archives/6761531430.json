@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 5,
+      "artistName": "Piper Rayne",
+      "id": "6761531430",
+      "name": "Single And Ready To Jingle",
+      "releaseDate": "2026-12-07",
+      "kind": "books",
+      "artistId": "1252093130",
+      "artistUrl": "https://books.apple.com/de/author/piper-rayne/id1252093130",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/d6/17/5fd61760-26be-9959-95d2-b88605fd40b4/9783989781085.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/single-and-ready-to-jingle/id6761531430"
+    }
+  ]
+}

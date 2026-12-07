@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 61,
+      "artistName": "Docteur Catherine Lacrosnière",
+      "id": "6808195726",
+      "name": "Et si c'était inflammatoire ?",
+      "releaseDate": "2026-09-10",
+      "kind": "books",
+      "artistId": "1764025209",
+      "artistUrl": "https://books.apple.com/fr/author/docteur-catherine-lacrosni%C3%A8re/id1764025209",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/61/dd/b0/61ddb046-3c06-6a1f-548c-cca7a193c4f0/9782501206341-001-x.jpeg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9025",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id9025"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/et-si-c%C3%A9tait-inflammatoire/id6808195726"
+    }
+  ]
+}

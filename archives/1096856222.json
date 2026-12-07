@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 66,
+      "artistName": "Sophie Hénaff",
+      "id": "1096856222",
+      "name": "Rester groupés",
+      "releaseDate": "2016-04-01",
+      "kind": "books",
+      "artistId": "979861598",
+      "artistUrl": "https://books.apple.com/fr/author/sophie-h%C3%A9naff/id979861598",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/0b/a4/55/0ba455df-a708-5e46-32f3-25b8dc2cc0b3/9782226389572-001-X.jpeg/100x146bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/rester-group%C3%A9s/id1096856222"
+    }
+  ]
+}

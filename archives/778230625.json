@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 82,
+      "artistName": "Jojo Moyes",
+      "id": "778230625",
+      "name": "Eine Handvoll Worte",
+      "releaseDate": "1606-01-01",
+      "kind": "books",
+      "artistId": "252160838",
+      "artistUrl": "https://books.apple.com/de/author/jojo-moyes/id252160838",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/a2/2d/c0a22dde-b1dc-937e-d8b3-d90658e9a8c3/1018670511.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/eine-handvoll-worte/id778230625"
+    }
+  ]
+}

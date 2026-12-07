@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 100,
+      "artistName": "Julian Hans",
+      "id": "6761517674",
+      "name": "Putins Hofstaat",
+      "releaseDate": "2026-12-04",
+      "kind": "books",
+      "artistId": "583556200",
+      "artistUrl": "https://books.apple.com/de/author/julian-hans/id583556200",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/45/5e/8b/455e8bae-ad7b-2dc4-509f-525b9a36e4f2/9783492614177.jpg/100x164bb.png",
+      "genres": [
+        {
+          "genreId": "11264",
+          "name": "Politologie",
+          "url": "https://itunes.apple.com/de/genre/id11264"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9034",
+          "name": "Politik und Zeitgeschehen",
+          "url": "https://itunes.apple.com/de/genre/id9034"
+        },
+        {
+          "genreId": "9002",
+          "name": "Sachbücher",
+          "url": "https://itunes.apple.com/de/genre/id9002"
+        },
+        {
+          "genreId": "10120",
+          "name": "Sozialwissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id10120"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/putins-hofstaat/id6761517674"
+    }
+  ]
+}

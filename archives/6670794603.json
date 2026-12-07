@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 99,
+      "artistName": "Anna Benning",
+      "id": "6670794603",
+      "name": "To Tempt a God",
+      "releaseDate": "2025-05-28",
+      "kind": "books",
+      "artistId": "1484594273",
+      "artistUrl": "https://books.apple.com/de/author/anna-benning/id1484594273",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/40/ac/3f40ac8a-f4d6-4f9a-aa4b-4911e4023ff3/1047670615.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "11185",
+          "name": "Fantasy für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11185"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id10044"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/to-tempt-a-god/id6670794603"
+    }
+  ]
+}

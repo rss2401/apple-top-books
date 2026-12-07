@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 47,
+      "artistName": "Suzanne Collins",
+      "id": "1479423264",
+      "name": "Die Tribute von Panem X. Das Lied von Vogel und Schlange",
+      "releaseDate": "2020-05-19",
+      "kind": "books",
+      "artistId": "110188933",
+      "artistUrl": "https://books.apple.com/de/author/suzanne-collins/id110188933",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a9/f7/d4/a9f7d4bc-7ab7-f13b-ed26-d9a478ee636d/1029771480.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "11183",
+          "name": "Dystopische Romane für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11183"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-tribute-von-panem-x-das-lied-von-vogel-und-schlange/id1479423264"
+    }
+  ]
+}

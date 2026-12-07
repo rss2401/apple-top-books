@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 52,
+      "artistName": "Christoffer Carlsson",
+      "id": "6754540513",
+      "name": "Hinter dem Nebel",
+      "releaseDate": "2026-04-17",
+      "kind": "books",
+      "artistId": "411675784",
+      "artistUrl": "https://books.apple.com/de/author/christoffer-carlsson/id411675784",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6f/08/9e/6f089ee3-0bd7-b824-613f-4abd71e176cd/1062494891.jpg/100x164bb.png",
+      "genres": [
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/hinter-dem-nebel/id6754540513"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 90,
+      "artistName": "Charlotte McGregor",
+      "id": "6738646500",
+      "name": "Highland Christmas – sieben schottische Weihnachtsgeschichten",
+      "releaseDate": "2024-11-25",
+      "kind": "books",
+      "artistId": "1506741019",
+      "artistUrl": "https://books.apple.com/de/author/charlotte-mcgregor/id1506741019",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/40/ee/5b/40ee5bee-4c5d-a858-14bc-c9603012807b/0002437314.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10065",
+          "name": "Kurzgeschichten",
+          "url": "https://itunes.apple.com/de/genre/id10065"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "11049",
+          "name": "Märchen, Mythen und Fabeln",
+          "url": "https://itunes.apple.com/de/genre/id11049"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/highland-christmas-sieben-schottische-weihnachtsgeschichten/id6738646500"
+    }
+  ]
+}

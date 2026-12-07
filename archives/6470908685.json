@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 80,
+      "artistName": "Eva Almstädt",
+      "id": "6470908685",
+      "name": "Ostseefinsternis",
+      "releaseDate": "2024-03-28",
+      "kind": "books",
+      "artistId": "375644852",
+      "artistUrl": "https://books.apple.com/de/author/eva-almst%C3%A4dt/id375644852",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1d/87/d3/1d87d3cf-63df-04da-b7b8-f4136f2988b9/9783751755887.jpg/100x149bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        },
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/ostseefinsternis/id6470908685"
+    }
+  ]
+}

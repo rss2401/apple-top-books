@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 94,
+      "artistName": "蓮えみこ, 束原ミヤコ & 仁藤あかね",
+      "id": "6799815225",
+      "name": "女神から与えられた余命一年で闇落ち予定の婚約者を救います【分冊版】 2",
+      "releaseDate": "2026-08-17",
+      "kind": "books",
+      "artistId": "1596061130",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%93%AE%E3%81%88%E3%81%BF%E3%81%93/id1596061130",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/70/75/33/707533cc-cb5d-fdb5-8cb8-ac9dc673a3ab/04000000A26974800000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%A5%B3%E7%A5%9E%E3%81%8B%E3%82%89%E4%B8%8E%E3%81%88%E3%82%89%E3%82%8C%E3%81%9F%E4%BD%99%E5%91%BD%E4%B8%80%E5%B9%B4%E3%81%A7%E9%97%87%E8%90%BD%E3%81%A1%E4%BA%88%E5%AE%9A%E3%81%AE%E5%A9%9A%E7%B4%84%E8%80%85%E3%82%92%E6%95%91%E3%81%84%E3%81%BE%E3%81%99-%E5%88%86%E5%86%8A%E7%89%88-2/id6799815225"
+    }
+  ]
+}

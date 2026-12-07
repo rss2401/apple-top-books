@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 33,
+      "artistName": "Patricia Wolf",
+      "id": "6761611990",
+      "name": "Paradise Coast – Unter der Sonne lauert der Tod",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "951648828",
+      "artistUrl": "https://books.apple.com/de/author/patricia-wolf/id951648828",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/b1/fc/4ab1fcae-aec4-8b43-b8e6-613a3c5b584b/9783641347505.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/paradise-coast-unter-der-sonne-lauert-der-tod/id6761611990"
+    }
+  ]
+}

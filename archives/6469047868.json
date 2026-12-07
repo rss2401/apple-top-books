@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 70,
+      "artistName": "Christina Lauren",
+      "id": "6469047868",
+      "name": "The Soulmate Equation – Sie glaubt an die Macht der Zahlen, bis er ihr Ergebnis ist",
+      "releaseDate": "2024-03-14",
+      "kind": "books",
+      "artistId": "303540126",
+      "artistUrl": "https://books.apple.com/de/author/christina-lauren/id303540126",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/c7/c9/97/c7c9976a-fdb2-f35f-5003-8ae67b71d7bc/9783492606509.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-soulmate-equation-sie-glaubt-an-die-macht-der/id6469047868"
+    }
+  ]
+}

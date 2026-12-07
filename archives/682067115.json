@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 83,
+      "artistName": "Arthur Schopenhauer",
+      "id": "682067115",
+      "name": "Le Monde comme volonté et comme représentation",
+      "releaseDate": "2013-07-31",
+      "kind": "books",
+      "artistId": "151840987",
+      "artistUrl": "https://books.apple.com/fr/author/arthur-schopenhauer/id151840987",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/46/5b/b5/465bb5cf-8a5b-ef60-405b-58387e84e7f3/Default_2x.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10091",
+          "name": "Philosophie",
+          "url": "https://itunes.apple.com/fr/genre/id10091"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9002",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id9002"
+        },
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "10042",
+          "name": "Classiques",
+          "url": "https://itunes.apple.com/fr/genre/id10042"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/le-monde-comme-volont%C3%A9-et-comme-repr%C3%A9sentation/id682067115"
+    }
+  ]
+}

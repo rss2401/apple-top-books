@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 28,
+      "artistName": "René Goscinny, Albert Uderzo, Olivier Gay & Fabrice Tarrin",
+      "id": "6811053227",
+      "name": "Asterix - Das Königreich Nubien",
+      "releaseDate": "2026-12-03",
+      "kind": "books",
+      "artistId": "486049165",
+      "artistUrl": "https://books.apple.com/de/author/ren%C3%A9-goscinny/id486049165",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b1/29/f2/b129f25e-be1b-77cd-73e9-a9d2142620e4/1066961473.jpg/100x132bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "Comics und Graphic Novels",
+          "url": "https://itunes.apple.com/de/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/asterix-das-k%C3%B6nigreich-nubien/id6811053227"
+    }
+  ]
+}

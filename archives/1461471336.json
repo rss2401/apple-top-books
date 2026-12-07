@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 74,
+      "artistName": "Jussi Adler-Olsen",
+      "id": "1461471336",
+      "name": "Opfer 2117",
+      "releaseDate": "2019-10-10",
+      "kind": "books",
+      "artistId": "341249606",
+      "artistUrl": "https://books.apple.com/de/author/jussi-adler-olsen/id341249606",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e8/cd/a1/e8cda172-45a7-ee02-1a43-c24d429b68d8/1029789318.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/opfer-2117/id1461471336"
+    }
+  ]
+}

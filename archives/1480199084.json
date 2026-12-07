@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 37,
+      "artistName": "Nicolas Beuglet",
+      "id": "1480199084",
+      "name": "L'île du Diable",
+      "releaseDate": "2019-09-19",
+      "kind": "books",
+      "artistId": "1152383438",
+      "artistUrl": "https://books.apple.com/fr/author/nicolas-beuglet/id1152383438",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cf/0c/be/cf0cbe69-ff15-9744-a2ff-8a62b0fb6214/9782374481357.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/l%C3%AEle-du-diable/id1480199084"
+    }
+  ]
+}

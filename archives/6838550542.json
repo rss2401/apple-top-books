@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 96,
+      "artistName": "OTOSAMA",
+      "id": "6838550542",
+      "name": "戦姫サバイバルサガ (6) -異世界の運命をかけた無人島フジュン異性交遊-",
+      "releaseDate": "2026-12-07",
+      "kind": "books",
+      "artistId": "1050560327",
+      "artistUrl": "https://books.apple.com/jp/author/otosama/id1050560327",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/81/e4/6081e41a-aa43-df16-f37e-9e95555502c3/04972311A27007500000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E6%88%A6%E5%A7%AB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%E3%82%B5%E3%82%AC-6-%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%AE%E9%81%8B%E5%91%BD%E3%82%92%E3%81%8B%E3%81%91%E3%81%9F%E7%84%A1%E4%BA%BA%E5%B3%B6%E3%83%95%E3%82%B8%E3%83%A5%E3%83%B3%E7%95%B0%E6%80%A7%E4%BA%A4%E9%81%8A/id6838550542"
+    }
+  ]
+}

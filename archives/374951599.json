@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 31,
+      "artistName": "Ken Follett",
+      "id": "374951599",
+      "name": "Die Nadel",
+      "releaseDate": "2009-03-17",
+      "kind": "books",
+      "artistId": "41828779",
+      "artistUrl": "https://books.apple.com/de/author/ken-follett/id41828779",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/17/d1/ca/17d1cad7-5284-fdef-606e-35bc96d15a04/9783838700601.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10047",
+          "name": "Historische Romane",
+          "url": "https://itunes.apple.com/de/genre/id10047"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-nadel/id374951599"
+    }
+  ]
+}

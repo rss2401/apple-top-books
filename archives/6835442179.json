@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 66,
+      "artistName": "小林有吾",
+      "id": "6835442179",
+      "name": "アオアシ 異邦のひと【単話】",
+      "releaseDate": "2026-11-20",
+      "kind": "books",
+      "artistId": "1003698216",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%B0%8F%E6%9E%97%E6%9C%89%E5%90%BE/id1003698216",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6c/8f/e7/6c8fe7eb-43d5-adec-1bdb-4b0c55911bee/BT000251853800100101900203.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "50000087",
+          "name": "スポーツ",
+          "url": "https://itunes.apple.com/jp/genre/id50000087"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E7%95%B0%E9%82%A6%E3%81%AE%E3%81%B2%E3%81%A8-%E5%8D%98%E8%A9%B1/id6835442179"
+    }
+  ]
+}

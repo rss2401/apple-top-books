@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202611",
+      "month": "202612",
       "country": "de",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 61,
+      "rank": 39,
       "artistName": "Joachim Sauer",
       "id": "6761735995",
       "name": "Mein richtiges Leben",
@@ -14,7 +14,7 @@
       "kind": "books",
       "artistId": "1154489744",
       "artistUrl": "https://books.apple.com/de/author/joachim-sauer/id1154489744",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/57/af/21/57af217a-9565-75a7-c89b-9dc34555384f/1064611344.jpg/100x164bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a1/cb/9e/a1cb9e50-d953-dd78-4af2-8123b2511d20/1064611344.jpg/100x164bb.png",
       "genres": [
         {
           "genreId": "9008",

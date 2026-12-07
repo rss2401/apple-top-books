@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 46,
+      "artistName": "Jojo Moyes",
+      "id": "576975827",
+      "name": "Ein ganzes halbes Jahr",
+      "releaseDate": "2013-03-21",
+      "kind": "books",
+      "artistId": "252160838",
+      "artistUrl": "https://books.apple.com/de/author/jojo-moyes/id252160838",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6d/92/49/6d9249f6-3df9-4e75-2c70-4d8a6c605b43/1019068111.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/ein-ganzes-halbes-jahr/id576975827"
+    }
+  ]
+}

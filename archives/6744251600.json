@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "Jenny Colgan",
+      "id": "6744251600",
+      "name": "Die geheime Weihnachtsbibliothek",
+      "releaseDate": "2025-10-02",
+      "kind": "books",
+      "artistId": "276578850",
+      "artistUrl": "https://books.apple.com/de/author/jenny-colgan/id276578850",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/a1/1c/caa11c28-75cf-4add-4c42-57d025367aa4/9783492611060.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Familienbelletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-geheime-weihnachtsbibliothek/id6744251600"
+    }
+  ]
+}

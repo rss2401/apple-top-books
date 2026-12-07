@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 96,
+      "artistName": "Blake Pierce",
+      "id": "6456609339",
+      "name": "Wenn du mein bist (Ein Finn-Wright-FBI-Thriller – Band 1)",
+      "releaseDate": "2024-01-22",
+      "kind": "books",
+      "artistId": "1061299863",
+      "artistUrl": "https://books.apple.com/de/author/blake-pierce/id1061299863",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/45/62/4a/45624a96-dc2b-626c-1e8d-52db10bee935/When_You_re_Mine--German--Cover.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/wenn-du-mein-bist-ein-finn-wright-fbi-thriller-band-1/id6456609339"
+    }
+  ]
+}

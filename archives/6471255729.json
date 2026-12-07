@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 97,
+      "artistName": "Bill Bryson",
+      "id": "6471255729",
+      "name": "Eine kurze Geschichte von fast allem",
+      "releaseDate": "2024-05-22",
+      "kind": "books",
+      "artistId": "2024192",
+      "artistUrl": "https://books.apple.com/de/author/bill-bryson/id2024192",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/63/fb/f7/63fbf78a-47e9-5234-479d-bd2865629936/9783641317256.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10088",
+          "name": "Natur",
+          "url": "https://itunes.apple.com/de/genre/id10088"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9019",
+          "name": "Wissenschaft und Natur",
+          "url": "https://itunes.apple.com/de/genre/id9019"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/eine-kurze-geschichte-von-fast-allem/id6471255729"
+    }
+  ]
+}
