@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "9,99 €",
+      "trackCensoredName": "Save Us",
+      "artistViewUrl": "https://books.apple.com/de/artist/mona-kasten/936264288?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/save-us/id1289601611?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d4/82/68/d48268a1-4e46-02f1-6965-541e49e6f0f5/9783736306752.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d4/82/68/d48268a1-4e46-02f1-6965-541e49e6f0f5/9783736306752.jpg/100x100bb.jpg",
+      "artistIds": [
+        936264288
+      ],
+      "artistId": 936264288,
+      "artistName": "Mona Kasten",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "New Adult-Liebesromane",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Liebesromane für Jugendliche"
+      ],
+      "price": 9.99,
+      "releaseDate": "2018-08-31T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "11040",
+        "11165",
+        "11177",
+        "11194"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<i>Können sie sich retten? Oder werden sie sich gegenseitig zerstören? <br /></i><br /><br /><i><br /></i>Ruby steht unter Schock: Sie wurde vom Maxton-Hall-College suspendiert. Und das Schlimmste: Alles deutet darauf hin, dass niemand anders als James dafür verantwortlich ist. Ruby kann es nicht glauben - nicht nach allem, was sie gemeinsam durchgestanden haben. Sie dachte, dass sie den wahren James kennengelernt hat: den, der Träume hat, den, der sie zum Lachen bringt und ihr Herz mit einem einzigen Blick schneller schlagen lässt. Doch während Ruby dafür kämpft, trotz allem ihren Abschluss machen zu können, droht James einmal mehr unter den Verpflichtungen gegenüber seiner Familie zu zerbrechen. Und die beiden müssen sich fragen, ob die Welten, in denen sie leben, nicht vielleicht doch zu verschieden sind ... <br /><br />\"<i>Save Me</i> hat all das, was ich an Büchern liebe, und noch viel mehr.\" <b>Sarah-liest </b><br /><br />\"Gefühlvoll, mitreißend, voller Liebe.\" <b>Nichtohnebuch </b><br /><br />Das große Finale der mitreißenden Liebesgeschichte von Ruby und James!",
+      "trackId": 1289601611,
+      "trackName": "Save Us",
+      "averageUserRating": 4.5,
+      "userRatingCount": 1272,
+      "country": "DEU"
+    }
+  ]
+}

@@ -10,7 +10,6 @@
       "artistIds": [
         700764574
       ],
-      "artistName": "M. Lee Prescott",
       "artistId": 700764574,
       "genres": [
         "Romantic Suspense",
@@ -18,22 +17,23 @@
         "Romance",
         "Mysteries & Thrillers"
       ],
-      "releaseDate": "2013-12-05T08:00:00Z",
-      "kind": "ebook",
-      "currency": "USD",
-      "description": "What safer haven could there be than a Quaker boarding school in a tiny New England coastal village?&#xa0; What secrets lie beneath its serene and quiet beauty? &#xa0;<br /><br />\nOut of the blue, the campus is laid open, the peace of Old Harbor Friends shattered by the murder of lascivious, comptroller, Milt Wickie.&#xa0; Wickie is discovered in his office, a scrimshaw knife protruding from his chest, a knife belonging to beloved teacher and grieving widow, Bess Dore. &#xa0;<br /><br />\nInitially a suspect, the forty-two year old, Bess is soon exonerated and jumps headlong into a murder investigation along with old flame, police detective, Roger Demaris, and Harry Winthrop, an amateur sleuth, prolific writer, and the son of the school’s wealthiest patron. &#xa0;<br /><br />\nWill Bess find romance along the way, giving her heart to the gruff police officer, who still adores her, or to the fly-by-night, but charming Harry who is clearly smitten?&#xa0; Will the killer strike again?&#xa0; Will the silence and calm of the 200-year old Friends school ever again be restored?&#xa0; &#xa0; &#xa0; &#xa0;",
-      "formattedPrice": "Free",
+      "artistName": "M. Lee Prescott",
       "genreIds": [
         "10061",
         "38",
         "9003",
         "9032"
       ],
-      "price": 0,
-      "trackId": 774978477,
       "trackName": "A Friend of Silence",
+      "trackId": 774978477,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "What safer haven could there be than a Quaker boarding school in a tiny New England coastal village?&#xa0; What secrets lie beneath its serene and quiet beauty? &#xa0;<br /><br />\nOut of the blue, the campus is laid open, the peace of Old Harbor Friends shattered by the murder of lascivious, comptroller, Milt Wickie.&#xa0; Wickie is discovered in his office, a scrimshaw knife protruding from his chest, a knife belonging to beloved teacher and grieving widow, Bess Dore. &#xa0;<br /><br />\nInitially a suspect, the forty-two year old, Bess is soon exonerated and jumps headlong into a murder investigation along with old flame, police detective, Roger Demaris, and Harry Winthrop, an amateur sleuth, prolific writer, and the son of the school’s wealthiest patron. &#xa0;<br /><br />\nWill Bess find romance along the way, giving her heart to the gruff police officer, who still adores her, or to the fly-by-night, but charming Harry who is clearly smitten?&#xa0; Will the killer strike again?&#xa0; Will the silence and calm of the 200-year old Friends school ever again be restored?&#xa0; &#xa0; &#xa0; &#xa0;",
+      "formattedPrice": "Free",
+      "releaseDate": "2013-12-05T08:00:00Z",
+      "price": 0,
       "averageUserRating": 4.5,
-      "userRatingCount": 337,
+      "userRatingCount": 350,
       "country": "USA"
     },
     {

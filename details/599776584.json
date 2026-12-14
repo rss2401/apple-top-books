@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/us/artist/dave-eggers/7402954?uo=4",
+      "formattedPrice": "$1.99",
+      "artistIds": [
+        7402954
+      ],
+      "trackCensoredName": "A Heartbreaking Work Of Staggering Genius",
+      "trackViewUrl": "https://books.apple.com/us/book/a-heartbreaking-work-of-staggering-genius/id599776584?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/71/67/5a/71675ab7-b7d3-9f11-0ace-e769fbf731d5/9781476737546.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/71/67/5a/71675ab7-b7d3-9f11-0ace-e769fbf731d5/9781476737546.jpg/100x100bb.jpg",
+      "artistId": 7402954,
+      "artistName": "Dave Eggers",
+      "genres": [
+        "Biographies & Memoirs",
+        "Books"
+      ],
+      "price": 1.99,
+      "genreIds": [
+        "9008",
+        "38"
+      ],
+      "releaseDate": "2013-02-12T08:00:00Z",
+      "trackId": 599776584,
+      "trackName": "A Heartbreaking Work Of Staggering Genius",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Pulitzer Prize Finalist</b><br /><br /><b>From the bestselling author of <i>The Circle</i> and <i>The Eyes and the Impossibles</i> comes the “profoundly moving, occasionally angry, and often hilarious” (<i>The New York Times Book Review</i>) memoir chronicling Dave Eggers’s life after losing both of his parents within a span of five weeks.</b><br /><br />When twenty-one-year-old Dave Eggers loses both of his parents within weeks of each other, he suddenly becomes the primary caregiver to his eight-year-old brother, Toph. What follows is a wild, imaginative, and brutally honest coming-of-age memoir about growing up too soon.<br /><br /> Brimming with unconventional humor, poignant reflection, and unique narrative flair, <i>A Heartbreaking Work of Staggering Genius</i> is more than just a memoir. Eggers manages to turn his story of grief into a fearless exploration of what it means to survive, to hold a family together, and tell your story on your own terms.",
+      "averageUserRating": 3.5,
+      "userRatingCount": 163,
+      "country": "USA"
+    }
+  ]
+}

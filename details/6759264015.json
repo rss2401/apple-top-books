@@ -41,28 +41,28 @@
       "artistIds": [
         1447188799
       ],
-      "artistName": "Eliza Carter",
       "artistId": 1447188799,
       "genres": [
         "Historical Romance",
         "Books",
         "Romance"
       ],
-      "releaseDate": "2026-02-16T08:00:00Z",
-      "kind": "ebook",
-      "currency": "USD",
-      "description": "<i>Can Love Survive…When the Lady Lies?</i><br /><br />Lady Victoria Bascombe, Countess of Hadleymere, is broke. &#xa0;Not just the I must sell a few family jewels and spend the season in the country kind of broke, but the I must marry before anyone finds out or pretend I died kind of poverty. &#xa0;She chooses the latter, in a manner of speaking, anyway. &#xa0;She pretends to be a governess, and finds employment in the Highland village of Loch Bana. &#xa0;She is to take charge of the daughter of Laird Haig MacGarron, who also was bestowed with the title of Earl of Kinvarness after the Battle of Waterloo. &#xa0;But he prefers to be called Laird, thank you very much. Nowhere in his advertisement did he mention he was single…and sinfully handsome. &#xa0;<br /><br />Of course, he also feels duped, because he'd been expecting a matronly, grey-haired termagant who would whip his daughter into shape, and instead, what he meets is a lissome, green-eyed, young(ish) woman. &#xa0;One who will not just tame his unruly daughter, Danielle, but who will transform the lives of both father and child with her joyful exuberance. If he allows her to. &#xa0;Once he discovers she's been concealing her real identity, he doesn't know if he can trust her. &#xa0;Danielle's mother betrayed him long ago, and it is not an experience he's willing to undertake again. &#xa0;<br /><br />But when an unknown assailant threatens Victoria's life, Haig is compelled to protect her. &#xa0;He must decide if forgiveness is possible…<br /><br /><i>When the Lady Lies</i>",
-      "formattedPrice": "Free",
+      "artistName": "Eliza Carter",
       "genreIds": [
         "10059",
         "38",
         "9003"
       ],
-      "price": 0,
-      "trackId": 6759264015,
       "trackName": "When the Lady Lies",
+      "trackId": 6759264015,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<i>Can Love Survive…When the Lady Lies?</i><br /><br />Lady Victoria Bascombe, Countess of Hadleymere, is broke. &#xa0;Not just the I must sell a few family jewels and spend the season in the country kind of broke, but the I must marry before anyone finds out or pretend I died kind of poverty. &#xa0;She chooses the latter, in a manner of speaking, anyway. &#xa0;She pretends to be a governess, and finds employment in the Highland village of Loch Bana. &#xa0;She is to take charge of the daughter of Laird Haig MacGarron, who also was bestowed with the title of Earl of Kinvarness after the Battle of Waterloo. &#xa0;But he prefers to be called Laird, thank you very much. Nowhere in his advertisement did he mention he was single…and sinfully handsome. &#xa0;<br /><br />Of course, he also feels duped, because he'd been expecting a matronly, grey-haired termagant who would whip his daughter into shape, and instead, what he meets is a lissome, green-eyed, young(ish) woman. &#xa0;One who will not just tame his unruly daughter, Danielle, but who will transform the lives of both father and child with her joyful exuberance. If he allows her to. &#xa0;Once he discovers she's been concealing her real identity, he doesn't know if he can trust her. &#xa0;Danielle's mother betrayed him long ago, and it is not an experience he's willing to undertake again. &#xa0;<br /><br />But when an unknown assailant threatens Victoria's life, Haig is compelled to protect her. &#xa0;He must decide if forgiveness is possible…<br /><br /><i>When the Lady Lies</i>",
+      "formattedPrice": "Free",
+      "releaseDate": "2026-02-16T08:00:00Z",
+      "price": 0,
       "averageUserRating": 4.5,
-      "userRatingCount": 6,
+      "userRatingCount": 36,
       "country": "USA"
     }
   ]

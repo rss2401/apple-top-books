@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        1163689816
+      ],
+      "trackCensoredName": "Days of Light",
+      "artistViewUrl": "https://books.apple.com/gb/artist/megan-hunter/1163689816?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/days-of-light/id6737473406?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ae/d0/5a/aed05a77-875e-ae5f-6a37-abaf5e56f16d/9781529010176.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ae/d0/5a/aed05a77-875e-ae5f-6a37-abaf5e56f16d/9781529010176.jpg/100x100bb.jpg",
+      "artistId": 1163689816,
+      "artistName": "Megan Hunter",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Romance",
+        "Historical Romance",
+        "Family Fiction & Literature",
+        "LGBTQIA+ Fiction",
+        "Historical Fiction"
+      ],
+      "price": 0.99,
+      "trackId": 6737473406,
+      "trackName": "Days of Light",
+      "releaseDate": "2025-04-17T07:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "9003",
+        "10059",
+        "11050",
+        "10045",
+        "10047"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>‘Think<i> One Day</i> written by (and starring) Virginia Woolf . . . Lyrical and captivating’</b> – <i>The Observer</i><br /><b>‘Radiant, absorbing, sensual’</b> – Joanna Quinn, author of <i>The Whalebone Theatre</i><br /><b>‘Beautiful’ </b>– Sophie Elmhirst, author of <i>Maurice and Maralyn</i><br /><br /><b>From Megan Hunter, author of<i> The End We Start From</i> – now a major film starring Jodie Comer – and taking inspiration from the influential Bloomsbury Group, <i>Days of Light</i> is a sweeping, gorgeous story for fans of <i>Mothering Sunday</i> and <i>The Hours</i>.</b><br /><br />Easter Sunday, 1938. Ivy is nineteen and ready for her life to finally begin. In the idyllic Sussex countryside, her sprawling, bohemian family and their friends gather for lunch, awaiting the arrival of a longed-for guest.<br /><br />It is a single, enchanted afternoon that ends in tragedy.<br /><br />Days later, at a funeral, Ivy is kissed by the man she will marry, and grieves with the woman who will become the love of her life. And this is only the beginning . . .<br /><br />Chronicling six pivotal days across six decades, <i>Days of Light</i> moves through the Second World War and the twentieth century on a radiant journey through a life lived in pursuit of love and in search of an answer.<br /><br /><b>‘Wonderful, luminous’ </b>– Mark Haddon, author of <i>The Curious Incident of the Dog in the Night-Time</i><br /><b>‘The characters stay with you in the best way’ </b>– Sarah Moss, author of <i>Summerwater</i><br /><b>‘Sublime. Wielding tremendous emotional power, it is a novel that is both raw and reverent’ </b>– Hannah Kent, author of <i>Burial Rites</i>",
+      "country": "GBR"
+    }
+  ]
+}

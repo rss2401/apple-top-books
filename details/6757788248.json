@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        403331069
+      ],
+      "artistId": 403331069,
+      "artistName": "Patrick DeWitt",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "History",
+        "Asian History"
+      ],
+      "price": 0.99,
+      "releaseDate": "2026-09-29T07:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "11050",
+        "9015",
+        "10073"
+      ],
+      "trackId": 6757788248,
+      "trackName": "Dodge City",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "LONGLISTED FOR THE GILLER PRIZE 2026<br /><br />‘Playful, charming and warm’ SUNDAY TIMES<br /><br />‘I adored every page’ MAX PORTER<br /><br />‘A rollicking, wise, superb novel’ INDEPENDENT<br /><br />From the Booker-shortlisted author of The Sisters Brothers comes a thrilling novel about a young man on an amphetamine-fuelled cross-country road trip fleeing the Vietnam draft.<br /><br />1967, California. Lee Clarke is a strait-laced twenty-three-year-old, happily in love and ambling along at college until an ill-advised fistfight leads to his expulsion. Soon, he receives his draft notice to serve in the Vietnam War, which forces Lee to make the first political decision of his life: he will leave the country and his girlfriend and head for the Canadian border.<br /><br />He signs up at a drive-away car delivery service, chancing into a new Jaguar bound for the East Coast. Carrying only a single suitcase and a bag of amphetamines, Lee knows he can’t go without saying his goodbyes.<br /><br />In four different towns strung out along the US, Lee visits each member of his family: his father, an alcoholic World War Two veteran; his mother, engaged in a buoyantly manic performance with her shut-in sibling; his heartbroken, misanthropic brother Harry; and finally his twin sister, Grace, a brash, young psychiatric nurse-in-training mired in romantic drama. As Lee makes his stimulated progress across the country, his past keeps rising to meet him. He can’t help but wonder, what will his decision to leave mean for his future?<br /><br />A beautiful, sweeping and raucous portrait of a family in disarray and a country in flux, Dodge City confirms deWitt as one of our most brilliant satirists and a novelist of staggering heart.<br /><br />A TIMES MOST ANTICIPATED BOOK OF 2026<br /><br />‘What a joy! … I will be recommending it all over the place’ NICK HORNBY, author of Cash Out<br /><br />‘Funny, warm-hearted and beautifully written’ THE TIMES<br /><br />‘He is a master of arch dialogue’ GUARDIAN<br /><br />‘A book for anyone who has ever thought their problems could be solved by running away’ NICOLE FLATTERY, author of Nothing Special<br /><br />‘Fizzing with deadpan dialogue and wry observation … every line is a joy’ DAILY MAIL<br /><br />‘Electric, funny, and brilliantly written’ JOHN PATRICK McHUGH, author of Fun and Games<br /><br />‘A witty, heartfelt ride. Dodge City is a supreme delight’ JAMI ATTENBERG, author of All This Could Be Yours<br /><br />‘A portrait of both a family and a nation in crisis’ FINANCIAL TIMES<br /><br />‘Lee’s charm as a character is his Bartleby-like refusal to countenance objections to his objection’ NEW YORK TIMES<br /><br />About the author<br /><br />Patrick deWitt is the author of six novels including The Sisters Brothers, which won the Rogers Writers’ Trust Fiction Prize, the Governor General Literary Award and was shortlisted for the Booker Prize 2011. Born in British Columbia, Canada, he now resides in Portland, Oregon.",
+      "trackCensoredName": "Dodge City",
+      "artistViewUrl": "https://books.apple.com/gb/artist/patrick-dewitt/403331069?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/dodge-city/id6757788248?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4b/88/ff/4b88ff44-7e6f-5bd7-d80d-4f4f12e7fa85/9780008781361.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4b/88/ff/4b88ff44-7e6f-5bd7-d80d-4f4f12e7fa85/9780008781361.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

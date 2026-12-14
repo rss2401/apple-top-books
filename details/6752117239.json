@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        300464392
+      ],
+      "formattedPrice": "£0.99",
+      "artistId": 300464392,
+      "artistName": "Chris Frost",
+      "genres": [
+        "Police Procedural",
+        "Books",
+        "Crime & Thrillers",
+        "Hard-Boiled Mysteries",
+        "Fiction & Literature"
+      ],
+      "price": 0.99,
+      "genreIds": [
+        "10052",
+        "38",
+        "9032",
+        "10050",
+        "9031"
+      ],
+      "releaseDate": "2025-11-06T08:00:00Z",
+      "trackName": "The Christmas Tree Killer",
+      "trackId": 6752117239,
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "This winter, fear comes gift-wrapped.<br /><br />*FROM THE KINDLE TOP 20 BESTSELLING AUTHOR*<br /><br />In the dead of winter, the Pennine Way is treacherous. As snowstorms hit, hikers have been told to stay away. But not everyone has heeded the warning: a lone walker finds a parcel in the snow, addressed to her. But there’s no festive treat inside. Instead? A severed limb.<br /><br />DI Tom Stonem is called in to investigate as more gruesome packages appear under the trees. Each is wrapped like a Christmas present, with tags addressed to local residents. Are the intended recipients of these sinister gifts involved in the bloodshed? Or victims of a killer’s cruel game?<br /><br />As Stonem unwraps the case, the secrets of the forest get ever darker. As December ticks down, it looks like this Christmas, murder is the gift that keeps on giving…<br /><br />PRAISE FOR THE CHRISTMAS TREE KILLER<br /><br />‘Wonderfully grisly, with a cast of suspects firmly on Santa’s naughty list, The Christmas Tree Killer is a festive treat to savour.’ SAM HOLLAND, award-winning author of the Major Crimes series<br /><br />‘Dark, edgy and addictive. This chiller should be under every crime fan's Christmas tree. Please say there will be a third book!’ MICHAEL WOOD, bestselling author of the DCI Matilda Darke series<br /><br />'Hugely entertaining and packed with proper thrills, this is a festive feat of ingenuity, wrapped up in seasonal colours (with an emphasis on the red).' SARAH HILARY, bestselling author of the DI Marnie Rome series<br /><br />'This book is a whole lot of fun from a real talent. Christmas and murder, what more could you want?' STEVE CAVANAGH, bestselling author of the Eddie Flynn series<br /><br />'A beautifully macabre and wildly entertaining seasonal delight … With tight plotting, wry humour and the kind of moreishness a mince pie would be proud of, it’s a winter winner throughout!' ROB PARKER, author of the Ben Bracken series<br /><br />'Packed with thrills throughout, it's a gripping one-read book that will keep you guessing until the final page.' Belfast Telegraph<br /><br />'A fast-paced, festive mystery with macabre twists and a snowy atmosphere.’ Gazette &amp;amp; Herald (Ryedale)<br /><br />'A great Christmas read.' Mystery People <br /><br />'Packed full of twists and turns… this is scary’ Bishop's Stortford Independent<br /><br />REAL READERS LOVE THE CHRISTMAS TREE KILLER!<br /><br />‘An absolute banger of a book. Complex characters that are so well drawn, environments that put shivers down your spine … and most of all another cracking story. I devoured it.’ ★★★★★<br /><br />'A gripping, atmospheric page-turner that keeps you guessing until the final reveal.' ★★★★★<br /><br />‘I loved book 1, The Killer’s Christmas List, so I was looking forward to this. What a great read it was too’ ★★★★★<br /><br />‘It is the right amount of dark and I found this storyline just as gripping as the last.’ ★★★★★<br /><br />'I thoroughly enjoyed this book and would recommend it for a dark winter’s evening with the fire on and a strong drink.' ★★★★★",
+      "trackCensoredName": "The Christmas Tree Killer",
+      "artistViewUrl": "https://books.apple.com/gb/artist/chris-frost/300464392?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-christmas-tree-killer/id6752117239?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3f/e8/ad/3fe8ad87-c9cd-be25-6d67-ae8313752e7c/9780008707682.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3f/e8/ad/3fe8ad87-c9cd-be25-6d67-ae8313752e7c/9780008707682.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 27,
+      "country": "GBR"
+    }
+  ]
+}

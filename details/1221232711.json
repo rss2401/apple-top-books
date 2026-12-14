@@ -42,6 +42,7 @@
       "artistIds": [
         1190962701
       ],
+      "formattedPrice": "Free",
       "artistId": 1190962701,
       "artistName": "Sex Positions Books",
       "genres": [
@@ -50,18 +51,17 @@
         "Health, Mind & Body"
       ],
       "price": 0,
+      "trackId": 1221232711,
+      "trackName": "Sex Tips",
       "genreIds": [
         "10119",
         "38",
         "9025"
       ],
-      "releaseDate": "2017-03-30T07:00:00Z",
-      "trackId": 1221232711,
-      "trackName": "Sex Tips",
       "kind": "ebook",
       "currency": "USD",
       "description": "The hottest sex tips book. Sex tips for guys, girls, threesomes, for kinky sex, and for lasting longer in bed!",
-      "formattedPrice": "Free",
+      "releaseDate": "2017-03-30T07:00:00Z",
       "averageUserRating": 3.5,
       "userRatingCount": 454,
       "country": "USA"

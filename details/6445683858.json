@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        1175123231
+      ],
+      "trackCensoredName": "Last Christmas at Ballyclare",
+      "artistViewUrl": "https://books.apple.com/gb/artist/emily-bell/1175123231?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/last-christmas-at-ballyclare/id6445683858?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/41/ad/d8/41add860-d0ed-a2b7-e4fa-16aabcd18c8b/9781405952682.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/41/ad/d8/41add860-d0ed-a2b7-e4fa-16aabcd18c8b/9781405952682.jpg/100x100bb.jpg",
+      "artistId": 1175123231,
+      "artistName": "Emily Bell",
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "Wholesome Romance",
+        "Holiday Romance"
+      ],
+      "price": 0.99,
+      "trackId": 6445683858,
+      "trackName": "Last Christmas at Ballyclare",
+      "releaseDate": "2023-10-19T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9031",
+        "11050",
+        "11232",
+        "11231"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>GRAB THE JOYOUSLY FESTIVE AND HEART-WARMINGLY ROMANTIC NEW NOVEL FROM EMILY BELL, WINNER OF THE 2023 ROMANTIC NOVELISTS PRIZE</b><br /><br />- - - -<br /><br />After yet another heartbreak, Natasha is flying home for Christmas to Ballyclare, the beautiful old house in the Wicklow hills that's been a constant all her life.<br /><br />She's hoping for family solace, but her mother and sister have their own troubles. Doon is dreading her upcoming wedding to the perfect man, and their mother Aileen is still grieving their father Dan, who disappeared over twenty years ago.<br /><br />Worse still, Aileen has terrible news for the sisters: the house is literally falling down, and will have to be sold.<br /><br />But when a stranger with a family connection to the house knocks on their door, their fortunes start to take a turn.<br /><br />With snow on the hills and magic in the air, is there a chance all three women might lose their hearts this Christmas - <i>and</i> keep their home?<br /><br />- - -<br /><br /><b>PRAISE FOR EMILY BELL:</b><br /><br /><b>‘A refreshing romance filled with holiday spirit and second chances. </b>The descriptions of Dublin at Christmas time alone will leave you longing for your very own trip . . . ‘ - <i>Woman &amp; Home</i><br /><br /><b>‘Cosy up with this fab festive read!’</b> - <i>Sun</i><br /><br /><b>‘The perfect festive treat!</b> I really enjoyed Emily Bell's believable, sympathetic characters and her sensitive and wise writing about friendship and bereavement which deliver richness and depth to a charming love story’ - <i>Kate Eberlen, author of Richard and Judy Pick Miss You</i><br /><br /><b>‘Tremendous fun, with a big heart and gorgeous locations to get lost in</b> -<b> it's the perfect uplifting Christmas read, unashamedly romantic and beautifully written. Emily is this year's Queen of Christmas!</b>’ - <i>Veronica Henry</i><br /><br />Top ten <i>Irish Times </i>bestseller, December 2023",
+      "averageUserRating": 4,
+      "userRatingCount": 28,
+      "country": "GBR"
+    }
+  ]
+}

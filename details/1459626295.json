@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Ein Jahr im Mittelalter",
+      "artistViewUrl": "https://books.apple.com/de/artist/tillmann-bendikowski/415293456?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/ein-jahr-im-mittelalter/id1459626295?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/a6/c9/9c/a6c99c0f-9f00-96f5-ef96-d6864f1304cf/9783641180195.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/a6/c9/9c/a6c99c0f-9f00-96f5-ef96-d6864f1304cf/9783641180195.jpg/100x100bb.jpg",
+      "artistId": 415293456,
+      "genres": [
+        "Europäische Geschichte",
+        "Bücher",
+        "Geschichte",
+        "Gewerbe und Technik",
+        "Medizin",
+        "Sachbücher",
+        "Sozialwissenschaft",
+        "Gesellschaft"
+      ],
+      "price": 17.99,
+      "trackId": 1459626295,
+      "trackName": "Ein Jahr im Mittelalter",
+      "artistIds": [
+        415293456
+      ],
+      "releaseDate": "2019-09-16T07:00:00Z",
+      "genreIds": [
+        "10075",
+        "38",
+        "9015",
+        "9029",
+        "10086",
+        "9002",
+        "10120",
+        "11076"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Eine faszinierende, reich bebilderte Alltagsgeschichte des Mittelalters</b><br /><br />Die Popularität des Mittelalters ist seit vielen Jahren ungebrochen. Es sind die konkreten Dinge des Lebens, die besonders faszinieren: Wie lebten und starben die Menschen? Wie feierten sie, wie zogen sie sich an und was aßen sie? Was taten sie bei Krankheit, wie schützten sie sich vor Hitze und Kälte? Woran glaubten sie, wovor hatten sie Angst, was machte ihnen Mut? Der Autor beschreibt anschaulich und mithilfe zahlreicher farbiger Abbildungen den thematisch in zwölf (Monats-)Kapitel gegliederten Jahreslauf und ermöglicht dem Leser ein unmittelbares Eintauchen in die fremde Welt vor 1000 Jahren.",
+      "formattedPrice": "17,99 €",
+      "artistName": "Tillmann Bendikowski",
+      "averageUserRating": 4,
+      "userRatingCount": 12,
+      "country": "DEU"
+    }
+  ]
+}

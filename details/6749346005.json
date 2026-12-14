@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1749909713
+      ],
+      "artistId": 1749909713,
+      "artistName": "Sophie Stava",
+      "genres": [
+        "Romans noirs",
+        "Livres",
+        "Policier et suspense",
+        "Romans et littérature"
+      ],
+      "price": 6.99,
+      "trackId": 6749346005,
+      "trackName": "LA MENTEUSE - Nouveauté - Best-seller - Thriller domestique",
+      "releaseDate": "2025-10-09T07:00:00Z",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Vous voulez connaître la vérité ? Ce n'est pas à elle qu'il faut la demander.<br /><br />Une menteuse compulsive s'immisce dans la vie d'un couple aisé...<br />Le thriller événement de 2025 enfin traduit en français !<br />En cours d'adaptation en série avec Lindsay Lohan.</b><br /><br />Sloane Caraway est une menteuse. Rien de bien méchant : ses petits mensonges sont inoffensifs, destinés à embellir sa vie tristement banale, comme elle dit. Alors, quand Sloane aperçoit une fillette en larmes dans un parc, elle ne peut pas s'en empêcher : elle dit au (très séduisant) père de l'enfant qu'elle est infirmière et l'aide à retirer un dard d'abeille du pied de sa fille.<br /><br />Grâce à cette rencontre fortuite, Sloane devient la nounou des riches et privilégiés Jay et Violet Lockhart. Ils ont tout : les montres de luxe et les tenues haute couture, la maison new-yorkaise digne d'un magazine déco, la meilleure école privée pour leur fille...<br /><br />Sloane les envie et elle est prête à mentir sur tout, ou presque, pour faire partie de leur famille. Mais à mesure que la liste de ses mensonges s'allonge, le vernis lisse des apparences se craquelle. Et si Sloane n'était pas la seule à mentir ?<br /><br /><b><i>La Menteuse</i></b>, le premier roman de<b>Sophie Stava</b>, est un<b>best-seller</b>dans le monde entier. Il est en cours d'adaptation<b>en série</b>avec<b>Lindsay Lohan</b>.<br /><br />Si vous avez aimé<b><i>Gone Girl</i></b>, vous allez adorer La Menteuse.<br />\" La définition même d'un page-turner ! \" Liane Moriarty, autrice de<i>Big Little Lies</i><br />\" Vous n'êtes pas près d'oublier La Menteuse. \"<i>Booklist</i>",
+      "formattedPrice": "6,99 €",
+      "trackCensoredName": "LA MENTEUSE - Nouveauté - Best-seller - Thriller domestique",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sophie-stava/1749909713?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-menteuse-nouveaut%C3%A9-best-seller-thriller-domestique/id6749346005?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ab/15/da/ab15daa7-05a1-33d1-6c3d-4ec1a999fe61/9782365699877.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ab/15/da/ab15daa7-05a1-33d1-6c3d-4ec1a999fe61/9782365699877.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 47,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£4.99",
+      "artistIds": [
+        1758423300
+      ],
+      "artistId": 1758423300,
+      "artistName": "Daisy Bloom",
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 4.99,
+      "releaseDate": "2026-11-23T08:00:00Z",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "trackId": 6838668283,
+      "trackName": "Frozen Secret: A Spicy Hockey Romance",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "DELILAH<br /><br />Eighteen thousand people were chanting my name when I walked off the stage.<br /><br />I left before the encore. I left my phone, my mother, a world tour and my whole life behind, and I drove north into a blizzard in a borrowed car until the road ran out.<br /><br />I ended up in a snowbank at the bottom of a stranger's drive.<br /><br />He's the only man in America who doesn't know my face.<br /><br />He's six foot four, on crutches, and he barely says a word. He dug me out anyway. Now the roads are closed, the power is out, there's one bed in front of the fire, and for the first time in my life somebody is waiting to hear what I want.<br /><br />I gave him my middle name. I didn't give him the truth.<br /><br />Sooner or later, the whole world is coming up that drive.<br /><br />GRAYSON<br /><br />I don't talk. Not to reporters, not to strangers, not if I can help it. Eleven years ago one word got stuck in my mouth on camera, and the whole internet watched.<br /><br />So I came home to heal a torn hip in my mother's empty house on a frozen lake, where nobody would ask me anything.<br /><br />Then a woman in a sequin dress drove into the snowbank.<br /><br />She talks enough for both of us. She never finishes my sentences. She waits for every word, like she's got all winter.<br /><br />I haven't sung for anyone since I was ten. I sing for her in the dark.<br /><br />Then I turn on the TV and see her face.<br /><br />Everyone on earth is looking for her. Loving her means standing in front of every camera there is and opening my mouth.<br /><br />That's the one thing I've never been able to do.<br /><br />This is the second book in The Lockhart Brothers Series. Reading order:<br /><br />Frozen Desire.<br /><br />Frozen Secret.<br /><br />Frozen Vows.<br /><br />Frozen Promise.<br /><br />Frozen Sin.<br /><br />Frozen Surrender.",
+      "trackCensoredName": "Frozen Secret: A Spicy Hockey Romance",
+      "artistViewUrl": "https://books.apple.com/gb/artist/daisy-bloom/1758423300?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/frozen-secret-a-spicy-hockey-romance/id6838668283?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/f2/c9/1ef2c980-992b-50ee-dc64-b05f78e2d297/6610001570606.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/f2/c9/1ef2c980-992b-50ee-dc64-b05f78e2d297/6610001570606.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

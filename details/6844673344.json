@@ -1,0 +1,35 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        318952872,
+        382347432
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 318952872,
+      "artistName": "Alfred Bekker & A. F. Morland",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 0,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "releaseDate": "2026-12-07T08:00:00Z",
+      "trackId": 6844673344,
+      "trackName": "Gute und böse Cops: Vier Krimis",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Gute und böse Cops: Vier Krimis<br/>\n<br/>\nVon Alfred Bekker und A.F. Morland<br/>\n<br/>\nDieses Buch enthält folgende Krimis:<br/>\n<br/>\nA.F.Morland: FBI – Fünf<br/>\n<br/>\nAlfred Bekker: Ein Killer läuft Amok<br/>\n<br/>\nAlfred Bekker: Killer Angel<br/>\n<br/>\nAlfred Bekker: Eine Zeitmaschine für Schlesien<br/>\n<br/>\nDer Umfang dieser Sammlung entspricht ca. 400 Taschenbuchseiten.<br/>\n<br/>\nKnallharte Ermittler auf den Spuren skrupelloser Verbrecher – vier Krimis von Spitzenautoren.",
+      "trackCensoredName": "Gute und böse Cops: Vier Krimis",
+      "artistViewUrl": "https://books.apple.com/de/artist/alfred-bekker-a-f-morland/318952872?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/gute-und-b%C3%B6se-cops-vier-krimis/id6844673344?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/69/94/fe699488-e107-2bc4-fa3b-ad4d30aa81bd/1070612476.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/69/94/fe699488-e107-2bc4-fa3b-ad4d30aa81bd/1070612476.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

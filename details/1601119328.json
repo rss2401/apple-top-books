@@ -1,0 +1,83 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d3/3f/3a/d33f3a43-6681-43a9-c7e8-d979b95a81ee/dff79125-3911-487f-8d1c-dd6d21750e23_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d3/3f/3a/d33f3a43-6681-43a9-c7e8-d979b95a81ee/dff79125-3911-487f-8d1c-dd6d21750e23_cover_image.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/mary-frame/902823159?uo=4",
+      "trackCensoredName": "Between a Fox and a Hard Place",
+      "formattedPrice": "Free",
+      "trackViewUrl": "https://books.apple.com/us/book/between-a-fox-and-a-hard-place/id1601119328?uo=4",
+      "artistIds": [
+        902823159
+      ],
+      "artistId": 902823159,
+      "artistName": "Mary Frame",
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2022-06-03T07:00:00Z",
+      "trackId": 1601119328,
+      "trackName": "Between a Fox and a Hard Place",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "9031",
+        "11050",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "She’s determined to keep her family home. He won’t let his friend down. Will conflicting interests shatter their chances of happily ever after?\n\nFinley Fox refuses to give up her life’s work. With her family’s cabin rental business at risk of going under, the eldest of five has been laboring for years to care for the property, not to mention her now grown siblings. But when a New York billionaire makes a play for the ailing resort, Finley struggles to resist her attraction to the handsome man sent to secure the deal.\n\nArcher Weston craves stability. With his best buddy since childhood in need of a favor, the lonely businessman heads to the mountains to convince the owner to sell. But his mission hits a hurdle when his heart melts in the presence of the hardworking, beautiful woman.\n\nWith debt and sibling drama piling high, Finley fears that leaning on her irresistible guest for support could end in her own heartbreak. But as their relationship grows and intensifies, Archer is caught between his long-term loyalty and his one shot at finding his forever…\n\nCan this unexpected couple keep both their dreams alive?\n\nBetween a Fox and a Hard Place is the first book in the Fox Family romantic comedy series. If you like swoon-worthy men, witty dialogue, and enemies-to-lovers antics, then you’ll adore this sweet and steamy tale.\n\nBuy Between a Fox and a Hard Place to find love in a small town today!",
+      "averageUserRating": 4.5,
+      "userRatingCount": 904,
+      "country": "USA"
+    },
+    {
+      "formattedPrice": "Free",
+      "artistViewUrl": "https://books.apple.com/gb/artist/mary-frame/902823159?uo=4",
+      "artistIds": [
+        902823159
+      ],
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2022-06-03T07:00:00Z",
+      "trackId": 1601119328,
+      "trackName": "Between a Fox and a Hard Place",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "9031",
+        "11050",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "She’s determined to keep her family home. He won’t let his friend down. Will conflicting interests shatter their chances of happily ever after?\n\nFinley Fox refuses to give up her life’s work. With her family’s cabin rental business at risk of going under, the eldest of five has been laboring for years to care for the property, not to mention her now grown siblings. But when a New York billionaire makes a play for the ailing resort, Finley struggles to resist her attraction to the handsome man sent to secure the deal.\n\nArcher Weston craves stability. With his best buddy since childhood in need of a favor, the lonely businessman heads to the mountains to convince the owner to sell. But his mission hits a hurdle when his heart melts in the presence of the hardworking, beautiful woman.\n\nWith debt and sibling drama piling high, Finley fears that leaning on her irresistible guest for support could end in her own heartbreak. But as their relationship grows and intensifies, Archer is caught between his long-term loyalty and his one shot at finding his forever…\n\nCan this unexpected couple keep both their dreams alive?\n\nBetween a Fox and a Hard Place is the first book in the Fox Family romantic comedy series. If you like swoon-worthy men, witty dialogue, and enemies-to-lovers antics, then you’ll adore this sweet and steamy tale.\n\nBuy Between a Fox and a Hard Place to find love in a small town today!",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d3/3f/3a/d33f3a43-6681-43a9-c7e8-d979b95a81ee/dff79125-3911-487f-8d1c-dd6d21750e23_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d3/3f/3a/d33f3a43-6681-43a9-c7e8-d979b95a81ee/dff79125-3911-487f-8d1c-dd6d21750e23_cover_image.jpg/100x100bb.jpg",
+      "trackCensoredName": "Between a Fox and a Hard Place",
+      "trackViewUrl": "https://books.apple.com/gb/book/between-a-fox-and-a-hard-place/id1601119328?uo=4",
+      "artistId": 902823159,
+      "artistName": "Mary Frame",
+      "averageUserRating": 4,
+      "userRatingCount": 101,
+      "country": "GBR"
+    }
+  ]
+}

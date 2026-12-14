@@ -2,17 +2,17 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "La Meute. Enquête sur la France Insoumise de Jean-Luc Mélenchon",
+      "artistViewUrl": "https://books.apple.com/fr/artist/olivier-p%C3%A9rou-charlotte-bela%C3%AFch/1648276159?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-meute-enqu%C3%AAte-sur-la-france-insoumise-de-jean-luc/id6745562318?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/94/09/7a/94097a73-67ec-ce26-e1e2-9db5a7e07f94/9782080428752.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/94/09/7a/94097a73-67ec-ce26-e1e2-9db5a7e07f94/9782080428752.jpg/100x100bb.jpg",
-      "artistViewUrl": "https://books.apple.com/fr/artist/olivier-p%C3%A9rou-charlotte-bela%C3%AFch/1648276159?uo=4",
-      "trackCensoredName": "La Meute. Enquête sur la France Insoumise de Jean-Luc Mélenchon",
-      "formattedPrice": "3,99 €",
-      "trackViewUrl": "https://books.apple.com/fr/book/la-meute-enqu%C3%AAte-sur-la-france-insoumise-de-jean-luc/id6745562318?uo=4",
       "artistIds": [
         1648276159,
         1812936432
       ],
-      "artistId": 1648276159,
+      "price": 3.99,
       "artistName": "Olivier Pérou & Charlotte Belaïch",
       "genres": [
         "Science politique",
@@ -21,10 +21,10 @@
         "Professionnel et technique",
         "Droit"
       ],
-      "price": 3.99,
-      "releaseDate": "2025-05-07T07:00:00Z",
-      "trackId": 6745562318,
+      "artistId": 1648276159,
       "trackName": "La Meute. Enquête sur la France Insoumise de Jean-Luc Mélenchon",
+      "trackId": 6745562318,
+      "releaseDate": "2025-05-07T07:00:00Z",
       "genreIds": [
         "11264",
         "38",

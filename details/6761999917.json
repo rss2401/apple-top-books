@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "20,99 €",
+      "trackCensoredName": "Das habe ich wegen dir getan",
+      "artistViewUrl": "https://books.apple.com/de/artist/john-lanchester/114003976?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-habe-ich-wegen-dir-getan/id6761999917?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/f6/9d/ddf69d95-041d-c221-401c-5012a7664eab/1065290916.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/f6/9d/ddf69d95-041d-c221-401c-5012a7664eab/1065290916.jpg/100x100bb.jpg",
+      "artistIds": [
+        114003976
+      ],
+      "artistId": 114003976,
+      "artistName": "John Lanchester",
+      "genres": [
+        "Literarische Belletristik",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 20.99,
+      "releaseDate": "2026-09-12T07:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>»Diese Rachekomödie ist ein großer Spaß und ein genial konstruierter Pageturner.« The Bookseller<br /></b>Was tust du, wenn du entdeckst, dass jemand deine Ehe in eine Netflix-Serie verwandelt hat? Zwischen Drehbuchautorin Phoebe und ihrem vermeintlichen Opfer Kate entspinnt sich ein Kampf, den nur eine von ihnen gewinnen kann. Bestsellerautor John Lanchester entwirft eine funkenschlagende Rachekomödie, die Macht, Privilegien und Doppelmoral zwischen Boomern und Millennials verhandelt.<br /><br />Kate lebt mit ihrem Ehemann Jack seit Jahrzehnten den Traum gut situierter Großstädter. Doch als eine Serie zum Megahit wird, verwandelt sich ihr Leben in einen Albtraum. Denn \"Betrug\" verhandelt intime Details ihrer eigenen Ehe. Kate will herausfinden, wer versucht, ihr Leben zu zerstören. Und warum.&#xa0;Phoebe ist die begehrteste junge Autorin der Stadt. Ihre Streaming-Serie bricht mit Tabus, ist amoral und voyeuristisch und trifft damit den Nerv der Zeit. Doch auf dem Höhepunkt ihres Erfolges scheint ihr privates Glück mit einem Mal zu kippen …<b>&#xa0;</b><br /><br />Der neue Roman von Bestsellerautor John Lanchester ist eine brillante Rachekomödie aus der Mitte unserer Gesellschaft. Ein bitterböser und hochkomischer Generationenroman über zwei sehr unterschiedliche Frauen, die sich ein atemloses Duell liefern.<br /><br />\"Es ist grandios geschrieben, beschreibt unfassbar treffend Umgangsweisen und Verbrechen unserer modernen Zeiten und wird zum Schluss sehr, sehr böse.\" Annemarie Stoltenberg, NDR Kultur",
+      "trackId": 6761999917,
+      "trackName": "Das habe ich wegen dir getan",
+      "country": "DEU"
+    }
+  ]
+}

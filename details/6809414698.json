@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£1.99",
+      "artistIds": [
+        497953372
+      ],
+      "artistId": 497953372,
+      "artistName": "Jan Lucassen",
+      "genres": [
+        "World History",
+        "Books",
+        "History"
+      ],
+      "price": 1.99,
+      "releaseDate": "2021-07-13T07:00:00Z",
+      "genreIds": [
+        "10080",
+        "38",
+        "9015"
+      ],
+      "trackId": 6809414698,
+      "trackName": "The Story of Work",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The first truly global history of work, an upbeat assessment from the age of the hunter-gatherer to the present day</b><br /><b>\"Beginning in the hunting-and-gathering past, this long view of work shows how little has changed over millennia. Progressing through the rise of cities, wages and markets for labour, it traces a perennial cycle of injustice and resistance—and the age-old desire for more.\"—<i>The Economist,</i> \"Best Books of 2021\"</b><br /><b>\"Absolutely fascinating. . . . Lucassen's own compassion shines through this magisterial book.\"—Christina Patterson, </b><i><b>The Guardian</b></i><br />\n   We work because we have to, but also because we like it: from hunting-gathering more than 700,000 years ago to the present era of zoom meetings, humans have always worked to make the world around them serve their needs.\n  <br />\n   Jan Lucassen provides an inclusive history of humanity's busy labor throughout the ages. Spanning China, India, Africa, the Americas, and Europe, Lucassen looks at the ways in which humanity organizes work: in the household, the tribe, the city, and the state. He examines how labor is split between men, women, and children; the watershed moment of the invention of money; the collective action of workers; and the impact of migration, slavery, and the idea of leisure.\n  <br />\n   From peasant farmers in the first agrarian societies to the precarious existence of today's gig workers, this surprising account of both cooperation and subordination at work throws essential light on the opportunities we face today.",
+      "trackCensoredName": "The Story of Work",
+      "artistViewUrl": "https://books.apple.com/gb/artist/jan-lucassen/497953372?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-story-of-work/id6809414698?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a3/78/27/a378278b-193b-8955-75ff-77b502eaf8ba/1068404852.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a3/78/27/a378278b-193b-8955-75ff-77b502eaf8ba/1068404852.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

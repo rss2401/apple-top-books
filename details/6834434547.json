@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "G. F. Unger Sonder-Edition 361",
+      "artistViewUrl": "https://books.apple.com/de/artist/g-f-unger/609482092?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/g-f-unger-sonder-edition-361/id6834434547?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4d/4a/b0/4d4ab0b2-8516-420f-f958-3d5b4bf8197c/9783819805622.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4d/4a/b0/4d4ab0b2-8516-420f-f958-3d5b4bf8197c/9783819805622.jpg/100x100bb.jpg",
+      "artistId": 609482092,
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Action und Abenteuer",
+        "Historische Romane",
+        "Krimis und Thriller",
+        "Klassiker"
+      ],
+      "price": 2.49,
+      "trackId": 6834434547,
+      "trackName": "G. F. Unger Sonder-Edition 361",
+      "artistIds": [
+        609482092
+      ],
+      "releaseDate": "2026-12-12T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10039",
+        "10047",
+        "9032",
+        "10042"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Als ich den Eingang der Schlucht erreichte, wusste ich ziemlich genau, was mich erwartete. Es war eine Sackschlucht. Ich war hinter einem Burschen her, der sich bei uns in Golden Egg für seine rasche Flucht das beste Pferd ausgesucht hatte. Es war mein Pinto gewesen, und so musste ich ihm auf dem zweitbesten Pferd der Stadt folgen. Deshalb wurde sein Vorsprung immer größer.<br /><br />Einige Male wollte ich schon aufgeben. Doch gegen Ende des zweiten Tages sah ich die Fährte der Apachen. Sie waren zufällig auf die Spur des Flüchtlings gestoßen und folgten ihr jetzt beharrlich wie ein Rudel Wölfe einem kranken Rind.",
+      "formattedPrice": "2,49 €",
+      "artistName": "G. F. Unger",
+      "country": "DEU"
+    }
+  ]
+}

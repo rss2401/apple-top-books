@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6800474551
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "genres": [
+        "Romantische Thriller",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "price": 0,
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "trackId": 6844412987,
+      "trackName": "Viper: Eine Dark Mafia Romance",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "MILA<br /><br />Als ich zwölf war, öffnete ein junger Mann mit Blut an den Händen den Schrank, in dem ich mich versteckte, sah mich direkt an und legte einen Finger an die Lippen.<br /><br />Dann schloss er die Tür. Dann kam der Rauch.<br /><br />Seitdem habe ich jeden einzelnen Tag damit verbracht, die Frau zu werden, die ihn dafür bezahlen lässt.<br /><br />Jetzt habe ich einen neuen Namen, eine makellose Vergangenheit und einen Job in seinem gläsernen Tower, wo ich die Stiftung leite, die sein Imperium sauber hält. Ich muss nur lächeln, gut lügen und nah genug an ihn herankommen, um ihm alles zu nehmen.<br /><br />Ich bin gekommen, um Aleksandr Morozov zu zerstören. Ich hatte nie vor, ihn zu wollen.<br /><br />Aber er sieht zu viel. Er beobachtet meine Hände, wenn ich lüge. Er zieht mir die Nadeln einzeln aus dem Haar und stellt die Fragen, die sich nie jemand zu stellen getraut hat.<br /><br />Und jedes Mal, wenn ich mich von ihm berühren lasse, vergesse ich, wer von uns beiden die Waffe ist.<br /><br />ALEKSANDR<br /><br />Sie kam in mein Büro mit einem makellosen Lebenslauf, einem wunderschönen Lächeln und einer Lüge in jedem Satz.<br /><br />Ich habe sie auf der Stelle eingestellt.<br /><br />Sie will etwas von mir. Mein Geld. Meine Geheimnisse. Meinen Kopf. Was genau, ist mir egal. Ich will die Frau unter der Politur, und ich werde sie bekommen, Lüge für Lüge, bis sie mir die letzte selbst in die Hand legt.<br /><br />Ich führe die gefürchtetste Bratva New Yorks. Mir gehören Richter, Senatoren und die Hälfte der Schiffe im Hafen. Alles, was ich liebe, richte ich zugrunde, also liebe ich nicht. Ich behalte.<br /><br />Sie gehört jetzt mir, ganz egal, weshalb sie gekommen ist.<br /><br />Und der nächste Mann, der Hand an sie legt, verliert sie.<br /><br />Dies ist der erste Band der Reihe „The Vipers in Velvet“. Reihenfolge:<br /><br />Viper.<br /><br />Venom.<br /><br />Vow.",
+      "trackCensoredName": "Viper: Eine Dark Mafia Romance",
+      "artistViewUrl": "https://books.apple.com/de/artist/alice-fox/6800474551?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/viper-eine-dark-mafia-romance/id6844412987?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/ea/75/95ea7527-9089-f7ac-9dbc-0b24df210500/6610001645557.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/ea/75/95ea7527-9089-f7ac-9dbc-0b24df210500/6610001645557.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

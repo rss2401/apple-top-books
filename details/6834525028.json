@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£6.49",
+      "artistIds": [
+        6834525043
+      ],
+      "trackCensoredName": "Fated to My Vampire Lord",
+      "artistViewUrl": "https://books.apple.com/gb/artist/jane-above-story/6834525043?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/fated-to-my-vampire-lord/id6834525028?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f4/d9/97/f4d997b9-ffc5-04f2-c35c-3006cab6202b/6610001537319.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f4/d9/97/f4d997b9-ffc5-04f2-c35c-3006cab6202b/6610001537319.jpg/100x100bb.jpg",
+      "artistId": 6834525043,
+      "artistName": "Jane Above Story",
+      "genres": [
+        "Paranormal Romance",
+        "Books",
+        "Romance"
+      ],
+      "price": 6.49,
+      "trackId": 6834525028,
+      "trackName": "Fated to My Vampire Lord",
+      "releaseDate": "2026-11-06T08:00:00Z",
+      "genreIds": [
+        "10058",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Mira Hale was adopted, overlooked, and a wolf girl who didn't shift on time. Damon Voss was cold, untouchable, and a vampire heir destined to rule the world his family built. When circumstances lead them into a public “fake relationship,” they must navigate one year, one deal, and a thousand eyes together. In a world where wolves hide, vampires dominate, and humans are nearly extinct, can a wolfless girl and a vampire lord navigate the rules of love and power without losing themselves?",
+      "country": "GBR"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        380134466
+      ],
+      "artistId": 380134466,
+      "artistName": "L. A. Witt",
+      "genres": [
+        "Romance",
+        "Livres",
+        "Romance contemporaine",
+        "Romance LGBTQIA+"
+      ],
+      "price": 7.49,
+      "trackId": 6449238761,
+      "trackName": "Relation Interdite",
+      "releaseDate": "2023-05-16T07:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057",
+        "11043"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Alors qu'il s'ennuie à mourir au cours d'une réunion, Jon Mc Neill s'amuse avec une application de rencontres coquines sur son téléphone. Soudain, l'application trouve un autre utilisateur correspondant à son profil… à deux mètres de distance. Brusquement, Jon se retrouve connecté avec quelqu'un dépassant largement son niveau de vie : le promoteur immobilier millionnaire Rick Pierce.<br /><br />L'application ne s'est pas trompée. Ils se correspondent parfaitement. Jon est un dominant, Rick est un soumis et ils aiment tous les deux le bondage. Les deux hommes sont tous les deux dans la quarantaine, savent ce qu'ils veulent dans la chambre et apprécient les belles choses. Et le meilleur de tout ça ? Ils sont aussi en phase en dehors de la chambre à coucher.<br /><br />Mais garder le secret sur une relation de travail n'est pas facile. Lorsque la vérité éclate, Jon est certain d'être congédié. À la place, il se retrouve emberlificoté dans un plus grand bazar.<br /><br />Ce livre parle de deux hommes qui ont seulement rêvé de ce type de sexe, littéralement et figurativement, de machines de sexe, d'yeux bandés, d'un soumis puni pendant une réunion d'affaires, d'assez de corde pour entraver un millionnaire dominé et d'un marathon Golden Girls[1].<br /><br />Cet ebook contient des scènes sexuellement explicites et homoérotiques, une relation BDSM et un langage adulte, ce qui peut être considéré comme offensant pour certains lecteurs.",
+      "formattedPrice": "7,49 €",
+      "trackCensoredName": "Relation Interdite",
+      "artistViewUrl": "https://books.apple.com/fr/artist/l-a-witt/380134466?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/relation-interdite/id6449238761?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/9d/17/ea/9d17eaae-9481-d990-f3bd-17d31d15b9bd/0001076034.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/9d/17/ea/9d17eaae-9481-d990-f3bd-17d31d15b9bd/0001076034.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

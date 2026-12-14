@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Eisfieber",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett-till-r-lohmeyer-christel-rost/41828779?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/eisfieber/id384744754?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/ae/bc/f1aebc74-acf5-6994-e2eb-6026dc238271/9783838703459.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/ae/bc/f1aebc74-acf5-6994-e2eb-6026dc238271/9783838703459.jpg/100x100bb.jpg",
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        41828779,
+        373651364,
+        373651376
+      ],
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Polizeiromane",
+        "Belletristik und Literatur",
+        "Weibliche Spürnasen"
+      ],
+      "price": 4.99,
+      "artistId": 41828779,
+      "artistName": "Ken Follett, Till R. Lohmeyer & Christel Rost",
+      "releaseDate": "2010-07-13T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "9031",
+        "10055"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein tödliches Virus verschwindet aus einem privaten Forschungslabor. Für die junge Sicherheitschefin Toni Gallo ist dies eine Katastrophe. Sie ahnt nicht, dass der Dieb aus dem engsten Kreis um den Firmengründer Stanley Oxenford kommt. In dessen verschneitem Landhaus im schottischen Hochland entbrennt ein dramatischer Kampf, bei dem mehr auf dem Spiel steht als ein einzelnes Leben ...",
+      "trackName": "Eisfieber",
+      "trackId": 384744754,
+      "averageUserRating": 4,
+      "userRatingCount": 313,
+      "country": "DEU"
+    }
+  ]
+}

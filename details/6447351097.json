@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£2.99",
+      "artistIds": [
+        300464392
+      ],
+      "artistId": 300464392,
+      "artistName": "Chris Frost",
+      "genres": [
+        "Police Procedural",
+        "Books",
+        "Crime & Thrillers",
+        "Fiction & Literature",
+        "Hard-Boiled Mysteries"
+      ],
+      "price": 2.99,
+      "releaseDate": "2023-11-23T08:00:00Z",
+      "genreIds": [
+        "10052",
+        "38",
+        "9032",
+        "9031",
+        "10050"
+      ],
+      "trackId": 6447351097,
+      "trackName": "The Killer’s Christmas List",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "All they want for Christmas is you . . .<br /><br />'This should be on every crime reader’s Christmas wish list’ CHRIS WHITAKER, bestselling author of We Begin at the End<br /><br />*THIS WINTER'S MOST CHILLING KINDLE TOP 20 AND AUDIBLE TOP 10 BESTSELLER*<br /><br />*<br /><br />In the picturesque village of Kibblesworth, DI Tom Stonem is dreaming of a quiet Christmas alone.<br /><br />But in the shadow of the Angel of the North, a body lies waiting. The dead man is posed with a child’s Christmas list in his pocket, and the first mysterious item – 1. No angel – is crossed off.<br /><br />When a second body is found – a woman, stabbed in the abdomen after her work Christmas do – Stonem is convinced there’s a grim connection between the crime scenes and the seemingly innocent list. 2. Red partee dress. Could this be a murderer’s twisted code?<br /><br />As a blizzard rages in the Tyne &amp;amp; Wear countryside, the body count is snowballing. Can Stonem stop the killer before they get everyone on their Christmas list?<br /><br />An anti-cosy Christmas crime novel for fans of The Killer in the Snow and One by One.<br /><br />*<br /><br />‘A brilliant premise and a very clever ending – I would dash through the snow to buy this!’ SUSI HOLLIDAY, bestselling author of The Hike<br /><br />‘As twisty as the tangled ball of Christmas tree lights in your attic' CALLUM McSORLEY, award-winning author of Squeaky Clean<br /><br />‘Completely fooled me … I am in awe of Chris Frost's plotting skills. Loved it' JO CALLAGHAN, author of In the Blink of an Eye<br /><br />‘A fiendishly clever mystery guaranteed to give you the chills this Christmas!’ LESLEY KARA, bestselling author of The Rumour<br /><br />‘Absolutely loved The Killer's Christmas List … Written with the precision of a scalpel yet emotionally layered’ LOUISE SWANSON, author of End of Story<br /><br />About the author<br /><br />Chris Frost grew up in Northern Ireland and now lives in the appropriately-named Marple. He is the author of ten crime books, including the Erika Piper trilogy and The Stonebridge Mysteries. He is a scriptwriter, and a regular voice on The Blood Brothers Podcast and Friends Of The North. He is a fan of football, heavy metal and dogs.",
+      "trackCensoredName": "The Killer’s Christmas List",
+      "artistViewUrl": "https://books.apple.com/gb/artist/chris-frost/300464392?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-killers-christmas-list/id6447351097?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/06/b1/23/06b123ce-1395-76df-e482-db017813a160/9780008616304.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/06/b1/23/06b123ce-1395-76df-e482-db017813a160/9780008616304.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 38,
+      "country": "GBR"
+    }
+  ]
+}

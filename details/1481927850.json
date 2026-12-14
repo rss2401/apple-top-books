@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/us/artist/mike-parker-pearson-the-stonehenge-riverside-project/493991962?uo=4",
+      "formattedPrice": "$1.99",
+      "artistIds": [
+        493991962,
+        1481927853
+      ],
+      "trackCensoredName": "Stonehenge - A New Understanding",
+      "trackViewUrl": "https://books.apple.com/us/book/stonehenge-a-new-understanding/id1481927850?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/08/56/d2085698-d12b-85ee-c9d2-93d0ca418630/1067252989.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/08/56/d2085698-d12b-85ee-c9d2-93d0ca418630/1067252989.jpg/100x100bb.jpg",
+      "artistId": 493991962,
+      "artistName": "Mike Parker Pearson & The Stonehenge Riverside Project",
+      "genres": [
+        "Archaeology",
+        "Books",
+        "Nonfiction",
+        "Social Science",
+        "History",
+        "Ancient History"
+      ],
+      "price": 1.99,
+      "genreIds": [
+        "11071",
+        "38",
+        "9002",
+        "10120",
+        "9015",
+        "10072"
+      ],
+      "releaseDate": "2014-03-25T07:00:00Z",
+      "trackId": 1481927850,
+      "trackName": "Stonehenge - A New Understanding",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>\"The most authoritative, important book on Stonehenge to date.\"—<i>Kirkus</i>, starred review</b><br /> Stonehenge stands as an enduring link to our prehistoric ancestors, yet the secrets it has guarded for thousands of years have long eluded us. Until now, the millions of enthusiasts who flock to the iconic site have made do with mere speculation—about Stonehenge's celestial significance, human sacrifice, and even aliens and druids. One would think that the numerous research expeditions at Stonehenge had left no stone unturned. Yet, before the Stonehenge Riverside Project—a hugely ambitious, seven-year dig by today's top archaeologists—all previous digs combined had only investigated a fraction of the monument, and many records from those earlier expeditions are either inaccurate or incomplete.\n  <br /><i>Stonehenge—A New Understanding</i> rewrites the story. From 2003 to 2009, author Mike Parker Pearson led the Stonehenge Riverside Project, the most comprehensive excavation ever conducted around Stonehenge. The project unearthed a wealth of fresh evidence that had gone untouched since prehistory. Parker Pearson uses that evidence to present a paradigm-shifting theory of the true significance that Stonehenge held for its builders—and mines his field notes to give you a you-are-there view of the dirt, drama, and thrilling discoveries of this history-changing archaeological dig.",
+      "country": "USA"
+    }
+  ]
+}

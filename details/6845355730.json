@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1574125236,
+        964002574
+      ],
+      "trackCensoredName": "勇者パーティーにかわいい子がいたので、告白してみた。(コミック) : 15",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%B5%B7%E6%9D%8E-%E6%B0%B4%E6%98%9F/1574125236?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%8B%87%E8%80%85%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%81%AB%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84%E5%AD%90%E3%81%8C%E3%81%84%E3%81%9F%E3%81%AE%E3%81%A7-%E5%91%8A%E7%99%BD%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F-%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF-15/id6845355730?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/67/49/d1/6749d14d-575a-cb06-0aed-b63a752c656d/20011_132336177_001_001_artwork_20261210123234.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/67/49/d1/6749d14d-575a-cb06-0aed-b63a752c656d/20011_132336177_001_001_artwork_20261210123234.jpg/100x100bb.jpg",
+      "formattedPrice": "¥850",
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistName": "海李 & 水星",
+      "artistId": 1574125236,
+      "price": 850,
+      "releaseDate": "2026-12-15T08:00:00Z",
+      "trackId": 6845355730,
+      "trackName": "勇者パーティーにかわいい子がいたので、告白してみた。(コミック) : 15",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "ティールとともに、ダガス村へとやってきたヨウキ。彼らがそこで見たものは、破壊されつくした“守り神”の祠だった。怒りのスイッチが入り、暴走し始めたティールを、ヨウキとガイは止めることができるか。「小説家になろう」発、大人気TVアニメ化異世界ラブコメ!※第71～75話を収録",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

@@ -10,30 +10,30 @@
       "artistIds": [
         262924207
       ],
-      "artistName": "Janice Lynn",
-      "artistId": 262924207,
       "genres": [
         "Holiday Romance",
         "Books",
         "Romance",
         "Military Romance"
       ],
-      "releaseDate": "2024-08-14T07:00:00Z",
-      "kind": "ebook",
-      "currency": "USD",
-      "description": "<i>This Christmas brings an unexpected gift…</i><br />\nFor years, quilt making has been&#xa0;<b>Sarah Smith’s</b>&#xa0;creative outlet. When she starts donating her one-of-a-kind quilts to hospitalized wounded warriors, she hopes her artistic designs will bring the soldiers peace and the knowledge that their service is appreciated. But this holiday season, Sarah finds herself mired in an arm-length repair list for the B&amp;B she’s hoping to open.&#xa0;<br />\nFormer Army Ranger&#xa0;<b>Bodie Lewis</b>&#xa0;knows he’s lucky to be alive. But he’s struggling to adjust to civilian life after his injury and mired in survivor guilt. Needing a distraction, he sets out on a private mission to thank the quilt maker for her gift that comforted him during his recovery. He’s hoping he can do a good deed in return. Bodie’s stunned the artist is a young, beautiful woman and amused she mistakes him for the handyman.&#xa0;<br />\nBodie works on Sarah’s home repairs and soon her sweetness and Christmas spirit imbue him with something he thought he left on the battlefield…hope.",
-      "formattedPrice": "Free",
+      "price": 0,
       "genreIds": [
         "11231",
         "38",
         "9003",
         "11233"
       ],
-      "price": 0,
+      "releaseDate": "2024-08-14T07:00:00Z",
       "trackId": 6636514918,
       "trackName": "Wrapped Up in Christmas",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<i>This Christmas brings an unexpected gift…</i><br />\nFor years, quilt making has been&#xa0;<b>Sarah Smith’s</b>&#xa0;creative outlet. When she starts donating her one-of-a-kind quilts to hospitalized wounded warriors, she hopes her artistic designs will bring the soldiers peace and the knowledge that their service is appreciated. But this holiday season, Sarah finds herself mired in an arm-length repair list for the B&amp;B she’s hoping to open.&#xa0;<br />\nFormer Army Ranger&#xa0;<b>Bodie Lewis</b>&#xa0;knows he’s lucky to be alive. But he’s struggling to adjust to civilian life after his injury and mired in survivor guilt. Needing a distraction, he sets out on a private mission to thank the quilt maker for her gift that comforted him during his recovery. He’s hoping he can do a good deed in return. Bodie’s stunned the artist is a young, beautiful woman and amused she mistakes him for the handyman.&#xa0;<br />\nBodie works on Sarah’s home repairs and soon her sweetness and Christmas spirit imbue him with something he thought he left on the battlefield…hope.",
+      "formattedPrice": "Free",
+      "artistId": 262924207,
+      "artistName": "Janice Lynn",
       "averageUserRating": 4.5,
-      "userRatingCount": 689,
+      "userRatingCount": 747,
       "country": "USA"
     },
     {

@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        1580512229
+      ],
+      "artistId": 1580512229,
+      "artistName": "Natasha Boydell",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "Women Sleuths",
+        "Action & Adventure"
+      ],
+      "price": 0.99,
+      "releaseDate": "2026-08-02T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "11050",
+        "10055",
+        "10039"
+      ],
+      "trackId": 6755238559,
+      "trackName": "Silent Night",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Driving home for Christmas has never been more dangerous…<br /><br />As the snow falls, Ava finds herself wondering again why she’s decided to visit her mother. They’ve not spent Christmas together in years, but her mother’s latest letter made her feel worried. Perhaps it’s time to bury the hatchet… She’s not told her she’s coming though. It’ll be a nice surprise.<br /><br />But pulling up to the picture-perfect cottage, in the absurdly romantic Cotswolds village where her mother lives, something feels wrong. There are no lights on. And her mother’s nowhere to be seen.<br /><br />Villagers, including handsome local antiques dealer Rory, seem to think her mother’s taken an impromptu holiday. But Ava is sure something is wrong. More so when she discovers her mother has been looking into the historic disappearance of a little girl from the village.<br /><br />As the bells toll from the village church, and the snow falls heavier, Ava hears someone outside. She’s not alone. And that’s when she knows her holiday homecoming is not going to be a festive happy-ever-after…<br /><br />Readers love Natasha Boydell:<br /><br />‘Wow! What a brilliant book!!... The suspense, the doubt, THE PLOT TWISTS!! I absolutely loved the characters, loved the story, loved everything about this book.’ Reader Review<br /><br />‘This book blew me away. I love books that grab you from the beginning and hold on so tightly that you cannot put the book down… The ending was explosive and was not predictable at all. I love, love, love this author and cannot wait for more.’ Reader Review<br /><br />‘Literally picked this book up in the morning and began to read it and before I knew it I was finishing it later that evening. It’s that addicting, honestly I found this so hard to put down… I could never have predicted the outcome. I’m still in shock, it’s crazy. The suspense oh my god!… This book is incredible… One of my favourite books ever!!’ Reader Review",
+      "trackCensoredName": "Silent Night",
+      "artistViewUrl": "https://books.apple.com/gb/artist/natasha-boydell/1580512229?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/silent-night/id6755238559?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/77/bd/3177bd66-3ab2-4724-de6a-78dd130573e4/9781805571353.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/77/bd/3177bd66-3ab2-4724-de6a-78dd130573e4/9781805571353.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 5,
+      "country": "GBR"
+    }
+  ]
+}

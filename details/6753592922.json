@@ -42,6 +42,7 @@
       "artistIds": [
         162449548
       ],
+      "formattedPrice": "$12.99",
       "artistId": 162449548,
       "artistName": "Allen Levi",
       "genres": [
@@ -50,20 +51,19 @@
         "Literary Fiction"
       ],
       "price": 12.99,
+      "trackId": 6753592922,
+      "trackName": "Theo of Golden",
       "genreIds": [
         "9031",
         "38",
         "10049"
       ],
-      "releaseDate": "2025-10-03T07:00:00Z",
-      "trackId": 6753592922,
-      "trackName": "Theo of Golden",
       "kind": "ebook",
       "currency": "USD",
       "description": "<b>THE #1 <i>NEW YORK TIMES</i> BESTSELLING PHENOMENON<br /><br /> <b>A Read with Jenna Book Club Pick </b>• A Katie Couric Book Club Pick • A Jen Hatmaker Book Club Pick<br /><br /> “[A] word-of-mouth smash hit.” —<i>The New York Times</i><br /><br />“I love, love, love this story! <i>Theo of Golden</i> makes us feel better about our own lives and notice a lot of other people’s lives.” <i>—Oprah Daily</i></b><br /><br />One spring morning, a stranger named Theo arrives in the small Southern city of Golden. He doesn’t explain much about where he came from or why he’s there—but when he visits the local coffeehouse, where pencil portraits of the people of Golden hang on the walls, he begins purchasing them, one at a time, and giving each portrait to the person depicted. In exchange, he asks only for the person’s story. And so portrait by portrait, person by person, secrets are revealed, regrets are shared, and ordinary lives are profoundly altered.<br /><br />A story of giving and receiving, of seeing and being seen, <i>Theo of Golden</i> is an unforgettable novel about the power of generosity, the importance of connection, and the quiet miracles that happen when we choose kindness and wonder.",
-      "formattedPrice": "$12.99",
+      "releaseDate": "2025-10-03T07:00:00Z",
       "averageUserRating": 4.5,
-      "userRatingCount": 8253,
+      "userRatingCount": 8333,
       "country": "USA"
     }
   ]

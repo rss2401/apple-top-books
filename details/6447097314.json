@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Ein Geschenk zur Winterzeit",
+      "artistViewUrl": "https://books.apple.com/de/artist/karen-swan/374526558?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/ein-geschenk-zur-winterzeit/id6447097314?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d7/03/ad/d703adce-92bf-07da-a83e-a6fbfd6048be/9783641305710.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d7/03/ad/d703adce-92bf-07da-a83e-a6fbfd6048be/9783641305710.jpg/100x100bb.jpg",
+      "artistId": 374526558,
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Sport und Freizeit",
+        "Outdoor-Sport",
+        "Belletristik und Literatur",
+        "Zeitgenössische Liebesromane"
+      ],
+      "price": 4.99,
+      "trackId": 6447097314,
+      "trackName": "Ein Geschenk zur Winterzeit",
+      "artistIds": [
+        374526558
+      ],
+      "releaseDate": "2023-09-20T07:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "9035",
+        "10129",
+        "9031",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der neue Weihnachtsroman von SPIEGEL-Bestsellerautorin Karen Swan: große Gefühle für die schönste Zeit des Jahres</b><br /><br /><b>In den tief verschneiten Cotswolds wartet Natasha gespannt auf Nachrichten vom anderen Ende der Welt … </b><br />Natasha liebt die Weihnachtszeit, doch dieses Jahr ist die Stimmung am Tiefpunkt: Ihre kleine Tochter Mabel hat im Urlaub ihr Lieblingskuscheltier verloren und ist untröstlich. Verzweifelt bittet Natasha in den sozialen Medien um Hinweise. Ihr Hilferuf erreicht auch den Bergsteiger Duffy, der gerade in Nepal unterwegs ist – im Gepäck das Kuscheltier, das er auf der Reise gefunden hat. Er verspricht, regelmäßig Fotos und Nachrichten zu schicken. Bald wartet nicht nur Mabel sehnsüchtig auf Neuigkeiten von Duffy, sondern auch Natasha. Dieser Fremde am anderen Ende der Welt lässt ihr Herz höherschlagen ...<br /><br /><b>\"Ein Buch, das man nicht zur Seite legen kann.\" Bella</b><br /><br /><b>\"Karen Swan schreibt die bezauberndsten Weihnachtsromane.\" The Visitor</b><br /><br /><b>\"Fesselnd und zauberhaft.\" Woman</b>",
+      "formattedPrice": "4,99 €",
+      "artistName": "Karen Swan",
+      "averageUserRating": 4.5,
+      "userRatingCount": 14,
+      "country": "DEU"
+    }
+  ]
+}

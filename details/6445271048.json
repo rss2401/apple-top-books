@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "7,99 €",
       "artistIds": [
         1223867598
       ],
@@ -29,9 +30,8 @@
       "kind": "ebook",
       "currency": "EUR",
       "description": "Lorsque Donovan, Campus Drivers adulé et bourreau des coeurs avéré, prend conscience des séquelles que peut causer son comportement, il décide de devenir LE petit ami parfait. Pour cela, il a besoin du meilleur coach dans le domaine : Carrie. Mais, même s'ils ne se sont jamais fréquentés, celle-ci sait qu'elle ne veut rien avoir à faire avec lui. Les tombeurs d'un soir en quête de repentir, elle n'y croit pas une seconde dans la vraie vie. Elle préfère collectionner les héros des romances qu'elle dévore, c'est bien moins compliqué !S'il parvient à la convaincre, c'est un programme intensif en romantisme que va devoir suivre Donovan. Mais n'est pas un héros de New Romance qui veut, surtout quand la réalité essaie de jouer avec la fiction !",
-      "formattedPrice": "7,99 €",
       "averageUserRating": 4.5,
-      "userRatingCount": 276,
+      "userRatingCount": 280,
       "country": "FRA"
     }
   ]

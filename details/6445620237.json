@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        678389511
+      ],
+      "artistId": 678389511,
+      "artistName": "Mishka Ben-David",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "price": 7.49,
+      "trackId": 6445620237,
+      "trackName": "Duel à Beyrouth",
+      "releaseDate": "2023-02-08T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "« Un scénario à suspense qui ne suit pas les chemins attendus. Les fans de Le Carré apprécieront le regard de Ben-David sur les coulisses des coups sanctionnés par le gouvernement et la tension entre la loyauté à la chaîne de commandement et la dissidence. » Publishers Weekly<br /><br />Limogé du Mossad, Ronen disparaît des radars après l’échec d’une mission contre un dirigeant du Hezbollah, responsable d’attentats-suicides en Israël. La femme de Ronen – elle-même une ancienne du service – décide de contacter son ancien commandant, Gadi, pour le retrouver et l’arrêter avant qu’il ne commette l’irréparable, pour lui et pour son pays. C’est le début d’une course contre la montre entre Tel-Aviv et Beyrouth, d’une confrontation physique et morale entre les deux hommes qui va déboucher sur un profond dilemme.Aussi fascinant par son intensité psychologique que par l’immersion ultra-réaliste dans le quotidien des membres du Mossad, Duel à Beyrouth nous fait pénétrer dans un monde controversé mais méconnu.&#xa0; Un thriller implacable, mêlant espionnage et politique.&#xa0; Mishka Ben-David a fait partie du Mossad pendant une douzaine d’années. Il est aujourd’hui un romancier acclamé dans son pays et dans le monde anglo-saxon. Duel à Beyrouth est son premier ouvrage publié en France.<br /><br />Traduit de l'anglais par Éric Moreau",
+      "formattedPrice": "7,49 €",
+      "trackCensoredName": "Duel à Beyrouth",
+      "artistViewUrl": "https://books.apple.com/fr/artist/mishka-ben-david/678389511?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/duel-%C3%A0-beyrouth/id6445620237?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/66/28/fd/6628fd3e-8c10-59ed-a9ab-c1f437bcf7d9/9782380943856-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/66/28/fd/6628fd3e-8c10-59ed-a9ab-c1f437bcf7d9/9782380943856-001-x.jpeg/100x100bb.jpg",
+      "averageUserRating": 3.5,
+      "userRatingCount": 18,
+      "country": "FRA"
+    }
+  ]
+}

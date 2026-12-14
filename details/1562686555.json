@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        219181106
+      ],
+      "artistId": 219181106,
+      "artistName": "Frances Quinn",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Historical Fiction"
+      ],
+      "price": 0.99,
+      "releaseDate": "2022-07-21T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10047"
+      ],
+      "trackId": 1562686555,
+      "trackName": "That Bonesetter Woman",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "‘What a heroine Endurance Proudfoot is! I loved her from the start. An unconventional woman who takes us on a fascinating - if bumpy - ride through a man’s world. I laughed, cried and most of all cheered! Can’t stop thinking about it… an absolute cruncher of a tale’<b> Janice Hallett, author of <i>The Appeal</i></b><br /><br /> 'A complete joy of a novel that, like it’s wonderful protagonist’s namesake, is a story of endurance against all odds. Full of heart and so eloquently written, THAT BONESETTER WOMAN had me cheering Durie on from start to finish - I absolutely loved it' <b>Susan Stokes-Chapman, author of <i>Pandora</i></b><br /> ​<br /><i>It’s usual, they say, for a young person coming to London for the first time to arrive with a head full of dreams. Well, Endurance Proudfoot did not. When she stepped off the coach from Sussex, on a warm and sticky afternoon in the summer of 1757, it never occurred to her that the city would be the place where she’d make her fortune; she was just very annoyed to be arriving there at all.</i><br /> &#xa0;<br /> Meet Endurance Proudfoot: clumsy as a carthorse, strong as an ox, with a tactless tongue and a face she’s sure only a mother could love. Durie wants one thing in life: to become a bonesetter like her father. It’s physically demanding work, requiring nerves of steel, and he’s adamant it’s not a job for a woman.<br /><br /> Strong-willed and stubborn, Durie’s certain that in bonesetting, her big, usually clumsy hands have found their natural calling. So when she’s bundled off to London with her beautiful sister, she won’t let it stop her realising her dream. As her sister finds fame on the stage, Durie becomes England’s most celebrated bonesetter – but what goes up must come down, and her success may become her undoing.<br /><br /> Inspired by the true stories of two of Georgian England’s most famous celebrities, That Bonesetter Woman is an uplifting tale about finding the courage to go your own way, when everyone says you can’t – and about realising that what makes you different can also make you strong.<br /> &#xa0;",
+      "trackCensoredName": "That Bonesetter Woman",
+      "artistViewUrl": "https://books.apple.com/gb/artist/frances-quinn/219181106?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/that-bonesetter-woman/id1562686555?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d3/fd/a7/d3fda79b-dd97-f6e3-2918-442585377adf/9781471193460.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d3/fd/a7/d3fda79b-dd97-f6e3-2918-442585377adf/9781471193460.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 112,
+      "country": "GBR"
+    }
+  ]
+}

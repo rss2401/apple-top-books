@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "trackCensoredName": "Forebear",
+      "artistViewUrl": "https://books.apple.com/us/artist/w-j-may/476365000?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/forebear/id6805259371?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/73/fc/0b73fc79-ecc9-da9b-cd86-bc1d1719bd38/0004398739.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/73/fc/0b73fc79-ecc9-da9b-cd86-bc1d1719bd38/0004398739.jpg/100x100bb.jpg",
+      "formattedPrice": "$4.99",
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Paranormal Fantasy"
+      ],
+      "artistId": 476365000,
+      "artistName": "W.J. May",
+      "price": 4.99,
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "artistIds": [
+        476365000
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Out of the fire, and into the freeze…</b><br /><br />When Liv opens a magical portal to escape the murderous clutches of her father, she and her friends are thrown straight into the heart of the northern wilderness.<br /><br />In the middle of winter. The worst winter, the kingdom has ever seen.<br /><br />It's a fight for survival as the friends battle not only the elements, but their own inner demons, as questions loom that none of them can answer, and prophecy is nipping at their heels. As they near Erik's homeland, loyalties are tested and it's a dangerous game of who to trust.<br /><br />Destiny is calling, the armies are gathering.<br /><br />Can they keep ahead of the storm, or will they be washed away in the tide?<br /><br /><b>They say some&#xa0;people are favored by the gods. Others need to make their own luck.</b><br /><br />The Viking Tales<br /><br />•Adversity - the Prequel<br />•Warrior<br />•Defender<br />•Contender<br />•Affinity<br />•Heroine<br />•Victory<br />•Harmony<br />•Champion<br />•Savior<br />•Anguish<br />•Forebear<br />•Supreme",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11004"
+      ],
+      "trackName": "Forebear",
+      "trackId": 6805259371,
+      "country": "USA"
+    },
+    {
+      "formattedPrice": "£3.99",
+      "artistIds": [
+        476365000
+      ],
+      "trackCensoredName": "Forebear",
+      "artistViewUrl": "https://books.apple.com/gb/artist/w-j-may/476365000?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/forebear/id6805259371?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/73/fc/0b73fc79-ecc9-da9b-cd86-bc1d1719bd38/0004398739.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/73/fc/0b73fc79-ecc9-da9b-cd86-bc1d1719bd38/0004398739.jpg/100x100bb.jpg",
+      "artistId": 476365000,
+      "artistName": "W.J. May",
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Paranormal Fantasy"
+      ],
+      "price": 3.99,
+      "trackId": 6805259371,
+      "trackName": "Forebear",
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11004"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Out of the fire, and into the freeze…</b><br /><br />When Liv opens a magical portal to escape the murderous clutches of her father, she and her friends are thrown straight into the heart of the northern wilderness.<br /><br />In the middle of winter. The worst winter, the kingdom has ever seen.<br /><br />It's a fight for survival as the friends battle not only the elements, but their own inner demons, as questions loom that none of them can answer, and prophecy is nipping at their heels. As they near Erik's homeland, loyalties are tested and it's a dangerous game of who to trust.<br /><br />Destiny is calling, the armies are gathering.<br /><br />Can they keep ahead of the storm, or will they be washed away in the tide?<br /><br /><b>They say some&#xa0;people are favored by the gods. Others need to make their own luck.</b><br /><br />The Viking Tales<br /><br />•Adversity - the Prequel<br />•Warrior<br />•Defender<br />•Contender<br />•Affinity<br />•Heroine<br />•Victory<br />•Harmony<br />•Champion<br />•Savior<br />•Anguish<br />•Forebear<br />•Supreme",
+      "country": "GBR"
+    }
+  ]
+}

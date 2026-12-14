@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Rätselhaftes Saint-Rémy",
+      "artistViewUrl": "https://books.apple.com/de/artist/cay-rademacher/323290126?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/r%C3%A4tselhaftes-saint-r%C3%A9my/id6737786846?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/f7/86/75f786da-56b0-e5f4-cbc6-f8a607226fe3/9783755810933.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/f7/86/75f786da-56b0-e5f4-cbc6-f8a607226fe3/9783755810933.jpg/100x100bb.jpg",
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        323290126
+      ],
+      "genres": [
+        "Polizeiromane",
+        "Bücher",
+        "Krimis und Thriller",
+        "Belletristik und Literatur",
+        "Cosy Crime",
+        "Reisen und Abenteuer",
+        "Reisen in Europa"
+      ],
+      "price": 4.99,
+      "artistId": 323290126,
+      "artistName": "Cay Rademacher",
+      "releaseDate": "2025-05-13T07:00:00Z",
+      "genreIds": [
+        "10052",
+        "38",
+        "9032",
+        "9031",
+        "11259",
+        "9004",
+        "10146"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Der zwölfte Band der bekannten Krimireihe mit Capitaine Roger Blanc Juni in der Provence, mit dem Sommer kommen die Touristen – gerade auch nach Saint-Rémy, einem der schönsten Orte in Südfrankreich. Ganz in der Nähe des malerischen Städtchens erheben sich die Alpilles, ein Gebirgszug mit schroffen Felsgipfeln und dicht bewaldeten, fast menschenleeren Tälern. Und genau zwischen Stadt und Bergen, zwischen Betriebsamkeit und Einsamkeit, erstreckt sich die seit mehr als anderthalb Jahrtausenden verlassene antike Metropole Glanum, das \"Pompeji der Provence\". Inmitten der Ruinen arbeitet ein junger Archäologe der Sorbonne, der mit seiner Chefin und einem Kollegen für einige Wochen eine Ausgrabung durchführen soll. Routine, so scheint es. Bis der Forscher eines Nachts im düsteren Schacht einer Quelle ermordet wird, die schon den Kelten, den Griechen und den Römern heilig war. Blanc und seine Kollegen Marius Tonon und Fabienne Souillard, beide aus privaten Gründen angeschlagen, nehmen die Ermittlungen auf und finden bald heraus, dass der Tote nicht nur seinen offiziellen Forschungen nachging, sondern sich auch auf einer geheimnisvollen Suche befand – einer Suche, die ihn möglicherweise das Leben gekostet hat. Mord in der Provence – Capitaine Roger Blanc ermittelt: Band 1: Mörderischer Mistral Band 2: Tödliche Camargue Band 3: Brennender Midi Band 4: Gefährliche Côte Bleue Band 5: Dunkles Arles Band 6: Verhängnisvolles Calès Band 7: Verlorenes Vernègues Band 8: Schweigendes Les Baux Band 9: Geheimnisvolle Garrigue Band 10: Stille Sainte-Victoire Band 11: Unheilvolles Lançon Band 12: Rätselhaftes Saint-Rémy Band 13: Bedrohliche Alpilles Alle Bände sind eigenständige Fälle und können unabhängig voneinander gelesen werden.",
+      "trackName": "Rätselhaftes Saint-Rémy",
+      "trackId": 6737786846,
+      "averageUserRating": 4.5,
+      "userRatingCount": 138,
+      "country": "DEU"
+    }
+  ]
+}

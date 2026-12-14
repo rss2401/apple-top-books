@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        680268572
+      ],
+      "trackCensoredName": "超人X 18",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/680268572?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-18/id6830428832?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ab/9b/d0/ab9bd08e-5bf7-4482-50f8-15ecd95d4ab6/08X10000000076093800.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ab/9b/d0/ab9bd08e-5bf7-4482-50f8-15ecd95d4ab6/08X10000000076093800.jpg/100x100bb.jpg",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "artistName": "石田スイ",
+      "artistId": 680268572,
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6830428832,
+      "trackName": "超人X 18",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "アルル・シャントは、聲森レトリックと共に黒原トキオ率いる“第01(ゼロイチ)遊撃隊”に所属することに。しかし前線での戦いには参加せず、3人でモゲへ向かうことを言い渡される。新しい上司、頼りない同僚、怪しい敵、そして予見について。不安と苛立ちが募ったまま出航の時が近づいていた。 お前は 七州を変えることになる",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

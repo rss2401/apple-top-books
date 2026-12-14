@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Das unmoralische Angebot des Milliardärs",
+      "artistViewUrl": "https://books.apple.com/de/artist/clare-connelly-kara-wiendieck/1112555591?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-unmoralische-angebot-des-milliard%C3%A4rs/id6833215386?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6c/0e/84/6c0e844e-7b8d-ea41-6e90-8db537cdf581/9783751542296.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6c/0e/84/6c0e844e-7b8d-ea41-6e90-8db537cdf581/9783751542296.jpg/100x100bb.jpg",
+      "artistId": 1112555591,
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Zeitgenössische Liebesromane"
+      ],
+      "price": 2.49,
+      "trackId": 6833215386,
+      "trackName": "Das unmoralische Angebot des Milliardärs",
+      "artistIds": [
+        1112555591,
+        1483919226
+      ],
+      "releaseDate": "2026-12-08T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Kurz vor Ladenschluss betritt der attraktivste Mann, dem Amelia je begegnet ist, ihr Londoner Diner. Der vermögende Unternehmer Massimiliano Moretti macht ihr ein verrücktes Angebot: Sie soll ihn heiraten, um seinem Großvater den letzten Wunsch zu erfüllen. Weil sie von altem italienischem Adel ist, würde das den ramponierten Ruf seiner Familie retten. Dafür tilgt er ihre Schulden und schenkt ihr ein Leben im Luxus. Der Haken? Obwohl es zwischen ihnen unwiderstehlich verführerisch knistert, weigert er sich, sie zu küssen …",
+      "formattedPrice": "2,49 €",
+      "artistName": "Clare Connelly & Kara Wiendieck",
+      "country": "DEU"
+    }
+  ]
+}

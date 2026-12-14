@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/us/artist/claire-fuller/921839111?uo=4",
+      "formattedPrice": "$1.99",
+      "artistIds": [
+        921839111
+      ],
+      "trackCensoredName": "Unsettled Ground",
+      "trackViewUrl": "https://books.apple.com/us/book/unsettled-ground/id6756314127?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/55/d7/14/55d714e3-e26c-8101-d337-283599a0d9a9/9781951142490.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/55/d7/14/55d714e3-e26c-8101-d337-283599a0d9a9/9781951142490.d.jpg/100x100bb.jpg",
+      "artistId": 921839111,
+      "artistName": "Claire Fuller",
+      "genres": [
+        "Family Fiction & Literature",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "price": 1.99,
+      "genreIds": [
+        "11050",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "releaseDate": "2021-05-18T07:00:00Z",
+      "trackId": 6756314127,
+      "trackName": "Unsettled Ground",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b><b>A <i>Good Housekeeping</i> Best Book of the Year<br /><br />From the author of <i>Bitter Orange</i> comes a gorgeously written family saga of loss and resilience, “full of dramatic twists and turns right up until its moving, beautiful end” (<i>NPR Books</i>).<br /><br />Isolated in the English countryside their entire lives, adult twin siblings must navigate the hardships of survival—and shocking family secrets—in the wake of their mother’s death.</b></b><br /><br />At 51 years old, twins Jeanie and Julius still live with their mother, Dot, in rural isolation in the English countryside. The cottage they have shared their entire lives is their only protection against the modernizing world around them. Inside its walls, they make music, and in its garden, they grow everything they need to survive. To an outsider, it looks like poverty; to them, it is home.<br /><br />But when Dot dies unexpectedly, the world they’ve so carefully created begins to fall apart. The cottage they love, and the security it offered, is taken back by their landlord, exposing the twins to harsh truths and even harsher realities. Seeing a new future, Julius becomes torn between the loyalty he feels towards his sister and his desire for independence, while Jeanie struggles to find work and a home for them both. And just when it seems there might be a way forward, a series of startling secrets from their mother’s past come to the surface, forcing the twins to question who they are, and everything they know of their family’s history.<br /><br />In <i>Unsettled Ground</i>, award-winning author Claire Fuller masterfully builds a tale of sacrifice and hope, of homelessness and hardship, of love and survival, in which two marginalized and remarkable people uncover long-held family secrets and, in their own way, repair, recover, and begin again.",
+      "country": "USA"
+    }
+  ]
+}

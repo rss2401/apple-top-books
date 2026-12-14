@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "0,99 €",
+      "trackCensoredName": "Stolz und Vorurteil",
+      "artistViewUrl": "https://books.apple.com/de/artist/jane-austen/2038186?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/stolz-und-vorurteil/id500492208?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ee/c3/04/eec304f4-7573-e44f-2ca1-c0ad30a1b373/9700110064237.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ee/c3/04/eec304f4-7573-e44f-2ca1-c0ad30a1b373/9700110064237.jpg/100x100bb.jpg",
+      "artistIds": [
+        2038186
+      ],
+      "artistId": 2038186,
+      "artistName": "Jane Austen",
+      "genres": [
+        "Klassiker",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Historische Romane"
+      ],
+      "price": 0.99,
+      "releaseDate": "2012-07-24T07:00:00Z",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031",
+        "10047"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Mit scharfem Blick für gesellschaftliche Zwänge und feiner Ironie erzählt Jane Austen von einer Zeit, in der Heirat nicht nur Liebes-, sondern vor allem Standesfrage ist. Inmitten höfischer Sitten und starrer Konventionen kämpfen die Bennet-Schwestern um Ansehen, Sicherheit und die eigene Stimme. Elizabeth, klug, spitzfindig und unkonventionell, weigert sich, sich den Erwartungen blind zu beugen, und wird so zur Heldin eines feinsinnigen Gesellschaftspanoramas voller Missverständnisse und verborgener Gefühle.<br /><br />Die Handlung spinnt ein Netz aus Begegnungen, Zufällen und widersprüchlichen Eindrücken: Stolz begegnet Vorurteil, und beide müssen in einem Tanz aus Worten und Verhalten überwunden werden. Austen zeichnet Charaktere, die lebendig, widersprüchlich und überraschend modern erscheinen, und lässt dabei die gesellschaftlichen Mechanismen ebenso sichtbar werden wie die kleinen, menschlichen Schwächen, die zu Komik und Tragik führen. Jeder Dialog sitzt, jede Szene offenbart neue Facetten von Eitelkeit, Tugend und Leidenschaft.<br /><br />Dieser Roman ist mehr als eine Liebesgeschichte; er ist ein scharfes Gesellschaftsporträt, in dem feine Ironie und warmherziger Humor Hand in Hand gehen. Leserinnen und Leser werden in eine Welt entführt, deren Regeln vertraut und doch herausfordernd wirken, und begleitet eine Protagonistin, die für Selbstbestimmung und Aufrichtigkeit einsteht. Lassen Sie sich verführen von Witz, Tiefgang und der unvergänglichen Kunst Jane Austens, Menschen und ihre Eitelkeiten unbestechlich zu beobachten.<br /><br />Null Papier Verlag",
+      "trackId": 500492208,
+      "trackName": "Stolz und Vorurteil",
+      "averageUserRating": 4,
+      "userRatingCount": 259,
+      "country": "DEU"
+    }
+  ]
+}

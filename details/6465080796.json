@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£1.99",
+      "artistIds": [
+        371330746
+      ],
+      "trackCensoredName": "Mary Berry's Complete Cookbook",
+      "artistViewUrl": "https://books.apple.com/gb/artist/mary-berry/371330746?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/mary-berrys-complete-cookbook/id6465080796?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/91/64/b8916477-412e-e83d-3e86-7853ea926799/9780241685501.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/91/64/b8916477-412e-e83d-3e86-7853ea926799/9780241685501.jpg/100x100bb.jpg",
+      "artistId": 371330746,
+      "artistName": "Mary Berry",
+      "genres": [
+        "Food & Wine Reference",
+        "Books",
+        "Food & Drink",
+        "Cooking Methods",
+        "Lifestyle & Home"
+      ],
+      "price": 1.99,
+      "trackId": 6465080796,
+      "trackName": "Mary Berry's Complete Cookbook",
+      "releaseDate": "2024-02-22T08:00:00Z",
+      "genreIds": [
+        "10031",
+        "38",
+        "9028",
+        "10030",
+        "9024"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>More than 650 classic recipes from Britain's best-loved cookery writer.</b><br /><br />Britain's best-loved cookery writer, Mary Berry, is back with an updated edition of her bestselling complete cookbook. Learn to cook like your favourite TV chef with hundreds of delicious tried-and-tested recipes and must-know cooking techniques for you to give a whirl.<br /><br />From mouth-watering classics like cheesy cottage pie, steak Diane, and salmon en croûte to family favourites such as lasagne, chilli con carne, and three-cheese macaroni, you'll find your belly full and your heart fuller. With some exciting twists and turns along the way - prawn tacos, Thai spiced soup, and stir-fried Chinese noodles - there is something for everyone! Not to mention a sumptuous collection of desserts guaranteed to satisfy your sweet tooth, including cakes, pastries, soufflés, and trifles.<br /><br />In this book, you will find over 650 photographed recipes - from classic family favourites to dinners with a twist, and there is something for everyone in this much-loved cookery bible. It is packed with tasty dishes, with meat and vegetarian starters, mains and desserts. Perfect for everyday cooks, baking enthusiasts, and Mary Berry fans alike, <i>Mary Berry The Complete Cookbook </i>is the crowning glory of every cook's shelf.",
+      "country": "GBR"
+    }
+  ]
+}

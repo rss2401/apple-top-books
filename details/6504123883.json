@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        313961487
+      ],
+      "trackCensoredName": "The Party",
+      "artistViewUrl": "https://books.apple.com/gb/artist/tessa-hadley/313961487?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-party/id6504123883?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0c/12/9e/0c129edd-674d-4db1-8a3c-b5a3410d7f74/9781529949308.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0c/12/9e/0c129edd-674d-4db1-8a3c-b5a3410d7f74/9781529949308.jpg/100x100bb.jpg",
+      "artistId": 313961487,
+      "artistName": "Tessa Hadley",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Historical Fiction",
+        "Family Fiction & Literature"
+      ],
+      "price": 0.99,
+      "trackId": 6504123883,
+      "trackName": "The Party",
+      "releaseDate": "2024-10-31T07:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "10047",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>An exhilarating winter tale of two sisters drawn into a new life of risk, passion and possibility.</b><br /><br /><b>‘Tessa Hadley is my favourite author’</b> KATE ATKINSON<br /><br />On a winter Saturday night in post-war Bristol, sisters Moira and Evelyn, on the cusp of adulthood, go to an art students’ party in a dockside pub; there they meet two men, Paul and Sinden, whose air of worldliness and sophistication both intrigues and repels them. Sinden calls a few days later to invite them over to the grand suburban mansion Paul shares with his brother and sister, and Moira accepts despite Evelyn’s misgivings.<br /><br />As the night unfolds in this unfamiliar, glamorous new setting, the sisters learn things about themselves and each other that shock them, and release them into a new phase of their lives.<br /><br /><b>*A <i>SUNDAY TIMES</i> BOOK OF THE YEAR*</b><br /><br /><b>‘Few writers give me such consistent pleasure’</b> ZADIE SMITH<br /><br /><b>‘A glimmering tale of two sisters’ </b><i>FT</i><br /><br /><b>‘Hadley’s extraordinary skill [is] making both surface life and deep interiors come fully alive’</b> COLM TÓIBÍN",
+      "averageUserRating": 3,
+      "userRatingCount": 13,
+      "country": "GBR"
+    }
+  ]
+}

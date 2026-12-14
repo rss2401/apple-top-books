@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£7.49",
+      "artistIds": [
+        529484556
+      ],
+      "trackCensoredName": "Moon Over Brendle",
+      "artistViewUrl": "https://books.apple.com/gb/artist/jeff-noon/529484556?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/moon-over-brendle/id6749923277?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/41/92/b84192f7-bd4a-4714-6a6f-716cc46fe178/9781836730316.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/41/92/b84192f7-bd4a-4714-6a6f-716cc46fe178/9781836730316.d.jpg/100x100bb.jpg",
+      "artistId": 529484556,
+      "artistName": "Jeff Noon",
+      "genres": [
+        "Contemporary",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Historical Fantasy",
+        "Biography"
+      ],
+      "price": 7.49,
+      "trackId": 6749923277,
+      "trackName": "Moon Over Brendle",
+      "releaseDate": "2026-05-12T07:00:00Z",
+      "genreIds": [
+        "11001",
+        "38",
+        "9020",
+        "10044",
+        "11003",
+        "9008"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Magical contemporary fantasy meets fantastical memoir in the new novel from a cult favourite, Jeff Noon.</b><br /><br />The Dust tells the story…<br /><br />1968, Lancashire: It is Joe Sutter’s last summer before going to secondary school. His world is like ours but beyond and beside what we know is Greot; a vast swirling rainbow of many-coloured dust. It settles on the dead, it swathes cities and fields. Joe is one of the few who have the gift of always being able to see it. But no one knows what Greot is. Is it the trillion-eyed god? The history of everything told grain-by-grain? Prophecy? The magic of creativity?<br /><br />Joe can’t know; all he wants to do is draw comics and listen to music. Then one day, after climbing up to the ancient tower on Brendle hill, he meets an old writer of pulp SF books who is determined to pass on the power and joy of telling stories. And everything changes.<br /><br />Decades later Joe is a successful SF novelist, and the time has come to tell his story, not only of how he became a writer but also how the secrets of the dust were revealed to him, one grain at a time.",
+      "country": "GBR"
+    }
+  ]
+}

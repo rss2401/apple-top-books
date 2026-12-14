@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "The Black Tower",
+      "artistViewUrl": "https://books.apple.com/us/artist/p-d-james/3050608?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-black-tower/id513987062?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/c5/86/24c58616-02ab-a4c4-e9b2-1405ca2cfd92/9781451697803.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/c5/86/24c58616-02ab-a4c4-e9b2-1405ca2cfd92/9781451697803.jpg/100x100bb.jpg",
+      "formattedPrice": "$1.99",
+      "genres": [
+        "Police Procedural",
+        "Books",
+        "Mysteries & Thrillers",
+        "Detective Novels",
+        "Fiction & Literature"
+      ],
+      "artistId": 3050608,
+      "artistName": "P. D. James",
+      "price": 1.99,
+      "releaseDate": "2012-04-17T07:00:00Z",
+      "artistIds": [
+        3050608
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Scotland Yard Commander Adam Dalgliesh races to solve a twisted murder in bestselling author P.D. James’s classic British mystery <i>The Black Tower</i>, hailed as “splendid, macabre” by <i>The Daily Telegraph</i> (London) and “a masterpiece” by <i>The Sunday Times </i>(London).</b><br /><br />Just recovered from a grave illness, Commander Adam Dalgliesh receives a call for advice from the elderly chaplain at Toynton Grange, an isolated nursing home on the coast of England. But by the time Dalgliesh arrives, Father Baddeley has mysteriously died, as has one of his patients.<br /><br />When the bodies begin to pile up, Dalgliesh once again finds his own life at risk as he investigates the suspicious deaths, determines to uncover the truth behind his friend’s death, and unmasks the terrible evil at the heart of Toynton Grange.",
+      "genreIds": [
+        "10052",
+        "38",
+        "9032",
+        "10054",
+        "9031"
+      ],
+      "trackName": "The Black Tower",
+      "trackId": 513987062,
+      "averageUserRating": 4,
+      "userRatingCount": 119,
+      "country": "USA"
+    }
+  ]
+}

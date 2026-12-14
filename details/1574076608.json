@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Stolz und Vorurteil",
+      "artistViewUrl": "https://books.apple.com/de/artist/jane-austen-karin-von-schwab/2038186?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/stolz-und-vorurteil/id1574076608?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ac/95/8f/ac958fb9-cb29-5aba-9a08-bbf7ae1e37a7/9783961303991.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ac/95/8f/ac958fb9-cb29-5aba-9a08-bbf7ae1e37a7/9783961303991.jpg/100x100bb.jpg",
+      "artistId": 2038186,
+      "genres": [
+        "Historische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Belletristik und Literatur",
+        "Familienbelletristik und Literatur",
+        "Literarische Belletristik",
+        "Unschuldige Liebesromane",
+        "Klassiker"
+      ],
+      "price": 0.99,
+      "trackId": 1574076608,
+      "trackName": "Stolz und Vorurteil",
+      "artistIds": [
+        2038186,
+        500492291
+      ],
+      "releaseDate": "2021-06-27T07:00:00Z",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003",
+        "9031",
+        "11050",
+        "10049",
+        "11232",
+        "10042"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Der Roman spielt im England des frühen 19. Jahrhunderts und erzählt die Geschichte der fünf unverheirateten Töchter von Mr. und Mrs. Bennet, nachdem der reiche und heiratsfähige Mr. Bingley und sein standesbewusster Freund Mr. Darcy in ihre Nachbarschaft gezogen sind. Während Bingley sofort Gefallen an der ältesten Bennet-Tochter, Jane, findet, hat Darcy Schwierigkeiten, sich in die hiesige Gesellschaft einzufügen und gerät immer wieder mit der zweitältesten Bennet-Tochter, Elizabeth, aneinander.\n\n“Stolz und Vorurteil” übt nach wie vor eine große Faszination auf moderne Leser aus und findet auch bei Literaturwissenschaftlern große Beachtung. Das moderne Interesse an dem Buch hat zu einer Reihe von dramatischen Adaptionen und einer Fülle von Romanen und Geschichten geführt, die Austens denkwürdige Charaktere oder Themen imitieren. Die Geschichte um die fünf Bennet-Töchter hat sich zu einem der beliebtesten Romane der englischen Literatur entwickelt und ist mit über 20 Millionen verkauften Exemplaren eines der meistgelesenen Bücher der Welt.",
+      "formattedPrice": "0,99 €",
+      "artistName": "Jane Austen & Karin von Schwab",
+      "averageUserRating": 4.5,
+      "userRatingCount": 302,
+      "country": "DEU"
+    }
+  ]
+}

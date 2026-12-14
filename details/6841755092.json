@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1278144127
+      ],
+      "genres": [
+        "ミステリー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "artistId": 1278144127,
+      "genreIds": [
+        "50000081",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "超能力者を養成する学校で、ひとりの教師の遺体が発見された。<br/>\n事件性はないと判断されるが、「嘘を見抜く」能力を持つ生徒・藤だけは<br/>\n殺人と確信し犯人を追い始める。<br/>\n<br/>\n学校でトップ5に入る天才・百の協力を得て捜査を進める藤。<br/>\n有力な容疑者として浮上したのは三人。<br/>\nその中のひとり、ボートクラブの乾を探るため、藤と百は湖へ向かう――。<br/>\n<br/>\n2026年の最注目作品、面白さが加速する第二巻!<br/>\n<br/>\n【山本和音の好評既刊】<br/>\n『星明かりグラフィクス』全3巻<br/>\n『生き残った6人によると』全7巻<br/>\n『夏を知らない子供たち 山本和音作品集』",
+      "formattedPrice": "¥1,000",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%B1%B1%E6%9C%AC%E5%92%8C%E9%9F%B3/1278144127?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BA-2/id6841755092?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f3/31/cc/f331cc7c-64c6-1463-436f-d03cbf225391/04500318A26824900000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f3/31/cc/f331cc7c-64c6-1463-436f-d03cbf225391/04500318A26824900000.jpg/100x100bb.jpg",
+      "trackCensoredName": "ウェイバーズ 2",
+      "releaseDate": "2026-12-15T08:00:00Z",
+      "trackId": 6841755092,
+      "trackName": "ウェイバーズ 2",
+      "artistName": "山本和音",
+      "price": 1000,
+      "country": "JPN"
+    }
+  ]
+}

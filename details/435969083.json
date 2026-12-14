@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        6216480
+      ],
+      "artistId": 6216480,
+      "artistName": "Edward Rutherfurd",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature"
+      ],
+      "price": 0.99,
+      "releaseDate": "2010-12-23T08:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031"
+      ],
+      "trackId": 435969083,
+      "trackName": "New York",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>_________________________</b><br /><b>A sweeping, epic novel of the greatest city in the world.</b><br /><br />From the empty grandeur of the New World to the skyscrapers of the City that Never Sleeps, from the intimate detail of lives long forgotten to those lived today at breakneck speed, Edward Rutherfurd's acclaimed novel is a true epic.<br /><br />The novel begins with a tiny Indian fishing village and the Dutch traders who first carved out their hopes amidst the splendour of the wilderness. The British settlers and merchants followed, with their aristocratic governors and unpopular taxation which led to rebellion, war, the burning of the city and the birth of the American Nation. Yet a country that had already rent itself asunder once did so again over slavery. As the country fought its bloody Civil War, the city was torn apart by deadly riots. <br /><br />Hopes and dreams, greed and corruption - they have always been the companions of freedom and opportunity in the city's teeming streets. As the immigrant ships berthed next to Ellis Island in the shadow of the Statue of Liberty, they poured more and more Germans, Irish, Italians and Jews into the churning ethnic mix of the city. Deals were struck, politicians corrupted, men bought or assassinated, heiresses wooed, fortunes were speculated on Wall Street and men became rich beyond the dreams of avarice. The heady seesaw of wealth and poverty was seen in the Roaring Twenties and the Great Crash, the city's future symbolised by its buildings which literally touched the sky: the Empire State, the Chrysler Building, the Twin Towers. <br /><br />Rutherfurd tells this irresistible story through a cast of fictional and true characters whose fates interweave in the rise and fall, fall and rise of the city's fortunes. It is the story of how in four centuries New York became the envy of the world. And in telling the story through the lens of New York, Rutherfurd brings the story of America itself to unforgettable life in this epic masterpiece.",
+      "trackCensoredName": "New York",
+      "artistViewUrl": "https://books.apple.com/gb/artist/edward-rutherfurd/6216480?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/new-york/id435969083?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/83/91/06/83910659-db12-3875-6b63-d00c8bc29d2a/9781409007692.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/83/91/06/83910659-db12-3875-6b63-d00c8bc29d2a/9781409007692.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 48,
+      "country": "GBR"
+    }
+  ]
+}

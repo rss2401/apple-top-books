@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Wie man Freunde gewinnt",
+      "artistViewUrl": "https://books.apple.com/de/artist/dale-carnegie/23547707?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/wie-man-freunde-gewinnt/id6447590174?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/dd/38/45dd3828-6728-60d4-53b7-8414e459fd60/1039955099.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/dd/38/45dd3828-6728-60d4-53b7-8414e459fd60/1039955099.jpg/100x100bb.jpg",
+      "artistId": 23547707,
+      "genres": [
+        "Selbstverwirklichung",
+        "Bücher",
+        "Gesundheit, Körper und Geist",
+        "Sachbücher",
+        "Sozialwissenschaft"
+      ],
+      "price": 12.99,
+      "trackId": 6447590174,
+      "trackName": "Wie man Freunde gewinnt",
+      "artistIds": [
+        23547707
+      ],
+      "releaseDate": "2023-07-17T07:00:00Z",
+      "genreIds": [
+        "10119",
+        "38",
+        "9025",
+        "9002",
+        "10120"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>\"Wie man Freunde gewinnt\" – DER Klassiker, der das Leben von Millionen von Menschen überall auf der Welt verbessert und verändert hat – zum ersten Mal seit über vierzig Jahren aktualisiert</b><br /><br />In Zeiten, in denen <b>mitmenschliche Nähe und Freundschaft</b> so wichtig sind wie nie zuvor, ist Dale Carnegies <b>Motivationsbuch</b> der Schlüssel für ein glückliches und erfülltes Leben. Die komplett neu übersetzte Ausgabe <b>eines der weltweit erfolgreichsten Selbsthilfebücher</b> wurde unter der Obhut von Dales Tochter Donna überarbeitet: sprachlich und inhaltlich aktualisiert, wurden auch wertvolle Originaltexte der Erstausgabe wiederhergestellt.<br /><br />Dale Carnegie hat mit diesem Ratgeber ein <b>bewährtes und hochaktuelles Werkzeug</b> geschaffen, mit dem man<br />- die <b>Sympathie seiner Mitmenschen</b> gewinnt<br />- seine <b>Beliebtheit und sein Ansehen steigert</b><br />- ein <b>guter Redner und besserer Gesellschafter</b> wird<br />- <b>andere von sich überzeugt</b> und mitreißt<br />Millionen von Menschen weltweit hat Dale Carnegie mit seinem lebhaft und anschaulich geschriebenen Buch geholfen, <b>erfolgreich im Umgang mit Menschen</b> im privaten und geschäftlichen Bereich zu werden. Es ist der erste Ratgeber seiner Art und der einzige, den Sie brauchen, um schneller und leichter Freunde zu gewinnen.",
+      "formattedPrice": "12,99 €",
+      "artistName": "Dale Carnegie",
+      "averageUserRating": 4.5,
+      "userRatingCount": 73,
+      "country": "DEU"
+    }
+  ]
+}

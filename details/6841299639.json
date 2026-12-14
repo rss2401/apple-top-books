@@ -1,0 +1,32 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Crash",
+      "artistViewUrl": "https://books.apple.com/fr/artist/jo%C3%ABl-dicker/632406401?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/crash/id6841299639?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/f6/0e/c0f60e5c-f63b-1e8e-62f1-5a9b5f51ddc3/9782889731046.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/f6/0e/c0f60e5c-f63b-1e8e-62f1-5a9b5f51ddc3/9782889731046.jpg/100x100bb.jpg",
+      "artistIds": [
+        632406401
+      ],
+      "artistName": "Joël Dicker",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "artistId": 632406401,
+      "trackName": "Crash",
+      "trackId": 6841299639,
+      "releaseDate": "2027-01-19T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Un accident les réunit. Un meurtre les divise.<br /><br />Juillet 2024, une affaire criminelle va secouer l'Amérique.<br />À New York, Yael Spiegel est la talentueuse scénariste d'une série policière qui a remporté un immense succès. Sa carrière est à son apogée et elle est à quelques mois de se marier. La vie lui sourit.<br />À Bangor, la capitaine de police, Juliet Swimmbird, enceinte, est à deux jours de débuter son congé maternité.<br />À travers les librairies du pays, un roman –<i>Le Grand Rêve américain</i>– connaît depuis des mois un engouement sans précédent, mais son auteur préserve jalousement son anonymat. Pourquoi ?<br />Quelque part dans le Maine, un petit avion s'écrase dans une forêt reculée. À son bord, deux couples d'amis : Mark et Sarah Hartman, accompagnés d'Henri Berucci et Alexandra McNeil, qui est l'agente de l'auteur du Grand Rêve américain. Les survivants s'organisent, mais lorsque les secours atteignent enfin l'épave de l'appareil, un meurtre a eu lieu.<br />Commence alors une enquête haletante au cours de laquelle ces destins vont s'entrechoquer.",
+      "country": "FRA"
+    }
+  ]
+}

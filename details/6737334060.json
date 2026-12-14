@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        357928980
+      ],
+      "artistId": 357928980,
+      "artistName": "Sophie Hannah",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Action & Adventure"
+      ],
+      "price": 0.99,
+      "releaseDate": "2025-06-19T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10039"
+      ],
+      "trackId": 6737334060,
+      "trackName": "No One Would Do What The Lamberts Have Done",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>'The twist is perfection. I think it's just about the cleverest thing I've ever read'</b> Gillian McAllister<br /><br />'<b>If you think there's nothing new in crime, this is the book to read. Truly original.</b>' Stuart Turton, bestselling author of The 7½ Deaths of Evelyn Hardcastle<br /><br /><b>'This joyous adventure is one of Sophie Hannah's very best books'</b> Alex Michaelides<br /><br /><b>'The dog lover's Liane Moriarty, the British Gillian Flynn'</b> Tony Parsons<br /><br />You think it will never happen to you: the ring of the bell, the policeman on the doorstep. What he says traps you in a nightmare that starts with the words, 'I'm afraid…'<br /><br />Sally Lambert is also afraid, and desperate enough to consider the unthinkable. Is it really, definitely, impossible to escape from this horror? Maybe not. There's always something you can do, right?<br /><br />Of course, no one would ever do this particular something – except the Lamberts, who might have to.<br /><br />No one has ever gone this far. Until Sally decides that the Lamberts will…",
+      "trackCensoredName": "No One Would Do What The Lamberts Have Done",
+      "artistViewUrl": "https://books.apple.com/gb/artist/sophie-hannah/357928980?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/no-one-would-do-what-the-lamberts-have-done/id6737334060?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/db/61/d8/db61d8cc-3970-65e3-05a0-76a2da2e8600/1045540711.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/db/61/d8/db61d8cc-3970-65e3-05a0-76a2da2e8600/1045540711.jpg/100x100bb.jpg",
+      "averageUserRating": 2.5,
+      "userRatingCount": 13,
+      "country": "GBR"
+    }
+  ]
+}

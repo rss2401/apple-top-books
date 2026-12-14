@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        154121520
+      ],
+      "formattedPrice": "£0.99",
+      "artistId": 154121520,
+      "artistName": "Graham Norton",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Crime & Thrillers",
+        "Parenting",
+        "Non-Fiction",
+        "Family & Relationships"
+      ],
+      "price": 0.99,
+      "genreIds": [
+        "9031",
+        "38",
+        "9032",
+        "9030",
+        "9002",
+        "10038"
+      ],
+      "releaseDate": "2022-09-29T07:00:00Z",
+      "trackName": "Forever Home",
+      "trackId": 1609737886,
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b><i>Forever Home</i>: the dark, twisty comedy of hidden household secrets - Now a major Channel 5 drama</b><br /><br />'Effortlessly readable, possessed of a super twist' <br /><b><i>OBSERVER</i></b><br /><br />'Dark, funny . . . gripping from the start'<br /><b><i>DAILY MAIL</i></b><br /><br />'Beautifully constructed with a twisty plot'<br /><b>JO BRAND<br /></b><br /><br />Carol is a divorced teacher living in a small Irish town. A second chance at love with the older Declan brings her unexpected happiness, but their romance sparks speculation: what does a woman like her see in a man like him? And what happened to the wife who abandoned him all those years ago?<br /><br />The gossip only serves to bring them closer, but when Declan becomes ill, things fall apart. Carol is forced to leave their beloved home and return to her parents. Unwilling to see her daughter suffer, Carol's mother vows to get to the bottom of things. It seems there are secrets in Declan's past, and suddenly the house they shared takes on a more sinister significance.<br /><br />'A winning mix of family drama and comedy crime caper . . . you may well find yourself reading it in one sitting'<br /><b><i>HEAT</i></b><br /><br />'Norton is the king of the Irish small-town mystery'<br /><b>ANNE GRIFFIN</b><br /><br />'Top-notch . . . full of warmth, comedy and dark secrets'  <br /><b><i>DAILY MIRROR</i><br /></b><br /><br /><b>Readers adore </b><b><i>Forever Home</i></b><br /><br />'I loved every word' ⭐ ⭐ ⭐ ⭐ ⭐  <br /><br />'A deliciously dark comedy drama, full of secrets, bad decisions and difficult relationships' ⭐ ⭐ ⭐ ⭐ ⭐  <br /><br />'I could not put it down once I started it' ⭐ ⭐ ⭐ ⭐ ⭐  <br /><br />'Full of twists and turns' ⭐ ⭐ ⭐ ⭐ ⭐",
+      "trackCensoredName": "Forever Home",
+      "artistViewUrl": "https://books.apple.com/gb/artist/graham-norton/154121520?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/forever-home/id1609737886?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5d/b2/dc/5db2dc30-af6e-cd7a-810e-59cfdf53afc7/9781529391411.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5d/b2/dc/5db2dc30-af6e-cd7a-810e-59cfdf53afc7/9781529391411.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 183,
+      "country": "GBR"
+    }
+  ]
+}

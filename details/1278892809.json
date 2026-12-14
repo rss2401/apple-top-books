@@ -2,24 +2,12 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "無料",
       "artistIds": [
         1153463658
-      ],
-      "price": 0,
-      "genres": [
-        "経済",
-        "ブック",
-        "ビジネス／マネー"
       ],
       "artistId": 1153463658,
       "artistName": "竹中亮祐",
       "releaseDate": "2017-09-03T07:00:00Z",
-      "genreIds": [
-        "10011",
-        "38",
-        "9009"
-      ],
       "trackId": 1278892809,
       "trackName": "人生が50倍楽しくなる思考法",
       "kind": "ebook",
@@ -30,8 +18,20 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E4%BA%BA%E7%94%9F%E3%81%8C50%E5%80%8D%E6%A5%BD%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8B%E6%80%9D%E8%80%83%E6%B3%95/id1278892809?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/a2/2b/05/a22b058c-6b49-7bdf-92a0-9d71578cd831/51kub1kE0bL.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/a2/2b/05/a22b058c-6b49-7bdf-92a0-9d71578cd831/51kub1kE0bL.jpg/100x100bb.jpg",
+      "formattedPrice": "無料",
+      "genreIds": [
+        "10011",
+        "38",
+        "9009"
+      ],
+      "price": 0,
+      "genres": [
+        "経済",
+        "ブック",
+        "ビジネス／マネー"
+      ],
       "averageUserRating": 3.5,
-      "userRatingCount": 802,
+      "userRatingCount": 804,
       "country": "JPN"
     }
   ]

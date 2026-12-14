@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        2024539
+      ],
+      "artistId": 2024539,
+      "artistName": "Margaret Atwood",
+      "genres": [
+        "Fiction & Literature",
+        "Books"
+      ],
+      "price": 0.99,
+      "releaseDate": "2009-09-03T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "trackId": 375345356,
+      "trackName": "The Robber Bride",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>BY THE BESTSELLING, PRIZE-WINNING AUTHOR OF <i>THE HANDMAID'S TALE</i></b><br /><br /><b>'Atwood has never written better than in this novel of glittering breadth and dark, eerie depths'</b> <i>SUNDAY TIMES</i><br /><br /><b>'As smart as anything Atwood has written, and she is always smart'</b> <i>NEW YORK TIMES</i><br /><br />Zenia is beautiful, smart and greedy, by turns manipulative and vulnerable, needy and ruthless, a man's dream and a woman's nightmare. She is also dead. Just to make sure, Tony, Roz and Charis, who first met and suffered her as university students in the sixties, are there for the funeral. But five years on, as the three women share an indulgent, sisterly lunch, the unthinkable happens; Zenia is back.<br /><br /><b>'</b><b>Atwood's plotting is masterful, and her humor is razor-edged, sexy, and raucous' </b><i>WASHINGTON POST</i><br /><br /><b>'Vividly written, acutely observed and very possibly the most intelligently tongue-in-cheek novel of the year'</b> SALMAN RUSHDIE<br /><br /><b>'An absorbing, high-speed read, the prose burnished with the author's characteristic verve, wit and insight' </b><i>INDEPENDENT</i>",
+      "trackCensoredName": "The Robber Bride",
+      "artistViewUrl": "https://books.apple.com/gb/artist/margaret-atwood/2024539?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-robber-bride/id375345356?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/48/97/9b/48979b53-f36a-1790-93eb-8553c5862821/9780748113323.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/48/97/9b/48979b53-f36a-1790-93eb-8553c5862821/9780748113323.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 32,
+      "country": "GBR"
+    }
+  ]
+}

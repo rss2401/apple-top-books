@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        1061299863
+      ],
+      "artistId": 1061299863,
+      "artistName": "Blake Pierce",
+      "price": 0,
+      "trackId": 1539773007,
+      "trackName": "Presque Disparue: La Fille Au Pair (Premier Livre)",
+      "releaseDate": "2020-11-10T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "10055"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "— Dans ce chef-d’œuvre de suspense et de mystère, Blake Pierce a magnifiquement développé ses personnages en les dotant d’un versant psychologique si bien décrit que nous avons la sensation d’être à l’intérieur de leur esprit, de suivre leurs angoisses et de les encourager afin qu’ils réussissent. Plein de rebondissements, ce livre vous tiendra en haleine jusqu’à la dernière page.<br />\n--Books and Movie Reviews, Roberto Mattos (à propos de SANS LAISSER DE TRACES)<br /><br />\nPRESQUE DISPARUE (LA FILLE AU PAIR — LIVRE UN) est le premier roman d’une nouvelle série de suspense psychologique par l’auteur à succès Blake Pierce, dont le best-seller n°1, SANS LAISSER DE TRACES (disponible en téléchargement gratuit), a obtenu plus de 1000 critiques à cinq étoiles.<br /><br />\n<b>Quand Cassandra Vale, 23 ans, accepte son premier emploi en tant que fille au pair, elle se retrouve placée dans une famille aisée dans un domaine rural en banlieue parisienne, et tout semble trop beau pour être vrai. Mais elle découvre rapidement que derrière les portes dorées se cache une famille dysfonctionnelle, un mariage malsain, des enfants perturbés, des secrets trop sombres pour être révélés.&#xa0;</b><br />\n<b></b><br />\nCassandra est convaincue qu'elle a enfin pris un nouveau départ quand elle a accepté un emploi de fille au pair dans cette campagne française idyllique. Juste au-delà des limites de Paris, le manoir Bouchard est une grande relique du passé, la famille ses occupants parfaits. C'est l'évasion dont Cassandra a besoin - jusqu'à ce qu'elle découvre de sombres secrets qui prouvent que les choses ne sont pas aussi glamour qu'elles le semblent.<br /><br />\nSous l'opulence se cache une sombre toile de malice, que Cassandra ne trouve que trop familière, déclenchant des rêves de son propre passé violent et torturé, qu'elle fuit désespérément. Et quand un meurtre effroyable déchire la maison, il menace de détruire son propre psychisme fragile dans son sillage.<br /><br />\nUn mystère fascinant rempli de personnages complexes, de secrets, de rebondissements dramatiques et de suspense palpitant, PRESQUE DISPARUE est le premier livre d'une série de suspense psychologique qui vous fera tourner les pages jusque tard dans la nuit.<br /><br />\nLe livre # 2 – PRESQUE PERDUE – est disponible en pré-commande !",
+      "trackCensoredName": "Presque Disparue: La Fille Au Pair (Premier Livre)",
+      "artistViewUrl": "https://books.apple.com/fr/artist/blake-pierce/1061299863?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/presque-disparue-la-fille-au-pair-premier-livre/id1539773007?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/86/cd/e3/86cde329-9e8c-a5ea-09d9-7488dbd261e5/Almost_Gone--French--Cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/86/cd/e3/86cde329-9e8c-a5ea-09d9-7488dbd261e5/Almost_Gone--French--Cover.jpg/100x100bb.jpg",
+      "genres": [
+        "Policier et suspense",
+        "Livres",
+        "Détectives féminins"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 12,
+      "country": "FRA"
+    }
+  ]
+}

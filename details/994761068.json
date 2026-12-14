@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Vergeltung",
+      "artistViewUrl": "https://books.apple.com/de/artist/katharina-peters/512467892?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/vergeltung/id994761068?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/bd/6c/4c/bd6c4c9e-c592-c613-95ad-acc509d3e6f6/9783841209269.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/bd/6c/4c/bd6c4c9e-c592-c613-95ad-acc509d3e6f6/9783841209269.jpg/100x100bb.jpg",
+      "artistId": 512467892,
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Krimis und Thriller",
+        "Polizeiromane",
+        "Weibliche Spürnasen"
+      ],
+      "price": 4.99,
+      "trackId": 994761068,
+      "trackName": "Vergeltung",
+      "artistIds": [
+        512467892
+      ],
+      "releaseDate": "2015-08-21T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "9032",
+        "10052",
+        "10055"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Die Sonderermittlerin Hannah Jakob, ausgebildete Kriminalpsychologin, ist bundesweit im Einsatz. Ihr Spezialgebiet: vermisste Frauen und Kinder. Dabei hat sie einen ungewöhnlichen Partner: ihr Hund Kotti. Ihr neuester Fall fordert ihren Einsatz in ihrer Heimatstadt Berlin.  Hannah Jakob, ausgebildete Kriminalpsychologin, ist bundesweit im Einsatz. Ihr Spezialgebiet sind vermisste Frauen und Kinder. Dabei hat sie einen ungewöhnlichen Partner: ihren Hund Kotti. Der neueste Fall führt sie in ihre Heimatstadt Berlin, wo ein Anwalt spurlos verschwunden ist. Eigentlich nichts für Hannah, doch Robert Bleichert ist eine überaus zwielichtige Figur. Er war nicht nur Berater im Rotlichtmilieu, sondern übernahm auch die Vertretung von Eltern, gegen die wegen des Verdachts der Kindesmisshandlung oder Vernachlässigung ermittelt wurde. Als eine junge Frau tot aufgefunden wird, nimmt der Fall nimmt ungeahnte Ausmaße an.<br /><br />Bestsellerspannung garantiert: Katharina Peters nimmt uns mit in die Untiefen der Gesellschaft",
+      "formattedPrice": "4,99 €",
+      "artistName": "Katharina Peters",
+      "averageUserRating": 4,
+      "userRatingCount": 99,
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        78904019
+      ],
+      "artistId": 78904019,
+      "artistName": "Jean de La Fontaine",
+      "price": 0,
+      "trackId": 846577989,
+      "trackName": "Les fables de La Fontaine",
+      "releaseDate": "2014-03-23T07:00:00Z",
+      "genreIds": [
+        "10037",
+        "38",
+        "9029"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ce recueil de fables de Jean de La Fontaine s'adresse tout particulièrement aux collégiens. Il propose une sélection de fables fréquemment étudiées. Chacune de ces fables est illustrée, abondamment annotée et lue.",
+      "trackCensoredName": "Les fables de La Fontaine",
+      "artistViewUrl": "https://books.apple.com/fr/artist/jean-de-la-fontaine/78904019?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-fables-de-la-fontaine/id846577989?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/6a/2b/9c/6a2b9c96-7772-c1a1-2a30-bf9134d09bef/fables.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/6a/2b/9c/6a2b9c96-7772-c1a1-2a30-bf9134d09bef/fables.jpg/100x100bb.jpg",
+      "genres": [
+        "Éducation",
+        "Livres",
+        "Professionnel et technique"
+      ],
+      "averageUserRating": 3.5,
+      "userRatingCount": 7,
+      "country": "FRA"
+    }
+  ]
+}
