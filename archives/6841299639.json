@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 34,
+      "artistName": "Joël Dicker",
+      "id": "6841299639",
+      "name": "Crash",
+      "releaseDate": "2027-01-19",
+      "kind": "books",
+      "artistId": "632406401",
+      "artistUrl": "https://books.apple.com/fr/author/jo%C3%ABl-dicker/id632406401",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/f6/0e/c0f60e5c-f63b-1e8e-62f1-5a9b5f51ddc3/9782889731046.jpg/100x145bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/crash/id6841299639"
+    }
+  ]
+}

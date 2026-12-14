@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 68,
+      "artistName": "Mishka Ben-David",
+      "id": "6445620237",
+      "name": "Duel à Beyrouth",
+      "releaseDate": "2023-02-08",
+      "kind": "books",
+      "artistId": "678389511",
+      "artistUrl": "https://books.apple.com/fr/author/mishka-ben-david/id678389511",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/66/28/fd/6628fd3e-8c10-59ed-a9ab-c1f437bcf7d9/9782380943856-001-x.jpeg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/duel-%C3%A0-beyrouth/id6445620237"
+    }
+  ]
+}

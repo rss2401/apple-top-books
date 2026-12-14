@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 79,
+      "artistName": "Dave Eggers",
+      "id": "599776584",
+      "name": "A Heartbreaking Work Of Staggering Genius",
+      "releaseDate": "2013-02-12",
+      "kind": "books",
+      "artistId": "7402954",
+      "artistUrl": "https://books.apple.com/us/author/dave-eggers/id7402954",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/71/67/5a/71675ab7-b7d3-9f11-0ace-e769fbf731d5/9781476737546.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9008",
+          "name": "Biographies & Memoirs",
+          "url": "https://itunes.apple.com/us/genre/id9008"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/a-heartbreaking-work-of-staggering-genius/id599776584"
+    }
+  ]
+}

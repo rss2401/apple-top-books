@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 99,
+      "artistName": "Alfred Bekker & A. F. Morland",
+      "id": "6844673344",
+      "name": "Gute und böse Cops: Vier Krimis",
+      "releaseDate": "2026-12-07",
+      "kind": "books",
+      "artistId": "318952872",
+      "artistUrl": "https://books.apple.com/de/author/alfred-bekker/id318952872",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/69/94/fe699488-e107-2bc4-fa3b-ad4d30aa81bd/1070612476.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/gute-und-b%C3%B6se-cops-vier-krimis/id6844673344"
+    }
+  ]
+}

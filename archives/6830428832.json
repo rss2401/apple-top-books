@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 89,
+      "artistName": "石田スイ",
+      "id": "6830428832",
+      "name": "超人X 18",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "680268572",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/id680268572",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ab/9b/d0/ab9bd08e-5bf7-4482-50f8-15ecd95d4ab6/08X10000000076093800.jpg/100x124bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-18/id6830428832"
+    }
+  ]
+}

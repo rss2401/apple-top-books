@@ -168,7 +168,7 @@
       "country": "de",
       "mediaType": "books",
       "feed": "top-free",
-      "rank": 64,
+      "rank": 73,
       "artistName": "Ivy Andrews",
       "id": "1549457007",
       "name": "A single day",
@@ -176,13 +176,12 @@
       "kind": "books",
       "artistId": "1485710416",
       "artistUrl": "https://books.apple.com/de/author/ivy-andrews/id1485710416",
-      "contentAdvisoryRating": "Explict",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/25/cd/54/25cd5436-e7ea-aa59-49f3-acde51977033/9783641279998.jpg/100x153bb.png",
       "genres": [
         {
-          "genreId": "9003",
-          "name": "Liebesromane",
-          "url": "https://itunes.apple.com/de/genre/id9003"
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
         },
         {
           "genreId": "38",
@@ -190,14 +189,9 @@
           "url": "https://itunes.apple.com/de/genre/id38"
         },
         {
-          "genreId": "10057",
-          "name": "Zeitgenössische Liebesromane",
-          "url": "https://itunes.apple.com/de/genre/id10057"
-        },
-        {
-          "genreId": "10056",
-          "name": "Erotische Romane",
-          "url": "https://itunes.apple.com/de/genre/id10056"
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
         },
         {
           "genreId": "9031",
@@ -210,9 +204,9 @@
           "url": "https://itunes.apple.com/de/genre/id10065"
         },
         {
-          "genreId": "10043",
-          "name": "Erotik",
-          "url": "https://itunes.apple.com/de/genre/id10043"
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
         }
       ],
       "url": "https://books.apple.com/de/book/a-single-day/id1549457007"

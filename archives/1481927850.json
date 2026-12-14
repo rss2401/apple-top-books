@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 90,
+      "artistName": "Mike Parker Pearson & The Stonehenge Riverside Project",
+      "id": "1481927850",
+      "name": "Stonehenge - A New Understanding",
+      "releaseDate": "2014-03-25",
+      "kind": "books",
+      "artistId": "493991962",
+      "artistUrl": "https://books.apple.com/us/author/mike-parker-pearson/id493991962",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/08/56/d2085698-d12b-85ee-c9d2-93d0ca418630/1067252989.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11071",
+          "name": "Archaeology",
+          "url": "https://itunes.apple.com/us/genre/id11071"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9002",
+          "name": "Nonfiction",
+          "url": "https://itunes.apple.com/us/genre/id9002"
+        },
+        {
+          "genreId": "10120",
+          "name": "Social Science",
+          "url": "https://itunes.apple.com/us/genre/id10120"
+        },
+        {
+          "genreId": "9015",
+          "name": "History",
+          "url": "https://itunes.apple.com/us/genre/id9015"
+        },
+        {
+          "genreId": "10072",
+          "name": "Ancient History",
+          "url": "https://itunes.apple.com/us/genre/id10072"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/stonehenge-a-new-understanding/id1481927850"
+    }
+  ]
+}

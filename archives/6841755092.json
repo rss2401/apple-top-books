@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 47,
+      "artistName": "山本和音",
+      "id": "6841755092",
+      "name": "ウェイバーズ 2",
+      "releaseDate": "2026-12-15",
+      "kind": "books",
+      "artistId": "1278144127",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%B1%B1%E6%9C%AC%E5%92%8C%E9%9F%B3/id1278144127",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f3/31/cc/f331cc7c-64c6-1463-436f-d03cbf225391/04500318A26824900000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000081",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000081"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BA-2/id6841755092"
+    }
+  ]
+}

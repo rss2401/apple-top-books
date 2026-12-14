@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 76,
+      "artistName": "Swantje Ehlers & Jenny Erpenbeck",
+      "id": "6473774151",
+      "name": "Heimsuchung von Jenny Erpenbeck",
+      "releaseDate": "2024-03-20",
+      "kind": "books",
+      "artistId": "1097772231",
+      "artistUrl": "https://books.apple.com/de/author/swantje-ehlers/id1097772231",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/c4/3e/27/c43e275e-ac88-bf6f-bf82-ffa43857af36/1042860781.jpg/100x149bb.png",
+      "genres": [
+        {
+          "genreId": "11283",
+          "name": "Deutsche Sprachstudien",
+          "url": "https://itunes.apple.com/de/genre/id11283"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9033",
+          "name": "Nachschlagewerke",
+          "url": "https://itunes.apple.com/de/genre/id9033"
+        },
+        {
+          "genreId": "10066",
+          "name": "Fremdsprachen",
+          "url": "https://itunes.apple.com/de/genre/id10066"
+        },
+        {
+          "genreId": "9029",
+          "name": "Gewerbe und Technik",
+          "url": "https://itunes.apple.com/de/genre/id9029"
+        },
+        {
+          "genreId": "10037",
+          "name": "Bildung",
+          "url": "https://itunes.apple.com/de/genre/id10037"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/heimsuchung-von-jenny-erpenbeck/id6473774151"
+    }
+  ]
+}

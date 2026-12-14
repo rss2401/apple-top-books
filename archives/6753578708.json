@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 95,
+      "artistName": "パラダイス農家 & 高草木こぶ",
+      "id": "6753578708",
+      "name": "ウマの言葉は理解りませんだから静かにしてください! 1巻",
+      "releaseDate": "2025-10-14",
+      "kind": "books",
+      "artistId": "1843793141",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9%E8%BE%B2%E5%AE%B6/id1843793141",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/bb/e0/47bbe073-252e-4b4c-94e7-03713aae12fb/23013_129584959_001_001_artwork_20251003112838.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000077",
+          "name": "ハードボイルド",
+          "url": "https://itunes.apple.com/jp/genre/id50000077"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%A6%E3%83%9E%E3%81%AE%E8%A8%80%E8%91%89%E3%81%AF%E7%90%86%E8%A7%A3%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A0%E3%81%8B%E3%82%89%E9%9D%99%E3%81%8B%E3%81%AB%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-1%E5%B7%BB/id6753578708"
+    }
+  ]
+}

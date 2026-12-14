@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 49,
+      "artistName": "Jan Lucassen",
+      "id": "6809414698",
+      "name": "The Story of Work",
+      "releaseDate": "2021-07-13",
+      "kind": "books",
+      "artistId": "497953372",
+      "artistUrl": "https://books.apple.com/gb/author/jan-lucassen/id497953372",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a3/78/27/a378278b-193b-8955-75ff-77b502eaf8ba/1068404852.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10080",
+          "name": "World History",
+          "url": "https://itunes.apple.com/gb/genre/id10080"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9015",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id9015"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-story-of-work/id6809414698"
+    }
+  ]
+}

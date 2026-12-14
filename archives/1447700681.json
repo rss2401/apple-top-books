@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 61,
+      "artistName": "Gebrüder Grimm",
+      "id": "1447700681",
+      "name": "Grimms Märchen (Komplette Sammlung - 200+ Märchen): Rapunzel, Hänsel und Gretel, Aschenputtel, Dornröschen, Schneewittchen,",
+      "releaseDate": "2019-07-10",
+      "kind": "books",
+      "artistId": "2498934",
+      "artistUrl": "https://books.apple.com/de/author/gebr%C3%BCder-grimm/id2498934",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/06/d9/ae/06d9ae6c-1400-357c-a6a7-9c8cb6fcc491/1027746344.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10036",
+          "name": "Theater",
+          "url": "https://itunes.apple.com/de/genre/id10036"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9007",
+          "name": "Kultur und Unterhaltung",
+          "url": "https://itunes.apple.com/de/genre/id9007"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10042",
+          "name": "Klassiker",
+          "url": "https://itunes.apple.com/de/genre/id10042"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/grimms-m%C3%A4rchen-komplette-sammlung-200-m%C3%A4rchen-rapunzel/id1447700681"
+    }
+  ]
+}

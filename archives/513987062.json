@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 97,
+      "artistName": "P. D. James",
+      "id": "513987062",
+      "name": "The Black Tower",
+      "releaseDate": "2012-04-17",
+      "kind": "books",
+      "artistId": "3050608",
+      "artistUrl": "https://books.apple.com/us/author/p-d-james/id3050608",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/c5/86/24c58616-02ab-a4c4-e9b2-1405ca2cfd92/9781451697803.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10052",
+          "name": "Police Procedural",
+          "url": "https://itunes.apple.com/us/genre/id10052"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "10054",
+          "name": "Detective Novels",
+          "url": "https://itunes.apple.com/us/genre/id10054"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-black-tower/id513987062"
+    }
+  ]
+}

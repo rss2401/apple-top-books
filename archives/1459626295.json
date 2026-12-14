@@ -1,0 +1,63 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 69,
+      "artistName": "Tillmann Bendikowski",
+      "id": "1459626295",
+      "name": "Ein Jahr im Mittelalter",
+      "releaseDate": "2019-09-16",
+      "kind": "books",
+      "artistId": "415293456",
+      "artistUrl": "https://books.apple.com/de/author/tillmann-bendikowski/id415293456",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/a6/c9/9c/a6c99c0f-9f00-96f5-ef96-d6864f1304cf/9783641180195.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "10075",
+          "name": "Europäische Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id10075"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9015",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id9015"
+        },
+        {
+          "genreId": "9029",
+          "name": "Gewerbe und Technik",
+          "url": "https://itunes.apple.com/de/genre/id9029"
+        },
+        {
+          "genreId": "10086",
+          "name": "Medizin",
+          "url": "https://itunes.apple.com/de/genre/id10086"
+        },
+        {
+          "genreId": "9002",
+          "name": "Sachbücher",
+          "url": "https://itunes.apple.com/de/genre/id9002"
+        },
+        {
+          "genreId": "10120",
+          "name": "Sozialwissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id10120"
+        },
+        {
+          "genreId": "11076",
+          "name": "Gesellschaft",
+          "url": "https://itunes.apple.com/de/genre/id11076"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/ein-jahr-im-mittelalter/id1459626295"
+    }
+  ]
+}

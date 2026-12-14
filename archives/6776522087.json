@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 56,
+      "artistName": "Graeme Johncock",
+      "id": "6776522087",
+      "name": "Scotland's People",
+      "releaseDate": "2026-11-05",
+      "kind": "books",
+      "artistId": "1702281118",
+      "artistUrl": "https://books.apple.com/gb/author/graeme-johncock/id1702281118",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2d/b9/27/2db92715-4f64-fcea-ad6a-6759f0b6879d/1066860105.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10075",
+          "name": "European History",
+          "url": "https://itunes.apple.com/gb/genre/id10075"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9015",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id9015"
+        },
+        {
+          "genreId": "9008",
+          "name": "Biography",
+          "url": "https://itunes.apple.com/gb/genre/id9008"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/scotlands-people/id6776522087"
+    }
+  ]
+}

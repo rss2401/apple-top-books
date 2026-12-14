@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 52,
+      "artistName": "Rosanna Ley",
+      "id": "1606159255",
+      "name": "Le doux parfum des oranges amères",
+      "releaseDate": "2022-02-16",
+      "kind": "books",
+      "artistId": "527861798",
+      "artistUrl": "https://books.apple.com/fr/author/rosanna-ley/id527861798",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f3/b6/35/f3b63518-ceb5-9c17-81d4-23349c726483/9782824636047-001-x.jpeg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/le-doux-parfum-des-oranges-am%C3%A8res/id1606159255"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 57,
+      "artistName": "Elle Kennedy",
+      "id": "1563191678",
+      "name": "The Dare – Liebe mich, wenn du dich traust",
+      "releaseDate": "2021-07-29",
+      "kind": "books",
+      "artistId": "380128356",
+      "artistUrl": "https://books.apple.com/de/author/elle-kennedy/id380128356",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/19/bf/2019bf61-79b3-4bed-6a67-ae9e42a2a6a6/9783492999885.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-dare-liebe-mich-wenn-du-dich-traust/id1563191678"
+    }
+  ]
+}

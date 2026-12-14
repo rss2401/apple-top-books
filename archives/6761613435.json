@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 11,
+      "artistName": "Morgan Bridges",
+      "id": "6761613435",
+      "name": "Depraved Devotion - Du wirst mir gehören",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1481861819",
+      "artistUrl": "https://books.apple.com/de/author/morgan-bridges/id1481861819",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/48/47/7d/48477d71-766d-0d15-898f-1842b16fcd41/9783641348465.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantische Thriller",
+          "url": "https://itunes.apple.com/de/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/depraved-devotion-du-wirst-mir-geh%C3%B6ren/id6761613435"
+    }
+  ]
+}

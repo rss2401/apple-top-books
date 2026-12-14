@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 70,
+      "artistName": "Clare Connelly & Kara Wiendieck",
+      "id": "6833215386",
+      "name": "Das unmoralische Angebot des Milliardärs",
+      "releaseDate": "2026-12-08",
+      "kind": "books",
+      "artistId": "1112555591",
+      "artistUrl": "https://books.apple.com/de/author/clare-connelly/id1112555591",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6c/0e/84/6c0e844e-7b8d-ea41-6e90-8db537cdf581/9783751542296.jpg/100x146bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/das-unmoralische-angebot-des-milliard%C3%A4rs/id6833215386"
+    }
+  ]
+}

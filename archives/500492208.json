@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 97,
+      "artistName": "Jane Austen",
+      "id": "500492208",
+      "name": "Stolz und Vorurteil",
+      "releaseDate": "2012-07-24",
+      "kind": "books",
+      "artistId": "2038186",
+      "artistUrl": "https://books.apple.com/de/author/jane-austen/id2038186",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ee/c3/04/eec304f4-7573-e44f-2ca1-c0ad30a1b373/9700110064237.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "10042",
+          "name": "Klassiker",
+          "url": "https://itunes.apple.com/de/genre/id10042"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10047",
+          "name": "Historische Romane",
+          "url": "https://itunes.apple.com/de/genre/id10047"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/stolz-und-vorurteil/id500492208"
+    }
+  ]
+}

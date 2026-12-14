@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 89,
+      "artistName": "Jean de La Fontaine",
+      "id": "846577989",
+      "name": "Les fables de La Fontaine",
+      "releaseDate": "2014-03-23",
+      "kind": "books",
+      "artistId": "78904019",
+      "artistUrl": "https://books.apple.com/fr/author/jean-de-la-fontaine/id78904019",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/6a/2b/9c/6a2b9c96-7772-c1a1-2a30-bf9134d09bef/fables.jpg/100x131bb.png",
+      "genres": [
+        {
+          "genreId": "10037",
+          "name": "Éducation",
+          "url": "https://itunes.apple.com/fr/genre/id10037"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9029",
+          "name": "Professionnel et technique",
+          "url": "https://itunes.apple.com/fr/genre/id9029"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-fables-de-la-fontaine/id846577989"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 8,
+      "artistName": "Sophie Zach",
+      "id": "6443925457",
+      "name": "Die Bergwacht: Alpenglühen",
+      "releaseDate": "2023-04-01",
+      "kind": "books",
+      "artistId": "1650682305",
+      "artistUrl": "https://books.apple.com/de/author/sophie-zach/id1650682305",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/86/5a/4f/865a4f50-b705-33c7-0122-bebec967bf09/1038822878.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-bergwacht-alpengl%C3%BChen/id6443925457"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 16,
+      "artistName": "Ken Follett, Till R. Lohmeyer & Christel Rost",
+      "id": "384744754",
+      "name": "Eisfieber",
+      "releaseDate": "2010-07-13",
+      "kind": "books",
+      "artistId": "41828779",
+      "artistUrl": "https://books.apple.com/de/author/ken-follett/id41828779",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/ae/bc/f1aebc74-acf5-6994-e2eb-6026dc238271/9783838703459.jpg/100x149bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/eisfieber/id384744754"
+    }
+  ]
+}

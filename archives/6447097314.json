@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 86,
+      "artistName": "Karen Swan",
+      "id": "6447097314",
+      "name": "Ein Geschenk zur Winterzeit",
+      "releaseDate": "2023-09-20",
+      "kind": "books",
+      "artistId": "374526558",
+      "artistUrl": "https://books.apple.com/de/author/karen-swan/id374526558",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d7/03/ad/d703adce-92bf-07da-a83e-a6fbfd6048be/9783641305710.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9035",
+          "name": "Sport und Freizeit",
+          "url": "https://itunes.apple.com/de/genre/id9035"
+        },
+        {
+          "genreId": "10129",
+          "name": "Outdoor-Sport",
+          "url": "https://itunes.apple.com/de/genre/id10129"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/ein-geschenk-zur-winterzeit/id6447097314"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 32,
+      "artistName": "兎杜ちあ, 皇雪火 & 夜ノみつき",
+      "id": "6819990956",
+      "name": "レベルガチャ～ハズレステータス『運』が結局一番重要だった件～@COMIC 第4巻",
+      "releaseDate": "2026-12-15",
+      "kind": "books",
+      "artistId": "1782161855",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%85%8E%E6%9D%9C%E3%81%A1%E3%81%82/id1782161855",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/8b/82/f98b825b-a22f-5f40-3b05-3bb0285708d7/BT000185118300400401900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%83%AC%E3%83%99%E3%83%AB%E3%82%AC%E3%83%81%E3%83%A3-%E3%83%8F%E3%82%BA%E3%83%AC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9-%E9%81%8B-%E3%81%8C%E7%B5%90%E5%B1%80%E4%B8%80%E7%95%AA%E9%87%8D%E8%A6%81%E3%81%A0%E3%81%A3%E3%81%9F%E4%BB%B6-comic-%E7%AC%AC4%E5%B7%BB/id6819990956"
+    }
+  ]
+}

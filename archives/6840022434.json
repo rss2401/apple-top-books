@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 81,
+      "artistName": "Mia Kingsley",
+      "id": "6840022434",
+      "name": "The Syndicate's Enforcer",
+      "releaseDate": "2026-11-26",
+      "kind": "books",
+      "artistId": "1109078875",
+      "artistUrl": "https://books.apple.com/de/author/mia-kingsley/id1109078875",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d7/b2/79/d7b279dc-bb66-e62c-e505-624d7976b32a/1070187867.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantische Thriller",
+          "url": "https://itunes.apple.com/de/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-syndicates-enforcer/id6840022434"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 46,
+      "artistName": "Katy Crown",
+      "id": "6743482008",
+      "name": "My Perfect Office Love",
+      "releaseDate": "2025-07-01",
+      "kind": "books",
+      "artistId": "1726144103",
+      "artistUrl": "https://books.apple.com/de/author/katy-crown/id1726144103",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/27/72/30/2772308d-afdd-8a63-9240-caad165f28df/9783751785112.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "9009",
+          "name": "Business und Finanzen",
+          "url": "https://itunes.apple.com/de/genre/id9009"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/my-perfect-office-love/id6743482008"
+    }
+  ]
+}

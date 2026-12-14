@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 73,
+      "artistName": "Lisa Jewell",
+      "id": "6443374384",
+      "name": "None of This Is True",
+      "releaseDate": "2023-08-08",
+      "kind": "books",
+      "artistId": "262725607",
+      "artistUrl": "https://books.apple.com/us/author/lisa-jewell/id262725607",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ee/0b/a2/ee0ba2e5-72f5-7edb-87cd-3368befb0120/9781982179021.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/us/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/none-of-this-is-true/id6443374384"
+    }
+  ]
+}

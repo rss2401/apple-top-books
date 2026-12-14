@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 91,
+      "artistName": "Jane Above Story",
+      "id": "6834525028",
+      "name": "Fated to My Vampire Lord",
+      "releaseDate": "2026-11-06",
+      "kind": "books",
+      "artistId": "6834525043",
+      "artistUrl": "https://books.apple.com/gb/author/jane-above-story/id6834525043",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f4/d9/97/f4d997b9-ffc5-04f2-c35c-3006cab6202b/6610001537319.jpg/100x134bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/fated-to-my-vampire-lord/id6834525028"
+    }
+  ]
+}

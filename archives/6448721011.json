@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 76,
+      "artistName": "Colm Tóibín",
+      "id": "6448721011",
+      "name": "The Blackwater Lightship",
+      "releaseDate": "2023-06-15",
+      "kind": "books",
+      "artistId": "40765073",
+      "artistUrl": "https://books.apple.com/gb/author/colm-t%C3%B3ib%C3%ADn/id40765073",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/62/c3/f2/62c3f262-19f3-6926-8510-0f2dc94c3adf/9781035034338.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "10045",
+          "name": "LGBTQIA+ Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10045"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-blackwater-lightship/id6448721011"
+    }
+  ]
+}

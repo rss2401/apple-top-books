@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 18,
+      "artistName": "Margaret Atwood",
+      "id": "375345356",
+      "name": "The Robber Bride",
+      "releaseDate": "2009-09-03",
+      "kind": "books",
+      "artistId": "2024539",
+      "artistUrl": "https://books.apple.com/gb/author/margaret-atwood/id2024539",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/48/97/9b/48979b53-f36a-1790-93eb-8553c5862821/9780748113323.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-robber-bride/id375345356"
+    }
+  ]
+}

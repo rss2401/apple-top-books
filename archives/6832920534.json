@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 73,
+      "artistName": "Heather Aimee O'Neill",
+      "id": "6832920534",
+      "name": "Wie in alten Zeiten",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1787016634",
+      "artistUrl": "https://books.apple.com/de/author/heather-aimee-oneill/id1787016634",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/ef/f2/c1eff2fe-6168-0b81-e48c-690ee7e68d19/9783641361563.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10041",
+          "name": "Religiöse Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id10041"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/wie-in-alten-zeiten/id6832920534"
+    }
+  ]
+}

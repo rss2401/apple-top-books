@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 96,
+      "artistName": "L. A. Witt",
+      "id": "6449238761",
+      "name": "Relation Interdite",
+      "releaseDate": "2023-05-16",
+      "kind": "books",
+      "artistId": "380134466",
+      "artistUrl": "https://books.apple.com/fr/author/l-a-witt/id380134466",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/9d/17/ea/9d17eaae-9481-d990-f3bd-17d31d15b9bd/0001076034.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "11043",
+          "name": "Romance LGBTQIA+",
+          "url": "https://itunes.apple.com/fr/genre/id11043"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/relation-interdite/id6449238761"
+    }
+  ]
+}

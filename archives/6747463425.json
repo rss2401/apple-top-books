@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 24,
+      "artistName": "Nikola Hotel",
+      "id": "6747463425",
+      "name": "Lost Girls - Hiding for the Last Time",
+      "releaseDate": "2026-12-11",
+      "kind": "books",
+      "artistId": "581504167",
+      "artistUrl": "https://books.apple.com/de/author/nikola-hotel/id581504167",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/64/fb/6f/64fb6f67-c971-4eb3-b139-f03e29bba21f/1052993563.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/lost-girls-hiding-for-the-last-time/id6747463425"
+    }
+  ]
+}

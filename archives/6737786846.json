@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 47,
+      "artistName": "Cay Rademacher",
+      "id": "6737786846",
+      "name": "Rätselhaftes Saint-Rémy",
+      "releaseDate": "2025-05-13",
+      "kind": "books",
+      "artistId": "323290126",
+      "artistUrl": "https://books.apple.com/de/author/cay-rademacher/id323290126",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/f7/86/75f786da-56b0-e5f4-cbc6-f8a607226fe3/9783755810933.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        },
+        {
+          "genreId": "9004",
+          "name": "Reisen und Abenteuer",
+          "url": "https://itunes.apple.com/de/genre/id9004"
+        },
+        {
+          "genreId": "10146",
+          "name": "Reisen in Europa",
+          "url": "https://itunes.apple.com/de/genre/id10146"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/r%C3%A4tselhaftes-saint-r%C3%A9my/id6737786846"
+    }
+  ]
+}

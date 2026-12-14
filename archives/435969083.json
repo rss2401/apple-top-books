@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 31,
+      "artistName": "Edward Rutherfurd",
+      "id": "435969083",
+      "name": "New York",
+      "releaseDate": "2010-12-23",
+      "kind": "books",
+      "artistId": "6216480",
+      "artistUrl": "https://books.apple.com/gb/author/edward-rutherfurd/id6216480",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/83/91/06/83910659-db12-3875-6b63-d00c8bc29d2a/9781409007692.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/new-york/id435969083"
+    }
+  ]
+}

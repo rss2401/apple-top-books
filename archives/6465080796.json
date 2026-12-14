@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 83,
+      "artistName": "Mary Berry",
+      "id": "6465080796",
+      "name": "Mary Berry's Complete Cookbook",
+      "releaseDate": "2024-02-22",
+      "kind": "books",
+      "artistId": "371330746",
+      "artistUrl": "https://books.apple.com/gb/author/mary-berry/id371330746",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/91/64/b8916477-412e-e83d-3e86-7853ea926799/9780241685501.jpg/100x128bb.png",
+      "genres": [
+        {
+          "genreId": "10031",
+          "name": "Food & Wine Reference",
+          "url": "https://itunes.apple.com/gb/genre/id10031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9028",
+          "name": "Food & Drink",
+          "url": "https://itunes.apple.com/gb/genre/id9028"
+        },
+        {
+          "genreId": "10030",
+          "name": "Cooking Methods",
+          "url": "https://itunes.apple.com/gb/genre/id10030"
+        },
+        {
+          "genreId": "9024",
+          "name": "Lifestyle & Home",
+          "url": "https://itunes.apple.com/gb/genre/id9024"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/mary-berrys-complete-cookbook/id6465080796"
+    }
+  ]
+}

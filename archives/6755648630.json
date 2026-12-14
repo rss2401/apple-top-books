@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 12,
+      "artistName": "Chris Frost",
+      "id": "6755648630",
+      "name": "The Christmas Carol Killer",
+      "releaseDate": "2026-10-22",
+      "kind": "books",
+      "artistId": "300464392",
+      "artistUrl": "https://books.apple.com/gb/author/chris-frost/id300464392",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bd/cd/0a/bdcd0aa4-ada8-e562-0f54-67cd4d15de07/9780008818364.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10052",
+          "name": "Police Procedural",
+          "url": "https://itunes.apple.com/gb/genre/id10052"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "10050",
+          "name": "Hard-Boiled Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id10050"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-christmas-carol-killer/id6755648630"
+    }
+  ]
+}

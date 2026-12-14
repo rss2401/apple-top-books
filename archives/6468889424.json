@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 51,
+      "artistName": "Debra Holt",
+      "id": "6468889424",
+      "name": "The Texas Cowboy’s Christmas Miracle",
+      "releaseDate": "2023-10-10",
+      "kind": "books",
+      "artistId": "904715662",
+      "artistUrl": "https://books.apple.com/us/author/debra-holt/id904715662",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/c2/6f/e3/c26fe373-c7f9-edf2-a155-d29f91c1ce96/e1eb5847-564e-46f7-a3f5-3a0f873a3825_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-texas-cowboys-christmas-miracle/id6468889424"
+    }
+  ]
+}

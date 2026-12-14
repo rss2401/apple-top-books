@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 40,
+      "artistName": "Andreas Föhr",
+      "id": "535646374",
+      "name": "Schwarze Piste",
+      "releaseDate": "1608-01-01",
+      "kind": "books",
+      "artistId": "402392900",
+      "artistUrl": "https://books.apple.com/de/author/andreas-f%C3%B6hr/id402392900",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/78/78/007878c8-5234-3a4b-b6ab-3ebad8f6f4b6/1019304458.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/schwarze-piste/id535646374"
+    }
+  ]
+}
