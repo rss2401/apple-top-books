@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1611158201
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/71/75/62/71756239-a301-474b-c8ba-13043276fa2e/coverArt.f3dfc7.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/71/75/62/71756239-a301-474b-c8ba-13043276fa2e/coverArt.f3dfc7.png/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%9C%B0%E4%B8%BB/1611158201?uo=4",
+      "trackCensoredName": "スーパーの裏でヤニ吸うふたり 10巻通常版",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%81%AE%E8%A3%8F%E3%81%A7%E3%83%A4%E3%83%8B%E5%90%B8%E3%81%86%E3%81%B5%E3%81%9F%E3%82%8A-10%E5%B7%BB%E9%80%9A%E5%B8%B8%E7%89%88/id6839924100?uo=4",
+      "artistId": 1611158201,
+      "artistName": "地主",
+      "genres": [
+        "ヒューマンドラマ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "メディア化",
+        "青年"
+      ],
+      "releaseDate": "2027-01-25T08:00:00Z",
+      "trackName": "スーパーの裏でヤニ吸うふたり 10巻通常版",
+      "trackId": 6839924100,
+      "genreIds": [
+        "11052",
+        "38",
+        "9026",
+        "10016",
+        "11347",
+        "11338"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "2027年1月25日発売予定「スーパーの裏でヤニ吸うふたり 10巻通常版」のデジタル版です。<br />※配信開始日や価格、収録内容は予告なく変更になる可能性があります。",
+      "country": "JPN"
+    }
+  ]
+}

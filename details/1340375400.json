@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        20078016
+      ],
+      "artistId": 20078016,
+      "artistName": "Karin Slaughter",
+      "genres": [
+        "Policier et suspense",
+        "Livres",
+        "Romans et littérature"
+      ],
+      "trackId": 1340375400,
+      "trackName": "Une fille modèle",
+      "releaseDate": "2018-03-07T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Il n'est pas toujours sage de garder un secret.&#xa0; &#xa0;<br />Le 16 mars 1989, deux hommes masqués se sont introduits dans la maison qu’occupaient la femme et les deux filles de Rusty Quinn, avocat de la défense dans la petite ville de Pikeville. Sam a reçu une balle en pleine tête et Charlie a échappé&#xa0; à un viol. Leur mère est morte.&#xa0; 28 ans plus tard, les deux sœurs ont gardé des séquelles de leur agression. Toutes deux devenue avocates, elles n’ont plus aucun&#xa0; lien. Restée à Pikeville, Charlie est témoin d'un crime dans son ancien collège.&#xa0; Kelly Wilson, adolescente de 17 ans, tue à l’arme à feu le proviseur et une enfant.&#xa0; Charlie et son père n’ont plus qu’un seul recours : Sam.&#xa0; Elle accepte de se pencher sur le cas Kelly. À contrecœur. Parce qu’elle sait que revenir à Pikeville c’est aussi affronter&#xa0; le jour où le destin de la famille Quinn a basculé pour toujours.&#xa0;<br />&#xa0;<br />N°1 sur les listes internationales de best-sellers, Karin Slaughter est l’un des auteurs les plus populaires et les plus plébiscités dans le monde. Publiée en trente-trois langues et vendue à plus de trente millions d’exemplaires, elle est l’auteur de nombreux romans, parmi lesquels figurent les séries « Grant County » et « Will Trent ».",
+      "formattedPrice": "1,99 €",
+      "trackCensoredName": "Une fille modèle",
+      "artistViewUrl": "https://books.apple.com/fr/artist/karin-slaughter/20078016?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/une-fille-mod%C3%A8le/id1340375400?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/f7/f7/65/f7f765df-4cf5-24e3-0079-272932d06be1/9791033902430-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/f7/f7/65/f7f765df-4cf5-24e3-0079-272932d06be1/9791033902430-001-x.jpeg/100x100bb.jpg",
+      "price": 1.99,
+      "averageUserRating": 4,
+      "userRatingCount": 108,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        382347432
+      ],
+      "genres": [
+        "Horror",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-11T08:00:00Z",
+      "trackId": 6846120773,
+      "trackName": "Tony Ballard #124 - Auf der Todesgaleere",
+      "genreIds": [
+        "10048",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Tony Ballard ist der Dämonenhasser. Er kämpft gegen die Mächte der Finsternis und begegnet dem Unfassbaren. Vampire, Dämonen, Werwölfe und andere Kreaturen der Schattenwelt sind seine unbarmherzigen Gegner. Erfolgsautor A. F. Morland schuf diese einzigartige Horror-Serie, die jetzt endlich auch im E-Book vorliegt.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/43/df/8a/43df8a01-936a-82e3-abc8-4cc703bf6dfc/1070655160.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/43/df/8a/43df8a01-936a-82e3-abc8-4cc703bf6dfc/1070655160.jpg/100x100bb.jpg",
+      "trackCensoredName": "Tony Ballard #124 - Auf der Todesgaleere",
+      "artistViewUrl": "https://books.apple.com/de/artist/a-f-morland/382347432?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/tony-ballard-124-auf-der-todesgaleere/id6846120773?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 382347432,
+      "artistName": "A. F. Morland",
+      "country": "DEU"
+    }
+  ]
+}

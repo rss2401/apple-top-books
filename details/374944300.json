@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        267061663
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 267061663,
+      "artistName": "Kerstin Gier",
+      "genres": [
+        "Familienbelletristik und Literatur",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Liebesromane"
+      ],
+      "price": 4.99,
+      "releaseDate": "2009-03-17T07:00:00Z",
+      "trackId": 374944300,
+      "trackName": "Die Mütter-Mafia",
+      "genreIds": [
+        "11050",
+        "38",
+        "9031",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Deutschland sucht die Super-Mami! Es gibt sie, die perfekten Mamis und Bilderbuch-Mütter, die sich nur über Kochrezepte, Klavierunterricht und Kinderfrauen austauschen. Doch eigentlich sind sie der Albtraum jeder Vorstadtsiedlung. <br /><br />\nDagegen hilft nur eins. Sich zusammenrotten und eine kreative Gegenbewegung gründen: die MÜTTER-MAFIA! Ab jetzt müssen sich alle braven Muttertiere warm anziehen ...",
+      "trackCensoredName": "Die Mütter-Mafia",
+      "artistViewUrl": "https://books.apple.com/de/artist/kerstin-gier/267061663?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-m%C3%BCtter-mafia/id374944300?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/09/53/f3/0953f348-bb75-3f82-6de2-969ec696e3fa/9783838700663.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/09/53/f3/0953f348-bb75-3f82-6de2-969ec696e3fa/9783838700663.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 214,
+      "country": "DEU"
+    }
+  ]
+}

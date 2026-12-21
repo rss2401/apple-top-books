@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Santa's Holiday Spectacular",
+      "artistViewUrl": "https://books.apple.com/us/artist/fern-michaels/27741177?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/santas-holiday-spectacular/id6740787386?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0d/72/89/0d72895f-efd8-9f5f-3d19-3372516b9a52/9781420156751.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0d/72/89/0d72895f-efd8-9f5f-3d19-3372516b9a52/9781420156751.jpg/100x100bb.jpg",
+      "artistIds": [
+        27741177
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance",
+        "Contemporary Romance",
+        "Holiday Romance"
+      ],
+      "artistId": 27741177,
+      "artistName": "Fern Michaels",
+      "price": 9.99,
+      "trackId": 6740787386,
+      "trackName": "Santa's Holiday Spectacular",
+      "releaseDate": "2025-09-30T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003",
+        "10057",
+        "11231"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>In an adventure-filled holiday treat from&#xa0;<i>New York Times</i>&#xa0;bestselling author Fern Michaels, Frankie, Amy, Rachael and Nina—aka Santa’s Crew—reunite to put a stop to some real-life Grinches, with a little help from their new friends in the Sisterhood . . .</b><br /><br /> Christmas is so much more than tinsel, lights, and mistletoe. For onetime high school pals Amy, Frankie, Rachael and Nina, being together for the holidays has become a cherished tradition, whether they’re taking a trip or staying close to home.<br /><br /> There’s something special about giving back during the holiday season too, which is why Frankie is so dismayed when she learns that Salvation Army buckets are being pilfered all over town. Amy, Rachael, and Nina quickly agree to help her track down the thieves. It might not be their usual gathering, but it promises to be an adventure, especially when they bump into two women on a very similar quest . . .<br /><br /> Annie and Myra have learned that a shipment of children’s toys they sent to a charity event in New York City has been stolen. It looks like the thefts are connected, and it’s the kind of injustice that the ladies of the Sisterhood simply can’t abide. On a madcap spree through the city, the two groups join forces to find the bandits, save Christmas, and along the way, make this a holiday to remember for all the right reasons . . .",
+      "formattedPrice": "$9.99",
+      "averageUserRating": 4,
+      "userRatingCount": 19,
+      "country": "USA"
+    }
+  ]
+}

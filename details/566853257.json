@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "妄想",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%A3%AE%E9%B4%8E%E5%A4%96/128338013?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%A6%84%E6%83%B3/id566853257?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/80/76/89/807689e3-2f5f-c234-b2a5-8a3dcc1f807b/coverArt.0d857c.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/80/76/89/807689e3-2f5f-c234-b2a5-8a3dcc1f807b/coverArt.0d857c.jpg/100x100bb.jpg",
+      "artistIds": [
+        128338013
+      ],
+      "artistId": 128338013,
+      "artistName": "森鴎外",
+      "genres": [
+        "名作",
+        "ブック",
+        "小説／文学"
+      ],
+      "price": 0,
+      "trackId": 566853257,
+      "trackName": "妄想",
+      "releaseDate": "1915-03-01T08:00:00Z",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "この作品は書いている、森鷗外(もりおうがい、1862年2月17日(文久2年1月19日)-1922年(大正11年)7月9日)は、日本の明治・大正期の小説家、評論家、翻訳家、陸軍軍医。この作品は底本の「日本文学全集4森鴎外集」では「小説・物語」としてまとめられている。初出は「三田文学」1911(明治44)年3月、4月。",
+      "formattedPrice": "無料",
+      "averageUserRating": 4,
+      "userRatingCount": 14,
+      "country": "JPN"
+    }
+  ]
+}

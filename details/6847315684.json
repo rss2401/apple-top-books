@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        301481292
+      ],
+      "formattedPrice": "5,49 €",
+      "artistId": 301481292,
+      "artistName": "Watchman Nee",
+      "genres": [
+        "Christentum",
+        "Bücher",
+        "Religion und Spiritualität",
+        "Bibelstudium"
+      ],
+      "price": 5.49,
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "trackId": 6847315684,
+      "trackName": "The God of Abraham, Isaac, and Jacob",
+      "genreIds": [
+        "10107",
+        "38",
+        "9018",
+        "10105"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "This book is intended as an aid to believers in developing a daily time of morning revival with the Lord in His word. At the same time, it provides a limited review of the International Training for Elders and Responsible Ones held in Amsterdam, Netherlands, on September 24-26, 2026. The general subject of the training was “The God of Abraham, Isaac, and Jacob.” Through intimate contact with the Lord in His word, the believers can be constituted with life and truth and thereby equipped to prophesy in the meetings of the church unto the building up of the Body of Christ.",
+      "trackCensoredName": "The God of Abraham, Isaac, and Jacob",
+      "artistViewUrl": "https://books.apple.com/de/artist/watchman-nee/301481292?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-god-of-abraham-isaac-and-jacob/id6847315684?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/32/e3/8032e345-40e9-7b53-0594-f2dfd82b42cb/fca63e0d-2283-4821-b89a-2aecc55dd7f2_cover_image.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/32/e3/8032e345-40e9-7b53-0594-f2dfd82b42cb/fca63e0d-2283-4821-b89a-2aecc55dd7f2_cover_image.png/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

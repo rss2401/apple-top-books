@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        1894625026
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "artistName": "Tom Willhaus",
+      "artistId": 1894625026,
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "releaseDate": "2026-12-16T08:00:00Z",
+      "trackId": 6848372359,
+      "trackName": "Klare Küste und bittere Blüte: Ostfrieslandkrimi",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein blühendes Paradies. Ein tödliches Gift. Und ein dunkles Geheimnis im Ostfriesenmoor.\n\n\n\nEin schwüler Maimorgen in Wiesmoor: In den endlosen Glashallen der Nordflora GmbH , dem größten Zierpflanzenbetrieb des Nordwestens, wird der Chef-Botaniker Dr. Carsten Wilken tot aufgefunden. Erstickt an einem hochgiftigen, seit Jahrzehnten verbotenen Nervengift – eingesperrt in Sektor vier, während die automatische Lüftung von außen gewaltsam blockiert wurde.\n\n\n\nHauptkommissar Keno Behrends und sein junger Kollege Holger Jansen von der Kriminalinspektion Leer übernehmen die Ermittlungen. Schnell wird klar: Hinter der prachtvollen Blütenfassade und dem Versprechen von makelloser Nachhaltigkeit bröckelt das Imperium des ehrgeizigen Geschäftsführers Hermann Frerichs. Als Behrends auf frischen Hochmoortorf an den Stiefeln des Toten und eine versteckte Schneise im nahegelegenen Naturschutzgebiet stößt, gerät ein eiskaltes System aus Umweltkriminalität, Erpressung und Skrupellosigkeit ans Licht.\n\n\n\nEin atmosphärischer Ostfrieslandkrimi über trügerische Idylle, tödliche Gier und ein Verbrechen, das tief im schwarzen Moor seine Wurzeln hat.",
+      "trackCensoredName": "Klare Küste und bittere Blüte: Ostfrieslandkrimi",
+      "artistViewUrl": "https://books.apple.com/de/artist/tom-willhaus/1894625026?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/klare-k%C3%BCste-und-bittere-bl%C3%BCte-ostfrieslandkrimi/id6848372359?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cc/e5/f0/cce5f0fb-e805-3e12-e48b-38c9be504310/9783757254346.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cc/e5/f0/cce5f0fb-e805-3e12-e48b-38c9be504310/9783757254346.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

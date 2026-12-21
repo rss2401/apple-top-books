@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        288459306
+      ],
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Police Procedural"
+      ],
+      "price": 0.99,
+      "artistId": 288459306,
+      "artistName": "Alex Gray",
+      "releaseDate": "2024-03-21T07:00:00Z",
+      "trackName": "Out of Darkness",
+      "trackId": 6446446686,
+      "genreIds": [
+        "9032",
+        "38",
+        "10052"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>***Don't miss the latest from Alex Gray. Book 23 in the Lorimer series, BLOOD ON OLD STONES, is out now and Book 24, NO TENDER MERCIES, is available to pre-order.***</b><br /><br />DSI William Lorimer and his wife Maggie are taking their first extended holiday for the first time in years, and they're looking for an adventure. What better place than Zimbabwe, with its bustling cities and beautiful scenery?<br /><br />Back in Glasgow, PC Daniel Kohi, former inspector with the Zimbabwean police, finds himself uncomfortably close to a murder investigation. Why did the murdered man appear at Daniel's house just hours before he was killed? And how he is connected to the troubled family history of Netta Gordon, Daniel's dear friend and lodger?<br /><br />But it's not just Netta's history that's about to resurface. For in Zimbabwe, rumours are circulating about Daniel Kohi, and the couple from Scotland who appear to know him. Rumours which could place the Lorimers in unimaginable peril.  <br /><br />PRAISE FOR ALEX GRAY<br /><br />'Warm-hearted, atmospheric . . . with a very interesting twist' <b>ANN CLEEVES</b><br /><br />'An exciting procedural<b>' </b><i><b>SUNDAY TIMES</b></i><br /><br />'Convincing Glaswegian atmosphere and superior writing' <b><i>THE TIMES</i></b><br /><br />'Immensely exciting and atmospheric' <b>ALEXANDER MCCALL SMITH</b><br /><br />'Move over Rebus' <i><b>DAILY MAIL</b></i><br /><br />'Relentless and intriguing' <b>PETER MAY</b>",
+      "artistViewUrl": "https://books.apple.com/gb/artist/alex-gray/288459306?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/58/89/2f/58892f3c-0af3-8469-1ee8-e4c7ad1b64a1/9781408729281.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/58/89/2f/58892f3c-0af3-8469-1ee8-e4c7ad1b64a1/9781408729281.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackCensoredName": "Out of Darkness",
+      "trackViewUrl": "https://books.apple.com/gb/book/out-of-darkness/id6446446686?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 37,
+      "country": "GBR"
+    }
+  ]
+}

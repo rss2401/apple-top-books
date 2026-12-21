@@ -1,0 +1,32 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "The Missing",
+      "artistViewUrl": "https://books.apple.com/us/artist/c-j-box/271620937?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-missing/id6772649981?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6e/e6/e4/6ee6e4a2-db5f-6982-576c-40219b5ab673/9780593851142.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6e/e6/e4/6ee6e4a2-db5f-6982-576c-40219b5ab673/9780593851142.d.jpg/100x100bb.jpg",
+      "artistIds": [
+        271620937
+      ],
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books"
+      ],
+      "artistId": 271620937,
+      "artistName": "C. J. Box",
+      "trackId": 6772649981,
+      "trackName": "The Missing",
+      "releaseDate": "2027-02-23T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>\"C.J. Box owns the modern American frontier.” —Jack Carr, #1 <i>New York Times</i> bestselling author of <i>Cry Havoc</i><br /><br />“Raining here, but I’ve got a cup of hot tea and a Joe Pickett novel, so who has it better than me?” —Stephen&#xa0;King</b><br /><br />When two children and their nanny vanish without a trace from an elk camp, Governor Rulon sends Joe Pickett to Afton, Wyoming, to investigate.<br /><br />Still reeling from the after-effects of a near-fatal gunshot wound, Joe joins a state and federal task force and teams up with local game warden Roger McEniry to search camps and hunting parties—but Star Valley is a tight-knit community that doesn't give up its secrets easily.<br /><br />Joe and Roger are stymied by powerful local elders who seem intent on steering the investigation, and even the children’s own mother appears ready to accept the worst. Suspicion soon falls on two dangerous misfits with motive, means and opportunity, but Joe may be the only one left who believes the children are still alive.<br /><br />Back in Saddlestring, Sheridan Pickett and Sheriff Sondergard uncover an elk-poaching case that points to something darker. As the two investigations advance, Joe is pulled towards a reckoning with people who will do anything to keep the truth buried.",
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$1.99",
+      "artistIds": [
+        422541264
+      ],
+      "artistId": 422541264,
+      "artistName": "Elizabeth Letts",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "price": 1.99,
+      "trackId": 6755752078,
+      "trackName": "Fallen for France",
+      "releaseDate": "2026-08-25T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>An exquisite Arabian mare. A small boy leaving home in colonial North Africa. A young woman in France fighting to survive World War I. The #1 <i>New York Times</i> bestselling author of <i>The Ride of Her Life</i> braids a sweeping novel of love, war, empire, and the power of kindness in a world descending into darkness.<br /><br />“From Morocco to the Western Front, this thrilling saga is both sweeping and intimate.”—Helen Simonson, author of <i>The Summer Before the War</i></b><br /><b><br />“<i>Fallen for France</i> has everything—wartime intrigue, exotic locations, and beautifully flawed characters. Prepare to be swept away.”—Susan Meissner, author of <i>A Map to Paradise</i></b><br /><br />Beddou is six years old when he is sent off to apprentice far from his High Atlas village in Morocco. His mother gives him six amber beads to help him find his way home. That same month, a magnificent filly is born in Fes, in the splendor of the Sultan’s palace. For a brief, golden time, the mare belongs to the boy. But Beddou’s heart is broken when a soldier steals his horse and disappears into France just as the Great War roars to a start. Finding her seems impossible, but he vows to try.<br /><br />Estelle, a young woman in France, finds a distressed Arabian mare wandering alone in the meadow behind her house. She is determined to look after this radiant creature just as tenderly as she cares for her vulnerable younger brother. But soon her world is torn apart, and she loses both the horse and her brother. She will spend the rest of the war searching for both.<br /><br />Thomas is an Englishman hardened by his experience as a wartime veterinarian in France. He finds the mare and promises to protect her—and the woman who once loved her—but he doubts his own ability to keep anyone safe. As the pathways of the unforgettable mare and the boy’s desperate search intertwine, the separate strands of these strangers’ journeys converge, propelling them to make momentous choices that will change the course of their lives.<br /><br />Spanning Morocco and France in the shadow of World War I, <i>Fallen for France</i> follows unforgettable characters whose lives are bound by a magnificent horse and a string of amber beads.",
+      "trackCensoredName": "Fallen for France",
+      "artistViewUrl": "https://books.apple.com/us/artist/elizabeth-letts/422541264?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/fallen-for-france/id6755752078?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/1f/6d/181f6de7-940e-f6e0-3f39-e142477f64b1/9780593496923.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/1f/6d/181f6de7-940e-f6e0-3f39-e142477f64b1/9780593496923.d.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 6,
+      "country": "USA"
+    }
+  ]
+}

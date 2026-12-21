@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        309416844,
+        1459497775,
+        553583525
+      ],
+      "trackCensoredName": "Best of Marvel (Must-Have) : Secret Wars",
+      "artistViewUrl": "https://books.apple.com/fr/artist/jonathan-hickman-esad-ribi-paul-renaud/309416844?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/best-of-marvel-must-have-secret-wars/id6444856157?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/fa/cb/fa/facbfa9e-d052-6d26-db42-96680fc7dc4d/9791039116459-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/fa/cb/fa/facbfa9e-d052-6d26-db42-96680fc7dc4d/9791039116459-001-x.jpeg/100x100bb.jpg",
+      "artistName": "Jonathan Hickman, Esad Ribi & Paul Renaud",
+      "artistId": 309416844,
+      "genres": [
+        "BD et mangas",
+        "Livres"
+      ],
+      "trackName": "Best of Marvel (Must-Have) : Secret Wars",
+      "releaseDate": "2023-01-04T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Le Multivers Marvel n'est plus ! Une incursion a provoqué l'effondrement de la Terre-616 et de la Terre de l'univers Ultimate. Ne subsiste désormais que Battleworld, un patchwork de lieux désolés où toutes les cartes ont été rebattues. Dans cette nouvelle réalité, Fatalis a la puissance d'un dieu et règne d'une main de fer sur ces contrées. Mais Reed Richards et d'autres héros sont bien conscients que quelque chose est anormal. Pourront-ils revenir à la réalité qu'ils connaissaient ? Jonathan Hickman (New Avengers), Esad Ribi  (Thor: God of Thunder) et Paul Renaud (Avengers/Defenders: Tarot) nous livrent le crossover le plus épique de l'univers Marvel. [CET ALBUM CONTIENT LES ÉPISODES SECRET WARS (2015) 1 À 9 ET FREE COMIC BOOK DAY 2015 (SECRET WARS).]",
+      "formattedPrice": "14,99 €",
+      "trackId": 6444856157,
+      "price": 14.99,
+      "genreIds": [
+        "9026",
+        "38"
+      ],
+      "country": "FRA"
+    }
+  ]
+}

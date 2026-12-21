@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "ジョジョの奇妙な冒険 13",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-13/id6841305563?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0c/65/42/0c65427c-adbe-465c-4438-d51675b18c14/08X10000000075427200.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0c/65/42/0c65427c-adbe-465c-4438-d51675b18c14/08X10000000075427200.jpg/100x100bb.jpg",
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1989-12-05T08:00:00Z",
+      "trackId": 6841305563,
+      "trackName": "ジョジョの奇妙な冒険 13",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】カーズとの死闘から50年後。ジョセフは孫である高校生、空条承太郎(ジョジョ)に会うため日本を訪れる。その理由は承太郎にスタンドと呼ばれる超能力のような力が発現したこと、そして百年の眠りからDIOが目覚めたことを伝えるためだった! 承太郎たちはスタンドの悪影響で倒れた母を救うため、DIOのいるエジプトに向かうッ! 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 13』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

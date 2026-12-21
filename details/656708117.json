@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Shogun",
+      "artistViewUrl": "https://books.apple.com/gb/artist/james-clavell/255453362?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/shogun/id656708117?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication111/v4/68/2b/f6/682bf622-b292-b42b-54f4-6b565b39d4dd/9781848943124.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication111/v4/68/2b/f6/682bf622-b292-b42b-54f4-6b565b39d4dd/9781848943124.jpg/100x100bb.jpg",
+      "formattedPrice": "£5.99",
+      "artistIds": [
+        255453362
+      ],
+      "artistId": 255453362,
+      "artistName": "James Clavell",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Fairy Tales, Myths & Fables",
+        "Action & Adventure",
+        "Classics",
+        "History",
+        "Asian History"
+      ],
+      "price": 5.99,
+      "trackId": 656708117,
+      "trackName": "Shogun",
+      "releaseDate": "2013-06-20T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "11049",
+        "10039",
+        "10042",
+        "9015",
+        "10073"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>NOW A MAJOR GOLDEN GLOBE, BAFTA AND EMMY-WINNING TV SERIES</b><br /><br /><b>'Clavell never puts a foot wrong . . . Get it, read it, you'll enjoy it mightily' <i>Daily Mirror</i></b><br /><br />This is James Clavell's tour-de-force; an epic saga of one Pilot-Major John Blackthorne, and his integration into the struggles and strife of feudal Japan. Both entertaining and incisive, SHOGUN is a stunningly dramatic re-creation of a very different world.<br /><br />Starting with his shipwreck on this most alien of shores, the novel charts Blackthorne's rise from the status of reviled foreigner up to the hights of trusted advisor and eventually, Samurai. All as civil war looms over the fragile country.<br /><br /><b>'I can't remember when a novel has seized my mind like this one. It's irresistable, maybe unforgettable. Clavell creates a world so enveloping you forget who and where you are' - <i>New York Times</i></b>",
+      "averageUserRating": 4.5,
+      "userRatingCount": 327,
+      "country": "GBR"
+    }
+  ]
+}

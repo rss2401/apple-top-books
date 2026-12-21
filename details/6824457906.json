@@ -2,14 +2,15 @@
   "resultCount": 1,
   "results": [
     {
-      "trackCensoredName": "While They Sleep",
-      "artistViewUrl": "https://books.apple.com/gb/artist/carla-kovach/1331420628?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/while-they-sleep/id6824457906?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/93/4e/1c/934e1c83-bf98-b87b-38d6-9cadcac32398/2086505c-e005-4896-ae22-337390f81325_cover_image.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/93/4e/1c/934e1c83-bf98-b87b-38d6-9cadcac32398/2086505c-e005-4896-ae22-337390f81325_cover_image.jpg/100x100bb.jpg",
       "artistIds": [
         1331420628
       ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/93/4e/1c/934e1c83-bf98-b87b-38d6-9cadcac32398/2086505c-e005-4896-ae22-337390f81325_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/93/4e/1c/934e1c83-bf98-b87b-38d6-9cadcac32398/2086505c-e005-4896-ae22-337390f81325_cover_image.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/gb/artist/carla-kovach/1331420628?uo=4",
+      "trackCensoredName": "While They Sleep",
+      "formattedPrice": "£1.99",
+      "trackViewUrl": "https://books.apple.com/gb/book/while-they-sleep/id6824457906?uo=4",
       "artistId": 1331420628,
       "artistName": "Carla Kovach",
       "genres": [
@@ -18,6 +19,7 @@
         "Police Procedural",
         "Women Sleuths"
       ],
+      "price": 1.99,
       "releaseDate": "2026-12-17T08:00:00Z",
       "trackName": "While They Sleep",
       "trackId": 6824457906,

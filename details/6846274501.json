@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        393137137
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-12T08:00:00Z",
+      "trackId": 6846274501,
+      "trackName": "Kater Tammo und die Schatten im Kanal: Ostfrieslandkrimi",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Herbst in Emden: Während dicker Nebel vom Dollart über die Kanäle kriecht, genießt Kater Tammo seine morgendliche Revierwache an der Seite seines Menschen, des Postboten Cornelius Menninga. Doch die idyllische Routine findet ein abruptes Ende, als der mürrische Kapitän Onno tot im Ratsdelft aufgefunden wird.\n\n\n\nEin tragischer Unfall, sagt die Polizei. Doch Tammo weiß es besser: Onnos orangefarbene Schwimmweste fehlt, und in der feuchten Luft liegt ein verdächtiger Hauch von exotischen Gewürzen und frischem Wattenschlick. Zusammen mit seiner Katzenbande – Mao, Thalia, Hugo, Luna und Leo – nimmt Tammo verdeckt die Ermittlungen auf. Eine Spur führt direkt in das elegante Feinkostgeschäft der gefeierten Frau Visser und in ein verlassenes Bootshaus am Treckfahrtstief, wo ein skrupelloser Schmuggelring im Schatten operiert.\n\n\n\nEin tierisch spannender Ostfrieslandkrimi – charmant, geruchssicher und voller Pfötchen-Spürsinn.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/78/82/ad788245-fa0d-374f-1ed2-c3cf214d9853/9783757254117.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/78/82/ad788245-fa0d-374f-1ed2-c3cf214d9853/9783757254117.jpg/100x100bb.jpg",
+      "trackCensoredName": "Kater Tammo und die Schatten im Kanal: Ostfrieslandkrimi",
+      "artistViewUrl": "https://books.apple.com/de/artist/conny-walden/393137137?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/kater-tammo-und-die-schatten-im-kanal-ostfrieslandkrimi/id6846274501?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 393137137,
+      "artistName": "Conny Walden",
+      "country": "DEU"
+    }
+  ]
+}

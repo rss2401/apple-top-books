@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9d/28/92/9d2892fc-964a-151f-8adf-d26cb9fa702b/08X10000000075429500.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9d/28/92/9d2892fc-964a-151f-8adf-d26cb9fa702b/08X10000000075429500.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackCensoredName": "ジョジョの奇妙な冒険 36",
+      "formattedPrice": "¥100",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-36/id6841331290?uo=4",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1994-02-04T08:00:00Z",
+      "trackName": "ジョジョの奇妙な冒険 36",
+      "trackId": 6841331290,
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】露伴と康一は杜王町の地図にない小道に入って出会った少女、鈴美から恐るべき殺人鬼が杜王町に住んでいることを告げられる。その頃、金欠に苦しむ仗助と億泰は小銭を集める奇妙なスタンドとその使い手の少年・矢安宮重清こと「重ちー」と出会う! 3人はその能力で金稼ぎを思いつくが!? 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 36』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

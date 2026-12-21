@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1599428263,
+        1599428264
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9e/2d/5b/9e2d5b25-d37f-e445-b113-e91e31995034/BT000105333800900901900206.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9e/2d/5b/9e2d5b25-d37f-e445-b113-e91e31995034/BT000105333800900901900206.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%82%B8%E3%83%96%E3%83%AD%E3%83%BC-%E8%84%87%E9%81%93%E3%81%9D%E3%82%8C%E3%82%8B/1599428263?uo=4",
+      "trackCensoredName": "股間無双～嫌われ勇者は魔族に愛される～(9)",
+      "formattedPrice": "¥850",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%82%A1%E9%96%93%E7%84%A1%E5%8F%8C-%E5%AB%8C%E3%82%8F%E3%82%8C%E5%8B%87%E8%80%85%E3%81%AF%E9%AD%94%E6%97%8F%E3%81%AB%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B-9/id6843968398?uo=4",
+      "artistId": 1599428263,
+      "artistName": "ジブロー & 脇道それる",
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "青年",
+        "異世界"
+      ],
+      "price": 850,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "trackName": "股間無双～嫌われ勇者は魔族に愛される～(9)",
+      "trackId": 6843968398,
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "11338",
+        "11345"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「この世界をまんぐり返せるほどの力を!!」<br /><br />マンスージー共和国に入国した汗太郎たちだったが、<br />暴走したジョシーの攻撃を受け、<br />オナリーが瀕死の重傷を負ってしまう。<br />一方、別ルートでマンスージー共和国に潜入していたスキーマは、<br />ミケイ・ケーンを始めとしたこの国の陰謀の核心に迫りつつあった。<br />そんな中、クインの身体にも異変が起こり‥‥。<br /><br />相次ぐバトルとハプニング。<br />汗太郎たちは歪んだ野望を阻止することができるのか!?",
+      "country": "JPN"
+    }
+  ]
+}

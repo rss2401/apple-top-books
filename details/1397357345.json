@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        902502846
+      ],
+      "genres": [
+        "Cosy Crime",
+        "Bücher",
+        "Krimis und Thriller",
+        "Polizeiromane",
+        "Belletristik und Literatur"
+      ],
+      "artistName": "Jessica Müller",
+      "artistId": 902502846,
+      "price": 0,
+      "genreIds": [
+        "11259",
+        "38",
+        "9032",
+        "10052",
+        "9031"
+      ],
+      "releaseDate": "2018-10-09T07:00:00Z",
+      "trackId": 1397357345,
+      "trackName": "Weihnachtsgans und Krippenmord",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Glühwein, Plätzchen und ein Mord: Es weihnachtet sehr in Krindelsdorf.<br /><br />Ein knackig-kurzer Krimi für mordsbesinnliches Lesevergnügen zwischen Weihnachtsmarkt und Adventskaffee. Inklusive Rezepten für Jessica Müllers Lieblingsplätzchen und Tante Isobels speziellen Weihnachtsdrink!<br /><br />Der Lehrer Anton Bierbichler taucht nicht zur Probe des Krippenspiels der Krindelsdorfer Grundschule auf. Man findet ihn an eine Futterkrippe gefesselt - erfroren. Und das kurz vor dem Fest der Liebe! Wo Hirschberg doch schon froh ist, wenn sich Totschlag in der eigenen Verwandtschaft vermeiden lässt. Und während der Schnee leise rieselt, fragt sich der Hauptkommissar: Was ist das Motiv für diesen eiskalten Mord?<br /><br />Spannend, bayrisch, festlich: Ein weihnachtlicher Fall für Hauptkommissar Hirschberg.<br /><br />Dieses eBook hat eine Länge von ca. 100 Buchseiten. Der abgeschlossene Fall ist zwischen den Romanen \"Eisenhut und Apfelstrudel\" und \"Leberkäs und Hackebeil\" angesiedelt.<br /><br />eBooks von beTHRILLED - mörderisch gute Unterhaltung.",
+      "trackCensoredName": "Weihnachtsgans und Krippenmord",
+      "artistViewUrl": "https://books.apple.com/de/artist/jessica-m%C3%BCller/902502846?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/weihnachtsgans-und-krippenmord/id1397357345?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/60/95/67/6095678c-065a-cff7-4c0c-8265b51d6e96/9783732564767.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/60/95/67/6095678c-065a-cff7-4c0c-8265b51d6e96/9783732564767.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 6,
+      "country": "DEU"
+    }
+  ]
+}

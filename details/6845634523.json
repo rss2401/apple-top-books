@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6845634385
+      ],
+      "artistId": 6845634385,
+      "artistName": "Michele Schueller",
+      "genres": [
+        "Romance paranormale",
+        "Livres",
+        "Romance",
+        "SF et fantasy",
+        "Fantasy"
+      ],
+      "trackId": 6845634523,
+      "trackName": "Insoumise",
+      "releaseDate": "2026-12-10T08:00:00Z",
+      "genreIds": [
+        "10058",
+        "38",
+        "9003",
+        "9020",
+        "10044"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>J'ai parié ma vie sur une part de tarte aux myrtilles.</b><br /><br />Pour ma défense, c'est la meilleure de la ville. Dommage que Rufio se la soit prise en pleine figure.<br /><br />À dix ans, j'ai vu une Idole tuer mon père. Depuis sept ans, j'évite ces monstres pour protéger Rosie, ma petite sœur. Et grâce à ma grande gueule, l'un d'eux veut maintenant ma peau.<br /><br />D'habitude, je fais nos sacs et on se tire. Sauf que cette fois, l'argent du loyer est passé dans les frais d'hôpital de Rosie. Alors, quand la directrice de l'Académie des surdoués m'offre une bourse et de quoi payer le loyer, je dis oui.<br /><br />Devinez qui habite juste à côté de ma chambre.<br /><br />Rufio, son frère Bryce et leurs deux meilleurs potes, Phoenix et Morpheus. Les rois de l'Académie. Ici, une Norme comme moi est censée baisser les yeux quand ils passent. Autant dire que je suis dans la merde.<br /><br />Je sais quoi faire quand Rufio me menace. C'est quand il approche ses lèvres de mon oreille que je perds le fil. Et il est loin d'être le seul à me faire cet effet.<br /><br />Mais ce soir, quelqu'un est entré dans ma chambre. Le journal de papa est toujours caché sous mon matelas, avec le secret qui lui a coûté la vie. J'ai vérifié.<br /><br />Ce qui me fout la trouille, c'est ce qu'on m'a laissé.<br /><br />Un poignard en verre de foudre. La seule matière au monde capable de tuer une Idole.<br /><br /><b>Et sur le mot qui l'accompagne, je lis « Cadeau d'emménagement de la part d'un ami. »</b><br /><br /><i><b>Insoumise est une dark romance paranormale à harem inversé. Ce roman contient des scènes sexuellement explicites et aborde des thèmes sensibles tels que le harcèlement scolaire, les humiliations publiques, les violences physiques et psychologiques, la coercition sexuelle, les abus sexuels intrafamiliaux suggérés, les pensées suicidaires, la consommation de drogues et les surdoses.</b></i><br /><br /><i><b>Cette lecture s'adresse à un public averti.</b></i>",
+      "formattedPrice": "8,99 €",
+      "trackCensoredName": "Insoumise",
+      "artistViewUrl": "https://books.apple.com/fr/artist/michele-schueller/6845634385?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/insoumise/id6845634523?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/60/64/2b/60642bc2-d24c-d881-c638-1a1facb6cb3b/0004548017.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/60/64/2b/60642bc2-d24c-d881-c638-1a1facb6cb3b/0004548017.jpg/100x100bb.jpg",
+      "price": 8.99,
+      "country": "FRA"
+    }
+  ]
+}

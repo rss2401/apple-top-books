@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        1758423300
+      ],
+      "trackCensoredName": "Diamonds and Blood: Mafia et Dark Romance",
+      "artistViewUrl": "https://books.apple.com/fr/artist/daisy-bloom/1758423300?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/diamonds-and-blood-mafia-et-dark-romance/id6839912401?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/c4/34/cac434da-4a6a-bbf0-ed01-4dcc66b9c8eb/6610001585617.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/c4/34/cac434da-4a6a-bbf0-ed01-4dcc66b9c8eb/6610001585617.jpg/100x100bb.jpg",
+      "artistId": 1758423300,
+      "artistName": "Daisy Bloom",
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance"
+      ],
+      "price": 0,
+      "trackId": 6839912401,
+      "releaseDate": "2026-11-24T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "VALERIA<br /><br />On m'appelle la Diamante Noire.<br /><br />J'ai été élevée par un cartel pour être son arme la plus silencieuse, et je n'ai jamais, pas une seule fois, raté ma cible.<br /><br />Maintenant, l'homme qui m'a sauvé la vie m'a donné trente jours dans une ville gelée. Voler une fortune en diamants noirs au plus dangereux des hommes de Saint-Pétersbourg. Puis le mettre en terre.<br /><br />J'entre chez lui en gemmologue. Du haut de son escalier, il me regarde comme s'il connaissait déjà mon nom.<br /><br />C'est le cas.<br /><br />Il savait avant même que j'atterrisse. Et il m'a laissée entrer quand même.<br /><br />Maintenant il y a un couteau sous mon oreiller, une horloge sur sa vie, et un marché entre nous qui n'aurait jamais dû être conclu. Chaque nuit où je ne le tue pas, je lui dois une heure.<br /><br />Il ne me touchera pas tant que je ne le lui aurai pas demandé.<br /><br />Je ne le demanderai jamais.<br /><br />ALEK<br /><br />Elle a été envoyée pour me trancher la gorge.<br /><br />Je sais depuis longtemps qu'elle viendrait. Je sais comment elle prend son café. Je sais qu'elle dort avec la lumière allumée. Je sais que personne ne l'a jamais touchée sans rien attendre d'elle en retour.<br /><br />Je l'ai installée à huit mètres de mon lit.<br /><br />Qu'elle essaie. Qu'elle se tienne au-dessus de moi dans le noir, sa lame sur mon pouls, et qu'elle décide.<br /><br />Elle peut avoir ma vie. Il lui suffit de venir la prendre.<br /><br />D'ici là elle est dans ma maison, à ma table, dans mes heures, et tout homme qui pose un doigt sur elle perdra la main.<br /><br />Elle est à moi. Elle ne le sait juste pas encore.<br /><br />Ceci est le premier tome de la série The Black Diamond Series. Ordre de lecture&#xa0;:<br /><br />Diamonds and Blood.<br /><br />Diamonds and Bullets.<br /><br />Diamonds and Graves.",
+      "trackName": "Diamonds and Blood: Mafia et Dark Romance",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "country": "FRA"
+    }
+  ]
+}

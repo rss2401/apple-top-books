@@ -2,6 +2,12 @@
   "resultCount": 3,
   "results": [
     {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/suzanne-collins/110188933?uo=4",
+      "trackCensoredName": "Mockingjay (Hunger Games, Book Three)",
+      "trackViewUrl": "https://books.apple.com/us/book/mockingjay-hunger-games-book-three/id739216319?uo=4",
+      "formattedPrice": "$9.99",
       "artistIds": [
         110188933
       ],
@@ -17,8 +23,8 @@
         "Coming of Age for Young Adults"
       ],
       "price": 9.99,
-      "trackName": "Mockingjay (Hunger Games, Book Three)",
       "trackId": 739216319,
+      "trackName": "Mockingjay (Hunger Games, Book Three)",
       "releaseDate": "2010-08-24T07:00:00Z",
       "genreIds": [
         "11183",
@@ -32,14 +38,8 @@
       "kind": "ebook",
       "currency": "USD",
       "description": "The greatly anticipated final book in the New York Times bestselling Hunger Games trilogy by Suzanne Collins.The Capitol is angry. The Capitol wants revenge. Who do they think should pay for the unrest? Katniss Everdeen. The final book in The Hunger Games trilogy by Suzanne Collins will have hearts racing, pages turning, and everyone talking about one of the biggest and most talked-about books and authors in recent publishing history!",
-      "trackCensoredName": "Mockingjay (Hunger Games, Book Three)",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ae/57/be/ae57bed7-24a0-9bc3-c945-fa334df97201/9780545698245.jpg/100x100bb.jpg",
-      "artistViewUrl": "https://books.apple.com/us/artist/suzanne-collins/110188933?uo=4",
-      "formattedPrice": "$9.99",
-      "trackViewUrl": "https://books.apple.com/us/book/mockingjay-hunger-games-book-three/id739216319?uo=4",
       "averageUserRating": 4.5,
-      "userRatingCount": 8174,
+      "userRatingCount": 8198,
       "country": "USA"
     },
     {

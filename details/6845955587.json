@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1863493200,
+        1434372470
+      ],
+      "artistId": 1863493200,
+      "artistName": "マサイ & 奇仙",
+      "genres": [
+        "ヒューマンドラマ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "アダルト",
+        "青年"
+      ],
+      "price": 850,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "trackId": 6845955587,
+      "trackName": "NTREVENGE(10)",
+      "genreIds": [
+        "11052",
+        "38",
+        "9026",
+        "10016",
+        "50000073",
+        "11338"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "復讐の最後のターゲット・金岡拓馬に関する<br />情報を集める最中、<br />金岡の彼女・昭島瑞穂が“何者か”に暴行される。<br /><br />関戸千秋が助けに入ったことで事なきを得るも、<br />金岡の怒りは沸騰し、犯人探しを始める。<br /><br />一方、第三者が瑞穂に接触する動きがある事を<br />察知した桜庭宗一は、アスモデによって<br />「新しい仲間」と「新たな能力」を与えられる。<br /><br />「仲間」はハーレムに新たな刺激をもたらし、<br />「能力」は瑞穂に対する謀略を加速させてーー。<br /><br />淫靡な復讐劇、第10巻!!",
+      "trackCensoredName": "NTREVENGE(10)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%83%9E%E3%82%B5%E3%82%A4-%E5%A5%87%E4%BB%99/1863493200?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/ntrevenge-10/id6845955587?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/62/1c/c1621c59-66fc-2daa-fdd5-9a2c3b7122d3/BT000145996501001001900206.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/62/1c/c1621c59-66fc-2daa-fdd5-9a2c3b7122d3/BT000145996501001001900206.jpg/100x100bb.jpg",
+      "formattedPrice": "¥850",
+      "country": "JPN"
+    }
+  ]
+}

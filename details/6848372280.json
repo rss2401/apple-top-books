@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        1894625026
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "artistName": "Tom Willhaus",
+      "artistId": 1894625026,
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "trackId": 6848372280,
+      "trackName": "Klare Küste und edles Blut: Ostfrieslandkrimi",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Tödlicher Hufschlag – oder eiskalter Mord im Harlingerland?\n\n\n\nEin peitschender Märzregen liegt über der ostfriesischen Küste, als auf dem renommierten Gestüt Sielhof eine Tragödie geschieht: Der bekannte Pferdezüchter Hendrik Folkerts liegt leblos im Stroh. Ausgerechnet in der Box seines zwei Millionen Euro teuren Prämienhengstes Nordwind . Alles deutet auf einen verhängnisvollen Huftritt des temperamentvollen Rappen hin – zumindest wenn es nach dem Gestütstierarzt und dem einflussreichen Bremer Investor Konstantin Reimers geht, die das Drama vor der bevorstehenden Elite-Auktion schnellstmöglich zu den Akten legen wollen.\n\n\n\nDoch Hauptkommissar Keno Behrends lässt sich nicht täuschen. Die Ermittlungen der Leeraner Mordkommission enthüllen rasch die makabre Wahrheit: Der wertvolle Hengst steht unter schweren Beruhigungsmitteln, und die Verletzungen des Toten stammen keineswegs von einem Huf, sondern von einem wuchtigen Beschlaghammer.\n\n\n\nGemeinsam mit seinem Kollegen Holger Jansen blickt Behrends hinter die glänzende Fassade des Traditionshofes und stößt auf ein eiskalt kalkuliertes Verbrechenssystem: gefälschte Abstammungsnachweise, systematische Geldwäsche und millionenschwerer Versicherungsbetrug. Als der entscheidende Hinweis in einem alten Zuchtbuch auftaucht, beginnt ein brisanter Wettlauf gegen die Zeit.",
+      "trackCensoredName": "Klare Küste und edles Blut: Ostfrieslandkrimi",
+      "artistViewUrl": "https://books.apple.com/de/artist/tom-willhaus/1894625026?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/klare-k%C3%BCste-und-edles-blut-ostfrieslandkrimi/id6848372280?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dd/28/1d/dd281db3-f07c-fd24-eabe-b2d73419c003/9783757254322.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dd/28/1d/dd281db3-f07c-fd24-eabe-b2d73419c003/9783757254322.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

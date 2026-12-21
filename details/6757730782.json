@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "artistIds": [
+        1098902509
+      ],
+      "artistId": 1098902509,
+      "artistName": "Winter Travers",
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense",
+        "New Adult Romance"
+      ],
+      "price": 3.99,
+      "releaseDate": "2026-12-21T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061",
+        "11040"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Hodge is a man who lives for his club, answers to his president, and has no intention of settling down.</b><br /><br /><b>Then comes Novalea. Sweet, curvy, and everything Hodge never knew he wanted. She's a distraction he can't afford but damn sure can't resist. Trouble is brewing for the Saint's Outlaws MC, and this time, it's hitting a little too close to home.</b><br /><br /><b>Loyalty has never been a question for Hodge. His brothers are his family, and he'll do anything to protect them. But now, he has more than his club to fight for.</b><br /><br /><b>Hodge has always known what he's willing to sacrifice for his brothers. He never expected to find a woman he would do the same for.</b>",
+      "formattedPrice": "$3.99",
+      "trackCensoredName": "Hodge's Sacrifice",
+      "artistViewUrl": "https://books.apple.com/us/artist/winter-travers/1098902509?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/hodges-sacrifice/id6757730782?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/37/98/40/379840df-3c2f-8e13-816f-f7b504f4ad49/0004077000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/37/98/40/379840df-3c2f-8e13-816f-f7b504f4ad49/0004077000.jpg/100x100bb.jpg",
+      "trackId": 6757730782,
+      "trackName": "Hodge's Sacrifice",
+      "country": "USA"
+    },
+    {
+      "artistIds": [
+        1098902509
+      ],
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense",
+        "New Adult Romance"
+      ],
+      "price": 3.49,
+      "artistId": 1098902509,
+      "artistName": "Winter Travers",
+      "releaseDate": "2026-12-21T08:00:00Z",
+      "trackName": "Hodge's Sacrifice",
+      "trackId": 6757730782,
+      "genreIds": [
+        "9003",
+        "38",
+        "10061",
+        "11040"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Hodge is a man who lives for his club, answers to his president, and has no intention of settling down.</b><br /><br /><b>Then comes Novalea. Sweet, curvy, and everything Hodge never knew he wanted. She's a distraction he can't afford but damn sure can't resist. Trouble is brewing for the Saint's Outlaws MC, and this time, it's hitting a little too close to home.</b><br /><br /><b>Loyalty has never been a question for Hodge. His brothers are his family, and he'll do anything to protect them. But now, he has more than his club to fight for.</b><br /><br /><b>Hodge has always known what he's willing to sacrifice for his brothers. He never expected to find a woman he would do the same for.</b>",
+      "artistViewUrl": "https://books.apple.com/gb/artist/winter-travers/1098902509?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/37/98/40/379840df-3c2f-8e13-816f-f7b504f4ad49/0004077000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/37/98/40/379840df-3c2f-8e13-816f-f7b504f4ad49/0004077000.jpg/100x100bb.jpg",
+      "formattedPrice": "£3.49",
+      "trackCensoredName": "Hodge's Sacrifice",
+      "trackViewUrl": "https://books.apple.com/gb/book/hodges-sacrifice/id6757730782?uo=4",
+      "country": "GBR"
+    }
+  ]
+}

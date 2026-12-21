@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,49 €",
+      "artistIds": [
+        423337296
+      ],
+      "artistId": 423337296,
+      "artistName": "David Foenkinos",
+      "trackId": 6761260117,
+      "trackName": "Tout le monde aime Clara",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "price": 4.49,
+      "releaseDate": "2026-05-14T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Clara voit au-delà des apparences. Ceux qui la connaissent la redoutent autant qu’ils l’admirent. Car elle ne prédit pas seulement l’avenir, elle l’éveille. \n\n\"Un roman beau, intense, émouvant, stimulant !\" C à vous. \n\n\"Il y a de la magie dans ce livre solaire !\" Le Point",
+      "trackCensoredName": "Tout le monde aime Clara",
+      "artistViewUrl": "https://books.apple.com/fr/artist/david-foenkinos/423337296?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/tout-le-monde-aime-clara/id6761260117?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/92/07/b2/9207b23a-f5e0-b327-2be5-a7d52dd83ce6/9782073135148.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/92/07/b2/9207b23a-f5e0-b327-2be5-a7d52dd83ce6/9782073135148.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 5,
+      "country": "FRA"
+    }
+  ]
+}

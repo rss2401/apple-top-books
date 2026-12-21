@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1174365072
+      ],
+      "artistId": 1174365072,
+      "artistName": "Alice Feeney",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Family Fiction & Literature"
+      ],
+      "price": 0.99,
+      "trackName": "Rock Paper Scissors",
+      "trackId": 1550429713,
+      "releaseDate": "2021-08-19T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Prepare to be hooked by an unputdownable thriller with a killer twist.<br /><br />'Non-stop thrills from the first page and kept me guessing until the end!’ Freida McFadden on Alice Feeney<br /><br />'Everything you could possibly want a thriller to be’ Lisa Jewell on Alice Feeney<br /><br />‘Alice Feeney is one of my favourite thriller writers’ Harlan Coben<br /><br />‘Feeney is psycho thriller royalty’ Daily Mail<br /><br />* * * * * <br /><br />Think you know the person you married? Think again… <br /><br />Things have been wrong with Mr and Mrs Wright for a long time. And when Adam and Amelia win a weekend in the Scottish Highlands, it might be just what their marriage needs.<br /><br />Workaholic screenwriter Adam has lived with face blindness his whole life. He can’t recognize friends or family, or even his own wife. Every year the couple exchange anniversary gifts – paper, cotton, pottery – and every year Amelia writes Adam a letter that she never lets him read. Until now.<br /><br />They both know this weekend will make or break their marriage, but they didn’t win this trip randomly. One of them is lying, and someone doesn’t want them to live happily ever after.<br /><br />Ten years of marriage. Ten years of secrets. And an anniversary they will never forget.<br /><br />From the multi-million copy bestselling author comes an addictive, utterly compelling thriller with a jaw-dropping twist, perfect for fans of Freida McFadden and Claire Douglas.<br /><br />* * * * *<br /><br />Praise for Alice Feeney:<br /><br />'I'm a huge Feeney fan' Chris Whitaker<br /><br />'A phenomenal storyteller' Clare Leslie Hall<br /><br />'Brilliantly constructed, it kept me guessing right up to the final page' Nikki Smith<br /><br />'One of the best psychological thriller writers' The Sun<br /><br />'Feeney is psycho thriller royalty' Daily Mail<br /><br />‘A twisty novel that leaves you breathless and unsure about everything and everyone… Warning – could cause sleepless nights!’ Adele Parks<br /><br />‘I loved it!’ Sarah Pinborough<br /><br />‘A riveting thriller that explodes with a jaw-dropping climax’ Woman’s Weekly<br /><br />* * * * *<br /><br />Readers are gripped by ROCK PAPER SCISSORS<br /><br />‘I was HOOKED! Brilliantly written … A gripping twisty page turner’ ★★★★★<br /><br />‘Multi-faceted characters hiding lots of secrets, brilliant plot and clever twists kept me at the edge of my seat to the very end!’ ★★★★★<br /><br />‘I flew through the pages as it was impossible to put down! Brilliant!’ ★★★★★<br /><br />‘Alice Feeney wins for the greatest plot twists!’ ★★★★★<br /><br />‘This was an addictive read. I. Could. Not. Put. It. Down. The twist was spectacular’ ★★★★★",
+      "trackCensoredName": "Rock Paper Scissors",
+      "artistViewUrl": "https://books.apple.com/gb/artist/alice-feeney/1174365072?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/rock-paper-scissors/id1550429713?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/43/f8/b3/43f8b380-1096-6f2f-48a7-c4ba0b8d0f0e/9780008371005.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/43/f8/b3/43f8b380-1096-6f2f-48a7-c4ba0b8d0f0e/9780008371005.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "averageUserRating": 4,
+      "userRatingCount": 1321,
+      "country": "GBR"
+    }
+  ]
+}

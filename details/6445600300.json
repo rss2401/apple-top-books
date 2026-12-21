@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        587354914
+      ],
+      "artistId": 587354914,
+      "artistName": "Sophie Jomain",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "trackId": 6445600300,
+      "trackName": "Les étoiles brillent plus fort en hiver",
+      "releaseDate": "2021-10-19T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Aux Galeries Hartmann, les Féeries sont le plus gros événement de l’année</b>. Alors, quand sept jours avant leur lancement, le nouveau directeur exige que la décoration de Noël soit intégralement refaite, le sang d’Agathe ne fait qu’un tour : personne ne touchera à son travail, et surtout pas cet arriviste arrogant. Mais le grand magasin est désormais sous la responsabilité d’Alexandre Hartmann, et aussi talentueuse que soit Agathe Murano, c’est avec lui qu’elle devra traiter. Lui et personne d’autre.<br /><br />Ces deux-là auraient préféré ne jamais se rencontrer, mais puisqu’un père Noël et son chat magique viennent d’être embauchés pour exaucer les souhaits, puisque les guirlandes scintillent et que l’air embaume la cannelle et le pain d’épices, tout devient possible...<br /><br />Biographie de l'auteure :<br />Figure incontournable de la scène littéraire francophone,&#xa0;Sophie Jomain&#xa0;a écrit plus de vingt romans allant de la littérature fantastique à la comédie en passant par le roman contemporain. Avec&#xa0;Les étoiles brillent plus fort en hiver, elle nous offre sa toute première comédie de noël.",
+      "formattedPrice": "2,99 €",
+      "trackCensoredName": "Les étoiles brillent plus fort en hiver",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sophie-jomain/587354914?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-%C3%A9toiles-brillent-plus-fort-en-hiver/id6445600300?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/64/ce/ff/64ceffda-858e-c37b-1ec6-99c1da5fc078/9782368125687.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/64/ce/ff/64ceffda-858e-c37b-1ec6-99c1da5fc078/9782368125687.jpg/100x100bb.jpg",
+      "price": 2.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 18,
+      "country": "FRA"
+    }
+  ]
+}

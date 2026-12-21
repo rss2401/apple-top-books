@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        272145094
+      ],
+      "formattedPrice": "5,99 €",
+      "artistId": 272145094,
+      "artistName": "Rebecca Gablé",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 5.99,
+      "releaseDate": "2011-04-21T07:00:00Z",
+      "trackId": 433467567,
+      "trackName": "Das zweite Königreich",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "England 1064: Ein Piratenüberfall setzt der unbeschwerten Kindheit des jungen Caedmon of Helmsby ein jähes Ende - ein Pfeil verletzt ihn so schwer, dass er zum Krüppel wird. Sein Vater schiebt ihn ab und schickt ihn in die normannische Heimat seiner Mutter. Zwei Jahre später kehrt Caedmon mit Herzog William und dessen Eroberungsheer zurück. Nach der Schlacht von Hastings und Williams Krönung gerät Caedmon in eine Schlüsselposition, die er niemals wollte: Er wird zum Mittler zwischen Eroberern und Besiegten. In dieser Rolle schafft er sich erbitterte Feinde, doch er hat das Ohr des despotischen, oft grausamen Königs. Bis zu dem Tag, an dem William erfährt, wer die normannische Dame ist, die Caedmon liebt ...",
+      "trackCensoredName": "Das zweite Königreich",
+      "artistViewUrl": "https://books.apple.com/de/artist/rebecca-gabl%C3%A9/272145094?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-zweite-k%C3%B6nigreich/id433467567?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/17/39/231739de-599d-a00d-3b45-6c752e5f4ebe/9783838709499.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/17/39/231739de-599d-a00d-3b45-6c752e5f4ebe/9783838709499.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 202,
+      "country": "DEU"
+    }
+  ]
+}

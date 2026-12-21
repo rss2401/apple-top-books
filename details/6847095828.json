@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        258008690,
+        701170885
+      ],
+      "artistId": 258008690,
+      "artistName": "佐々木健 & 谷将貴",
+      "genres": [
+        "スポーツ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "少年"
+      ],
+      "price": 620,
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6847095828,
+      "trackName": "KING GOLF(45)",
+      "genreIds": [
+        "50000087",
+        "38",
+        "9026",
+        "10016",
+        "11337"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "ゴルフ漫画の金字塔、最新45巻!!<br /><br />SSS杯決勝ラウンド、3日目 16番H。<br />絶対王者・ピーターに1打差で喰らいつく蒼甫。<br />起死回生を図る蒼甫の前に、<br />巨大な木・門番ビックツリーが立ちはだかる。<br />門番越えを狙う渾身の一打の行方は──<br /><br />悪天悪風悪環境悪夢の1打差。対戦相手は絶対王者。<br />捕食者が喰らいつく“渾身”の45巻!!",
+      "trackCensoredName": "KING GOLF(45)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E4%BD%90%E3%80%85%E6%9C%A8%E5%81%A5-%E8%B0%B7%E5%B0%86%E8%B2%B4/258008690?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/king-golf-45/id6847095828?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ac/d0/2c/acd02cc8-30a4-efbc-a66c-f08337b3a172/BT000020966604504501900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ac/d0/2c/acd02cc8-30a4-efbc-a66c-f08337b3a172/BT000020966604504501900203.jpg/100x100bb.jpg",
+      "formattedPrice": "¥620",
+      "country": "JPN"
+    }
+  ]
+}

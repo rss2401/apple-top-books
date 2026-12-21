@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Skin and Bones",
+      "artistViewUrl": "https://books.apple.com/gb/artist/tom-bale/330905922?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/skin-and-bones/id6778389199?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cd/f9/1b/cdf91b36-15f6-6f83-7c9b-71d09ba15ae4/9781806567621.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cd/f9/1b/cdf91b36-15f6-6f83-7c9b-71d09ba15ae4/9781806567621.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        330905922
+      ],
+      "artistId": 330905922,
+      "artistName": "Tom Bale",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Police Procedural",
+        "Fiction & Literature"
+      ],
+      "price": 0.99,
+      "trackId": 6778389199,
+      "trackName": "Skin and Bones",
+      "releaseDate": "2026-09-18T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "A heart-pounding thriller from bestselling author Tom Bale. A must-read for fans of Simon Kernick and Harlan Coben.<br /><br />A cold January morning. A sleepy Sussex village. A nightmare becomes reality.<br /><br />Thirty-one-year-old teacher Julia Trent is visiting her late parents' home in the idyllic village of Chilton, when she stumbles into a bloodbath. A deranged young man, shooting everyone in his path before taking his own life.<br /><br />But Julia witnesses a truth far more sinister than a random tragedy: a second, mysterious man in black who’s actions change the course of her life forever.<br /><br />Miraculously surviving a gunshot wound, Julia wakes up to find that the police have dismissed her version of events. The official verdict declares it the work of a lone madman who took his own life. Case closed.<br /><br />Refusing to be silenced, Julia teams up with Craig Walker, a former investigative journalist whose father died trying to save her life. Together, they plunge into a deadly conspiracy fuelled by greed and dark family secrets…<br /><br />In a terrifying game of cat and mouse, Julia and Craig must fight to expose the truth—before the killer finishes the job.",
+      "country": "GBR"
+    }
+  ]
+}

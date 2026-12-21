@@ -2,19 +2,20 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "5,99 €",
       "artistIds": [
         535997106,
         535997129
       ],
-      "artistId": 535997106,
-      "artistName": "Roman Voosen & Kerstin Signe Danielsson",
       "genres": [
         "Weibliche Spürnasen",
         "Bücher",
         "Krimis und Thriller",
         "Polizeiromane"
       ],
-      "price": 14.99,
+      "artistName": "Roman Voosen & Kerstin Signe Danielsson",
+      "artistId": 535997106,
+      "price": 5.99,
       "genreIds": [
         "10055",
         "38",
@@ -32,9 +33,8 @@
       "trackViewUrl": "https://books.apple.com/de/book/opfer-die-wir-bringen/id6749919385?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1f/94/b4/1f94b414-cbc0-927a-da97-ba636b90cb28/1056335555.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1f/94/b4/1f94b414-cbc0-927a-da97-ba636b90cb28/1056335555.jpg/100x100bb.jpg",
-      "formattedPrice": "14,99 €",
       "averageUserRating": 4.5,
-      "userRatingCount": 20,
+      "userRatingCount": 22,
       "country": "DEU"
     }
   ]

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        505993191
+      ],
+      "formattedPrice": "10,99 €",
+      "artistId": 505993191,
+      "artistName": "Tanja Köhler",
+      "genres": [
+        "Spiritualität",
+        "Bücher",
+        "Gesundheit, Körper und Geist",
+        "Nachschlagewerke"
+      ],
+      "price": 10.99,
+      "releaseDate": "2023-10-12T07:00:00Z",
+      "trackId": 6803370970,
+      "trackName": "Rauhnächte – 12 Tage nur für dich",
+      "genreIds": [
+        "10004",
+        "38",
+        "9025",
+        "9033"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der kompakte Begleiter für die Zeit zwischen den Jahren</b><br /><br />Um die Rauhnächte ranken sich seit jeher Legenden, Mythen und magische Geschichten. Seit einigen Jahren erfahren die Rituale um die zwölf Tage zwischen Weihnachten und dem Dreikönigstag am 6. Januar einen stetigen Zulauf. Es ist eine Zeit des Innehaltens, der Reflexion, Altes soll losgelassen und Neues begrüßt werden – die perfekte Zeit also für ein Rendezvous mit sich selbst! Der kompakte Guide ist der perfekte Einstieg für alle, die sich mithilfe der traditionellen Rituale der Rauhnächte auf sich selbst besinnen und sich Klarheit über die eigenen Bedürfnisse, Wünsche und Ziele verschaffen wollen. Der Clou dabei: Die kurzen 15-Minuten-Rituale lassen sich ideal in den Alltag integrieren. Ein zauberhafter Begleiter, um sich auf sich selbst zu besinnen und die Weichen für ein kraftvolles und erfolgreiches neues Jahr zu stellen!<br /><br /><b>Durch die Traditionen und Rituale der Rauhnächte zu mehr Selbstfürsorge und Achtsamkeit</b><br /><br />Kurz und kompakt und trotzdem mit Tiefgang leitet das Buch durch alle zwölf Tage und Themenbereiche der Rauhnächte. Nach einem kurzen Überblick über die Traditionen und Ursprünge der Rauhnächte sowie Tipps und Tricks zur Vorbereitung der stillen Zeit geht es direkt los. Jede Rauhnacht steht unter einem bestimmten Motto und beginnt mit einer inspirierenden Geschichte. Anschließend werden, passend zum Tagesmotto, ein Tagesritual, aber auch weitere Ideen des Innehaltens und Klarheit-Schaffens vorgestellt. Außerdem helfen praktische Coaching-Tipps, sich mehr Zeit für sich selbst zu nehmen und die Erkenntnisse im Alltag anzuwenden.<br /><br />Ein kleiner, aber wirksamen Guide, der ermutigt, sich selbst und den eigenen Wünschen mehr Raum zu geben, Klarheit in die eigene Lebenssituation zu bringen und gestärkt ins neue Jahr zu starten.",
+      "trackCensoredName": "Rauhnächte – 12 Tage nur für dich",
+      "artistViewUrl": "https://books.apple.com/de/artist/tanja-k%C3%B6hler/505993191?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/rauhn%C3%A4chte-12-tage-nur-f%C3%BCr-dich/id6803370970?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/00/93/29/009329c7-abc6-ea2a-6140-def3808156cc/1066616945.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/00/93/29/009329c7-abc6-ea2a-6140-def3808156cc/1066616945.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

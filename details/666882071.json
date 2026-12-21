@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        3259946
+      ],
+      "genres": [
+        "Fantasy for Kids",
+        "Books",
+        "Kids",
+        "Fiction for Kids",
+        "Monsters & Ghosts in Kids Fiction",
+        "Family & Relationships in Kids Fiction",
+        "Holidays & Celebrations in Kids Fiction"
+      ],
+      "price": 0.99,
+      "artistId": 3259946,
+      "artistName": "Susan Cooper",
+      "releaseDate": "2013-08-01T07:00:00Z",
+      "trackName": "The Dark is Rising",
+      "trackId": 666882071,
+      "genreIds": [
+        "11119",
+        "38",
+        "11086",
+        "11112",
+        "11124",
+        "11118",
+        "11123"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>On his eleventh birthday, Will Stanton is drawn into an ancient battle between Light and Dark. </b><br /><br />It is Christmas-time in the Stanton family house: presents, carol singing, good cheer. But for eleven-year-old Will Stanton, something sinister has begun. <br /><br />On Midwinter Day, Will wakes to a different world: silent, covered in snow and ancient forest, a world of another time where evil lurks. He is not the ordinary boy he always thought he was. He is the last of the Old Ones, and the power to resist the Dark lies within him. <br /><br />Over the twelve days of Midwinter, Will must learn who he is and seek the six magical Signs needed by the Light. Around him, the familiar lanes, farms and churches of rural Buckinghamshire become part of an ancient battle. <br /><br /><i>The Dark is Rising </i>is a classic children’s fantasy set in a snowbound English village, where Christmas traditions, folklore and ancient magic all reside. Susan Cooper’s novel turns Midwinter into a time of danger and wonder, as Will learns that growing up may mean remembering a power older than himself.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/susan-cooper/3259946?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/09/ef/3e/09ef3e5c-6f85-8bd1-3993-2fdd3464c699/9781448162994.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/09/ef/3e/09ef3e5c-6f85-8bd1-3993-2fdd3464c699/9781448162994.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackCensoredName": "The Dark is Rising",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-dark-is-rising/id666882071?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 13,
+      "country": "GBR"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        464224581
+      ],
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Literarische Belletristik"
+      ],
+      "price": 1.99,
+      "releaseDate": "2026-03-02T08:00:00Z",
+      "trackId": 6754895725,
+      "trackName": "Voices. Ich kann euch hören",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Gefangen im Wachkoma, und die Uhr tickt!</b><br /><br /><b>Ein Thriller, der unter die Haut geht: nervenaufreibend, klaustrophobisch und soghaft gut!</b><br /><br />Tamsin Shaw liegt seit einem mysteriösen Autounfall im Koma. Was niemand weiß: Während sie nicht einmal einen Finger bewegen, geschweige denn die Augen öffnen kann, ist sie bei vollem Bewusstsein. Auch erinnern kann sich Tamsin nicht. Nicht an den Unfall, der sie ans Bett fesselte, und auch nicht an die Tage zuvor. Als Psychiaterin weiß sie, dass diese Art von Dornröschenschlaf sie vor einer besonders traumatischen Erinnerung schützen soll.<br /><br /><b>Beklemmender als jeder Albtraum:</b> Wie schlimm muss die Erinnerung sein, wenn dein Unterbewusstsein dich dafür sterben lassen würde?<br /><br />Als ihr Ehemann Jamie plötzlich beschließt, Tamsin aus ihrem vermeintlich hoffnungslosen Zustand zu erlösen, beginnt ein verzweifelter Kampf gegen die Zeit. Wenn sie jemals wieder ihre Tochter in die Armen schließen möchte, muss sie sich erinnern! Doch was, wenn die Wahrheit nicht nur schmerzhaft, sondern tödlich ist …<br /><br /><b>Mit Voices – Ich kann euch hören </b>schafft die britische Autorin Natalie Chandler einen ebenso&#xa0;<b>aufwühlenden wie berührenden Psycho-Thriller voller unvorhersehbarer Wendungen und überraschender Twists</b>, der einem den Atem stocken lässt: Wird Tamsin rechtzeitig aufwachen und sich erinnern?<br /><br /><b>»Mitreißend, nervenaufreibend und spannungsgeladen bis zur letzten schockierenden Wendung.« Karin Slaughter</b>",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/14/31/07143127-6925-9bf8-3c93-bad54474a19a/1062262462.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/14/31/07143127-6925-9bf8-3c93-bad54474a19a/1062262462.jpg/100x100bb.jpg",
+      "trackCensoredName": "Voices. Ich kann euch hören",
+      "artistViewUrl": "https://books.apple.com/de/artist/natalie-chandler/464224581?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/voices-ich-kann-euch-h%C3%B6ren/id6754895725?uo=4",
+      "formattedPrice": "1,99 €",
+      "artistId": 464224581,
+      "artistName": "Natalie Chandler",
+      "averageUserRating": 4,
+      "userRatingCount": 33,
+      "country": "DEU"
+    }
+  ]
+}

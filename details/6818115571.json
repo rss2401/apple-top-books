@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "9,99 €",
+      "artistIds": [
+        1794525403
+      ],
+      "artistId": 1794525403,
+      "artistName": "Elisa Zegas",
+      "trackId": 6818115571,
+      "trackName": "Underdog",
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance",
+        "Romans et littérature",
+        "Fiction et littérature",
+        "Romance contemporaine"
+      ],
+      "price": 9.99,
+      "releaseDate": "2026-11-04T08:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "9031",
+        "10049",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Certaines vérités ont un prix. Celle-ci pourrait bien lui coûter son cœur…</b><br /><br />Lola Rogers vit avec son frère, Knox, dans une banlieue résidentielle calme du Nevada. Depuis la mort de leur mère et l’abandon de leur père, il est sa seule famille, son unique repère.<br /><br />Jusqu'au jour où il disparaît sans laisser de trace.<br /><br />Lola en est certaine : Knox ne s’est pas volatilisé de son plein gré. Pour le retrouver, elle n’a d’autre choix que de s’allier à Nick Burford, le policier chargé de l’enquête. Le problème, c’est que Nick est aussi séduisant qu’arrogant et qu’il a le don de la déstabiliser. Être proche de lui est dangereux… et elle n’est pas prête à lui accorder sa confiance. Knox était le seul sur qui elle pensait pouvoir toujours compter. Pourtant, même lui avait ses secrets. Des secrets liés à un mystérieux réseau criminel qui a désormais Lola dans son viseur.<br /><br />Et si sa disparition n’était que la première pièce d’un puzzle bien plus sombre ?<br /><br />Tropes : #ProximitéForcée #SlowBurn #Enquête<br /><br />Niveau d'intensité : 3/4<br />Présence de trigger warnings<br /><br />À propos de l'autrice<br /><br />Elisa Zegas vit dans le nord de la France, avec son compagnon et son beauceron. Après avoir passé de nombreuses années à lire de la romance, elle décide de se lancer dans l’écriture, pour jouer à son tour avec les émotions des lecteurs. Passionnée de voyage et de randonnée, elle trouve dans l’écriture une autre forme d’évasion.",
+      "trackCensoredName": "Underdog",
+      "artistViewUrl": "https://books.apple.com/fr/artist/elisa-zegas/1794525403?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/underdog/id6818115571?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/56/29/00/56290064-81c6-df2f-a0d6-4b9108d30a28/9791033924746-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/56/29/00/56290064-81c6-df2f-a0d6-4b9108d30a28/9791033924746-001-x.jpeg/100x100bb.jpg",
+      "averageUserRating": 5,
+      "userRatingCount": 5,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        275795991
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Science Fiction"
+      ],
+      "price": 1.99,
+      "artistId": 275795991,
+      "artistName": "Robert Charles Wilson",
+      "releaseDate": "2013-11-05T08:00:00Z",
+      "trackName": "Burning Paradise",
+      "trackId": 6505125044,
+      "genreIds": [
+        "9031",
+        "38",
+        "9020",
+        "10063"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>In an alternate world, peace comes at a terrifying cost—as aliens kill to maintain their secret—in this novel by the Hugo Award–winning author of <i>Spin</i>.</b><br />\n   Cassie Klyne, nineteen years old, lives in the United States in the year 2015—but it's not our United States, and it's not our 2015. Cassie's world has been at peace since the Great Armistice of 1918. There was no World War II, no Great Depression. Poverty is declining, prosperity is increasing everywhere; social instability is rare. But Cassie knows the world isn't what it seems.\n   <br />\n   Her parents were part of a group who gradually discovered the awful truth: that for decades—back to the dawn of radio communications—human progress has been molded, made more peaceful and benign, by an extraterrestrial entity. That by interfering with our communications, this entity has tweaked history in massive and subtle ways. That humanity is, for purposes unknown, being farmed.\n   <br />\n   Cassie's parents were killed for this knowledge, along with most of the other members of their group. Since then, the survivors have scattered and gone into hiding. Cassie and her younger brother Thomas now live with her aunt Nerissa, who shares these dangerous secrets. Others live nearby. For eight years they have attempted to lead unexceptional lives in order to escape detection. The tactic has worked.\n   <br />\n   Until now. Because the killers are back. And they're not human.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/robert-charles-wilson/275795991?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c4/0e/89/c40e8966-1925-5bb8-a001-e400778e4393/1059104834.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c4/0e/89/c40e8966-1925-5bb8-a001-e400778e4393/1059104834.jpg/100x100bb.jpg",
+      "formattedPrice": "£1.99",
+      "trackCensoredName": "Burning Paradise",
+      "trackViewUrl": "https://books.apple.com/gb/book/burning-paradise/id6505125044?uo=4",
+      "country": "GBR"
+    }
+  ]
+}

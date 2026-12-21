@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Escape",
+      "artistViewUrl": "https://books.apple.com/gb/artist/james-patterson/2087446?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/escape/id1591351177?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/95/81/77/95817742-6173-4752-9e93-dacbfc59c3cb/9781529157482.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/95/81/77/95817742-6173-4752-9e93-dacbfc59c3cb/9781529157482.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        2087446
+      ],
+      "artistId": 2087446,
+      "artistName": "James Patterson",
+      "genres": [
+        "Crime & Thrillers",
+        "Books"
+      ],
+      "price": 0.99,
+      "trackId": 1591351177,
+      "trackName": "Escape",
+      "releaseDate": "2022-06-20T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>'Brilliantly twisty'</b> <i>Publisher's Weekly</i><br /><b>'The plot twists will give you whiplash' </b><i>Washington Post</i><br /><b>'The mystery is authentic, the lead-up genuinely suspenseful'</b> <i>Kirkus</i><br /><b>____________________________</b><br /><br /><b>FIVE VICTIMS. ONE KILLER.</b><br /><br />When five teenage girls are abducted, Chicago PD Detective Billy Harney leads the investigation to find them.<br /><br />Harney and his partner, Carla, follow a lead to a remote house, only to find themselves caught in a deadly trap. A huge explosion rips through the building, killing Carla and allowing the kidnapper to escape.<br /><br />With the loss of his partner fuelling him, Harney strengthens his resolve to find her killer - and to make sure the body count ends there.<br /><b>____________________________</b><br /><br /><b>Readers are loving <i>Escape</i></b><br /><br /><b>'Another cracking story'</b><br /><b>'How could a James Patterson book not be good? A great story and great characters'</b><br /><b>'If you love Jack Reacher you'll love this'</b><br /><b>'Heart-pounding scenes'</b><br /><b>'Loads of twists'</b><br /><b>'Couldn't put it down'</b><br /><b>'A great and gripping story'</b><br /><b>'Keeps you reading until the very end'</b><br /><b>____________________________</b><br /><br /><b>Praise for <i>The Black Book </i>series</b><br /><br /><b>'A total page-turner that will keep you guessing from start to terrifying finish' </b>Karin Slaughter<br /><b>'Deeply rooted characters, a touch of humour, and a climax nobody can see coming - it's vintage Patterson' </b>Brad Taylor",
+      "averageUserRating": 4.5,
+      "userRatingCount": 119,
+      "country": "GBR"
+    }
+  ]
+}

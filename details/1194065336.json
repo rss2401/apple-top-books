@@ -2,18 +2,19 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "2,99 €",
       "artistIds": [
         622602704
       ],
       "artistId": 622602704,
       "artistName": "Gilles Milo-Vacéri",
+      "trackId": 1194065336,
+      "trackName": "Meurtres à Château-Arnoux",
       "genres": [
         "Policier et suspense",
         "Livres"
       ],
       "price": 2.99,
-      "trackId": 1194065336,
-      "trackName": "Meurtres à Château-Arnoux",
       "releaseDate": "2016-08-16T07:00:00Z",
       "genreIds": [
         "9032",
@@ -22,14 +23,13 @@
       "kind": "ebook",
       "currency": "EUR",
       "description": "Un automne sanglant s'abat sur la commune provençale de Château-Arnoux : deux crimes sont perpétrés et onze tableaux ont disparu dans la mairie.<br />La Section de Recherches, chargée des meurtres et de ce vol troublant, réclame des renforts. Pour éclaircir cette sombre affaire, Paris missionne le commandant de l’OCBC, Enzo Battista, spécialiste des œuvres d'art, et son lieutenant, Marania Le Goff.<br />L'enquête s'avère plus compliquée qu'il n'y paraît, car d’autres homicides surviennent et des disparitions suspectes brouillent les pistes. Très vite, des ramifications à l'étranger vont entraîner les enquêteurs dans l’opération Venise Pourpre.<br />Entre révélations qui s’enchaînent et spectres surgis de la Seconde Guerre mondiale, Battista et Le Goff vont avoir fort à faire s'ils veulent en sortir indemnes !",
-      "formattedPrice": "2,99 €",
       "trackCensoredName": "Meurtres à Château-Arnoux",
       "artistViewUrl": "https://books.apple.com/fr/artist/gilles-milo-vac%C3%A9ri/622602704?uo=4",
       "trackViewUrl": "https://books.apple.com/fr/book/meurtres-%C3%A0-ch%C3%A2teau-arnoux/id1194065336?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/70/55/c1705529-3315-31fd-4dc3-88f7dcf2cf1a/cover.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/70/55/c1705529-3315-31fd-4dc3-88f7dcf2cf1a/cover.jpg/100x100bb.jpg",
       "averageUserRating": 4.5,
-      "userRatingCount": 38,
+      "userRatingCount": 39,
       "country": "FRA"
     }
   ]

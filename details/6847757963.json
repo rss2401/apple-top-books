@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        382347432
+      ],
+      "genres": [
+        "Horror",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-13T08:00:00Z",
+      "trackId": 6847757963,
+      "trackName": "Sammelband 7 Gruselromane Dämonenhasser Tony Ballard Band 100 bis 106",
+      "genreIds": [
+        "10048",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Sammelband 7 Guselromane Dämonenhasser Tony Ballard Band 100 bis 106<br/>\n<br/>\nTony Ballard ist der Dämonenhasser. Er kämpft gegen die Mächte der Finsternis und begegnet dem Unfassbaren. Vampire, Dämonen, Werwölfe und andere Kreaturen der Schattenwelt sind seine unbarmherzigen Gegner. Erfolgsautor A. F. Morland schuf diese einzigartige Horror-Serie, die jetzt endlich auch im E-Book vorliegt.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/c3/82/95c3824e-bbad-79fd-09de-4fa34e37aa65/1070629660.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/c3/82/95c3824e-bbad-79fd-09de-4fa34e37aa65/1070629660.jpg/100x100bb.jpg",
+      "trackCensoredName": "Sammelband 7 Gruselromane Dämonenhasser Tony Ballard Band 100 bis 106",
+      "artistViewUrl": "https://books.apple.com/de/artist/a-f-morland/382347432?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/sammelband-7-gruselromane-d%C3%A4monenhasser-tony-ballard/id6847757963?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 382347432,
+      "artistName": "A. F. Morland",
+      "country": "DEU"
+    }
+  ]
+}

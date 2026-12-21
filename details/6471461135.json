@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2025078
+      ],
+      "artistId": 2025078,
+      "artistName": "Robert Crais",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books"
+      ],
+      "price": 2.99,
+      "releaseDate": "2025-01-14T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Winner of the 2026 Edgar Award for Best Novel<br /><br />Elvis Cole and his enigmatic partner, Joe Pike, race to find a terrifying, unidentified killer in this twisting, unpredictable thriller from #1 <i>New York Times</i> bestselling author Robert Crais.</b><br /><br />Traci Beller was thirteen when her father disappeared in the sleepy town of Rancha, not far from Los Angeles. The evidence says Tommy Beller abandoned his family, but Traci never believed it. Now, ten years later, Traci is a high-profile influencer with millions of followers and the money to hire the best detective she can find: Elvis Cole.<br /><br />Elvis heads to Rancha where an ex-con named Sadie Givens and her daughter, Anya, might have a line on the missing man.&#xa0; But when Elvis finds himself shadowed by a gang of vicious criminals, the missing persons cold case becomes far more sinister.<br /><br />Elvis calls his ex-Marine friend, Joe Pike, for help, and they follow Tommy Beller's trail into the depths of a monstrous, hidden evil. The case flips on its head, victims become predators, predators become prey, and the question becomes:&#xa0; Can Elvis Cole save them all from this nightmare?",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "The Big Empty",
+      "artistViewUrl": "https://books.apple.com/us/artist/robert-crais/2025078?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-big-empty/id6471461135?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/97/bc/ea97bc77-8bd8-4f0c-12e8-b896baeafa16/9780525535799.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/97/bc/ea97bc77-8bd8-4f0c-12e8-b896baeafa16/9780525535799.d.jpg/100x100bb.jpg",
+      "trackId": 6471461135,
+      "trackName": "The Big Empty",
+      "averageUserRating": 4.5,
+      "userRatingCount": 2013,
+      "country": "USA"
+    }
+  ]
+}

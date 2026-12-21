@@ -5,7 +5,6 @@
       "artistIds": [
         328066630
       ],
-      "formattedPrice": "£0.99",
       "artistId": 328066630,
       "artistName": "Milly Johnson",
       "genres": [
@@ -19,6 +18,9 @@
         "Contemporary Romance"
       ],
       "price": 0.99,
+      "trackName": "I Wish It Could Be Christmas Every Day",
+      "trackId": 1504084567,
+      "releaseDate": "2020-10-29T07:00:00Z",
       "genreIds": [
         "9031",
         "38",
@@ -29,9 +31,6 @@
         "11231",
         "10057"
       ],
-      "releaseDate": "2020-10-29T07:00:00Z",
-      "trackName": "I Wish It Could Be Christmas Every Day",
-      "trackId": 1504084567,
       "kind": "ebook",
       "currency": "GBP",
       "description": "<b>*** A FESTIVE TREAT FROM THE <i>SUNDAY TIMES</i> BESTSELLER ***</b><br /><b>​</b><br /><b>'An absolute joy. Like all of Milly's books it's packed with heart and humour and characters you fall in love with. I didn't want it to end' Jane Fallon, bestselling author of&#xa0;<i>Queen Bee</i></b><br /><br /> It’s nearly Christmas and it’s snowing, hard.&#xa0;Deep in the Yorkshire Moors nestles a tiny hamlet, with a pub at its heart. As the snow falls, the inn will become an unexpected haven for six people forced to seek shelter there…<br /> &#xa0;<br /> Mary has been trying to get her boss Jack to notice her for four years, but he can only see the efficient PA she is at work. Will being holed up with him finally give her the chance she has been&#xa0;waiting for?<br /> &#xa0;<br /> Bridge and Luke were meeting for five minutes to set their divorce in motion. But will getting trapped with each other reignite too many fond memories – and love?<br /> &#xa0;<br /> Charlie and Robin were on their way to a luxury hotel in Scotland for a very special Christmas. But will the inn&#xa0;give them everything they were hoping to find – and much more besides?<br /> &#xa0;<br /> A story of knowing when to hold on and when to let go, of pushing limits and acceptance, of friendship, love, laughter, mince pies and the magic of Christmas.&#xa0;<br /><br /><b>Gorgeous, warm and full of heartfelt emotion,&#xa0;<i>I Wish it Could be Christmas Every Day</i>&#xa0;is the perfect read this winter!</b><br /><br /><b>Praise for&#xa0;<i>I Wish It Could Be Christmas Every Day</i>:</b><br /><br /> 'Packed with her trademark warmth and wit, it’s the perfect holiday read’&#xa0;<i><b>heat</b></i><br /><br /> 'Pure escapism'&#xa0;<b><i>Woman &amp; Home</i></b><br /><br /> 'The perfect Christmas read!'&#xa0;<b><i>My Weekly</i></b><br /><br /> ‘Perfect escapism, love, laughter, snow, oodles of festive fun' <b>Debbie Johnson, author of&#xa0;<i>Maybe One Day</i></b><br /><br /> ‘A new Milly Johnson novel – a festive one at that – is always welcome’&#xa0;<b><i>Woman</i></b><br /><br /> ‘Heart-warming’&#xa0;<b><i>Choice</i></b><br /><br /> ‘Guaranteed to put you in the Christmas mood’ <b><i>Woman &amp; Home</i>, Christmas Gift Guide</b><br /><br /> ‘For anyone in need of a lift, Milly Johnson’s feel-good read could be just the tonic’ <b><i>Yours Fiction Monthly</i></b><br /><br /> 'The feel good treat of the year'&#xa0;<b>UnderTheChristmasTree, Best Christmas Books</b>",
@@ -40,8 +39,9 @@
       "trackViewUrl": "https://books.apple.com/gb/book/i-wish-it-could-be-christmas-every-day/id1504084567?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/e7/09/60/e7096095-c6b3-875c-2451-11658a502193/9781471178559.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/e7/09/60/e7096095-c6b3-875c-2451-11658a502193/9781471178559.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
       "averageUserRating": 4.5,
-      "userRatingCount": 182,
+      "userRatingCount": 183,
       "country": "GBR"
     }
   ]

@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        203632526
+      ],
+      "genres": [
+        "Military History",
+        "Books",
+        "History",
+        "Non-Fiction",
+        "Transportation"
+      ],
+      "price": 0.99,
+      "artistId": 203632526,
+      "artistName": "David Grann",
+      "releaseDate": "2023-05-11T07:00:00Z",
+      "trackName": "The Wager",
+      "trackId": 6443283580,
+      "genreIds": [
+        "10078",
+        "38",
+        "9015",
+        "9002",
+        "10138"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>THE <i>SUNDAY TIMES</i> NUMBER ONE BESTSELLER&#xa0;<br /><br /> *LONGLISTED FOR THE 2023 BAILLIE GIFFORD PRIZE FOR NON-FICTION*<br /><br /> 'The beauty of&#xa0;<i>The Wager</i>&#xa0;unfurls like a great sail... one of the finest nonfiction books I’ve ever read' </b><i>Guardian&#xa0;</i><br /><br /><b>‘The greatest sea story ever told’ </b><i>Spectator</i><br /><br /><b>'I cannot think of anyone who would not love this book . . . It is an extraordinary true story, beautifully written' </b>Richard Osman<br /><br /><b>‘A cracking yarn… Grann’s taste for desperate predicaments finds its fullest expression here’ </b><i>Observer</i><br /><br /><b>From the international&#xa0;bestselling author of KILLERS OF THE FLOWER MOON and THE LOST CITY OF Z, a mesmerising story of shipwreck, mutiny and murder, culminating in a court martial&#xa0;that reveals a shocking truth.</b><br /> &#xa0;<br /> On 28th January 1742, a ramshackle vessel of patched-together wood and cloth washed up on the coast of Brazil. Inside were thirty emaciated men, barely alive, and they had an extraordinary tale to tell. They were survivors of His Majesty’s ship the <i>Wager</i>, a British vessel that had left England in 1740 on a secret mission during an imperial war with Spain.&#xa0;While chasing a Spanish treasure-filled galleon, the <i>Wager</i> was wrecked on a desolate island off the coast of Patagonia. The crew, marooned for months and facing starvation, built the flimsy craft and sailed for more than a hundred days, traversing 2,500 miles of storm-wracked seas. They were greeted as heroes.<br /> &#xa0;<br /> Then, six months later, another, even more decrepit, craft landed on the coast of Chile. This boat contained just three castaways and they had a very different story to tell.&#xa0;The thirty sailors who landed in Brazil were not heroes – they were mutineers. The first group responded with counter-charges of their own, of a tyrannical and murderous captain and his henchmen. While stranded on the island the crew had fallen into anarchy, with warring factions fighting for dominion over the barren wilderness. As accusations of treachery and murder flew, the Admiralty convened a court martial to determine who was telling the truth. The stakes were life-and-death—for whomever the court found guilty could hang.<br /> &#xa0;",
+      "artistViewUrl": "https://books.apple.com/gb/artist/david-grann/203632526?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/44/a9/5b/44a95b2c-27bb-fdab-1317-6bf2e67fd738/9781471183690.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/44/a9/5b/44a95b2c-27bb-fdab-1317-6bf2e67fd738/9781471183690.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackCensoredName": "The Wager",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-wager/id6443283580?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 197,
+      "country": "GBR"
+    }
+  ]
+}

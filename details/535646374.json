@@ -7,31 +7,31 @@
       "trackViewUrl": "https://books.apple.com/de/book/schwarze-piste/id535646374?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/78/78/007878c8-5234-3a4b-b6ab-3ebad8f6f4b6/1019304458.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/78/78/007878c8-5234-3a4b-b6ab-3ebad8f6f4b6/1019304458.jpg/100x100bb.jpg",
-      "formattedPrice": "4,99 €",
       "artistIds": [
         402392900
       ],
+      "artistId": 402392900,
+      "artistName": "Andreas Föhr",
       "genres": [
         "Krimis und Thriller",
         "Bücher",
         "Belletristik und Literatur"
       ],
       "price": 4.99,
-      "artistId": 402392900,
-      "artistName": "Andreas Föhr",
-      "releaseDate": "1608-01-01T08:00:00Z",
       "genreIds": [
         "9032",
         "38",
         "9031"
       ],
+      "releaseDate": "1608-01-01T08:00:00Z",
+      "trackId": 535646374,
+      "trackName": "Schwarze Piste",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Ein Schneemann, der sich als tiefgefrorene Frauenleiche entpuppt und sehr rätselhafte Motive. Turbulent, unterhaltsam und spannend: der neue Krimi mit dem Ermittlerduo Wallner und Kreuthner vom Kultautor mit Bestseller-Garantie Andreas Föhr! <br />\nOnkel Simmerl ist tot. Seine Asche verstreut Polizeiobermeister Kreuthner auf dem Wallberg – einer jungen Skifahrerin mitten ins Gesicht. Als Wiedergutmachung fährt Kreuthner mit ihr die berüchtigte schwarze Piste ab, die er angeblich bestens kennt. Nur wenig später stapfen sie in der Dunkelheit durch den Schnee und stolpern fast über die gefrorene Leiche einer Frau … <br />\nEin neuer Fall für Kommissar Wallner und Polizeiobermeister Leonhardt Kreuthner.<br />\n»Schwarze Piste« von Andreas Föhr ist ein eBook von Topkrimi – exciting eBooks. Das Zuhause für spannende, aufregende, nervenzerreißende Krimis und Thriller. Mehr eBooks findest du auf Facebook. Werde Teil unserer Community und entdecke jede Woche neue Fälle, Crime und Nervenkitzel!",
-      "trackName": "Schwarze Piste",
-      "trackId": 535646374,
+      "formattedPrice": "4,99 €",
       "averageUserRating": 4,
-      "userRatingCount": 164,
+      "userRatingCount": 165,
       "country": "DEU"
     }
   ]

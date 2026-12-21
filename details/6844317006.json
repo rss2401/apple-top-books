@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1689536130,
+        1609889524,
+        1646193456
+      ],
+      "artistId": 1689536130,
+      "artistName": "きし晴護, 赤村咲 & ハナモト",
+      "genres": [
+        "少年",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 790,
+      "releaseDate": "2026-12-20T08:00:00Z",
+      "trackId": 6844317006,
+      "trackName": "大草原の小さな領主 3 ～元廃ゲーマーな転生幼女の楽しいハードモード辺境開拓記～",
+      "genreIds": [
+        "11337",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "辺境の地で開拓を続ける王女アレクシス(7歳)。<br />前領主のやらかしのせいで王家に対して疑心暗鬼な村人たち<br />との関係も何とか改善したものの…<br />ありとあらゆる資源の枯渇は如何ともしがたい。<br /><br />そこでアレクシスは遊牧民と交渉を開始。<br />最も大切な「痩せたこの地で生き延びる方法」を入手する。<br />それは「遊牧民流」で決して優雅なものではないのだが…<br /><br />「たのし～～～～～～～!!革命ッ!!!!!!!!!!!!<br /> これ後々アンロックされる機能のチラ見せじゃ～～～～ん!」<br /><br />――優雅でも野蛮でも使えるものは使う!<br /><br />攻略大好きな転生幼女が勇往邁進する<br />異世界開拓ファンタジー、第3巻!",
+      "trackCensoredName": "大草原の小さな領主 3 ～元廃ゲーマーな転生幼女の楽しいハードモード辺境開拓記～",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%8D%E3%81%97%E6%99%B4%E8%AD%B7-%E8%B5%A4%E6%9D%91%E5%92%B2-%E3%83%8F%E3%83%8A%E3%83%A2%E3%83%88/1689536130?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%A4%A7%E8%8D%89%E5%8E%9F%E3%81%AE%E5%B0%8F%E3%81%95%E3%81%AA%E9%A0%98%E4%B8%BB-3-%E5%85%83%E5%BB%83%E3%82%B2%E3%83%BC%E3%83%9E%E3%83%BC%E3%81%AA%E8%BB%A2%E7%94%9F%E5%B9%BC%E5%A5%B3%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%84%E3%83%8F%E3%83%BC%E3%83%89%E3%83%A2%E3%83%BC%E3%83%89%E8%BE%BA%E5%A2%83%E9%96%8B%E6%8B%93%E8%A8%98/id6844317006?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/6c/a5/866ca51c-a984-91f0-45d9-1a00803afedb/K535902.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/6c/a5/866ca51c-a984-91f0-45d9-1a00803afedb/K535902.jpg/100x100bb.jpg",
+      "formattedPrice": "¥790",
+      "country": "JPN"
+    }
+  ]
+}

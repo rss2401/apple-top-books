@@ -2,18 +2,18 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "Gratis",
       "artistIds": [
         6841406060
       ],
-      "formattedPrice": "Gratis",
-      "artistId": 6841406060,
-      "artistName": "Liv Sternwald",
       "genres": [
         "Liebesromane",
         "Bücher",
         "Urlaubsliebesromane",
         "Zeitgenössische Liebesromane"
       ],
+      "artistName": "Liv Sternwald",
+      "artistId": 6841406060,
       "price": 0,
       "genreIds": [
         "9003",

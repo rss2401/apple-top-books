@@ -2,15 +2,15 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "9,99 €",
-      "artistIds": [
-        1605763736
-      ],
       "trackCensoredName": "Réussir à l'ère des crises",
       "artistViewUrl": "https://books.apple.com/fr/artist/the-shift-project/1605763736?uo=4",
       "trackViewUrl": "https://books.apple.com/fr/book/r%C3%A9ussir-%C3%A0-l%C3%A8re-des-crises/id6819235564?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5b/a5/66/5ba566de-272b-0eda-7e71-6b4706a89dab/9782415016739.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5b/a5/66/5ba566de-272b-0eda-7e71-6b4706a89dab/9782415016739.jpg/100x100bb.jpg",
+      "artistIds": [
+        1605763736
+      ],
+      "formattedPrice": "9,99 €",
       "artistId": 1605763736,
       "artistName": "The Shift Project",
       "genres": [
@@ -19,9 +19,9 @@
         "Science et nature"
       ],
       "price": 9.99,
-      "releaseDate": "2026-10-14T07:00:00Z",
       "trackId": 6819235564,
       "trackName": "Réussir à l'ère des crises",
+      "releaseDate": "2026-10-14T07:00:00Z",
       "genreIds": [
         "11066",
         "38",

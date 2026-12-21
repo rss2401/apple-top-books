@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        452100264
+      ],
+      "artistId": 452100264,
+      "artistName": "Mary Watson",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Women Sleuths",
+        "Fiction & Literature",
+        "Family Fiction & Literature"
+      ],
+      "price": 0.99,
+      "trackName": "The Lover",
+      "trackId": 6747855622,
+      "releaseDate": "2026-06-18T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "10055",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>A RICHARD AND JUDY DECEMBER 2026 BOOK CLUB PICK</b><br /><br /><b>Discover the heart-pumping new psychological thriller from the Sunday Times best-selling author of <i>The Cleaner</i>... </b><br /><br /><b>An unmissable mystery suspense about the dark side of love and obsession – if you enjoyed Freida McFadden’s <i>The Divorce</i>, you will be completely hooked by <i>The Lover</i>. </b><br /><br />‘<b>Beautiful, dark, visceral</b>.’ ANDREA MARA, bestselling author of <i>All Her Fault </i><br /><br />‘<b>A masterclass in tension</b>.’ JENNIE GODFREY, bestselling author of <i>The List of Suspicious Things </i><br /><br />'<b>Now THIS is what you call a thriller. I was hooked from the start</b>.' ⭐ ⭐ ⭐ ⭐ ⭐<br /><br />--------<br /><br /><b>YOU NEVER KNOW WHAT HAPPENS BEHIND CLOSED DOORS...</b><br /><br />Rafe seems like your perfect man – intelligent, charming, attractive. He also happens to be your boss.<br /><br />You’re too swept up to care for office gossip. You think you've met the one.<br /><br />You go back to his house one evening and falls asleep in his arms.<br /><br />When you wake, you reach out for him. But something feels cold beside you…<br /><br />Rafe is dead – murdered in bed as you lay next to him – and everyone is going to think you did it.<br /><br />Everyone is talking about Mary Watson: <br /><br />‘A <b>heart-thumping thriller packed with exciting twists</b>.’ <i>DAILY MAIL </i><br /><br />'<b>A gripping domestic thriller</b>.' <i>MY WEEKLY </i><br /><br />'Absolutely thrilling - <b>kept me guessing until the end</b>.' EDEL COFFEY, bestselling author<br /><br />'<b>This book gets under your skin. An unputdownable thriller</b>.' JEN BRAY, author of <i>The Lies Between Us </i><br /><br />'Intricately plotted,<b> engrossing and twisty.</b> A riveting read.' AMY JORDAN, author of <i>The Dark Hours </i><br /><br />'<b>I was hooked from the first page</b>.' LISA HALL, bestselling author of Between <i>You and Me </i><br /><br />'<b>Packed with mystery, secrets, obsession and plenty of twists</b>. Constant tension.' ⭐ ⭐ ⭐ ⭐ ⭐<br /><br />'<b>A must read. I loved it</b>.' ⭐ ⭐ ⭐ ⭐ ⭐<br /><br />'A fast paced psychological thriller that <b>kept me enthralled from start to finish</b>.' ⭐ ⭐ ⭐ ⭐ ⭐<br /><br />'I<b> could not put this down</b>!' ⭐ ⭐ ⭐ ⭐ ⭐<br /><br />'<b>WOW! A must-read... I felt everything</b>!' ⭐ ⭐ ⭐ ⭐ ⭐",
+      "trackCensoredName": "The Lover",
+      "artistViewUrl": "https://books.apple.com/gb/artist/mary-watson/452100264?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-lover/id6747855622?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6e/3c/89/6e3c894f-bc7f-c2d3-7bcb-7940fbad8c5d/9781529929027.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6e/3c/89/6e3c894f-bc7f-c2d3-7bcb-7940fbad8c5d/9781529929027.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "country": "GBR"
+    }
+  ]
+}

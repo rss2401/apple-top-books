@@ -12,7 +12,6 @@
         "Romance",
         "Livres"
       ],
-      "price": 7.99,
       "trackId": 6445600468,
       "trackName": "La sœur de la Lune",
       "releaseDate": "2020-05-19T07:00:00Z",
@@ -29,6 +28,7 @@
       "trackViewUrl": "https://books.apple.com/fr/book/la-s%C5%93ur-de-la-lune/id6445600468?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a2/a8/c3/a2a8c30f-88dd-e114-663a-3e8303bd717a/9782368124116.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a2/a8/c3/a2a8c30f-88dd-e114-663a-3e8303bd717a/9782368124116.jpg/100x100bb.jpg",
+      "price": 7.99,
       "averageUserRating": 4.5,
       "userRatingCount": 170,
       "country": "FRA"

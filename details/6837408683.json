@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "SYLTKRIMI Meeresgrab",
+      "artistViewUrl": "https://books.apple.com/de/artist/krinke-rehberg/1569816751?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/syltkrimi-meeresgrab/id6837408683?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/9d/52/0b9d52a9-2e17-43d7-db01-fb2d80743d62/9783696958459.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/9d/52/0b9d52a9-2e17-43d7-db01-fb2d80743d62/9783696958459.jpg/100x100bb.jpg",
+      "artistIds": [
+        1569816751
+      ],
+      "artistId": 1569816751,
+      "artistName": "Krinke Rehberg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Hard-boiled-Krimis"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "9032",
+        "38",
+        "10050"
+      ],
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "trackId": 6837408683,
+      "trackName": "SYLTKRIMI Meeresgrab",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Die Unfähigkeit der Menschen, miteinander zu leben, ist das größte Drama seit Anbeginn der Zeit. Hauptkommissarin Bente Brodersen ermittelt mit friesischer Sturheit auf Deutschlands nördlichster Insel. Der verurteilte Mörder Torsten Kant kommt nach 16 Jahren wieder zurück nach Sylt. Ausgerechnet sein Todfeind, der Fischer Kaarst, zieht kurze Zeit später die Leiche Kants aus der Nordsee. Treibt er ein perfides Spiel oder ist es tatsächlich Zufall? Bente und ihr Team stellen sich die Frage, weshalb ein verurteilter Mörder zurück auf die Insel kommt und kurz danach tot aufgefunden wird. Außerdem entgeht Heikes neuer Freund Malte nach einem Surfunfall vor der Küste Hörnums nur knapp einem Mordversuch. Wie hängen diese Ereignisse mit dem Mord von damals zusammen? Als die Kripo auf die Spur einer Selbsthilfegruppe kommt, nimmt der Fall eine überraschende Wendung. Die raue See, der frische Wind und die endlosen Dünen machen SYLT zum idealen Schauplatz der spannenden Küstenkrimis. Jeder Teil der Syltkrimiserie ist in sich abgeschlossen und kann unabhängig voneinander gelesen werden.",
+      "formattedPrice": "4,99 €",
+      "country": "DEU"
+    }
+  ]
+}

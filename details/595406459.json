@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        160620087
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books"
+      ],
+      "price": 0.99,
+      "artistId": 160620087,
+      "artistName": "Elizabeth Strout",
+      "releaseDate": "2013-04-12T07:00:00Z",
+      "trackName": "Olive Kitteridge",
+      "trackId": 595406459,
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The beloved first novel featuring Olive Kitteridge from the author of </b><i><b>The Things We Never Say, </b></i><b>shortlisted for the 2026 Booker Prize </b><br /><br />Olive Kitteridge: indomitable, compassionate, and often unpredictable. A retired schoolteacher in a small coastal town in Maine, as Olive grows older, she struggles to make sense of the changes in her life. She is a woman who sees into the hearts of those around her, their triumphs and tragedies.<br /><br />A penetrating, vibrant exploration of the human soul, the story of Olive Kitteridge will make you laugh, nod in recognition, wince in pain, and shed a tear or two.<br /><br />'As perfect a novel as you will ever read'<br /><i><b>Evening Standard</b></i><br /><br />'A superbly gifted storyteller and a craftswoman in a league of her own'<br /><b>Hilary Mantel</b>",
+      "artistViewUrl": "https://books.apple.com/gb/artist/elizabeth-strout/160620087?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/88/0b/04880bdd-a810-f365-4afa-1c34e425adf2/9781471128653.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/88/0b/04880bdd-a810-f365-4afa-1c34e425adf2/9781471128653.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackCensoredName": "Olive Kitteridge",
+      "trackViewUrl": "https://books.apple.com/gb/book/olive-kitteridge/id595406459?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 270,
+      "country": "GBR"
+    }
+  ]
+}

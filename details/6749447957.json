@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        73092649
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ef/c6/00/efc6000b-1b01-419f-6ac3-8d2f2f310a68/9781408722046.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ef/c6/00/efc6000b-1b01-419f-6ac3-8d2f2f310a68/9781408722046.jpg/100x100bb.jpg",
+      "trackCensoredName": "The Shadow Step",
+      "artistViewUrl": "https://books.apple.com/gb/artist/mark-billingham/73092649?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-shadow-step/id6749447957?uo=4",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Police Procedural"
+      ],
+      "artistId": 73092649,
+      "artistName": "Mark Billingham",
+      "price": 0.99,
+      "trackId": 6749447957,
+      "trackName": "The Shadow Step",
+      "releaseDate": "2026-07-02T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The new Detective Miller thriller from bestselling author Mark Billingham, full of tension, wit and incredible twists.</b><br /><br /><b>'I'm excited to have found a new favourite detective'</b> CLAIRE DOUGLAS<br /><b>'Edge-of-your-seat tension, wit and heart - fantastic!'</b> LISA JEWELL<br /><br /><b>'Funny, moving, and full of surprises. An absolute treat' </b>MICK HERRON<br /><br /><b>'Billingham at his best'  </b><i>The Times</i><br /><br /><b>★</b> '<b>Combining humor, pathos, and genuine surprise, it's another home run from Billingham</b>.' <i>PUBLISHERS WEEKLY</i>, STARRED REVIEW<br /><br /><i>'<b>The Shadow Step</b></i><b> is another Billingham corker</b>' <i>Express</i><br /><br /><b>It's Detective Miller's deadliest dance...</b><br /><br /><i>The Shadow Step: One taken simultaneously by a pair of dancers facing the same direction, one of them behind and slightly shifted leftwards ('in the shadow')</i><br /><br />Typically, such a step perfectly demonstrates synchronized elegance. It showcases a couple in near telepathic harmony with one another. <b>It does not normally end with someone stone-dead in a lake.</b><br /><br />DS Declan Miller is a magnet for strange cases, but how can he catch a killer when the man confessing to the crime is clearly innocent? Things rapidly escalate when the murder that isn't really a murder at all attracts the unwanted attention of a drugs Queenpin, a deranged ex-squaddie and a lovesick gangland enforcer. Then a student is kidnapped...<br /><br />Throw in a wobbly dog, a pair of ceramic leopards and the distracting smell from a local biscuit factory, and - if he wants to save a young man's life - Miller has little choice but to waltz all the way into the shadows.",
+      "formattedPrice": "£0.99",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 41,
+      "country": "GBR"
+    }
+  ]
+}

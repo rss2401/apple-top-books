@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1988-01-08T08:00:00Z",
+      "trackId": 6840897147,
+      "trackName": "ジョジョの奇妙な冒険 2",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】ジョースター家の財産を乗っ取る計画が危機に瀕したディオは、屋敷にあった古代の石仮面を使ってジョジョの抹殺を企んでいた。しかし、その仮面は吸血鬼を作り出す危険な道具だった! そして、ジョジョに全ての企みを暴かれ追い詰められたディオは、自ら仮面をかぶり吸血鬼となって襲い掛かるッ! 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 2』を底本としています】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-2/id6840897147?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fb/f8/cd/fbf8cd04-67f9-f4f2-dcea-dc6f732fb45a/08X10000000075426100.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fb/f8/cd/fbf8cd04-67f9-f4f2-dcea-dc6f732fb45a/08X10000000075426100.jpg/100x100bb.jpg",
+      "trackCensoredName": "ジョジョの奇妙な冒険 2",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "country": "JPN"
+    }
+  ]
+}

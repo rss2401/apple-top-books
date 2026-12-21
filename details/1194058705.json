@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Secret Wars PB",
+      "artistViewUrl": "https://books.apple.com/de/artist/jonathan-hickman/309416844?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/secret-wars-pb/id1194058705?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e2/48/dd/e248ddd7-bc89-b615-9ede-0ce84272dadb/1017710557.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e2/48/dd/e248ddd7-bc89-b615-9ede-0ce84272dadb/1017710557.jpg/100x100bb.jpg",
+      "artistIds": [
+        309416844
+      ],
+      "artistId": 309416844,
+      "artistName": "Jonathan Hickman",
+      "genres": [
+        "Comics und Graphic Novels",
+        "Bücher",
+        "Graphic Novels"
+      ],
+      "price": 15.99,
+      "genreIds": [
+        "9026",
+        "38",
+        "10015"
+      ],
+      "releaseDate": "2017-02-13T08:00:00Z",
+      "trackId": 1194058705,
+      "trackName": "Secret Wars PB",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein kosmisches Phänomen löscht alle Welten des Multiverse aus. Fortan existiert nur noch der Patchwork-Planet Battleworld. Hier herrscht Doom als Gottkaiser über ein Imperium, dessen abgeschottete Reiche aus verschiedenen Realitäten des zerstörten Multiverse bestehen. Kaum einer ahnt, dass es einmal anders war. Nur eine Handvoll Helden kennen die Wahrheit…",
+      "formattedPrice": "15,99 €",
+      "country": "DEU"
+    }
+  ]
+}

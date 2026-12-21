@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1089475370,
+        1009151042
+      ],
+      "artistId": 1089475370,
+      "artistName": "河本ほむら & 塩塚誠",
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "アクション",
+        "青年"
+      ],
+      "price": 880,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "trackId": 6847143743,
+      "trackName": "魔女大戦 32人の異才の魔女は殺し合う 17巻【特典イラスト付き】",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "50000071",
+        "11338"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "第14試合『自由を追う空の女王』アメリア・イアハートVS『史上最高の音楽家モーツァルトの姉』マリア・アンナ・モーツァルト開戦!!<br />『音』と『飛行』という特異な能力の魔装を持つ両者。社会の抑圧を超え活躍したイアハートと、歴史の闇に消えたモーツァルト、相反する人生を送った二人のプライドが激突する!!<br />「終末のワルキューレ」公式ライバル第17巻!!",
+      "trackCensoredName": "魔女大戦 32人の異才の魔女は殺し合う 17巻【特典イラスト付き】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%B2%B3%E6%9C%AC%E3%81%BB%E3%82%80%E3%82%89-%E5%A1%A9%E5%A1%9A%E8%AA%A0/1089475370?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%AD%94%E5%A5%B3%E5%A4%A7%E6%88%A6-32%E4%BA%BA%E3%81%AE%E7%95%B0%E6%89%8D%E3%81%AE%E9%AD%94%E5%A5%B3%E3%81%AF%E6%AE%BA%E3%81%97%E5%90%88%E3%81%86-17%E5%B7%BB-%E7%89%B9%E5%85%B8%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E4%BB%98%E3%81%8D/id6847143743?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f3/cc/f8/f3ccf87a-6dfa-eb95-7dd1-4d7374e8b0f0/BT000096125001701701900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f3/cc/f8/f3ccf87a-6dfa-eb95-7dd1-4d7374e8b0f0/BT000096125001701701900209.jpg/100x100bb.jpg",
+      "formattedPrice": "¥880",
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "ジョジョの奇妙な冒険 20",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-20/id6841313699?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/0f/e6/f80fe646-6d86-39cb-02b9-f11730ceb9c1/08X10000000075427900.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/0f/e6/f80fe646-6d86-39cb-02b9-f11730ceb9c1/08X10000000075427900.jpg/100x100bb.jpg",
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1991-02-08T08:00:00Z",
+      "trackId": 6841313699,
+      "trackName": "ジョジョの奇妙な冒険 20",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】ジョジョたちは潜水艦により紅海を北上してエジプトに向かう! しかし、その艦内ですら敵スタンド「女教皇」に襲われるも撃退し、ついにエジプトに上陸した。その地にジョセフが呼び寄せた「助っ人」は、なんとスタンドを使う犬、イギーだった! 一筋縄ではいかない性格のイギーに振り回されるも、早くも次なる敵が!? 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 20』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

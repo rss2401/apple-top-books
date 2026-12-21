@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        690226135
+      ],
+      "artistId": 690226135,
+      "artistName": "ひらかわあや",
+      "genres": [
+        "ヒューマンドラマ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "少年"
+      ],
+      "price": 620,
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6847092971,
+      "trackName": "帝乃三姉妹は案外、チョロい。(21)",
+      "genreIds": [
+        "11052",
+        "38",
+        "9026",
+        "10016",
+        "11337"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "帝乃家に疑似夫婦が爆誕!?<br /><br />一輝をママ、優をパパと呼ぶ、美少女が帝乃家に現れ!?<br /><br />鮫島監督から一輝への海外撮影のオファーがきたが、<br />その前のテストとして出された課題は<br />「優・一輝・天才子役の3人で家族を営むこと」!?<br />まさかの疑似家族が爆誕し、<br />帝乃家にドキドキな試練の予感…!<br /><br />将来への選択を迫られる<br />決断の第21巻。",
+      "trackCensoredName": "帝乃三姉妹は案外、チョロい。(21)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%B2%E3%82%89%E3%81%8B%E3%82%8F%E3%81%82%E3%82%84/690226135?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%B8%9D%E4%B9%83%E4%B8%89%E5%A7%89%E5%A6%B9%E3%81%AF%E6%A1%88%E5%A4%96-%E3%83%81%E3%83%A7%E3%83%AD%E3%81%84-21/id6847092971?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/2c/32/982c32ff-ea2d-8f5a-ab26-9e48ffc7f8dc/BT000109555702102101900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/2c/32/982c32ff-ea2d-8f5a-ab26-9e48ffc7f8dc/BT000109555702102101900203.jpg/100x100bb.jpg",
+      "formattedPrice": "¥620",
+      "country": "JPN"
+    }
+  ]
+}

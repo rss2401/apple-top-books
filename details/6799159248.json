@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        309416844
+      ],
+      "artistId": 309416844,
+      "artistName": "Jonathan Hickman",
+      "genres": [
+        "Comics & Graphic Novels",
+        "Books"
+      ],
+      "price": 14.99,
+      "releaseDate": "2026-08-19T07:00:00Z",
+      "genreIds": [
+        "9026",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "THE MARVEL UNIVERSE IS DESTROYED...BUT WHAT COMES NEXT?! The end has arrived. The unstoppable wave of interdimensional Incursions has obliterated universe after universe until only two remained - the Marvel Universe and the Ultimate Universe. Their collision has left nothing but Battleworld: a vast, patchwork planet forged from the shattered remnants of countless realities. On this broken stage, heroes and villains struggle to survive. Strange new domains rise. Familiar faces return in shocking new forms. And at the throne of creation itself sits Doom - absolute master of all. VISIONARY. DEFINITIVE. UNMISSABLE. From master storyteller Jonathan Hickman comes the definitive Marvel saga - the cataclysmic event where the Fantastic Four, Avengers, Spider-Man, the X-Men and more face their final battle as the entire Multiverse falls! COLLECTING: Secret Wars (2015) #1-9, Free Comic Book Day 2015 (Secret Wars) #0 (A story).",
+      "formattedPrice": "$14.99",
+      "trackCensoredName": "Avengers Secret Wars [Marvel Premier Collection]",
+      "artistViewUrl": "https://books.apple.com/us/artist/jonathan-hickman/309416844?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/avengers-secret-wars-marvel-premier-collection/id6799159248?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f8/d0/2f/f8d02fb8-1960-80bf-1608-10a3f80c10bc/SCWARS2015MPC_9781302536497.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f8/d0/2f/f8d02fb8-1960-80bf-1608-10a3f80c10bc/SCWARS2015MPC_9781302536497.jpg/100x100bb.jpg",
+      "trackId": 6799159248,
+      "trackName": "Avengers Secret Wars [Marvel Premier Collection]",
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1598443521
+      ],
+      "artistId": 1598443521,
+      "artistName": "Zogarth",
+      "genres": [
+        "Fantasy",
+        "Livres",
+        "SF et fantasy"
+      ],
+      "trackId": 6677029130,
+      "trackName": "Primal Hunter - Tome 1 : une aventure de LitRPG. Saga de science-fiction et fantasy aux deux millions de lecteurs (version française)",
+      "releaseDate": "2024-11-07T08:00:00Z",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>RÉSUMÉ DU TOME 1 DE \"PRIMAL HUNTER\" :</b><br /><br />Au moment de prendre leur pause déjeuner, Jake et ses collègues basculent dans une forêt qui fait rimer danger avec opportunité. D'abord confrontés à une interface qui les invite à choisir une classe, ils découvrent enfin leur objectif : survivre 63 jours au cœur de ce Tutoriel. Si Jake se prend rapidement au jeu et excelle dans sa classe d'archer, tout le monde ne perçoit pas son enthousiasme du même œil...<br /><br />*Découvrez le premier tome de la saga culte aux US.*<br /><br /><b>ENTREZ DANS L'UNIVERS LITRPG :</b><br /><br />Au croisement de la science-fiction, la fantasy et le jeu vidéo, découvrez un nouveau genre inédit en France.<br /><br />Le terme LitRPG est une contraction de \" Littérature \" et de \" Role Playing Game \". Il désigne un genre littéraire qui mélange les codes de la littérature de l'imaginaire (science-fiction et fantasy) et ceux du jeu vidéo.<br /><br />Imaginez tout ce que vous aimez dans vos jeux préférés et vous le retrouverez dans ces romans : de grandes aventures épiques, des personnages qui suivent des quêtes, prennent des niveaux, gagnent de l'expérience, affrontent des boss, etc.<br /><br /><b>UNE SAGA AUX DEUX MILLIONS DE LECTEURS :</b><br /><br />La série phare de LitRPG aux 2 millions de lecteurs US arrive enfin en France ! Découvrez un système de progression unique où chaque choix compte. Jake devra affûter ses compétences, traquer des créatures légendaires et repousser ses limites pour devenir le chasseur ultime.<br /><br /><i>Primal Hunter Tome 1</i>: Livre Fantasy et Science-fiction.",
+      "formattedPrice": "9,99 €",
+      "trackCensoredName": "Primal Hunter - Tome 1 : une aventure de LitRPG. Saga de science-fiction et fantasy aux deux millions de lecteurs (version française)",
+      "artistViewUrl": "https://books.apple.com/fr/artist/zogarth/1598443521?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/primal-hunter-tome-1-une-aventure-de-litrpg-saga/id6677029130?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/50/0b/80/500b80b3-2836-6d8e-4556-c8ef4c52669d/9782487700024.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/50/0b/80/500b80b3-2836-6d8e-4556-c8ef4c52669d/9782487700024.jpg/100x100bb.jpg",
+      "price": 9.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 17,
+      "country": "FRA"
+    }
+  ]
+}

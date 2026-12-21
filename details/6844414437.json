@@ -2,18 +2,18 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "Gratis",
       "artistIds": [
         6800474551
       ],
-      "formattedPrice": "Gratis",
-      "artistId": 6800474551,
-      "artistName": "Alice Fox",
       "genres": [
         "Romantische Komödien",
         "Bücher",
         "Liebesromane",
         "Zeitgenössische Liebesromane"
       ],
+      "artistName": "Alice Fox",
+      "artistId": 6800474551,
       "price": 0,
       "genreIds": [
         "11042",

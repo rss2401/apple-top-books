@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        20883864
+      ],
+      "artistId": 20883864,
+      "artistName": "Ann Patchett",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Literary Fiction",
+        "Family Fiction & Literature",
+        "Religious Fiction",
+        "Mysteries & Thrillers"
+      ],
+      "price": 2.99,
+      "releaseDate": "2009-10-13T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10049",
+        "11050",
+        "10041",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "\"Engaging, surprising, provocative and moving...a thoroughly intelligent book, an intimate domestic drama that nonetheless deals with big issues touching us all: religion, race, class, politics and, above all else, family.\" -- Washington Post<br /><br />From New York Times bestselling author Ann Patchett comes an engrossing story of one family on one fateful night in Boston where secrets are unlocked and new bonds are formed.<br /><br />Since their mother's death, Tip and Teddy Doyle have been raised by their loving possessive and ambitions father. As the former mayor of Boston, Bernard Doyle wants to see is sons in politics, a dream the boys have never shared. But when an argument in a blinding New England snowstorm inadvertently causes an accident that involves a stranger and her child, all Bernard Doyle cares about is his ability to keep his children--all his children--safe.<br /><br />Set over a period of twenty-four hours, Run takes us from the Museum of Comparative Zoology at Harvard to a home for retired Catholic Priests in downtown Boston. It shows us how worlds of privilege and poverty can coexist only blocks apart from each other, and how family can include people you've never even met. As an in her bestselling novel, Bel Canto, Ann Patchett illustrates the humanity that connects disparate lives, weaving several stories into one surprising and endlessly moving narrative. Suspenseful and stunningly executed, Run is ultimately a novel about secrets, duty, responsibility, and the lengths we will go to protect our children.",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "Run",
+      "artistViewUrl": "https://books.apple.com/us/artist/ann-patchett/20883864?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/run/id360606973?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication/14/12/75/mzi.pmhmyhpd.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/14/12/75/mzi.pmhmyhpd.jpg/100x100bb.jpg",
+      "trackId": 360606973,
+      "trackName": "Run",
+      "averageUserRating": 4,
+      "userRatingCount": 682,
+      "country": "USA"
+    }
+  ]
+}

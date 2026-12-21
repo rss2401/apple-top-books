@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1404672602
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Non-Fiction",
+        "Family & Relationships",
+        "Crime & Thrillers",
+        "Family Fiction & Literature"
+      ],
+      "price": 0.99,
+      "artistId": 1404672602,
+      "artistName": "Jo Middleton",
+      "releaseDate": "2024-09-26T07:00:00Z",
+      "trackName": "Happy Bloody Christmas",
+      "trackId": 6496204197,
+      "genreIds": [
+        "9031",
+        "38",
+        "9002",
+        "10038",
+        "9032",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "'One of the FUNNIEST books I've ever read… So many laugh-out-loud moments that my face was aching from smiling so much… An absolute festive reading delight!' Reader review ★★★★★<br /><br />Don't miss the perfect Christmas present for yourself (or for that best friend who would definitely help you hide a body…)<br /><br />–––––––––––––––––––––<br /><br />Anna's Christmas Eve To Do List:<br /><br />1. Wrap the kids' presents​<br /><br />2. Peel the potatoes ​<br /><br />3. Get rid of the dead body?!<br /><br />Hungover and exhausted after her family's annual party, all Anna Johnson wants for Christmas is to finish her to-do list and finally sit down with the world’s biggest glass of wine.<br /><br />But when she stumbles across a dead body in her larder, her plans are well and truly buggered.<br /><br />A mysterious death in her home really is the last thing she needs, but with her judgemental in-laws arriving in less than twenty-four hours, turning her house into a crime scene is not an option. If she’s going to save Christmas, it’s up to Anna to find out what the hell’s gone on. Oh – and figure out what to do with the body before one of the kids finds it.<br /><br />And you thought burning the turkey was the worst that could happen… <br /><br />–––––––––––––––––––––<br /><br />🎄Not Another Bloody Christmas is out now!🎄<br /><br />READERS LOVE HAPPY BLOODY CHRISTMAS!<br /><br />'Had me in fits of laughter, tears streaming down my face!' ★★★★★<br /><br />'Will be going in everyone's stockings this Christmas!'★★★★★<br /><br />'Engaging and quirky in the very best way' ★★★★★<br /><br />'A must read for Winter 2024!' ★★★★★<br /><br />'I was absorbed from the very first page' ★★★★★<br /><br />'I have never laughed so much while reading a book!' ★★★★★<br /><br />'So fresh, exciting, funny and intelligent!' ★★★★★<br /><br />'Kept me guessing until the end!' ★★★★★<br /><br />'An absolute riotous Christmas cracker!' ★★★★★<br /><br />'Motherland meets Agatha Christie….The funniest book I have read this year!' ★★★★★<br /><br />'I would 100% recommend this book!' ★★★★★<br /><br />AUTHORS LOVE HAPPY BLOODY CHRISTMAS!<br /><br />'An outrageously funny, festive romp which is as utterly wonderful as it is (Christmas) crackers!' MIKE GAYLE<br /><br />'A brilliantly written, hilarious whodunnit. Smart and very, very funny.' IAN MOORE<br /><br />‘So funny, I’m annoyed I didn’t write it!' GILL SIMS<br /><br />’This hilarious, sweary, cheerful whodunnit is a full-on festive romp that will make you laugh out loud.’ ADELE PARKS FOR Platinum <br /><br />‘The perfect present for the friend who would help you hide a body!' CHRISSIE MANBY<br /><br />‘Hilarious, festive and relatable. A total Christmas cracker!’ FIONA LEITCH<br /><br />'So good, you should sack off Christmas dinner and read this instead!' HARPER FORD<br /><br />'A compulsive Christmas cake binge of a read – terrific!' J.M. HALL<br /><br />'Laugh a minute? More like laugh a second!' HANNAH HENDY<br /><br />'Hilarious with dollops of fun and a brilliant whodunnit!' JONATHAN WHITELAW<br /><br />'A five-star triumph!' ROSIE HANNIGAN<br /><br />'Chock-full of proper jokes!' ABIGAIL BURDESS",
+      "artistViewUrl": "https://books.apple.com/gb/artist/jo-middleton/1404672602?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e3/0f/b4/e30fb4b4-f967-df52-8914-a66ee461c841/9780008711115.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e3/0f/b4/e30fb4b4-f967-df52-8914-a66ee461c841/9780008711115.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackCensoredName": "Happy Bloody Christmas",
+      "trackViewUrl": "https://books.apple.com/gb/book/happy-bloody-christmas/id6496204197?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 37,
+      "country": "GBR"
+    }
+  ]
+}

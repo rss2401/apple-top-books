@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "3,99 €",
+      "artistIds": [
+        1734145425
+      ],
+      "artistId": 1734145425,
+      "artistName": "Alessa Steel",
+      "trackId": 6831133611,
+      "trackName": "Artur: Mafia et Dark Romance",
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance"
+      ],
+      "price": 3.99,
+      "releaseDate": "2026-11-02T08:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>SASHA</b><br /><br />Il y a cinq ans, un garçon sur une moto empruntée m'a promis de revenir me chercher avant la première neige.<br /><br />Il n'est jamais revenu.<br /><br />Aujourd'hui, mon père m'a vendue à Chicago. Mon fiancé est l'homme le plus gentil de la famille Zorovsky. Il pleure à l'église. Il m'appelle son ange. Il a l'âge d'être mon père, et le dimanche de la Colline Rouge, je me tiendrai devant Dieu et tout le Conseil de Moscou et je deviendrai sa femme.<br /><br /><b>Il a engagé quelqu'un pour me protéger jusqu'au mariage.</b><br /><br />Son neveu.<br /><br />Le garçon à la moto. Un homme aujourd'hui, avec une arme sous sa veste, une cicatrice à la lèvre et dans les yeux une question qu'il refuse de poser.<br /><br />On dit qu'il a tué son propre père sur les marches de St. Sophia's.<br /><br /><b>On dit qu'il l'a fait pour moi.</b><br /><br /><b>ARTUR</b><br /><br />La nuit où mon père est mort, un numéro mort a allumé mon téléphone.<br /><br /><i>Viens à St. Sophia's. S'il te plaît.</i><br /><br />J'ai couru. Je suis arrivé à temps pour le tenir pendant qu'il se vidait de son sang sur la quatrième marche, avec dans la main une arme qui n'était pas la mienne et un flash qui partait dans le noir au-dessus de moi.<br /><br />Pendant quarante jours, je n'ai pas prononcé son nom.<br /><br />Puis mon oncle m'a présenté sa fiancée.<br /><br /><b>La fille que j'ai laissée à Moscou. La fille qui m'a peut-être envoyé sur ces marches.</b><br /><br />Mon travail, c'est de la garder jusqu'au mariage. La garder en sécurité. La garder près de moi. Garder mes mains loin d'elle.<br /><br />Je n'ai jamais été doué pour faire ce qu'on me dit.<br /><br /><b>Je réduirai cette famille en cendres avant de regarder un autre homme lui poser une couronne sur la tête.</b><br /><br /><i>Ceci est le deuxième tome de la série «&#xa0;The Zorovsky Brothers&#xa0;». Ordre de lecture&#xa0;:</i><br /><br /><i>Niko.</i><br /><br /><i>Artur.</i><br /><br /><i>Kazar.</i>",
+      "trackCensoredName": "Artur: Mafia et Dark Romance",
+      "artistViewUrl": "https://books.apple.com/fr/artist/alessa-steel/1734145425?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/artur-mafia-et-dark-romance/id6831133611?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/40/6e/ca406e3d-d479-ffde-e907-73e4fb74e4a8/6610001518417.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/40/6e/ca406e3d-d479-ffde-e907-73e4fb74e4a8/6610001518417.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

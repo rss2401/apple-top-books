@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        6817388504
+      ],
+      "genres": [
+        "Historische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Romantische Komödien"
+      ],
+      "artistName": "Margaret Ellington",
+      "artistId": 6817388504,
+      "price": 0,
+      "genreIds": [
+        "10059",
+        "38",
+        "9003",
+        "11042"
+      ],
+      "releaseDate": "2026-11-17T08:00:00Z",
+      "trackId": 6837035915,
+      "trackName": "Wie man einen Highland-Laird vergiftet",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Schritt eins: Man wähle ein Gift, das nach nichts schmeckt. Schritt zwei: Man sorge dafür, dass der Laird hungrig ist.</b><br /><br />Herbst 1813. Marsaili Rennie, die Tochter einer Kräuterfrau, tritt ihre Stelle als Köchin auf Craigentulloch House mit einem einfachen Plan an: Sie wird den Laird vergiften, bevor zu Martini die Räumungsbefehle greifen, die seinen Namen tragen. Sonst stehen dreiundsechzig Menschen aus ihrem Dorf auf der Straße, ihre Großmutter mitsamt Bett.<br /><br />Leider ist Marsaili die schlechteste Giftmörderin Schottlands.<br /><br />Jede Dosis landet im falschen Mund. Der Hund frisst ihr den Mord weg. Der Pfarrer hickst sich durch die ganze Sonntagspredigt. Und Captain Somerled Calder, versehrt aus dem Krieg in Spanien heimgekehrt, mit einem Lächeln, das sie völlig aus dem Konzept bringt, verlangt jedes Mal einen Nachschlag.<br /><br />Dann wird der Laird krank. An Tagen, an denen sie ihm gar nichts gegeben hat.<br /><br />Jemand anderes will ihn ebenfalls tot sehen. Und plötzlich muss die Frau, die ihn umbringen wollte, ihn beschützen, den wahren Täter jagen und dabei verhindern, dass sie ihr Herz an ihr Opfer verliert.<br /><br /><b>Das Dumme ist nur: Der einzige Beweis gegen den Mörder steht in ihrem eigenen Notizbuch. Gleich neben ihren eigenen Mordversuchen.</b>",
+      "trackCensoredName": "Wie man einen Highland-Laird vergiftet",
+      "artistViewUrl": "https://books.apple.com/de/artist/margaret-ellington/6817388504?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/wie-man-einen-highland-laird-vergiftet/id6837035915?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/06/c8/88/06c8883d-77c0-fbf6-4459-faa4f73c08a8/0004513122.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/06/c8/88/06c8883d-77c0-fbf6-4459-faa4f73c08a8/0004513122.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

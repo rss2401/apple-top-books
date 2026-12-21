@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1151532096
+      ],
+      "trackCensoredName": "Les Nuits blanches",
+      "artistViewUrl": "https://books.apple.com/fr/artist/fedor-dostoievski/1151532096?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-nuits-blanches/id6449096271?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e0/a7/fd/e0a7fd89-a00a-d735-19cc-4c0206fac4f4/9782073037589.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e0/a7/fd/e0a7fd89-a00a-d735-19cc-4c0206fac4f4/9782073037589.jpg/100x100bb.jpg",
+      "artistName": "Fedor Dostoievski",
+      "artistId": 1151532096,
+      "genres": [
+        "Romance historique",
+        "Livres",
+        "Romance",
+        "Romans et littérature",
+        "Classiques"
+      ],
+      "trackName": "Les Nuits blanches",
+      "releaseDate": "2023-05-15T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "\"C’était une nuit merveilleuse, une de ces nuits comme il n’en peut exister que quand nous sommes jeunes, ami lecteur. Le ciel était si étoilé, un ciel si lumineux, qu’à lever les yeux vers lui on devait malgré soi se demander&#xa0;: se peut-il que sous un pareil ciel vivent toutes sortes d’hommes irrités et capricieux&#xa0;? Cela aussi, c’est une question jeune, ami lecteur, très jeune, mais puisse le Seigneur vous l’inspirer souvent&#xa0;!...\" \n\nLe \"roman sentimental\" du maître russe, magistralement adapté au cinéma par Luchino Visconti.",
+      "formattedPrice": "2,99 €",
+      "trackId": 6449096271,
+      "price": 2.99,
+      "genreIds": [
+        "10059",
+        "38",
+        "9003",
+        "9031",
+        "10042"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 27,
+      "country": "FRA"
+    }
+  ]
+}

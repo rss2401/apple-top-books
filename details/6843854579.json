@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1484772842,
+        1345727019,
+        1451410910
+      ],
+      "artistId": 1484772842,
+      "artistName": "奏ヨシキ, 徳川レモン & riritto",
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "releaseDate": "2026-12-24T08:00:00Z",
+      "trackId": 6843854579,
+      "trackName": "経験値貯蓄でのんびり傷心旅行 9 ～勇者と恋人に追放された戦士の無自覚ざまぁ～",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "因縁の再会、そして解き明かされる絶望の真実!<br/>\n<br/>\n勇者セインを追い、城塞都市ラワナへとたどり着いたトール一行。<br/>\n最前線で魔王六将軍「豪剣のデナス」に圧倒され、絶望的な窮地に陥っていたセインに対し、トールはかつての裏切りと仲間たちの悲劇について問いただす。<br/>\nしかし、問い詰める二人の間で、その場を底知れぬ不気味さで支配していたのは、洗脳されていたはずの初恋の相手・リサだった。<br/>\n明かされる過酷な真実、両親の死の真相、そして不敵に微笑む「黒幕」の影――。",
+      "trackCensoredName": "経験値貯蓄でのんびり傷心旅行 9 ～勇者と恋人に追放された戦士の無自覚ざまぁ～",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%A5%8F%E3%83%A8%E3%82%B7%E3%82%AD-%E5%BE%B3%E5%B7%9D%E3%83%AC%E3%83%A2%E3%83%B3-riritto/1484772842?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E7%B5%8C%E9%A8%93%E5%80%A4%E8%B2%AF%E8%93%84%E3%81%A7%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E5%82%B7%E5%BF%83%E6%97%85%E8%A1%8C-9-%E5%8B%87%E8%80%85%E3%81%A8%E6%81%8B%E4%BA%BA%E3%81%AB%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E6%88%A6%E5%A3%AB%E3%81%AE%E7%84%A1%E8%87%AA%E8%A6%9A%E3%81%96%E3%81%BE%E3%81%81/id6843854579?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8a/ef/3f/8aef3f36-fa38-0a46-04f8-bc4f0e3bd2b9/04952574A27113100000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8a/ef/3f/8aef3f36-fa38-0a46-04f8-bc4f0e3bd2b9/04952574A27113100000.jpg/100x100bb.jpg",
+      "country": "JPN"
+    }
+  ]
+}

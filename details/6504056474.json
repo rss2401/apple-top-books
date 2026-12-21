@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        25433212,
+        1672045981
+      ],
+      "trackCensoredName": "Tel Un Homme Pense (As A Man Thinketh)",
+      "artistViewUrl": "https://books.apple.com/fr/artist/james-allen-yann-hijazi/25433212?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/tel-un-homme-pense-as-a-man-thinketh/id6504056474?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/16/78/001678f3-91c3-9888-47dc-fc431d3a9a6e/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/16/78/001678f3-91c3-9888-47dc-fc431d3a9a6e/cover.jpg/100x100bb.jpg",
+      "artistName": "James Allen & Yann Hijazi",
+      "artistId": 25433212,
+      "genres": [
+        "Spiritualité",
+        "Livres",
+        "Santé et bien-être",
+        "Développement personnel"
+      ],
+      "trackName": "Tel Un Homme Pense (As A Man Thinketh)",
+      "releaseDate": "2024-03-09T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Votre vie ressemble à vos pensées : et si vous commenciez par changer celles-là ?</b><br /><br />James Allen a publié en 1902 un petit livre devenu un classique. Beaucoup de lecteurs le découvrent avec étonnement : en quelques pages, sans jargon, il explique pourquoi ce que vous pensez finit par se voir dans votre caractère, votre santé et vos circonstances, bien avant qu’on parle de manifestation ou de loi de l’attraction.<br /><br /><b>Tel un homme pense</b> tient en sept chapitres courts. Il vous aide à voir la pensée comme une graine : « Un homme est littéralement ce qu’il pense, son caractère étant la somme complète de toutes ses pensées. » C’est une lecture de développement personnel qui parle de maîtrise de soi, de visions et d’idéaux, et qui se termine sur la sérénité.<br /><br /><b>Dans ce livre :</b><br /><br />• Comment vos pensées forment votre caractère<br /><br />• L’effet de la pensée sur vos circonstances, votre santé et votre corps<br /><br />• Penser avec un but, pour réussir<br /><br />• Visions, idéaux et sérénité<br /><br />Traduit de l’anglais par Yann Hijazi. Traduction entièrement revue : chaque chapitre a été relu paragraphe par paragraphe sur le texte anglais, pour rendre au plus près la pensée de James Allen dans un français naturel.<br /><br /><i>Sept chapitres, une soirée : le temps de relire votre façon de penser.</i>",
+      "formattedPrice": "Gratuit",
+      "trackId": 6504056474,
+      "price": 0,
+      "genreIds": [
+        "10004",
+        "38",
+        "9025",
+        "10119"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 13,
+      "country": "FRA"
+    }
+  ]
+}

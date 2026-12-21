@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Relic",
+      "artistViewUrl": "https://books.apple.com/de/artist/douglas-preston-lincoln-child/76691183?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/relic/id447747558?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/40/1b/09401bf7-ea35-e389-67f3-ac4dcfd2e7b5/1019118155.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/40/1b/09401bf7-ea35-e389-67f3-ac4dcfd2e7b5/1019118155.jpg/100x100bb.jpg",
+      "artistIds": [
+        76691183,
+        445458154
+      ],
+      "artistId": 76691183,
+      "artistName": "Douglas Preston & Lincoln Child",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 3.49,
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "releaseDate": "1995-01-01T08:00:00Z",
+      "trackId": 447747558,
+      "trackName": "Relic",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Nur wenige Tage vor der Eröffnung einer großen Ausstellung im beliebten Museum of Natural History in New York werden Besucher in den dunklen Gängen und geheimen Räumen des Museums brutal getötet. Die Autopsien ergeben, dass der Mörder kein Mensch sein kann... Doch die Museumsleitung plant trotz der Morde, die neue Ausstellung um einen brasilianischen Monstergott mit einer großen Feier zu begehen. Die Evolutionsforscherin Margo Green muss herausfinden, wer – oder was – die Morde begeht. Aber kann sie das rechtzeitig schaffen, um ein Massaker zu verhindern? Special Agent Aloysius Pendergast ist festentschlossen, ihr dabei zu helfen. Könnte die Antwort in den Kellern zu finden sein, wo mysteriöse Kisten vergessen wurden, die letzten Überreste einer Expedition in den Amazonas, von der niemand zurückkehrte? Liegt ein Fluch auf dem Museum?&#xa0;",
+      "formattedPrice": "3,49 €",
+      "averageUserRating": 4,
+      "userRatingCount": 202,
+      "country": "DEU"
+    }
+  ]
+}

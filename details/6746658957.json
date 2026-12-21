@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "John of John (Oprah's Book Club)",
+      "artistViewUrl": "https://books.apple.com/us/artist/douglas-stuart/362054099?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/john-of-john-oprahs-book-club/id6746658957?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7d/c5/02/7dc502af-eb3e-53fc-3888-f994af19c3a0/9780802167279.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7d/c5/02/7dc502af-eb3e-53fc-3888-f994af19c3a0/9780802167279.jpg/100x100bb.jpg",
+      "artistIds": [
+        362054099
+      ],
+      "genres": [
+        "LGBTQIA+ Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "artistId": 362054099,
+      "artistName": "Douglas Stuart",
+      "price": 14.99,
+      "trackId": 6746658957,
+      "trackName": "John of John (Oprah's Book Club)",
+      "releaseDate": "2026-05-05T07:00:00Z",
+      "genreIds": [
+        "10045",
+        "38",
+        "9031",
+        "11050",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>SHORTLISTED FOR THE BOOKER PRIZE</b> • <b>AN OPRAH'S BOOK CLUB PICK • AN INSTANT <i>NEW YORK TIMES </i>BESTSELLER</b><br /><br /><b>“This excavation of family, violence and shame is woven through with beautiful imagistic detail, and—unexpectedly—shades of hope. We loved the rich, textural detail of the story.”—The Booker Prize 2026 judges</b><br /><br /><b>“Douglas Stuart brilliantly weaved a layered, compelling and yet so intimate a story of identity, what it means to belong, and the courage to claim your own truth.”—Oprah Winfrey</b><br /><br /><b>“One of 2026's literary triumphs.”—<i>Boston Globe</i></b><br /><br /><b>From the Booker Prize-winning and <i>New York Times</i> bestselling author of <i>Shuggie Bain</i> and <i>Young Mungo</i> comes a vivid, moving novel following a young man returning to his Hebridean island home, a portrait of a father’s expectations and a son’s desires</b><br /><br />Out of money and with little to show for his art school education, John-Calum Macleod takes the ferry back home to the Isle of Harris in the Outer Hebrides to find that little has changed except for him. He returns to the windswept croft and the two pillars of his childhood: his father John, a sheep farmer, tweed weaver, and lay preacher in the local Presbyterian church, and his maternal grandmother Ella, a profanity-loving Glaswegian whose steady warmth helped Cal weather the sudden departure of his mother.<br /><br />Cal privately wonders if any lonely men might be found on the barren hillsides of home, while John is dismayed by his son’s long hair, strange clothes, and seeming unwillingness to be Saved. But Cal isn't the only one in the croft house who is keeping secrets. As lambing season turns to shearing season, the threads holding together the community together become increasingly frayed, and nothing will remain as it was before.<br /><br /><i>John of John</i> is a singular novel about duty, passion, and the transformative power of the truth. It is a magnificent literary work that cements Douglas Stuart's reputation as one of our greatest novelists working today.",
+      "formattedPrice": "$14.99",
+      "averageUserRating": 4.5,
+      "userRatingCount": 396,
+      "country": "USA"
+    }
+  ]
+}

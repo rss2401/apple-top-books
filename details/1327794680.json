@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        482541986,
+        740321580
+      ],
+      "trackCensoredName": "Chopperman Chapitre 1",
+      "artistViewUrl": "https://books.apple.com/fr/artist/eiichiro-oda-hirofumi-takei/482541986?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/chopperman-chapitre-1/id1327794680?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/47/54/c8/4754c8f5-f4d6-3d82-df8c-d6eac2bfe06d/9782820312242-001-X.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/47/54/c8/4754c8f5-f4d6-3d82-df8c-d6eac2bfe06d/9782820312242-001-X.jpeg/100x100bb.jpg",
+      "artistId": 482541986,
+      "artistName": "Eiichiro Oda & Hirofumi Takei",
+      "genres": [
+        "Manga",
+        "Livres",
+        "BD et mangas"
+      ],
+      "price": 0,
+      "trackId": 1327794680,
+      "releaseDate": "2015-01-08T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Sur la petite île de Tony-Tony, située quelque part sur East Blue, se trouve un petit renne au grand coeur, coiffé d'un chapeau... Un vaillant héros toujours prêt à défendre le quotidien des gens, satisfaisant ainsi son appétit de justice... et de barbe-à-papa ! Son nom : CHOPPERMAN ! Épaulé par Namifia, sa charmante assistante, il s'élance sans peur dans de palpitantes aventures contre les suppôts du Mal ! Découvrez les aventures inédites du petit renne kawaii, fidèle compagnon de Luffy et de l'Équipage au chapeau de paille (One Piece).",
+      "trackName": "Chopperman Chapitre 1",
+      "genreIds": [
+        "10016",
+        "38",
+        "9026"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 422,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "ジョジョの奇妙な冒険 17",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-17/id6841310341?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/59/5d/34595d55-74ab-5659-a457-4336e3a7e96a/08X10000000075427600.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/59/5d/34595d55-74ab-5659-a457-4336e3a7e96a/08X10000000075427600.jpg/100x100bb.jpg",
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1990-08-08T07:00:00Z",
+      "trackId": 6841310341,
+      "trackName": "ジョジョの奇妙な冒険 17",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】インド北部の山道で襲ってきた奇怪な車のスタンド「運命の車輪」を倒し、ジョジョたちはついにパキスタンに到達する。しかし、そこで待ち受けるのはポルナレフに息子、J・ガイルを殺され憎しみに燃える老婆、エンヤだった! 謎の霧に包まれた町で次第に明らかになる彼女のスタンド、「正義」の力とは…!? 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 17』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

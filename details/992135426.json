@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        40770274
+      ],
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Detective Novels",
+        "Hard-Boiled Mysteries"
+      ],
+      "price": 5.99,
+      "artistId": 40770274,
+      "artistName": "Mick Herron",
+      "releaseDate": "2016-02-11T08:00:00Z",
+      "trackName": "Real Tigers",
+      "trackId": 992135426,
+      "genreIds": [
+        "9032",
+        "38",
+        "10054",
+        "10050"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>*Now an award-winning Apple TV+ series starring Gary Oldman, Kristin Scott Thomas and Jack Lowden*</b><br /><br /><b>'The finest British spy fiction of the past 20 years' <i>Metro</i></b><br /><br /><b>'Masterful' <i>Daily Mail</i></b><br /><br /><b>'A pulsating spy thriller' <i>Daily Express</i></b><br /><br /><b><i>****</i></b><br /><br />Slough House is the Intelligence Service outpost for failed spies, former high-fliers now dubbed the 'slow horses'. Catherine Standish, one of their number, worked in Regent's Park long enough to understand treachery, double-dealing and stabbing in the back, and she's known Jackson Lamb long enough to have learned that old sins cast long shadows. And she also knows that chance encounters never happen to spooks, even recovering drunks whose careers have crashed and burned.<br /><br />What she doesn't know is why anyone would target her.<br /><br />So whoever's holding her hostage, it can't be personal. It must be about Slough House. Most likely, it's about Jackson Lamb. And say what you like about Lamb, he'll never leave a joe in the lurch.<br /><br />He might even be someone you could trust with your life.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/mick-herron/40770274?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/a2/8b/f8a28b41-6222-e8c5-ff34-dbb9a0591aa0/9781473621237.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/a2/8b/f8a28b41-6222-e8c5-ff34-dbb9a0591aa0/9781473621237.jpg/100x100bb.jpg",
+      "formattedPrice": "£5.99",
+      "trackCensoredName": "Real Tigers",
+      "trackViewUrl": "https://books.apple.com/gb/book/real-tigers/id992135426?uo=4",
+      "averageUserRating": 4.5,
+      "userRatingCount": 591,
+      "country": "GBR"
+    }
+  ]
+}

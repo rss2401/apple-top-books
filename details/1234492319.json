@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Save Me",
+      "artistViewUrl": "https://books.apple.com/de/artist/mona-kasten/936264288?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/save-me/id1234492319?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0c/52/91/0c5291ed-5ba7-fa70-72d5-63d3d38cfc0b/9783736306431.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0c/52/91/0c5291ed-5ba7-fa70-72d5-63d3d38cfc0b/9783736306431.jpg/100x100bb.jpg",
+      "artistIds": [
+        936264288
+      ],
+      "artistId": 936264288,
+      "artistName": "Mona Kasten",
+      "genres": [
+        "New Adult-Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Liebesromane für Jugendliche"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "11040",
+        "38",
+        "9003",
+        "10057",
+        "11165",
+        "11177",
+        "11194"
+      ],
+      "releaseDate": "2018-02-23T08:00:00Z",
+      "trackId": 1234492319,
+      "trackName": "Save Me",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<i>Sie kommen aus unterschiedlichen Welten. <br />Und doch sind sie füreinander bestimmt. </i><br /><br />Geld, Glamour, Luxus, Macht - all das könnte Ruby Bell nicht weniger interessieren. Seit sie ein Stipendium für das renommierte Maxton Hall College erhalten hat, versucht sie in erster Linie eins: ihren Mitschülern so wenig wie möglich aufzufallen. Vor allem von James Beaufort, dem heimlichen Anführer des Colleges, hält sie sich fern. Er ist zu arrogant, zu reich, zu attraktiv. Während Rubys größter Traum ein Studium in Oxford ist, scheint er nur für die nächste Party zu leben. Doch dann findet Ruby etwas heraus, was sonst niemand weiß - etwas, was den Ruf von James‘ Familie zerstören würde, sollte es an die Öffentlichkeit geraten. Plötzlich weiß James genau, wer sie ist. Und obwohl sie niemals Teil seiner Welt sein wollte, lassen ihr James - und ihr Herz - schon bald keine andere Wahl ... <br /><br />\"Lache, weine und verliebe dich. Mona Kasten hat ein Buch geschrieben, das man nicht aus der Hand legen kann!\" <b>Anna Todd </b>über Begin Again <br /><br />Sexy, mitreißend und glamourös - die heiß ersehnte neue Trilogie von Spiegel-Bestseller-Autorin Mona Kasten!",
+      "formattedPrice": "4,99 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 1401,
+      "country": "DEU"
+    }
+  ]
+}

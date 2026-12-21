@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$5.99",
+      "artistIds": [
+        927044986
+      ],
+      "artistId": 927044986,
+      "artistName": "Elise Faber",
+      "genres": [
+        "Romance",
+        "Books"
+      ],
+      "price": 5.99,
+      "trackId": 6756688215,
+      "trackName": "Small Town, Big Trouble",
+      "releaseDate": "2026-12-19T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>I wasn’t looking for trouble.</b><b></b><br />\n<b>Then I found her.</b><b></b><br />\nClover Moore is quiet, careful, and far too sweet for a guy like me. She keeps her head down, her voice soft, and her heart safely out of reach.<br />\nOur night together was supposed to mean nothing once the sun came up.<br />\nFor her, it does.<br />\nBut for me…it’s <i>everything</i>.<br />\nIn Cedar Hollow, people notice when the town’s grumpiest defenseman starts showing up everywhere the shy flower shop owner goes.<br />\nI’ve spent my whole career fighting for my spot on the ice. Turns out fighting for Clover means a lot more.<br />\nShe calls that night a mistake.<br />\nI call it the beginning of forever.<br />\n<i>This is book 2 in the brand-new small town hockey romance series, Home Ice Heroes, by USA Today Bestselling Author, Elise Faber.</i>",
+      "trackCensoredName": "Small Town, Big Trouble",
+      "artistViewUrl": "https://books.apple.com/us/artist/elise-faber/927044986?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/small-town-big-trouble/id6756688215?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/01/37/2e/01372e25-e8fb-3c23-04bd-290338c2cfab/2_Small_Town_Big_Trouble.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/01/37/2e/01372e25-e8fb-3c23-04bd-290338c2cfab/2_Small_Town_Big_Trouble.jpg/100x100bb.jpg",
+      "country": "USA"
+    }
+  ]
+}

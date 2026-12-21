@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "9,99 €",
+      "artistIds": [
+        1865318340
+      ],
+      "artistId": 1865318340,
+      "artistName": "Morgane Amy",
+      "trackId": 6757207491,
+      "trackName": "Preziosa",
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance"
+      ],
+      "price": 9.99,
+      "releaseDate": "2026-01-21T08:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Elle devait le faire tomber. Il l’a fait basculer.<br />&#xa0; <br /><br />Cinq ans après une rupture qui l’a détruite, Alessia Chaunet, assistante du procureur, s’apprête à faire tomber l’organisation criminelle la plus puissante de la ville. Mais quand elle découvre que le capo qu’elle doit affronter n’est autre que l’homme qui lui a brisé le coeur, toutes ses certitudes volent en éclats. Elle va apprendre que, parfois, il faut plonger dans l’obscurité pour espérer survivre. Dans ce jeu de pouvoir et de vengeance, chacun joue avec ses propres règles.",
+      "trackCensoredName": "Preziosa",
+      "artistViewUrl": "https://books.apple.com/fr/artist/morgane-amy/1865318340?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/preziosa/id6757207491?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6a/e8/38/6ae838b8-cbb1-3b43-5e3a-063336b37624/9791025761601-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6a/e8/38/6ae838b8-cbb1-3b43-5e3a-063336b37624/9791025761601-001-x.jpeg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 69,
+      "country": "FRA"
+    }
+  ]
+}

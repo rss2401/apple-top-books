@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        382347432
+      ],
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "artistName": "A. F. Morland",
+      "artistId": 382347432,
+      "price": 0,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "releaseDate": "2026-12-05T08:00:00Z",
+      "trackId": 6843400697,
+      "trackName": "Der Priester und die Sünderin: Alpenkrimi",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "In dem beschaulichen Bergdorf St. Sebastian sorgt Kaplan Amadeus Birkfeld für Aufsehen: Seine Idee, eine Bikermesse unter freiem Himmel zu veranstalten, spaltet die Gemüter zwischen traditionsbewussten Dorfbewohnern und geschäftstüchtigen Geschäftsleuten. Zeitgleich flieht die junge Kitty Lorenz vor ihrer dunklen Vergangenheit in der Stadt zurück in ihre alte Heimat. Verfolgt von Angst und den Schatten eines schrecklichen Geschehnisses sucht sie Zuflucht bei der Kirche. Als die Welten aufeinanderprallen, muss Kaplan Birkfeld all seinen Mut aufbringen, um Vergebung, Hoffnung und Leben zu schützen",
+      "trackCensoredName": "Der Priester und die Sünderin: Alpenkrimi",
+      "artistViewUrl": "https://books.apple.com/de/artist/a-f-morland/382347432?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/der-priester-und-die-s%C3%BCnderin-alpenkrimi/id6843400697?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/50/f7/91/50f7912e-cdaf-ba22-7a7f-98a806e93aa1/1070651326.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/50/f7/91/50f7912e-cdaf-ba22-7a7f-98a806e93aa1/1070651326.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

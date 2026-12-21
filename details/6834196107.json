@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6800474551
+      ],
+      "genres": [
+        "Romantische Thriller",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "price": 0,
+      "releaseDate": "2026-11-11T08:00:00Z",
+      "trackId": 6834196107,
+      "trackName": "Sinful King: Eine Dark Mafia Romance",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "ALICE<br /><br />Ich habe den gefährlichsten Mann von New York bei Sonnenuntergang am Rand einer Klippe geheiratet, im Kleid meiner Mutter.<br /><br />Ich habe ihm die Wahrheit versprochen.<br /><br />Ich habe gelogen.<br /><br />In der Nacht, bevor er nach Hause kam, habe ich etwas gefunden, das in seinem Haus versteckt war. Ein Geheimnis, das der Frau gehörte, die er zuerst geliebt hat. Der Frau, die unter seinem Dach gestorben ist.<br /><br />Wenn er es liest, zerbricht es ihn. Wenn jemand anderes es liest, begräbt es ihn.<br /><br />Also verstecke ich es. Ich trage es überall mit mir herum. Über einen Ozean. In unser Bett. In die Klinik, in der mir eine Schwester sagt, dass ich sein Kind erwarte.<br /><br />Dann kommt ein Foto auf mein Handy. Von mir. Aufgenommen in dem Zimmer, in dem ich es gefunden habe.<br /><br />Darunter drei Wörter.<br /><br />Leg es zurück.<br /><br />MIKHAIL<br /><br />Ich habe acht Jahre im Dunkeln gelebt. Dann kam sie herein und hat jede Tür geöffnet, die ich je verschlossen habe.<br /><br />Ich habe noch nie jemanden um etwas gebeten. Ich bin auf ein Knie gegangen und habe sie gebeten, mein zu sein.<br /><br />Jetzt will ein Mann mit einem Seidenschal mein Imperium, und er weiß genau, wo er ansetzen muss.<br /><br />Er sagt mir, ich soll meine Frau fragen, was sie verbirgt.<br /><br />Ich habe ihr versprochen, nie eine Tür vor ihr zu verschließen. Ich habe versprochen, immer zu fragen und nie zu entscheiden.<br /><br />Also frage ich.<br /><br />Und sie sieht mir in die Augen und lügt.<br /><br />Wovor auch immer sie mich beschützt, ich werde es finden. Und dann finde ich den, der ihr diese Angst gemacht hat.<br /><br />Dies ist der vierte Band der Reihe „The Empire of Sin“. Reihenfolge:<br /><br />Cruel King.<br /><br />Brutal King.<br /><br />Lethal King.<br /><br />Sinful King.<br /><br />Savage King.<br /><br />Wicked King.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fd/69/69/fd6969ac-290e-a058-382e-2105ef37089a/6610001535094.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fd/69/69/fd6969ac-290e-a058-382e-2105ef37089a/6610001535094.jpg/100x100bb.jpg",
+      "trackCensoredName": "Sinful King: Eine Dark Mafia Romance",
+      "artistViewUrl": "https://books.apple.com/de/artist/alice-fox/6800474551?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/sinful-king-eine-dark-mafia-romance/id6834196107?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "country": "DEU"
+    }
+  ]
+}

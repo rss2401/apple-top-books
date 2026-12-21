@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        1051670829
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller"
+      ],
+      "artistName": "Robert Gruber",
+      "artistId": 1051670829,
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032"
+      ],
+      "releaseDate": "2026-12-13T08:00:00Z",
+      "trackId": 6848371916,
+      "trackName": "Dampfmoser - eiskalt abgeräumt: Alpenkrimi: Kommissar Dampfmoser ermittelt 34",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Eiskalt serviert – der 34. Fall für Kommissar Dampfmoser!\n\n\n\nMinus vierzehn Grad im Berchtesgadener Land! Für Kriminalhauptkommissar Ludwig Dampfmoser gibt es bei dieser Saukälte nur einen vernünftigen Ort: die warme Eckbank im Gasthof „Zum Bierdümpfl“, eine dampfende Gulaschsuppe und ein kühles dunkles Weißbier. Doch die Wirtshausgemütlichkeit währt nicht lange: Ausgerechnet beim großen Finale des traditionsreichen Eisstock-Turniers geht auf der Natureisbahn für exakt zwei Minuten das Flutlicht aus. Als die Scheinwerfer wieder anspringen, liegt der umstrittene Vereinspräsident Sepp-Anton Gruber tot in der Gerätehütte – erschlagen mit einem heimlich mit Blei präparierten, sieben Kilo schweren Eisstock!\n\n\n\nGemeinsam mit seinem Akribie liebenden Kollegen Roderich Berger übernimmt Dampfmoser die Ermittlungen der Soko Glatteis. Verdächtige gibt es im Dorf reichlich:\n\nDer junge Drechsler Franzl, dessen Werkstatt von Gruber in den Ruin getrieben wurde.\n\nDer cholerische Metzgermeister Hias Krenn, der dem Opfer vor zweihundert Zeugen den Schädel einschlagen wollte.\n\nDie kühle Vereins-Schatzmeisterin Gisela Moser, die hinter Grubers gefälschten Kassenbüchern her war.\n\nAls die Spurensicherung eine vermeintlich erdrückende Fährte in der Drechslerei entdeckt, wittert Dampfmosers karrieregeiler Chef Schrotz bereits die schnelle Verhaftung. Doch Dampfmoser lässt sich nicht aufs Glatteis führen: Was hat das pfeilschnelle Zischen eines mysteriösen Eisstocks mitten im Stockdunkeln zu bedeuten?\n\n\n\nEin mitreißender Alpenkrimi voll bayerischem Humor, knisternder Wirtshausatmosphäre und einer meisterhaft konstruierten Spurensuche.",
+      "trackCensoredName": "Dampfmoser - eiskalt abgeräumt: Alpenkrimi: Kommissar Dampfmoser ermittelt 34",
+      "artistViewUrl": "https://books.apple.com/de/artist/robert-gruber/1051670829?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/dampfmoser-eiskalt-abger%C3%A4umt-alpenkrimi-kommissar-dampfmoser/id6848371916?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/39/fa/da39faad-7ed0-b650-b563-5519f0c8b95e/9783757254216.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/39/fa/da39faad-7ed0-b650-b563-5519f0c8b95e/9783757254216.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

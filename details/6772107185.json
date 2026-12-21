@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "16,99 €",
+      "artistIds": [
+        535404063
+      ],
+      "artistId": 535404063,
+      "artistName": "Sarah J. Maas",
+      "trackId": 6772107185,
+      "trackName": "ACOTAR - Tome 5 - Un Palais de flammes d'argent",
+      "genres": [
+        "Romance",
+        "Livres",
+        "SF et fantasy",
+        "Fantasy"
+      ],
+      "price": 16.99,
+      "releaseDate": "2026-10-09T07:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "9020",
+        "10044"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b><i>« La première fois que j’ai vu cette expression sur votre visage, vous étiez encore humaine, mais j’ai failli tomber à genoux devant vous. »</i></b><br /><br />Une année s’est écoulée depuis la fin des affrontements qui ont ébranlé Prythian. Bouleversée par les horreurs de la guerre et incapable de s’habituer à sa vie de Fae, Nesta ne se sent à sa place nulle part. Elle s’enfonce dans une spirale destructrice et refuse l’aide qu’on lui propose, surtout celle de Cassian, avec qui elle est contrainte de s’entraîner au combat, et pour qui elle nourrit des sentiments… ambigus.<br />Pourtant, lorsque la menace d’un nouveau conflit obscurcit l’horizon, Nesta doit accepter d’affronter ses propres démons.<br />Car elle n’est pas une Fae comme les autres. Transformée par le Chaudron lui-même, elle possède des pouvoirs indispensables à la survie de la Cour de la Nuit…<br /><br /><i>« Avec des touches de Buffy, de Game of Thrones et d’Outlander cette série offre un plaisir total » STYLIST</i>",
+      "trackCensoredName": "ACOTAR - Tome 5 - Un Palais de flammes d'argent",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sarah-j-maas/535404063?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/acotar-tome-5-un-palais-de-flammes-dargent/id6772107185?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/c2/da/18c2da02-15c1-4b19-d427-dfef36a13d61/9791040127970.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/c2/da/18c2da02-15c1-4b19-d427-dfef36a13d61/9791040127970.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

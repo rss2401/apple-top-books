@@ -1,0 +1,75 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/d9/9d/09d99d93-0449-76c9-1394-bb24e8b40c05/6610001121860.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/d9/9d/09d99d93-0449-76c9-1394-bb24e8b40c05/6610001121860.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/lee-savino/1082577398?uo=4",
+      "trackCensoredName": "Naughty & Nice Gift Anthology",
+      "trackViewUrl": "https://books.apple.com/us/book/naughty-nice-gift-anthology/id6756530280?uo=4",
+      "formattedPrice": "Free",
+      "artistIds": [
+        1082577398
+      ],
+      "artistId": 1082577398,
+      "artistName": "Lee Savino",
+      "genres": [
+        "Holiday Romance",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "trackId": 6756530280,
+      "trackName": "Naughty & Nice Gift Anthology",
+      "releaseDate": "2025-12-18T08:00:00Z",
+      "genreIds": [
+        "11231",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Just for the holidays, three spicy romance novellas to scorch your e-reader!</b><br /><br /><b>Snowed in with my Grouchy Boss</b><br /><br />What’s worse than getting snowed in on Christmas with the Dread Lord, a.k.a. my awful and (annoyingly) sexy boss? When he walks in on me enjoying “me” time in the hot tub… whilst I’m nekkid.<br /><br /><b>Snowed in with the Lumberjack</b><br /><br />I’m snowed in with my mountain man crush on Christmas Eve. And if I’m a good girl, he might make all my dreams come true…<br /><br /><b>Revenge is Sweet&#xa0;</b><br /><br />This Valentine’s day, I’m snowed in with a sexy mafia prince. But when the night is over, I realize he wants forever…",
+      "averageUserRating": 4,
+      "userRatingCount": 81,
+      "country": "USA"
+    },
+    {
+      "trackCensoredName": "Naughty & Nice Gift Anthology",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lee-savino/1082577398?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/naughty-nice-gift-anthology/id6756530280?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/d9/9d/09d99d93-0449-76c9-1394-bb24e8b40c05/6610001121860.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/d9/9d/09d99d93-0449-76c9-1394-bb24e8b40c05/6610001121860.jpg/100x100bb.jpg",
+      "artistIds": [
+        1082577398
+      ],
+      "artistId": 1082577398,
+      "artistName": "Lee Savino",
+      "genres": [
+        "Holiday Romance",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "trackId": 6756530280,
+      "trackName": "Naughty & Nice Gift Anthology",
+      "releaseDate": "2025-12-18T08:00:00Z",
+      "genreIds": [
+        "11231",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Just for the holidays, three spicy romance novellas to scorch your e-reader!</b><br /><br /><b>Snowed in with my Grouchy Boss</b><br /><br />What’s worse than getting snowed in on Christmas with the Dread Lord, a.k.a. my awful and (annoyingly) sexy boss? When he walks in on me enjoying “me” time in the hot tub… whilst I’m nekkid.<br /><br /><b>Snowed in with the Lumberjack</b><br /><br />I’m snowed in with my mountain man crush on Christmas Eve. And if I’m a good girl, he might make all my dreams come true…<br /><br /><b>Revenge is Sweet&#xa0;</b><br /><br />This Valentine’s day, I’m snowed in with a sexy mafia prince. But when the night is over, I realize he wants forever…",
+      "formattedPrice": "Free",
+      "averageUserRating": 4,
+      "userRatingCount": 19,
+      "country": "GBR"
+    }
+  ]
+}

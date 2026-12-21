@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        373689973
+      ],
+      "genres": [
+        "Science Fiction",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Epic Fantasy",
+        "Science Fiction",
+        "High Tech Sci‑Fi"
+      ],
+      "price": 9.99,
+      "artistId": 373689973,
+      "artistName": "Adrian Tchaikovsky",
+      "releaseDate": "2026-09-03T07:00:00Z",
+      "trackName": "Engines of Reason",
+      "trackId": 6799932939,
+      "genreIds": [
+        "10063",
+        "38",
+        "9020",
+        "10044",
+        "11002",
+        "10064",
+        "11007"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>To defeat stolen magic, an immortal guardian must unleash his own.</b><br /><br />To the people of Sophos IV, Nyrgoth is an immortal wizard who commands the sleeping iron giants of old. In truth, Nyr is the last guardian of a forgotten technological age, using ancient relics to keep the peace.<br /><br />But this peace shatters when a vengeful outlaw unearths a legion of buried monsters. And at his side is Ilmoth, an enigmatic witch wielding an impossible power. She can command these metal beasts with a simple whisper, and she speaks Nyr’s long-forgotten language.<br /><br />To thwart Ilmoth’s drive to gain power and destroy a kingdom, the wizard must step out of the shadows to unite warring factions before the world is consumed.<br /><br /><b>Beneath the ruins of a forgotten past lies a magic that could burn the world. This is the thrilling sequel to <i>Elder Race</i>, by multiple Hugo Award nominee Adrian Tchaikovsky.<br /><br />* * *<br /><br />Praise for Adrian Tchaikovsky:</b><br /><br />‘Adrian Tchaikovsky is fast becoming the voice of his generation’<br /><b>– Stephen Baxter, author of <i>Proxima</i></b><br /><br />‘Tchaikovsky is the break-out star of contemporary British SF’<br /><b>– <i>The Guardian</i></b><br /><br />‘Tchaikovsky’s world-building is some of the best in modern sci-fi’<br /><b>– <i>New Scientist</i></b>",
+      "artistViewUrl": "https://books.apple.com/gb/artist/adrian-tchaikovsky/373689973?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9e/7c/ba/9e7cbaa0-3716-51bf-a8d5-ec94f1cb0adb/9781035071302.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9e/7c/ba/9e7cbaa0-3716-51bf-a8d5-ec94f1cb0adb/9781035071302.jpg/100x100bb.jpg",
+      "formattedPrice": "£9.99",
+      "trackCensoredName": "Engines of Reason",
+      "trackViewUrl": "https://books.apple.com/gb/book/engines-of-reason/id6799932939?uo=4",
+      "country": "GBR"
+    }
+  ]
+}

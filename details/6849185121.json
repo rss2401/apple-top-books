@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        318952872
+      ],
+      "genres": [
+        "Abenteuer und Science-Fiction",
+        "Bücher",
+        "Science-Fiction und Fantasy",
+        "Science-Fiction",
+        "Belletristik und Literatur",
+        "Science-Fiction",
+        "High-Tech Science-Fiction"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6849185121,
+      "trackName": "Robert Hallstrom und das Imperium des Lichts: Science Fiction: Robert Hallstroms Zeitkugel 70",
+      "genreIds": [
+        "11006",
+        "38",
+        "9020",
+        "10064",
+        "9031",
+        "10063",
+        "11007"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Am Ende der Zeit wartet das letzte Licht...\n\n\n\nDrei Wochen nach ihrer waghalsigen Expedition an den Ursprung des Kosmos wagt Professor Robert Hallstrom den ultimativen Sprung: Er, Frank Jaeger und Ben Crocker katapultieren ihre Zeitkugel zwei Billionen Jahre in die ferne Zukunft. Dort, im Schatten eines gigantischen supermassereichen Schwarzen Lochs, existiert die letzte Zuflucht der Menschheit – das Imperium des Lichts.\n\n\n\nDoch die unsterblichen Archonten, die über diese sterbende Welt herrschen, wollen dem galaktischen Kältetod entkommen, indem sie einen verhängnisvollen Temporalen Siphon errichten. Sie planen, unerschöpfliche Energie aus der Vergangenheit abzuziehen – und riskieren damit die Zerstörung des gesamten Raum-Zeit-Kontinuums.\n\n\n\nWährend Ben in den goldenen Hallen als scheinbar gefügiger Ingenieur eine geheime Sabotage vorbereitet, kämpft Frank in den eisigen, roterleuchteten Dämmerungsebenen der Unterstadt an der Seite der Rebellen gegen ein übermächtiges Regime. Eine Zivilisation am Abgrund, ein verbotenes Portal in die Geschichte und ein Wettlauf gegen die Zeit, um die Zukunft des Kosmos zu retten.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d0/4a/e8/d04ae8c2-00b0-b6a6-9179-a51efb41cf49/9783757254391.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d0/4a/e8/d04ae8c2-00b0-b6a6-9179-a51efb41cf49/9783757254391.jpg/100x100bb.jpg",
+      "trackCensoredName": "Robert Hallstrom und das Imperium des Lichts: Science Fiction: Robert Hallstroms Zeitkugel 70",
+      "artistViewUrl": "https://books.apple.com/de/artist/alfred-bekker/318952872?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/robert-hallstrom-und-das-imperium-des-lichts-science/id6849185121?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 318952872,
+      "artistName": "Alfred Bekker",
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        318952872
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller"
+      ],
+      "artistName": "Alfred Bekker",
+      "artistId": 318952872,
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032"
+      ],
+      "releaseDate": "2026-12-19T08:00:00Z",
+      "trackId": 6849365711,
+      "trackName": "Zum 183. Mal 3 klasse Krimis für den Strand",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Dieser Band enthält folgende Krimis:\n\n\n\nKubinke - Leise kommt der Tod: Krimi (Alfred Bekker)\n\nKillerjagd (Alfred Bekker)\n\nKubinke und der Killer von Münster (Alfred Bekker)\n\n\n\n\n\n\n\nEr wusste, dass es für ihn kein Entrinnen gab. Er würde sterben. Noch atmete er, aber im Grunde war er schon so gut wie tot.\n\nDie letzten Tage, die letzten Stunden, die letzten Augenblicke... Die Zeit schien ihm geradezu davon zu rasen, seit er den Tag seines Todes auf sich zukommen sah. Jenen Tag, an dem für ihn das Licht ausgehen würde. Vor ihm lag das große schwarze Nichts. Er hatte sich nie gefragt, was danach kam.\n\nEr hatte einfach gelebt. Jetzt fragte er es sich fast ständig. Er fragte es auch den Geistlichen, den sie zu ihm schickten. Als sie ihn dann holten, zitterten ihm die Knie. Sie mussten ihn aufrichten und halten.\n\nEr wollte etwas sagen. Er wollte es herausschreien, dass er unschuldig war, dass er Claire Levine nicht umgebracht hatte, wusste aber insgeheim, dass das keinen Sinn hatte. Diese Männer machten nur, wozu man sie angewiesen hatte. Alle, die etwas zu dem Fall zu sagen hatten, hatten es gesagt und nun war es eben soweit.\n\nEs ging durch lange, kahle Flure.\n\nWie durch Watte hörte er ihre Stimmen, so als wären sie allesamt weit entfernt.\n\n\"Ich will nicht sterben\", ging es dann plötzlich über seine Lippen. Aber es war kein Schrei. Es war nichts weiter, als ein verzweifeltes Flüstern. Er fühlte den eisernen Griff der Wachleute. Seine Hände waren mit Handschellen zusammengekettet. Aber das alles wäre überhaupt nicht notwendig gewesen. Er war viel zu schwach, um sich wirklich zu wehren.",
+      "trackCensoredName": "Zum 183. Mal 3 klasse Krimis für den Strand",
+      "artistViewUrl": "https://books.apple.com/de/artist/alfred-bekker/318952872?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/zum-183-mal-3-klasse-krimis-f%C3%BCr-den-strand/id6849365711?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/36/f8/03/36f80384-074e-9258-d505-60be0215e565/9783757254520.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/36/f8/03/36f80384-074e-9258-d505-60be0215e565/9783757254520.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

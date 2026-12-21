@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        675667853
+      ],
+      "artistId": 675667853,
+      "artistName": "Cuvie",
+      "genres": [
+        "スポーツ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "price": 880,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "trackId": 6839919295,
+      "trackName": "絢爛たるグランドセーヌ 31",
+      "genreIds": [
+        "50000087",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "サマー・パフォーマンスの時期に突入。奏はファビオラからアビゲイルの指導の危うさを知らされ動揺をする一方で、バレエダンサーとして、底知れぬ向上心を持つ奏は“まだ全部吸収しきってない”と揺るぎない覚悟も見せつけるのだった…!!",
+      "trackCensoredName": "絢爛たるグランドセーヌ 31",
+      "artistViewUrl": "https://books.apple.com/jp/artist/cuvie/675667853?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E7%B5%A2%E7%88%9B%E3%81%9F%E3%82%8B%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BB%E3%83%BC%E3%83%8C-31/id6839919295?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1f/75/5a/1f755a0b-d23c-7284-eedf-1446120fb2a4/27313_132214612_001_001_artwork_20261216121914.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1f/75/5a/1f755a0b-d23c-7284-eedf-1446120fb2a4/27313_132214612_001_001_artwork_20261216121914.jpg/100x100bb.jpg",
+      "formattedPrice": "¥880",
+      "averageUserRating": 5,
+      "userRatingCount": 5,
+      "country": "JPN"
+    }
+  ]
+}

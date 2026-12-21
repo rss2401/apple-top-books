@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1636192503
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-13T08:00:00Z",
+      "trackId": 6846775716,
+      "trackName": "Kilian und der kalte Schlick am Dollart: Ostfrieslandkrimi",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Mord im Nebel, Gift in der Nordsee – und ein Detektiv zwischen allen Fronten.\n\n\nAls der angesehene ostfriesische Reeder Harm-Jan Janssen an einem nebligen Novembermorgen tot aus dem Schlick an der Knock gezogen wird, glaubt die Polizei an einen tragischen Unfall. Doch seine Tochter Tabea weiß es besser: Ihr Vater wollte aussteigen. Kurz vor seinem Tod beauftragte er den Emder Privatdetektiv Björn Kilian, die dunklen Machenschaften im Hafen zu untersuchen.\n\n\nHinter der glänzenden Fassade eines holländischen Windkraft-Konsortiums stößt Kilian auf einen Sumpf aus Erpressung, Korruption und skrupellosem Giftmüllschmuggel mitten im UNESCO-Weltnaturerbe Wattenmeer. Unterstützt von der resoluten Tabea und dem geplagten Hauptkommissar Tammo Remmers gerät Kilian in einen Strudel aus Verrat und Lebensgefahr. Denn die Täter sind bereit, über Leichen zu gehen, um ihr schmutziges Geschäft zu schützen – und Kilians Zeit läuft ab.\n\n\nEin packender Ostrfrieslandkrimi voller Lokalkolorit, eisiger Spannung und einer mörderischen Fracht im Schatten der Deiche.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/db/cb/c5/dbcbc53c-2f8d-71be-a609-2c13875bccee/9783757254193.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/db/cb/c5/dbcbc53c-2f8d-71be-a609-2c13875bccee/9783757254193.jpg/100x100bb.jpg",
+      "trackCensoredName": "Kilian und der kalte Schlick am Dollart: Ostfrieslandkrimi",
+      "artistViewUrl": "https://books.apple.com/de/artist/fred-wiards/1636192503?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/kilian-und-der-kalte-schlick-am-dollart-ostfrieslandkrimi/id6846775716?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 1636192503,
+      "artistName": "Fred Wiards",
+      "country": "DEU"
+    }
+  ]
+}

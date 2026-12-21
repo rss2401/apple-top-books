@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "artistIds": [
+        309416844
+      ],
+      "artistId": 309416844,
+      "artistName": "Jonathan Hickman",
+      "genres": [
+        "Graphic Novels",
+        "Books",
+        "Comics & Graphic Novels"
+      ],
+      "price": 16.99,
+      "releaseDate": "2016-03-02T08:00:00Z",
+      "genreIds": [
+        "10015",
+        "38",
+        "9026"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Collects Secret Wars #1-9, Free Comic Book Day 2015 Secret Wars #0 (Secret Wars story).&#xa0; The Marvel Universe is no more! The interdimensional Incursions have eliminated each and every alternate universe one by one. And now — despite the best efforts of the scientists, sages and superhumans — the Marvel Universe and Ultimate Universe have collided…and been destroyed! All that exists in the vast empty cosmos is a single, titanic patchwork planet made of the fragmented remains of hundreds of devastated dimensions: Battleworld! And the survivors of this multiversal catastrophe all bend their knee to Battleworld’s master: Doctor Doom! What strange creatures inhabit this world? Which familiar faces will return? And what happens when Battleworld’s various domains go to war? The Marvel Universe is dead — and the victors of the Secret Wars will determine what comes next!",
+      "formattedPrice": "$16.99",
+      "trackCensoredName": "Secret Wars",
+      "artistViewUrl": "https://books.apple.com/us/artist/jonathan-hickman/309416844?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/secret-wars/id1091354425?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x100bb.jpg",
+      "trackId": 1091354425,
+      "trackName": "Secret Wars",
+      "averageUserRating": 4.5,
+      "userRatingCount": 162,
+      "country": "USA"
+    },
+    {
+      "artistIds": [
+        309416844
+      ],
+      "genres": [
+        "Graphic Novels",
+        "Books",
+        "Comics & Graphic Novels"
+      ],
+      "price": 15.99,
+      "artistId": 309416844,
+      "artistName": "Jonathan Hickman",
+      "releaseDate": "2016-03-02T08:00:00Z",
+      "trackName": "Secret Wars",
+      "trackId": 1091354425,
+      "genreIds": [
+        "10015",
+        "38",
+        "9026"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Collects Secret Wars #1-9, Free Comic Book Day 2015 Secret Wars #0 (Secret Wars story).&#xa0; The Marvel Universe is no more! The interdimensional Incursions have eliminated each and every alternate universe one by one. And now — despite the best efforts of the scientists, sages and superhumans — the Marvel Universe and Ultimate Universe have collided…and been destroyed! All that exists in the vast empty cosmos is a single, titanic patchwork planet made of the fragmented remains of hundreds of devastated dimensions: Battleworld! And the survivors of this multiversal catastrophe all bend their knee to Battleworld’s master: Doctor Doom! What strange creatures inhabit this world? Which familiar faces will return? And what happens when Battleworld’s various domains go to war? The Marvel Universe is dead — and the victors of the Secret Wars will determine what comes next!",
+      "artistViewUrl": "https://books.apple.com/gb/artist/jonathan-hickman/309416844?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x100bb.jpg",
+      "formattedPrice": "£15.99",
+      "trackCensoredName": "Secret Wars",
+      "trackViewUrl": "https://books.apple.com/gb/book/secret-wars/id1091354425?uo=4",
+      "averageUserRating": 5,
+      "userRatingCount": 10,
+      "country": "GBR"
+    }
+  ]
+}

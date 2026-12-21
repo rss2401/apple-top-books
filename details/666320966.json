@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        40772803
+      ],
+      "trackCensoredName": "La Fortune des Rougon",
+      "artistViewUrl": "https://books.apple.com/fr/artist/%C3%A9mile-zola/40772803?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-fortune-des-rougon/id666320966?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/35/53/c3/3553c3c6-5dc6-6726-5182-0b9457d95066/PDFR001014.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/35/53/c3/3553c3c6-5dc6-6726-5182-0b9457d95066/PDFR001014.jpg/100x100bb.jpg",
+      "artistName": "Émile Zola",
+      "artistId": 40772803,
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "trackName": "La Fortune des Rougon",
+      "releaseDate": "2013-06-25T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Je veux expliquer comment une famille, un petit groupe d'êtres, se<br />comporte dans une société, en s'épanouissant pour donner naissance à dix,<br />à vingt individus qui paraissent, au premier coup d'oeil, profondément<br />dissemblables, mais que l'analyse montre intimement liés les uns aux<br />autres. L'hérédité a ses lois, comme la pesanteur.",
+      "formattedPrice": "Gratuit",
+      "trackId": 666320966,
+      "price": 0,
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 47,
+      "country": "FRA"
+    }
+  ]
+}

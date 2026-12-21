@@ -7,6 +7,7 @@
       "trackViewUrl": "https://books.apple.com/gb/book/a-christmas-party/id1022848123?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/fc/9d/cb/fc9dcb1f-b6f6-a2e9-acf0-8bad35bbfaf9/9781473536784.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/fc/9d/cb/fc9dcb1f-b6f6-a2e9-acf0-8bad35bbfaf9/9781473536784.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
       "artistIds": [
         52437463
       ],
@@ -17,9 +18,9 @@
         "Books"
       ],
       "price": 0.99,
-      "releaseDate": "2015-11-05T08:00:00Z",
       "trackId": 1022848123,
       "trackName": "A Christmas Party",
+      "releaseDate": "2015-11-05T08:00:00Z",
       "genreIds": [
         "9032",
         "38"
@@ -27,7 +28,6 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "<b>Previously titled <i>Envious Casca</i></b><br /><br /><b>‘Tis the season to find whodunit …</b><br /><br />It is no ordinary Christmas at Lexham Manor. <br /><br />Six holiday guests find themselves the suspects in a murder inquiry when the old Scrooge who owns the substantial estate is found stabbed in the back. <br /><br />Whilst the delicate matter of inheritance could be the key to this crime, the real conundrum is how any of the suspects could have entered the locked room where the victim was found, to commit this foul deed. <br /><br />For Inspector Hemingway of Scotland Yard, the investigation is also complicated by the fact that every guest at Lexham Manor is hiding something – casting suspicion far and wide…",
-      "formattedPrice": "£0.99",
       "averageUserRating": 4,
       "userRatingCount": 10,
       "country": "GBR"

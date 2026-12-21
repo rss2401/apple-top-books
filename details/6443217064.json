@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Only the Beautiful",
+      "artistViewUrl": "https://books.apple.com/us/artist/susan-meissner/305927504?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/only-the-beautiful/id6443217064?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/5c/10/f6/5c10f618-89e3-c650-606d-8b3e9765f3d1/9780593332856.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/5c/10/f6/5c10f618-89e3-c650-606d-8b3e9765f3d1/9780593332856.d.jpg/100x100bb.jpg",
+      "artistIds": [
+        305927504
+      ],
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "artistId": 305927504,
+      "artistName": "Susan Meissner",
+      "price": 2.99,
+      "trackId": 6443217064,
+      "trackName": "Only the Beautiful",
+      "releaseDate": "2023-04-18T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>A Best Historical Fiction of Spring Pick by Amazon, PopSugar, AARP, and BookBub!<br /><br /> A heartrending story about a young mother’s fight to keep her daughter, and the terrible injustice that tears them apart, by the <i>USA Today</i> bestselling author of <i>The Nature of Fragile Things</i> and <i>The Last Year of the War</i>.</b><br /> &#xa0;<br /> <i>California, 1938—</i>When she loses her parents in an accident, sixteen-year-old Rosanne is taken in by the owners of the vineyard where she has lived her whole life as the vinedresser’s daughter. She moves into Celine and Truman Calvert’s spacious house with a secret, however—Rosie sees colors when she hears sound. She promised her mother she’d never reveal her little-understood ability to anyone, but the weight of her isolation and grief prove too much for her. Driven by her loneliness she not only breaks the vow to her mother, but in a desperate moment lets down her guard and ends up pregnant. Banished by the Calverts, Rosanne believes she is bound for a home for unwed mothers. But she soon finds out she is not going to a home of any kind, but to a place that seeks to forcibly take her baby – and the chance for any future babies – from her.<br /><br /> <i>Austria, 1947—</i>After witnessing firsthand Adolf Hitler’s brutal pursuit of hereditary purity—especially with regard to “different children”—Helen Calvert, Truman’s sister, is ready to return to America for good. But when she arrives at her brother’s peaceful vineyard after decades working abroad, she is shocked to learn what really happened nine years earlier to the vinedresser’s daughter, a girl whom Helen had long ago befriended. In her determination to find Rosanne, Helen discovers a shocking American eugenics program—and learns that that while the war had been won in Europe, there are still terrifying battles to be fought at home.",
+      "formattedPrice": "$2.99",
+      "averageUserRating": 4.5,
+      "userRatingCount": 368,
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        6848727138
+      ],
+      "genres": [
+        "Paranormale Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "artistName": "Livia Falkner",
+      "artistId": 6848727138,
+      "price": 0,
+      "genreIds": [
+        "10058",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6848730997,
+      "trackName": "Die Donovan-Alphas: Sammelband Band 1-3 + Exklusiver Bonus",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Drei mächtige Alpha-Brüder. Drei stolze Frauen. Eine komplette Gestaltwandler-Trilogie voller Leidenschaft, Gefahr und tiefer Schicksalsbande, inklusive eines exklusiven Bonus-Buchs!Dieser Sammelband enthält alle drei ungekürzten Romane der Reihe Die Donovan-Alphas:• Band 1: Erwählt vom Milliardärs-Alpha (Gabriel &amp; Hannah)• Band 2: Verstoßen vom dunklen Alpha (Kilian &amp; Alina)• Band 3: Gebunden an den Alpha-Erben (Rafael &amp; Miriam)• EXKLUSIVER BONUS (nur in diesem Sammelband erhältlich): Der Instinkt des Alphas (Seine Sicht), die unveröffentlichte Bonus-Geschichte aus Gabriels Perspektive.Über 750 Seiten voller knisternder Spannung, bedingungslosem Beschützerinstinkt, verschneiter Bergwälder und garantierter Happy Ends.Empfohlen für Leserinnen und Leser ab 18 Jahren.",
+      "trackCensoredName": "Die Donovan-Alphas: Sammelband Band 1-3 + Exklusiver Bonus",
+      "artistViewUrl": "https://books.apple.com/de/artist/livia-falkner/6848727138?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-donovan-alphas-sammelband-band-1-3-exklusiver-bonus/id6848730997?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4d/5e/6f/4d5e6f47-ba45-1177-7c2f-8429a27d0598/ee5b3c6c-281b-4b50-aa47-d04164951be7_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4d/5e/6f/4d5e6f47-ba45-1177-7c2f-8429a27d0598/ee5b3c6c-281b-4b50-aa47-d04164951be7_cover_image.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

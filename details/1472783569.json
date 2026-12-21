@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Murder in St-Rémy",
+      "artistViewUrl": "https://books.apple.com/us/artist/susan-kiernan-lewis/371317146?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/murder-in-st-r%C3%A9my/id1472783569?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/ad/b8/b5/adb8b5cb-ed0c-caba-8012-7f1911efdb7f/7.11.19.StRemy.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/ad/b8/b5/adb8b5cb-ed0c-caba-8012-7f1911efdb7f/7.11.19.StRemy.jpg/100x100bb.jpg",
+      "artistIds": [
+        371317146
+      ],
+      "artistName": "Susan Kiernan-Lewis",
+      "genres": [
+        "Women Sleuths",
+        "Books",
+        "Mysteries & Thrillers",
+        "Cozy Mysteries"
+      ],
+      "price": 0,
+      "trackId": 1472783569,
+      "trackName": "Murder in St-Rémy",
+      "releaseDate": "2019-09-10T07:00:00Z",
+      "genreIds": [
+        "10055",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Some say that Saint-Rémy-de-Provence is the most beautiful village in all of France. That’s especially true at Christmastime when the scent of baked gingerbread mingles with the fragrance of evergreen boughs and wafts deliciously through the village’s quaint cobblestone lanes. It’s hard to believe anything sinister could be waiting in any of its many charming streets and alleyways.<br /><br />\nBut when American ex-pat Maggie Newberry finds a pregnant, homeless teenager there she’s thrust into a whirling maelstrom of enmity and treachery that quickly reveals in devastating clarity that not all families are created equal.<br /><br />\nIn fact, some are so badly damaged nothing can fix them.<br /><br />\nExcept possibly murder.",
+      "formattedPrice": "Free",
+      "artistId": 371317146,
+      "averageUserRating": 4.5,
+      "userRatingCount": 543,
+      "country": "USA"
+    }
+  ]
+}

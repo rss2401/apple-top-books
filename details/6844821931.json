@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        1051670829
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "artistName": "Robert Gruber",
+      "artistId": 1051670829,
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "releaseDate": "2026-12-09T08:00:00Z",
+      "trackId": 6844821931,
+      "trackName": "Dampfmoser und die tödliche Talfahrt: Alpenkrimi: Kommissar Dampfmoser ermittelt 33",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Herbstidylle, Zwiebelrostbraten und ein Mord über dem Abgrund\n\n\n\nGoldener Oktober im Berchtesgadener Land: Kriminalhauptkommissar Ludwig Dampfmoser freut sich auf ein wohlverdientes Feierabendbier und Vronis köstlichen Zwiebelrostbraten im Gasthof „Zum Bierdümpfl“. Doch die Idylle währt nur kurz: Bei der feierlichen Einweihung des neuen Alpen-Skywalks wird der umstrittene Bauunternehmer Alois Reichenberger ermordet – ausgerechnet während der Talfahrt in der rundum verspiegelten VIP-Gondel der Bergbahn. Erdrosselt mit einem dünnen Stahlseil.\n\n\n\nAls die Gondel nach einem rätselhaften Stromausfall mitten im dichten Herbstnebel in die Station einfährt, fehlt vom Täter jede Spur. Verdächtige gibt es reichlich: eine radikale Naturschützerin, ein verzweifelter Statiker und die eiskalte Geschäftsführerin der Bahn. Kriminaldirektor Schrotz drängt auf eine voreilige Festnahme, doch Dampfmoser vertraut lieber seinem bayerischen Bauchgefühl, einer Portion warmem Kaiserschmarrn – und seinem feinen Gehör für ein entscheidendes Detail auf einer Tonaufnahme …\n\n\n\nDer 33. Fall für Kommissar Dampfmoser – humorvoll, atmosphärisch und mit einem messerscharfen Clou!",
+      "trackCensoredName": "Dampfmoser und die tödliche Talfahrt: Alpenkrimi: Kommissar Dampfmoser ermittelt 33",
+      "artistViewUrl": "https://books.apple.com/de/artist/robert-gruber/1051670829?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/dampfmoser-und-die-t%C3%B6dliche-talfahrt-alpenkrimi-kommissar/id6844821931?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/23/cb/fa/23cbfae5-8a55-8732-d4e0-b9c079d03df7/9783757254025.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/23/cb/fa/23cbfae5-8a55-8732-d4e0-b9c079d03df7/9783757254025.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

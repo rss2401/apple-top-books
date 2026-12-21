@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        3500268
+      ],
+      "artistId": 3500268,
+      "artistName": "Cornelia Funke",
+      "genres": [
+        "Fantasy für Jugendliche",
+        "Bücher",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Science-Fiction und Fantasy",
+        "Fantasy"
+      ],
+      "price": 4.99,
+      "trackId": 525707775,
+      "trackName": "Tintenwelt 1. Tintenherz",
+      "releaseDate": "2003-08-01T07:00:00Z",
+      "genreIds": [
+        "11185",
+        "38",
+        "11165",
+        "11177",
+        "9020",
+        "10044"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Cornelia Funkes Tintenherz: Band 1 der berühmten Tintenwelt-Trilogie. <br />&#xa0; <br /></b>In einer stürmischen Nacht bekommen Meggie und ihr Vater, der Buchbinder Mo, Besuch von einem unheimlichen Gast, der Mo vor einem Mann namens Capricorn warnt. Am nächsten Morgen reisen Mo und Meggie zu Tante Elinor, die über eine sehr kostbare Bibliothek verfügt. Hier versteckt Mo jenes Buch, das im Mittelpunkt eines unglaublichen, magischen und atemberaubenden Abenteuers steht. Ein Abenteuer, in dessen Verlauf Meggie das Geheimnis um Zauberzunge und Capricorn löst und auch selbst in große Gefahr gerät. Furioser Auftakt der Tintenwelt-Reihe von Cornelia Funke, die es längst zu Weltruhm gebracht hat<br /><br /><b>Tauche ein in die einzigartige und geheimnisvolle Tintenwelt.</b><br /><br />Eine Hommage an die Liebe zum geschriebenen Wort, an die Fantasie, die keine Grenzen kennt und an die Kunst des Vorlesens. <br />So fesselnd wie \"Reckless\", so mitreißend wie \"Drachenreiter\": Wenn du Fantasy liebst, dann wird dich die magische Tintenwelt verzaubern.&#xa0; <br />Fantastisch! \"Tintenherz\" von Cornelia Funke wurde in 23 Sprachen übersetzt und so zum weltweiten Mega-Bestseller. <br />Cornelia Funkes Bücher werden von Millionen Kindern geliebt und von ebenso vielen Erwachsenen verschlungen. Sie sind ihren Leserinnen und Lesern Wegbegleiter, Trostspender, Gefährten.",
+      "formattedPrice": "4,99 €",
+      "artistViewUrl": "https://books.apple.com/de/artist/cornelia-funke/3500268?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/tintenwelt-1-tintenherz/id525707775?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/89/b0/e0/89b0e0f2-75e4-8ace-ce6c-63cdee65f162/9700118554655.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/89/b0/e0/89b0e0f2-75e4-8ace-ce6c-63cdee65f162/9700118554655.jpg/100x100bb.jpg",
+      "trackCensoredName": "Tintenwelt 1. Tintenherz",
+      "averageUserRating": 4.5,
+      "userRatingCount": 149,
+      "country": "DEU"
+    }
+  ]
+}

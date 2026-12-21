@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        353217944
+      ],
+      "artistId": 353217944,
+      "artistName": "Lori Gottlieb",
+      "genres": [
+        "Biographies & Memoirs",
+        "Books",
+        "Nonfiction",
+        "Family & Relationships",
+        "Health, Mind & Body",
+        "Self-Improvement",
+        "Psychology",
+        "Social Science",
+        "Society",
+        "Professional & Technical",
+        "Medical",
+        "Psychiatry",
+        "Love & Romance"
+      ],
+      "price": 1.99,
+      "releaseDate": "2019-04-02T07:00:00Z",
+      "genreIds": [
+        "9008",
+        "38",
+        "9002",
+        "10038",
+        "9025",
+        "10119",
+        "10094",
+        "10120",
+        "11076",
+        "9029",
+        "10086",
+        "11310",
+        "11274"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>INSTANT <i>NEW YORK TIMES</i> BESTSELLER!</b><br /><br /><b>“Rarely have I read a book that challenged me to see myself in an entirely new light, and was at the same time laugh-out-loud funny and utterly absorbing.”—Katie Couric</b><br /><br /><b>“This is a daring, delightful, and transformative book.”—Arianna Huffington, Founder, <i>Huffington Post</i> and Founder &amp; CEO, Thrive Global</b><br /><br /><b>“Wise, warm, smart, and funny. You must read this book.”—Susan Cain, <i>New York Times</i> best-selling author of <i>Quiet</i></b><br /><br /><b>From a <i>New York Times</i> best-selling author, psychotherapist, and national advice columnist, comes a hilarious, thought-provoking, and surprising new psychotherapist memoir that takes us behind the scenes of a therapist’s world—where her patients are looking for answers (and so is she).</b><br /><br />One day, Lori Gottlieb is a therapist who helps patients in her Los Angeles practice. The next, a crisis of love and loss causes her world to come crashing down. Enter Wendell, the quirky but seasoned therapist in whose of­fice she suddenly lands. With his balding head, cardigan, and khakis, he seems to have come straight from Therapist Central Casting. Yet he will turn out to be anything but.<br /><br />As Gottlieb explores the inner chambers of her patients’ lives — a self-absorbed Hollywood producer, a young newlywed diagnosed with a terminal illness, a senior citizen threatening to end her life on her birthday if nothing gets better, and a twenty-something who can’t stop hooking up with the wrong guys — she finds that the questions they are struggling with are the very ones she is now bringing to Wendell on her own path of self-discovery.<br /><br />With startling wisdom and humor, Gottlieb invites us into her world of psychology as both clinician and patient, examining the truths and fictions we tell ourselves and others as we teeter on the tightrope between love and desire, meaning and mortality, guilt and redemption, terror and courage, hope and change.<br /><br />One of the most compelling personal memoirs of our time, <i>Maybe You Should Talk to Someone</i> is rev­olutionary in its candor, offering a deeply per­sonal yet universal tour of our hearts and minds and providing the rarest of gifts: a boldly reveal­ing portrait of what it means to be human, and a disarmingly funny and illuminating account of our own mysterious lives and our power to transform them.<br /><br />This unforgettable memoir is a guide to the perplexing mysteries of being human, revealing:<br /><b>A Therapist Goes to Therapy:</b> When a crisis sends psychotherapist Lori Gottlieb’s world crashing down, she lands on the couch of a quirky therapist named Wendell and discovers she has just as much to learn as her patients.<b>Behind the Scenes of Therapy:</b> Step into the therapy room and meet a cast of unforgettable patients—from a self-absorbed Hollywood producer to a young newlywed facing a terminal illness—who are all searching for answers.<b>Profound Human Connection:</b> Explore the universal truths and fictions we tell ourselves about love, desire, meaning, and mortality in this deeply personal tour of our hearts and minds.<b>Funny and Heartwarming Storytelling:</b> Discover a book that is at once laugh-out-loud funny and profoundly moving, a rare portrait of what it means to be human and our power to change.",
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "Maybe You Should Talk to Someone",
+      "artistViewUrl": "https://books.apple.com/us/artist/lori-gottlieb/353217944?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/maybe-you-should-talk-to-someone/id1602671221?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bb/01/7e/bb017e18-3c6c-c76e-f5a5-7fa67d2e060a/9781328663047.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bb/01/7e/bb017e18-3c6c-c76e-f5a5-7fa67d2e060a/9781328663047.jpg/100x100bb.jpg",
+      "trackId": 1602671221,
+      "trackName": "Maybe You Should Talk to Someone",
+      "averageUserRating": 4.5,
+      "userRatingCount": 859,
+      "country": "USA"
+    }
+  ]
+}

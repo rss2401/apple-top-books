@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        6817049917
+      ],
+      "genres": [
+        "Militär-Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Romantische Kurzgeschichten",
+        "Zeitgenössische Liebesromane"
+      ],
+      "artistName": "ZIRKEL DER LUST",
+      "artistId": 6817049917,
+      "price": 0,
+      "genreIds": [
+        "11233",
+        "38",
+        "9003",
+        "10060",
+        "10057"
+      ],
+      "releaseDate": "2026-11-23T08:00:00Z",
+      "trackId": 6838252786,
+      "trackName": "Sieben Tage mit meinem besten Freund",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Sieben Tage. Ein bester Freund. Und eine Recherche, die alles verändert.</b><br /><br />Frieda Albers träumt davon, Romane zu schreiben. Endlich interessiert sich eine Literaturagentin für ihr Manuskript – doch sie hat nur einen Wunsch: mehr Hitze. Mehr Leidenschaft. Mehr von allem, was Frieda bisher nur aus Büchern kennt.<br /><br />Zum Glück gibt es Mats Brandt: Kampfschwimmer, Herzensbrecher und seit zwei Jahren ihr bester Freund. Er hat jede Fassung ihres Buchs gelesen, kennt jede ihrer Macken und hilft ihr bei jedem militärischen Detail. Für Frieda war er immer tabu. Und für Mats war Frieda immer die eine Frau, mit der er einfach nur befreundet ist.<br /><br />Doch in sieben Tagen verlässt Mats Rostock und tritt seinen Dienst in Eckernförde an. Als Frieda ihn um Hilfe bei ihrer \"Recherche\" bittet, geraten innerhalb einer Woche alle Grenzen ins Wanken – zwischen Seidenfesseln und Hähnchen-Parmigiana, einer Fahrt über die gefürchtete Rügenbrücke und Nächten, die keiner von beiden je vergessen wird.<br /><br />Was als Freundschaftsdienst beginnt, stellt bald eine einzige Frage: Kann man den Menschen, der einen am besten kennt, wirklich gehen lassen?<br /><br /><b>\"Sieben Tage mit meinem besten Freund\" ist Band 1 der Reihe \"Einsatz fürs Herz\" – eine heiße Friends-to-Lovers-Romance, in sich abgeschlossen, mit Happy End. Für Leserinnen und Leser ab 18 Jahren.</b>",
+      "trackCensoredName": "Sieben Tage mit meinem besten Freund",
+      "artistViewUrl": "https://books.apple.com/de/artist/zirkel-der-lust/6817049917?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/sieben-tage-mit-meinem-besten-freund/id6838252786?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/74/c9/d3/74c9d321-7b32-0735-ac02-780b8a387b27/0004521356.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/74/c9/d3/74c9d321-7b32-0735-ac02-780b8a387b27/0004521356.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

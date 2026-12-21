@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Intimate Strangers",
+      "artistViewUrl": "https://books.apple.com/gb/artist/susan-lewis/199386209?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/intimate-strangers/id436989799?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/f6/2b/f5/f62bf585-6032-0c5d-cb68-a64c1cfdf849/9781409008750.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/f6/2b/f5/f62bf585-6032-0c5d-cb68-a64c1cfdf849/9781409008750.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        199386209
+      ],
+      "artistId": 199386209,
+      "artistName": "Susan Lewis",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance"
+      ],
+      "price": 0.99,
+      "trackId": 436989799,
+      "trackName": "Intimate Strangers",
+      "releaseDate": "2010-08-31T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Investigative journalist, Laurie Forbes, is planning her wedding to Elliot Russell, when she receives a tip-off that a group of illegally smuggled women is being held somewhere in the East End of London. <br /><br />During her search unexpected and devastating events begin throwing her own life into chaos, so fellow journalist, Sherry MacElvoy steps in to help. Taking on undercover roles to get to the heart of the ruthless gang of human-traffickers, neither reporter can even begin to imagine what dangers they are about to face. <br /><br />Neela is one of the helpless Indian girls being held in captivity. Her fear is not only for herself, but her six-year-old niece, Shaila. A disfiguring birthmark has so far saved Neela from the abuse, but she knows it is only a matter of time before she is sent for - and worse, before Shaila is taken. Her desperate bids to seek outside help are constantly thwarted, until finally she, and the women with her, agree there is only one way out ...",
+      "averageUserRating": 4.5,
+      "userRatingCount": 15,
+      "country": "GBR"
+    }
+  ]
+}

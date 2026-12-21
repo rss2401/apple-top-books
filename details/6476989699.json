@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "Gratis",
       "artistIds": [
         406007177
       ],
@@ -23,10 +24,6 @@
       ],
       "artistId": 406007177,
       "artistName": "Dörte Müller",
-      "price": 0,
-      "releaseDate": "2017-12-05T08:00:00Z",
-      "trackId": 6476989699,
-      "trackName": "Die Weihnachtsmaus",
       "genreIds": [
         "11114",
         "38",
@@ -38,12 +35,15 @@
         "11179",
         "11123"
       ],
+      "releaseDate": "2017-12-05T08:00:00Z",
+      "trackId": 6476989699,
+      "trackName": "Die Weihnachtsmaus",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Hallo liebe Kinder!<br /><br />Ich bin die Weihnachtsmaus Milla. Jedes Jahr, wenn es Weihnachten wird, komme ich auf die Erde und bringe die Geschenke für die lieben Mäusekinder. Das ist ganz schön viel Arbeit, denn ich muss alles alleine machen und habe keine Helfer. Darum fange ich auch immer schon am ersten Oktober an. Ja, ihr habt richtig gehört. Am ersten Oktober verteile ich meine ersten Geschenke und die Mäusemütter verstauen sie in der Vorratskammer. Mäusefamilien sind in der Regel sehr groß und darum sind es immer sehr viele Geschenke. Ihr fragt euch, was das für Geschenke sind. Es sind kleine Spielsachen oder Käsestangen zum Knabbern. Bücher sind natürlich auch dabei und kleine Puppen für die Mäusemädchen.",
-      "formattedPrice": "Gratis",
+      "price": 0,
       "averageUserRating": 4,
-      "userRatingCount": 42,
+      "userRatingCount": 44,
       "country": "DEU"
     }
   ]

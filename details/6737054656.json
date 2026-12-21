@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        187601886
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 187601886,
+      "artistName": "Julie Johnson",
+      "genres": [
+        "Fantasy",
+        "Bücher",
+        "Science-Fiction und Fantasy",
+        "Epische Fantasy"
+      ],
+      "price": 4.99,
+      "releaseDate": "2025-05-02T07:00:00Z",
+      "trackId": 6737054656,
+      "trackName": "The Wind Weaver",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11002"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Das Schicksal der Welt liegt in ihren Händen.</b><br /><br />Niemand darf wissen, dass Rhya ein Halbling ist – halb Fae, halb Mensch –, denn Fae werden in Anwyvn gnadenlos verfolgt. Bei einem Überfall auf ihr Dorf gelangt Rhyas wahres Wesen ans Licht. Gefesselt an einen Baum, erwartet sie ihre Hinrichtung. Doch im letzten Moment stellt sich der mysteriöse General Scythe gegen seine eigenen Männer und entführt sie in die rauen Nordlande, nachdem er ein Zeichen auf ihrer Brust entdeckt hat.<br /><br /><b>Sie ist die letzte Windweberin. </b><br /><br />Rhya trägt die Macht in sich, den Wind zu rufen, eine Kraft, von der sie bisher nichts ahnte. Auf ihrer Flucht vor den Häschern Anwyvns muss Rhya nicht nur lernen, ihre Kräfte zu beherrschen, sondern auch den verzehrenden Gefühlen für ihren düsteren Retter widerstehen. Wird sie ihre Bestimmung erfüllen – oder daran zerbrechen?<br /><br /><b><i>Der Auftakt der epischen Romantasy-Reihe</i></b><br /><br />Tropen: Morally Grey Hero, Only One Bed, Slow Burn, Enemies to Lovers, Forced Proximity, Hurt Hero, Hunted Heroine<br /><br />Band 1: The Wind Weaver<br /><br />Band 2: The Sea Spinner",
+      "trackCensoredName": "The Wind Weaver",
+      "artistViewUrl": "https://books.apple.com/de/artist/julie-johnson/187601886?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-wind-weaver/id6737054656?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/23/0c/e2/230ce2ad-5754-4572-19a8-39794f449b6b/9783989780378.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/23/0c/e2/230ce2ad-5754-4572-19a8-39794f449b6b/9783989780378.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 42,
+      "country": "DEU"
+    }
+  ]
+}

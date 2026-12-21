@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1785236513
+      ],
+      "trackCensoredName": "Les carnets de l'apothicaire - Tome 5",
+      "artistViewUrl": "https://books.apple.com/fr/artist/hyuganatsu/1785236513?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-carnets-de-lapothicaire-tome-5/id6740888426?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/08/d0/5208d033-37b1-7da5-6f3a-bc7e7a8ca86a/9782371024922.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/08/d0/5208d033-37b1-7da5-6f3a-bc7e7a8ca86a/9782371024922.jpg/100x100bb.jpg",
+      "artistName": "Hyuganatsu",
+      "artistId": 1785236513,
+      "genres": [
+        "Fantasy pour jeunes adultes",
+        "Livres",
+        "Jeunes adultes",
+        "Fiction pour jeunes adultes",
+        "Enfants",
+        "Fiction pour enfants",
+        "Fantasy pour enfants"
+      ],
+      "trackName": "Les carnets de l'apothicaire - Tome 5",
+      "releaseDate": "2025-02-06T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Une jeune apothicaire face aux arcanes du pouvoir impérial<br />Mao Mao, qui avait été sommée de se rendre dans la capitale de l'Ouest, va enfin pouvoir retourner chez elle pour souffler un peu. Même si le banquet organisé par le père de l'impératrice Gyokuyo a décidément réservé son lot de surprises, grâce à l'herboriste, le pire a une fois encore été évité. Néanmoins, ce voyage risque bien d'avoir d'importantes répercussions politiques sur le pays... et des conséquences inattendues sur la relation de la jeune fille avec Jinshi.<br /><br />À peine rentrée, la voilà déjà pourtant sollicitée de tous les côtés. D'abord par Cho-u, son petit protégé, qui a besoin de son aide pour sauver un ami, puis par dame Lishu, qui se retrouve malgré elle au cœur d'un scandale. L'apothicaire, fidèle à elle-même, compte bien tirer d'affaire la vertueuse concubine. Mais la vérité permettra-t-elle de lever le voile sur les derniers incidents survenus dans la capitale impériale ?<br /><br />Découvrez la face cachée du saint des saints de la cité impériale ! Dans ce monde de femmes régi par les hommes, Mao Mao aura besoin de toute sa sagacité et de tout son savoir pour démêler les intrigues de cour... Phénoménal succès de librairie au Japon désormais adapté pour le petit écran, ce roman permet de découvrir une période de l'histoire fascinante et une héroïne incroyablement attachante.",
+      "formattedPrice": "11,99 €",
+      "trackId": 6740888426,
+      "price": 11.99,
+      "genreIds": [
+        "11185",
+        "38",
+        "11165",
+        "11177",
+        "11086",
+        "11112",
+        "11119"
+      ],
+      "averageUserRating": 5,
+      "userRatingCount": 34,
+      "country": "FRA"
+    }
+  ]
+}

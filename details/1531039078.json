@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        296898111
+      ],
+      "artistId": 296898111,
+      "artistName": "Frank Herbert",
+      "genres": [
+        "Science-fiction",
+        "Livres",
+        "SF et fantasy"
+      ],
+      "trackId": 1531039078,
+      "trackName": "Dune - Tome 3 Les Enfants de Dune",
+      "releaseDate": "2020-09-24T07:00:00Z",
+      "genreIds": [
+        "10063",
+        "38",
+        "9020"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Le troisième volet de l'épopée la plus fascinante de toute la science-fiction moderne.<br />Une édition collector avec préface de Sylvie Denis, postface de Natacha Vas-Deyres et traduction révisée.</b><br /><br />Sur Dune, le temps de l'accomplissement des anciennes prophéties est venu. La transformation écologique s'accélère : le désert devient jardin, menaçant les vers des sables et la précieuse Épice.<br />L'héritage de Paul Muad'Dib est un empire conquis, mais ébranlé par le Jihad.<br />Pour régner à leur tour sur Dune, les jumeaux Leto et Ghanima devront survivre aux complots qui les visent et à l'Abomination qui frappe leur tante Alia.",
+      "formattedPrice": "10,99 €",
+      "trackCensoredName": "Dune - Tome 3 Les Enfants de Dune",
+      "artistViewUrl": "https://books.apple.com/fr/artist/frank-herbert/296898111?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/dune-tome-3-les-enfants-de-dune/id1531039078?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/47/ac/cc/47accc82-3f2c-9871-6885-35471cfded71/9782221127506.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/47/ac/cc/47accc82-3f2c-9871-6885-35471cfded71/9782221127506.jpg/100x100bb.jpg",
+      "price": 10.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 53,
+      "country": "FRA"
+    }
+  ]
+}

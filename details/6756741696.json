@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2632114
+      ],
+      "genres": [
+        "Science-Fiction und Fantasy",
+        "Bücher",
+        "Science-Fiction",
+        "Belletristik und Literatur"
+      ],
+      "price": 0,
+      "releaseDate": "2025-12-18T08:00:00Z",
+      "trackId": 6756741696,
+      "trackName": "1984: Dystopischer Roman",
+      "genreIds": [
+        "9020",
+        "38",
+        "10063",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Es war ein heller, kalter Apriltag, und die Uhren schlugen dreizehn. Winston Smith, das Kinn an die Brust gepresst, um dem eisigen Wind zu entgehen, schlüpfte rasch durch die Glastüren der Victory Mansions, jedoch nicht schnell genug, um zu verhindern, dass eine Staubwolke mit ihm hereinwehte.\n\n\n\nDer Flur roch nach gekochtem Kohl und alten Lumpen. An einem Ende klebte ein buntes Poster an der Wand, zu groß für die Wohnung. Es zeigte ein riesiges Gesicht, über einen Meter breit: das Gesicht eines Mannes von etwa fünfundvierzig Jahren mit einem dichten schwarzen Schnurrbart und markanten, gutaussehenden Gesichtszügen. Winston ging zur Treppe. Es hatte keinen Sinn, den Aufzug zu benutzen. Selbst unter normalen Umständen funktionierte er selten, und derzeit war der Strom tagsüber abgestellt. Das war Teil der Sparmaßnahmen in Vorbereitung auf die „Hasswoche“. Die Wohnung lag im siebten Stock, und Winston, neununddreißig Jahre alt und mit einem Krampfadergeschwür über dem rechten Knöchel, ging langsam und ruhte sich mehrmals aus. Auf jedem Treppenabsatz, gegenüber dem Aufzugsschacht, blickte das Poster mit dem riesigen Gesicht von der Wand. Es war eines dieser Bilder, die so kunstvoll gestaltet sind, dass einem der Blick folgt, wenn man sich bewegt. „DEIN GROSSER BRUDER BEOBACHTET DICH“, lautete die Bildunterschrift.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/f3/95/daf39532-34a9-0139-1b4f-6ae8f3c180ef/9783757246761.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/f3/95/daf39532-34a9-0139-1b4f-6ae8f3c180ef/9783757246761.jpg/100x100bb.jpg",
+      "trackCensoredName": "1984: Dystopischer Roman",
+      "artistViewUrl": "https://books.apple.com/de/artist/george-orwell/2632114?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/1984-dystopischer-roman/id6756741696?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 2632114,
+      "artistName": "George Orwell",
+      "country": "DEU"
+    }
+  ]
+}

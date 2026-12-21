@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "0,99 €",
+      "artistIds": [
+        431237480
+      ],
+      "artistId": 431237480,
+      "artistName": "Louis Segond",
+      "trackId": 1588947973,
+      "trackName": "La Sainte Bible",
+      "genres": [
+        "Bible",
+        "Livres",
+        "Religion et spiritualité"
+      ],
+      "price": 0.99,
+      "releaseDate": "2021-10-05T07:00:00Z",
+      "genreIds": [
+        "10003",
+        "38",
+        "9018"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Pour une lecture simplifiée, vous pouvez accéder aux différents livres et chapitres à partir de la table des matières, puis y revenir à tout moment.<br /><br />\n<b><i>Citation biblique</i></b><br />\n<b>JEAN 15</b><br />\n<b>1</b> Je suis le vrai cep, et mon Père est le vigneron.<br />\n<b>2</b> Tout sarment qui est en moi et qui ne porte pas de fruit, il le retranche; et tout sarment qui porte du fruit, il l’émonde, afin qu’il porte encore plus de fruit.<br />\n<b>3</b> Déjà vous êtes purs, à cause de la parole que je vous ai annoncée.<br />\n<b>4</b> Demeurez en moi, et je demeurerai en vous. Comme le sarment ne peut de lui-même porter du fruit, s’il ne demeure attaché au cep, ainsi vous ne le pouvez non plus, si vous ne demeurez en moi.<br />\n<b>5</b> Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire.<br />\n<b>6</b> Si quelqu’un ne demeure pas en moi, il est jeté dehors, comme le sarment, et il sèche; puis on ramasse les sarments, on les jette au feu, et ils brûlent.<br />\n<b>7</b> Si vous demeurez en moi, et que mes paroles demeurent en vous, demandez ce que vous voudrez, et cela vous sera accordé.<br />\n<b>8</b> Si vous portez beaucoup de fruit, c’est ainsi que mon Père sera glorifié, et que vous serez mes disciples.<br />\n<b>9</b> Comme le Père m’a aimé, je vous ai aussi aimés. Demeurez dans mon amour.<br />\n<b>10</b> Si vous gardez mes commandements, vous demeurerez dans mon amour, de même que j’ai gardé les commandements de mon Père, et que je demeure dans son amour.<br />\n<b>11</b> Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite.<br /><br />\nPubliée par Zeiset. Notre mission est simple mais cruciale : veiller à ce que les gens lisent la Bible pour ce qu'elle est et pour ce qu'elle dit.",
+      "trackCensoredName": "La Sainte Bible",
+      "artistViewUrl": "https://books.apple.com/fr/artist/louis-segond/431237480?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-sainte-bible/id1588947973?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/c9/d2/74/c9d27422-8403-969a-7326-2f68f1ff173c/La_Sainte_Bible_-_Louis_Segond_1910_-_Front.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/c9/d2/74/c9d27422-8403-969a-7326-2f68f1ff173c/La_Sainte_Bible_-_Louis_Segond_1910_-_Front.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 65,
+      "country": "FRA"
+    }
+  ]
+}

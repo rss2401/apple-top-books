@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/6a/ea/f36aeaab-2f8a-38b3-006b-d0ab019c7492/08X10000000075429600.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/6a/ea/f36aeaab-2f8a-38b3-006b-d0ab019c7492/08X10000000075429600.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackCensoredName": "ジョジョの奇妙な冒険 37",
+      "formattedPrice": "¥100",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-37/id6841332090?uo=4",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1994-05-02T07:00:00Z",
+      "trackName": "ジョジョの奇妙な冒険 37",
+      "trackId": 6841332090,
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】これといって特徴のない影の薄いサラリーマン、吉良吉影。杜王町に溶け込み静かに暮らすこの男こそが危険な殺人鬼だった! 吉良が持ち歩く殺した女性の手が入ったパン屋の袋を重ちーが、間違って持って行ってしまう。平穏な生活を守るためにその袋を取り戻そうと吉良は重ちーに近づいていく… 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 37』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

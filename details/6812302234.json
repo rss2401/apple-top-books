@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        482541986
+      ],
+      "artistId": 482541986,
+      "artistName": "Eiichiro Oda",
+      "genres": [
+        "Manga : Action",
+        "Livres",
+        "BD et mangas",
+        "Manga"
+      ],
+      "trackId": 6812302234,
+      "trackName": "One Piece - Édition originale - Tome 114",
+      "releaseDate": "2026-12-02T08:00:00Z",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Toute la lumière est enfin faite sur l’incident de God Valley, lequel avait sombré dans les ténèbres de l’Histoire&#xa0;! Que s’est-il passé lors de ces événements ayant impliqué l’équipage de Rocks, réputé pour être le plus redoutable des équipages pirates, ainsi que les jeunes Garp et Roger&#xa0;?! Les aventures de Luffy à la poursuite du One Piece continuent&#xa0;!",
+      "formattedPrice": "4,99 €",
+      "trackCensoredName": "One Piece - Édition originale - Tome 114",
+      "artistViewUrl": "https://books.apple.com/fr/artist/eiichiro-oda/482541986?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/one-piece-%C3%A9dition-originale-tome-114/id6812302234?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ec/09/ba/ec09ba48-a3a3-6dcc-7877-dfe8ddb6cde9/9782331089633-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ec/09/ba/ec09ba48-a3a3-6dcc-7877-dfe8ddb6cde9/9782331089633-001-x.jpeg/100x100bb.jpg",
+      "price": 4.99,
+      "averageUserRating": 5,
+      "userRatingCount": 6,
+      "country": "FRA"
+    }
+  ]
+}

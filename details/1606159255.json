@@ -2,24 +2,17 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "2,99 €",
-      "trackCensoredName": "Le doux parfum des oranges amères",
-      "artistViewUrl": "https://books.apple.com/fr/artist/rosanna-ley/527861798?uo=4",
-      "trackViewUrl": "https://books.apple.com/fr/book/le-doux-parfum-des-oranges-am%C3%A8res/id1606159255?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f3/b6/35/f3b63518-ceb5-9c17-81d4-23349c726483/9782824636047-001-x.jpeg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f3/b6/35/f3b63518-ceb5-9c17-81d4-23349c726483/9782824636047-001-x.jpeg/100x100bb.jpg",
       "artistIds": [
         527861798
       ],
-      "price": 2.99,
+      "artistId": 527861798,
       "artistName": "Rosanna Ley",
       "genres": [
         "Romans et littérature",
         "Livres"
       ],
-      "artistId": 527861798,
-      "trackName": "Le doux parfum des oranges amères",
       "trackId": 1606159255,
+      "trackName": "Le doux parfum des oranges amères",
       "releaseDate": "2022-02-16T08:00:00Z",
       "genreIds": [
         "9031",
@@ -28,6 +21,13 @@
       "kind": "ebook",
       "currency": "EUR",
       "description": "Elisa n'a jamais oublié la beauté majestueuse de Séville, ses ruelles aux maisons blanches et ses orangers parfumant délicieusement la ville. Trente ans après y avoir passé un été inoubliable, elle est de retour dans ces lieux qui n'ont rien perdu de leur charme envoûtant.   Mais cette fois, elle est accompagnée de sa fille qui a décidé de changer de vie en quittant la grisaille londonienne. Les deux femmes parcourent la ville, entre petites échoppes et terrasses. Peu à peu, les souvenirs intenses et tragiques qu'Elisa croyait avoir soigneusement dissimulés ressurgissent.   Elle réalise qu'elle va devoir affronter tous les éléments de son passé, malgré les conséquences dévastatrices pour sa famille. Sous le soleil de Séville, les oranges ont un parfum de douceur et d'amertume, comme les secrets trop longtemps enfouis...",
+      "formattedPrice": "2,99 €",
+      "trackCensoredName": "Le doux parfum des oranges amères",
+      "artistViewUrl": "https://books.apple.com/fr/artist/rosanna-ley/527861798?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-doux-parfum-des-oranges-am%C3%A8res/id1606159255?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f3/b6/35/f3b63518-ceb5-9c17-81d4-23349c726483/9782824636047-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f3/b6/35/f3b63518-ceb5-9c17-81d4-23349c726483/9782824636047-001-x.jpeg/100x100bb.jpg",
+      "price": 2.99,
       "averageUserRating": 4,
       "userRatingCount": 24,
       "country": "FRA"

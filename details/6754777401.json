@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Scandinavian Christmas",
+      "artistViewUrl": "https://books.apple.com/us/artist/trine-hahnemann/1064860807?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/scandinavian-christmas/id6754777401?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8d/ea/9d/8dea9def-4508-d532-e0d5-1dd72a9f5822/9781787131958.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8d/ea/9d/8dea9def-4508-d532-e0d5-1dd72a9f5822/9781787131958.jpg/100x100bb.jpg",
+      "artistIds": [
+        1064860807
+      ],
+      "genres": [
+        "Regional & Ethnic Cookbooks",
+        "Books",
+        "Cookbooks, Food & Wine",
+        "Special Occasion Cookbooks"
+      ],
+      "artistId": 1064860807,
+      "artistName": "Trine Hahnemann",
+      "price": 0.99,
+      "trackId": 6754777401,
+      "trackName": "Scandinavian Christmas",
+      "releaseDate": "2017-09-21T07:00:00Z",
+      "genreIds": [
+        "10032",
+        "38",
+        "9028",
+        "10029"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "In Scandinavia the whole period of Christmas, from the first Sunday in Advent to New Year's Day, is marked by festivals and celebrated in traditional but beautifully contemporary style. Hygge, the Danish word for cosiness, is about being inside with candles, great comfort food and lots of cakes and sweets. The first week of December is baking week – enough has to be made to last the whole Christmas period. Jars of decorated cookies, gingerbread houses and clogs filled with little presents rub shoulders with simple wreaths, trees and tables decorated with white candles and fresh greenery. Brunches, cocktail and tea parties, lunches and dinners are celebrated with a mixture of traditional goodies and delicious modern recipes. Duck and pork rule on Christmas Eve, fish, ham and seasonal vegetables on Christmas Day. Sweets, biscuits, puddings and other treats abound – all washed down with gluwein and fruity cocktails.<br /><br /> In this glorious book, illustrated with evocative photographs, Trine Hahnemann provides a cornucopia of 70 Christmas recipes showing us how we, too, can decorate our homes and make delicious dishes to celebrate Christmas the Scandinavian way.",
+      "formattedPrice": "$0.99",
+      "country": "USA"
+    }
+  ]
+}

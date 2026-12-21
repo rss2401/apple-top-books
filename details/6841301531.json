@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1989-02-10T08:00:00Z",
+      "trackId": 6841301531,
+      "trackName": "ジョジョの奇妙な冒険 8",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】ジョジョとシーザーは復活を遂げた「柱の男」、ワムウ、エシディシ、カーズと対峙する。しかし、圧倒的な実力差を前にジョジョは口先でワムウを騙して逃亡を図るが、逆に「死の結婚指輪」を体に埋め込まれる! 指輪の毒から生き延びるには3人を倒すしかないジョジョは、シーザーの波紋の師、リサリサの下で修業に励む! 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 8』を底本としています】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-8/id6841301531?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/69/ec/3569ec99-7e48-29de-388f-018a873522be/08X10000000075426700.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/69/ec/3569ec99-7e48-29de-388f-018a873522be/08X10000000075426700.jpg/100x100bb.jpg",
+      "trackCensoredName": "ジョジョの奇妙な冒険 8",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "country": "JPN"
+    }
+  ]
+}

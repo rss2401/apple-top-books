@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        318952872,
+        360300031
+      ],
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Krimis und Thriller"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-19T08:00:00Z",
+      "trackId": 6849371596,
+      "trackName": "Western 4er Sammelband: Outlaws und Coltritter",
+      "genreIds": [
+        "9031",
+        "38",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Western 4er Sammelband: Outlaws und Coltritter\n\nvon Alfred Bekker, Neal Chadwick\n\n\n\nDieser Band enthält folgende Western:\n\n\n\nvon NEAL CHADWICK:\n\n\n\nEin Requiem in Blei und Eisen: Western\n\n\n\nvon ALFRED BEKKER:\n\nDer Geächtete\n\nZum Sterben nach Sonora\n\nEntscheidung in Nogales\n\n\n\nJeff Kane blinzelte gegen die aufgehende Sonne. Der großgewachsene Mann hatte sein Nachtlager aufgeräumt und trank den letzten Rest Kaffee aus seiner Blechtasse. Irgendwo hinter dem Horizont musste San Antonio liegen. Ein halber Tagesritt, so schätzte er. Fünf lange Jahre war es her seit er das letzte Mal im Südwesten von Texas gewesen war. Fünf Jahre – und in vier davon war er Soldat in der Armee des Nordens gewesen. Jetzt kam er zurück in ein Land, das ihn dafür hassen würde, dass er auf der falschen Seite gekämpft hatte.\n\nAber Kane hatte seine Gründe gehabt.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7d/2b/6e/7d2b6ea5-5d93-2d83-e316-6fba9bc46518/9783757254537.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7d/2b/6e/7d2b6ea5-5d93-2d83-e316-6fba9bc46518/9783757254537.jpg/100x100bb.jpg",
+      "trackCensoredName": "Western 4er Sammelband: Outlaws und Coltritter",
+      "artistViewUrl": "https://books.apple.com/de/artist/alfred-bekker-neal-chadwick/318952872?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/western-4er-sammelband-outlaws-und-coltritter/id6849371596?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 318952872,
+      "artistName": "Alfred Bekker & Neal Chadwick",
+      "country": "DEU"
+    }
+  ]
+}

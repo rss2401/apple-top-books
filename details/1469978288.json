@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "In Five Years",
+      "artistViewUrl": "https://books.apple.com/us/artist/rebecca-serle/449566163?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/in-five-years/id1469978288?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cc/5b/5e/cc5b5e26-fb1e-8c94-53ee-af514f1e61e8/9781982137465.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cc/5b/5e/cc5b5e26-fb1e-8c94-53ee-af514f1e61e8/9781982137465.jpg/100x100bb.jpg",
+      "artistIds": [
+        449566163
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Family Fiction & Literature"
+      ],
+      "artistId": 449566163,
+      "artistName": "Rebecca Serle",
+      "price": 2.99,
+      "trackId": 1469978288,
+      "trackName": "In Five Years",
+      "releaseDate": "2020-03-10T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>A <i>NEW YORK TIMES </i>BESTSELLER<br /><br /> A <i>Good Morning America</i>, <i>FabFitFun</i>, and <i>Marie Claire </i>Book Club Pick<br /><br /> “<i>In Five Years </i>is as clever as it is moving, the rare read-in-one-sitting novel you won’t forget.” —Chloe Benjamin, <i>New York Times </i>bestselling author of <i>The Immortalists </i><br /><br /> Perfect for fans of <i>Me Before You</i> and <i>One Day</i>—a modern classic and powerful love story following an ambitious lawyer who experiences an astonishing vision that could change her life forever.</b><br /><br /><i>Where do you see yourself in five years?</i><br /><br /> Dannie Kohan lives her life by the numbers.<br /><br /> She is nothing like her lifelong best friend—the wild, whimsical, believes-in-fate Bella. Her meticulous planning seems to have paid off after she nails the most important job interview of her career and accepts her boyfriend’s marriage proposal in one fell swoop, falling asleep completely content.<br /><br /> But when she awakens, she’s suddenly in a different apartment, with a different ring on her finger, and beside a very different man. Dannie spends one hour exactly five years in the future before she wakes again in her own home on the brink of midnight—but it is one hour she cannot shake. <i>In Five Years </i>is an unforgettable love story, but it is not the one you’re expecting.",
+      "formattedPrice": "$2.99",
+      "averageUserRating": 4,
+      "userRatingCount": 7142,
+      "country": "USA"
+    }
+  ]
+}

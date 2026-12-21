@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        14907223
+      ],
+      "artistId": 14907223,
+      "artistName": "Jodi Picoult",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Literary Fiction"
+      ],
+      "price": 1.99,
+      "releaseDate": "2014-10-14T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b><b><b>#1&#xa0;<i>NEW YORK TIMES</i>&#xa0;BESTSELLER •&#xa0;A deeply moving, gripping, and intelligent page-turner about a daughter’s search for her mother,&#xa0;<i>Leaving Time</i>&#xa0;is Jodi Picoult at the height of her powers.</b><br /></b><br />Includes the novella <i>Larger Than Life<br /></i></b><br />Throughout her blockbuster career, Jodi Picoult has seamlessly blended nuanced characters, riveting plots, and rich prose, brilliantly creating stories that “not only provoke the mind but touch the flawed souls in all of us” (<i>The Boston Globe</i>).&#xa0;Now, in&#xa0;<i>Leaving Time,</i>&#xa0;she has delivered a book unlike anything she’s written before.<br /><br /> For more than a decade, Jenna Metcalf has never stopped thinking about her mother, Alice, who mysteriously disappeared in the wake of a tragic accident. Refusing to believe she was abandoned, Jenna searches for her mother regularly online and pores over the pages of Alice’s old journals. A scientist who studied grief among elephants, Alice wrote mostly of her research among the animals she loved, yet Jenna hopes the entries will provide a clue to her mother’s whereabouts.<br /><br /> Desperate to find the truth, Jenna enlists two unlikely allies in her quest: Serenity Jones, a psychic who rose to fame finding missing persons, only to later doubt her gifts, and Virgil Stanhope, the jaded private detective who’d originally investigated Alice’s case along with the strange, possibly linked death of one of her colleagues. As the three work together to uncover what happened to Alice, they realize that in asking hard questions, they’ll have to face even harder answers.<br /><br /> As Jenna’s memories dovetail with the events in her mother’s journals, the story races to a mesmerizing finish.<b><b><br /></b><br />Praise for <i>Leaving Time</i></b><br /><br />“Piercing and uplifting . . . a smart, accessible yarn with a suspenseful puzzle at its core.”<b>—<i>The Boston Globe</i></b><br /><br /> “Poignant . . . an entertaining tale about parental love, friendship, loss.”<b>—<i>The Washington Post</i></b><br /><br /> “A riveting drama.”<b>—<i>Us Weekly</i></b><br /><br /> “[A] moving tale.”<b>—<i>People</i></b><br /><br /> “A fast-paced, surprise-ending mystery.”<b>—<i>USA Today</i></b><br /><br /> “In Jenna, [Jodi] Picoult has created an unforgettable character who will easily endear herself to each and every reader. . . . <i>Leaving Time</i> may be her finest work yet.”<b>—<i>Bookreporter</i></b><br /><br /> “[A] captivating and emotional story.”<b>—<i>BookPage</i></b>",
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "Leaving Time (with bonus novella Larger Than Life)",
+      "artistViewUrl": "https://books.apple.com/us/artist/jodi-picoult/14907223?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/leaving-time-with-bonus-novella-larger-than-life/id801516886?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/ff/52/31ff5234-d851-1b17-e11a-7f09c3f4f9d5/9780345544933.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/ff/52/31ff5234-d851-1b17-e11a-7f09c3f4f9d5/9780345544933.d.jpg/100x100bb.jpg",
+      "trackId": 801516886,
+      "trackName": "Leaving Time (with bonus novella Larger Than Life)",
+      "averageUserRating": 4.5,
+      "userRatingCount": 2254,
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        797245578
+      ],
+      "artistId": 797245578,
+      "artistName": "Pamela M. Kelley",
+      "genres": [
+        "Holiday Romance",
+        "Books",
+        "Romance",
+        "Fiction & Literature"
+      ],
+      "price": 1.99,
+      "releaseDate": "2024-09-24T07:00:00Z",
+      "genreIds": [
+        "11231",
+        "38",
+        "9003",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Explore this delightfully cozy and joyful novel of second chances at the most wonderful time of the year, from <i>USA Today </i>bestselling author Pamela Kelley.<br /></b><br />A feel-good novel as delightful and comforting as a cup of hot chocolate on a cold winter’s night, <i>The Christmas Inn</i> is bestselling author Pamela Kelley’s most heartwarming and magical book yet.<br /><br />Riley Sanders didn’t plan on losing her job as a content marketing manager right before Christmas. When she calls her sister Amy to vent, she learns that their mother has broken her leg and could really use some help at the inn. Riley decides to head home to the inn, nestled along the shores of Cape Cod, in time for the Christmas rush. She is happy to help and needs something to distract her as mistletoe is hung and snowflakes begin to fall.<br /><br />When she gets there, she not only finds delicious cookies and a crackling fire to lift her spirits, but also the sense of family she’s been missing all along. There’s Franny, a woman who has just lost her sister and has four unopened letters from her that she plans to use to open her up to new experiences on the Cape. And there’s Aidan, her high school sweetheart, now a widower, who is staying at the inn with his nine year-old son, Luke. What begins as a quick stay over the holidays to help her mom turns into something that means much more—a second chance at romance, a deeper sense of found family, and all the joy and wonder that comes with Christmastime on Cape Cod.",
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "The Christmas Inn",
+      "artistViewUrl": "https://books.apple.com/us/artist/pamela-m-kelley/797245578?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-christmas-inn/id6477787616?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/6c/47/a5/6c47a5a5-09d1-157e-a6d7-c4def0ea144c/9781250283627.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/6c/47/a5/6c47a5a5-09d1-157e-a6d7-c4def0ea144c/9781250283627.jpg/100x100bb.jpg",
+      "trackId": 6477787616,
+      "trackName": "The Christmas Inn",
+      "averageUserRating": 4.5,
+      "userRatingCount": 106,
+      "country": "USA"
+    }
+  ]
+}

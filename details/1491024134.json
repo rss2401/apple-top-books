@@ -1,0 +1,54 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        79592062
+      ],
+      "artistId": 79592062,
+      "artistName": "Sherryl Woods",
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "Military Romance",
+        "Nonfiction",
+        "Social Science",
+        "Society",
+        "New Adult Romance",
+        "Family & Relationships"
+      ],
+      "price": 7.99,
+      "releaseDate": "2020-02-10T08:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9031",
+        "11050",
+        "11233",
+        "9002",
+        "10120",
+        "11076",
+        "11040",
+        "10038"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "From the author of Feels Like Family, a Netflix Book Club Pick!<br /><br />#1 New York Times bestselling author Sherryl Woods brings readers the first chapter in the classic tales of the Devaneys…brothers torn apart in childhood, reunited by love. Previously published in The Devaney Brothers: Ryan and Sean.<br /><br />Abandoned by his parents and separated from his brothers, Ryan Devaney doesn’t believe in love. Until Maggie O’Brien storms into his Irish pub and her bright smile and tender touch make him reconsider. The beautiful redhead warms his frozen spirit and awakens forgotten dreams—like the desire to search for his long-lost brothers. Will he dare to believe there’s a place for them in happily-ever-after?<br /><br />The Devaneys<br /><br />Book One: Ryan’s Place<br /><br />Book Two: Sean’s Reckoning<br /><br />Book Three: Michael’s Discovery<br /><br />Book Four: Patrick’s Destiny<br /><br />Book Five: Daniel’s Desire",
+      "formattedPrice": "$7.99",
+      "trackCensoredName": "Ryan's Place",
+      "artistViewUrl": "https://books.apple.com/us/artist/sherryl-woods/79592062?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/ryans-place/id1491024134?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/73/dc/06/73dc06c3-1729-7c21-93f0-7f2503c1454b/9781488076619.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/73/dc/06/73dc06c3-1729-7c21-93f0-7f2503c1454b/9781488076619.jpg/100x100bb.jpg",
+      "trackId": 1491024134,
+      "trackName": "Ryan's Place",
+      "averageUserRating": 4.5,
+      "userRatingCount": 20,
+      "country": "USA"
+    }
+  ]
+}

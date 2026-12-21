@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Die a Stranger",
+      "artistViewUrl": "https://books.apple.com/us/artist/steve-hamilton/296424045?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/die-a-stranger/id6755739729?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/ac/f6/07acf6a0-5cc2-4081-dbbd-471f2568f89e/1063047227.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/ac/f6/07acf6a0-5cc2-4081-dbbd-471f2568f89e/1063047227.jpg/100x100bb.jpg",
+      "artistIds": [
+        296424045
+      ],
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books"
+      ],
+      "artistId": 296424045,
+      "artistName": "Steve Hamilton",
+      "price": 0.99,
+      "trackId": 6755739729,
+      "trackName": "Die a Stranger",
+      "releaseDate": "2012-07-03T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>\"I'm often asked to recommend a detective series readers might have missed. This is it.\" ―Harlan Coben</b><br /><br /><b>Award-winning author Steve Hamilton's </b><i><b>Die A Stranger, </b></i><b>an instant </b><i><b>New York Times</b></i><b> bestseller, further cements his reputation as one of the best in the business.</b><br /><br />Late one night, a plane lands on a deserted airstrip. Five dead bodies are found there the next morning. And now Vinnie LeBlanc is missing.<br /><br />Vinnie is a member of the Ojibwa Indian tribe and he just might be Alex McKnight's best friend. So Alex can't help but be worried when he disappears. There's a deadly crime war creeping into Michigan's Upper Peninsula, and Alex never would have thought that his friend could be involved. But after an unexpected stranger arrives in town, Alex will soon find out that the stakes are higher than he ever could have imagined.<br /><br /><b>Praise for Steve Hamilton and the Alex McKnight novels:</b><br /><br />\"A proven master of suspense.\" ―Lee Child<br /><br />\"As original as any writer I've ever read . . .\" —Michael Connelly<br /><br />\"Already one of our best writers.\" ―Laura Lippman<br /><br />\"I really like his main character, Alex McKnight, and I'm ready to revisit Paradise, Michigan.\" ―James Patterson<br /><br />\"Whatever he writes, I'll read. Steve Hamilton' that good.\" —Don Winslow",
+      "formattedPrice": "$0.99",
+      "country": "USA"
+    }
+  ]
+}

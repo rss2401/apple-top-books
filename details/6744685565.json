@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        409273200
+      ],
+      "artistId": 409273200,
+      "artistName": "Blake Crouch",
+      "genres": [
+        "Science-fiction",
+        "Livres",
+        "SF et fantasy",
+        "Science‑fiction",
+        "SF et High‑tech"
+      ],
+      "trackId": 6744685565,
+      "trackName": "Récursion",
+      "releaseDate": "2025-05-21T07:00:00Z",
+      "genreIds": [
+        "10063",
+        "38",
+        "9020",
+        "10064",
+        "11007"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Enquêteur, Barry Sutton s’intéresse à une vague de suicides liée au syndrome des Faux Souvenirs, une maladie dont les victimes se remémorent une vie qu’elles n’ont jamais vécue. Neurologue travaillant sur la mémoire, Helena Smith est quant à elle recrutée par le richissime Marcus Slade pour développer un dispositif qui enregistre les souvenirs. Mais cette invention, censée aider à la lutte contre la maladie d’Alzheimer, fait peser sur la réalité elle-même un danger inouï...",
+      "formattedPrice": "4,49 €",
+      "trackCensoredName": "Récursion",
+      "artistViewUrl": "https://books.apple.com/fr/artist/blake-crouch/409273200?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/r%C3%A9cursion/id6744685565?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cc/94/c6/cc94c6a2-417b-b27e-24f7-470474f47309/9782290430217.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cc/94/c6/cc94c6a2-417b-b27e-24f7-470474f47309/9782290430217.jpg/100x100bb.jpg",
+      "price": 4.49,
+      "averageUserRating": 4,
+      "userRatingCount": 7,
+      "country": "FRA"
+    }
+  ]
+}

@@ -37,18 +37,11 @@
       "artistIds": [
         20883864
       ],
-      "formattedPrice": "$14.99",
-      "artistId": 20883864,
-      "artistName": "Ann Patchett",
-      "genres": [
-        "Literary Fiction",
-        "Books",
-        "Fiction & Literature",
-        "Historical Fiction",
-        "Family Fiction & Literature"
-      ],
-      "price": 14.99,
       "releaseDate": "2026-06-02T07:00:00Z",
+      "artistId": 20883864,
+      "price": 14.99,
+      "trackId": 6753892862,
+      "trackName": "Whistler",
       "genreIds": [
         "10049",
         "38",
@@ -64,10 +57,17 @@
       "trackViewUrl": "https://books.apple.com/us/book/whistler/id6753892862?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x100bb.jpg",
-      "trackId": 6753892862,
-      "trackName": "Whistler",
+      "formattedPrice": "$14.99",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Historical Fiction",
+        "Family Fiction & Literature"
+      ],
+      "artistName": "Ann Patchett",
       "averageUserRating": 4.5,
-      "userRatingCount": 3337,
+      "userRatingCount": 3377,
       "country": "USA"
     }
   ]

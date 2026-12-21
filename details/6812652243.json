@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Grenzen in der Hundeerziehung",
+      "artistViewUrl": "https://books.apple.com/de/artist/maren-grote/1667806077?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/grenzen-in-der-hundeerziehung/id6812652243?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/a3/a6/d5a3a6ac-3271-2720-036d-ea11674ba328/1067950277.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/a3/a6/d5a3a6ac-3271-2720-036d-ea11674ba328/1067950277.jpg/100x100bb.jpg",
+      "artistIds": [
+        1667806077
+      ],
+      "artistId": 1667806077,
+      "artistName": "Maren Grote",
+      "genres": [
+        "Haustiere",
+        "Bücher",
+        "Lifestyle und Wohnen"
+      ],
+      "price": 21.99,
+      "genreIds": [
+        "10090",
+        "38",
+        "9024"
+      ],
+      "releaseDate": "2026-12-21T08:00:00Z",
+      "trackId": 6812652243,
+      "trackName": "Grenzen in der Hundeerziehung",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Wie viel Führung braucht ein Hund – und wie lassen sich Grenzen fair und verständlich setzen? Maren Grote erklärt, was bei diesem Thema wirklich wichtig ist. Das Buch gibt wertvolle Hilfestellung, erläutert die theoretischen Grundlagen und beantwortet Fragen, wie Grenzen überhaupt fair eingesetzt werden können und wie der Hund sie verstehen und umsetzen kann. Neben umfassenden Erklärungen zum Umgang mit Verboten und dem angemessenen Durchsetzen von Regeln im Zusammenleben beinhaltet es Tests und Selbstreflexionsbögen. Ein Buch, das alle lesen sollten, die mit Hunden zusammenleben und arbeiten.",
+      "formattedPrice": "21,99 €",
+      "country": "DEU"
+    }
+  ]
+}

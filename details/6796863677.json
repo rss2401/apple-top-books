@@ -19,17 +19,17 @@
       ],
       "price": 14.99,
       "trackId": 6796863677,
-      "trackName": "Morsures",
       "releaseDate": "2026-10-28T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Maxime Chattam joue avec le lecteur comme un requin avec sa proie. </b>Lire Magazine<br /><br /><b>L'auteur [...] concilie avec brio codes littéraires anglo-saxons et patrimoine français - ici, la Bretagne.</b> L'Express<br /><br /><b>Une paisible station balnéaire bretonne </b><br /><br /><b>Un grand requin blanc qui sème la panique </b><br /><br /><b>Des ados fascinés par un vieux grimoire ésotérique </b><br /><br /><b>Et un enquêteur isolé qui refuse de croire aux évidences…</b><br /><br />Avec ce thriller haletant sur fond de biologie marine et de légendes, hommage aux <i>Dents de la mer </i>et à l’esprit d’aventure des <i>Goonies</i>, Maxime Chattam harponne le lecteur et continue de nous surprendre.",
+      "trackName": "Morsures",
       "genreIds": [
         "9032",
         "38"
       ],
-      "kind": "ebook",
-      "currency": "EUR",
-      "description": "<b>Maxime Chattam joue avec le lecteur comme un requin avec sa proie. </b>Lire Magazine<br /><br /><b>L'auteur [...] concilie avec brio codes littéraires anglo-saxons et patrimoine français - ici, la Bretagne.</b> L'Express<br /><br /><b>Une paisible station balnéaire bretonne </b><br /><br /><b>Un grand requin blanc qui sème la panique </b><br /><br /><b>Des ados fascinés par un vieux grimoire ésotérique </b><br /><br /><b>Et un enquêteur isolé qui refuse de croire aux évidences…</b><br /><br />Avec ce thriller haletant sur fond de biologie marine et de légendes, hommage aux <i>Dents de la mer </i>et à l’esprit d’aventure des <i>Goonies</i>, Maxime Chattam harponne le lecteur et continue de nous surprendre.",
       "averageUserRating": 4,
-      "userRatingCount": 25,
+      "userRatingCount": 30,
       "country": "FRA"
     }
   ]

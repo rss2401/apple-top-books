@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1741280683
+      ],
+      "trackCensoredName": "Bloom T12",
+      "artistViewUrl": "https://books.apple.com/fr/artist/saka-mikami/1741280683?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/bloom-t12/id6788696970?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/17/73/54177346-db8f-9b57-e83b-1996fab640a9/9782384967186-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/17/73/54177346-db8f-9b57-e83b-1996fab640a9/9782384967186-001-x.jpeg/100x100bb.jpg",
+      "artistName": "Saka Mikami",
+      "artistId": 1741280683,
+      "genres": [
+        "Manga",
+        "Livres",
+        "BD et mangas"
+      ],
+      "trackName": "Bloom T12",
+      "releaseDate": "2026-09-16T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Rintarô Tsumugi, un élève au lycée public&#xa0; pour garçons de Chidori réputé n’accueillir&#xa0; que des cancres, est tombé amoureux&#xa0; de Kaoruko Waguri, qui fréquente un&#xa0; établissement pour filles de bonne famille,&#xa0; Kikyô. Plusieurs mois ont passé depuis le&#xa0; début de leur relation, l'hiver s’est installé&#xa0; et le deuxième trimestre touche à sa fin.&#xa0; Prenant son courage à deux mains, Rintarô&#xa0; a enfin réussi à avouer à Kaoruko combien&#xa0; il la trouve mignonne. Jour après jour,&#xa0; leurs liens se renforcent et leurs sentiments&#xa0; gagnent en intensité. Mais alors qu’ils&#xa0; rentrent ensemble un soir, les amoureux sont&#xa0; loin de se douter qu’un regard les observe&#xa0; dans l’ombre. Une ancienne camarade&#xa0; de collège de Rintarô, autrefois éprise de<br />lui, l’a reconnu dans la rue… Pourrait-elle&#xa0; venir bouleverser leur couple ?<br />Roméo et Juliette moderne,&#xa0; référence incontournable au Japon,&#xa0; Bloom&#xa0; est une vraie pépite de&#xa0; comédie et d’émotions !",
+      "formattedPrice": "4,49 €",
+      "trackId": 6788696970,
+      "price": 4.49,
+      "genreIds": [
+        "10016",
+        "38",
+        "9026"
+      ],
+      "country": "FRA"
+    }
+  ]
+}

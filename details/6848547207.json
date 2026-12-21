@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        318952872,
+        1811423632,
+        626749229,
+        366078247,
+        498853381,
+        285999567
+      ],
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6848547207,
+      "trackName": "9 Brandheiße Top Western im Sammelband Dezember 2026",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "9 Brandheiße Top Western im Sammelband Dezember 2026<br/>\n<br/>\nvon Alfred Bekker, Lee J. Slater, Pete Hackett, Thomas West, B.M.Bower, Timothy Stahl<br/>\n<br/>\nDieses Buch enthält folgende Romane:<br/>\n<br/>\nLee J. Slater: Die Rache der Verlorenen<br/>\n<br/>\nAlfred Bekker: Das heiße Spiel von Dorothy<br/>\n<br/>\nTimothy Stahl: In Devil Town ist die Hölle los<br/>\n<br/>\nThomas West: Die Indianerin<br/>\n<br/>\nPete Hackett: Mit ihnen kamen Hass und Tod<br/>\n<br/>\nPete Hackett: In den Händen des Satans<br/>\n<br/>\nAlfred Bekker: Dunkler Prediger<br/>\n<br/>\nAlfred Bekker: Grainger und das blutige Dutzend<br/>\n<br/>\nB.M.Bower: Die Flying U Ranch<br/>\n<br/>\n<br/>\n<br/>\nGrainger begegnet einer Bande von Halunken. Die Banditen haben es auf seinen Kopf abgesehen - nachdem er sich weigerte für sie zu arbeiten. Und dann ist da diese rothaarige, sündhaft schöne Frau, die es aus ganz anderen Gründen auf Grainger abgesehen hat...",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/15/56/76/155676b5-d5d5-fb95-9bc7-5bf4716d84ac/1070832173.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/15/56/76/155676b5-d5d5-fb95-9bc7-5bf4716d84ac/1070832173.jpg/100x100bb.jpg",
+      "trackCensoredName": "9 Brandheiße Top Western im Sammelband Dezember 2026",
+      "artistViewUrl": "https://books.apple.com/de/artist/alfred-bekker-lee-j-slater-pete-hackett-b-m-bower-thomas/318952872?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/9-brandhei%C3%9Fe-top-western-im-sammelband-dezember-2026/id6848547207?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 318952872,
+      "artistName": "Alfred Bekker, Lee J. Slater, Pete Hackett, B. M. Bower, Thomas West & Timothy Stahl",
+      "country": "DEU"
+    }
+  ]
+}

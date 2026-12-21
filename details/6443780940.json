@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        944758742
+      ],
+      "artistId": 944758742,
+      "artistName": "Ruth Ware",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "price": 2.99,
+      "releaseDate": "2023-06-20T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b><i>New York Times </i></b><b>bestselling author Ruth Ware proves that she is the “new Agatha Christie” (<i>Air Mail</i>) with this adrenaline-fueled thriller about a woman in a race to clear her name and find her husband’s murderer.</b><br /><br />Hired by companies to break into buildings and hack security systems, Jack and her husband, Gabe, are the best penetration specialists in the business. But after a routine assignment goes horribly wrong, Jack arrives home to find her husband dead. To add to her despair, the police are closing in on their suspect—her.<br /><br /> Suddenly on the run and quickly running out of options, Jack must decide who she can trust as she circles closer to the real killer in this unputdownable and heart-pounding mystery that combines <i>Mr. and Mrs. Smith</i> with <i>The Fugitive</i> from an author whose “propulsive prose keeps readers on the hook and refuses to let anyone off until all has been revealed” (<i>Shelf Awareness</i>).",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "Zero Days",
+      "artistViewUrl": "https://books.apple.com/us/artist/ruth-ware/944758742?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/zero-days/id6443780940?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c3/5e/00/c35e00f6-e8d0-778c-4f55-c8c960cb6579/9781982155315.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c3/5e/00/c35e00f6-e8d0-778c-4f55-c8c960cb6579/9781982155315.jpg/100x100bb.jpg",
+      "trackId": 6443780940,
+      "trackName": "Zero Days",
+      "averageUserRating": 4,
+      "userRatingCount": 810,
+      "country": "USA"
+    }
+  ]
+}

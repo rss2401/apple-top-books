@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/62/70/16/62701613-e054-760d-b798-35dbeeed074a/08X10000000075429800.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/62/70/16/62701613-e054-760d-b798-35dbeeed074a/08X10000000075429800.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackCensoredName": "ジョジョの奇妙な冒険 39",
+      "formattedPrice": "¥100",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-39/id6841335502?uo=4",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1994-11-04T08:00:00Z",
+      "trackName": "ジョジョの奇妙な冒険 39",
+      "trackId": 6841335502,
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】殺人鬼・吉良の正体に迫った承太郎だが、そのスタンド「キラークイーン」の攻撃から康一をかばい重傷を負う。だが、進化した康一のスタンド、「エコーズ」の力で逆に追い詰められた吉良本人が、ついにその姿を現す。圧倒的な攻撃力を誇る「キラークイーン」に立ち向かう康一のもとに、仗助は間に合うのか!? 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 39』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

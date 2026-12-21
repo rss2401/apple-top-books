@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Rabbit Rabbit",
+      "artistViewUrl": "https://books.apple.com/us/artist/jennifer-e-smith/358483732?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/rabbit-rabbit/id6762079623?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/80/32/7480323d-46dc-b52f-5c50-094964f099e5/9798217375202.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/80/32/7480323d-46dc-b52f-5c50-094964f099e5/9798217375202.d.jpg/100x100bb.jpg",
+      "artistIds": [
+        358483732
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Literary Fiction"
+      ],
+      "artistId": 358483732,
+      "artistName": "Jennifer E. Smith",
+      "price": 13.99,
+      "trackId": 6762079623,
+      "trackName": "Rabbit Rabbit",
+      "releaseDate": "2026-12-15T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>“A breathless novel about beautiful, impossible love and a meditation on the inextricable nature of joy and grief.”—Emma Brodie, author of <i>Into the Blue</i></b><br /><br /><b>“I inhaled this novel—each glance, each goodbye, every single decision went straight to my heart.”—Annabel Monaghan, author of <i>Dolly All the Time</i></b><br /><br /><b>A “tantalizingly unpredictable romance” (<i>People,</i> Book of the Week) about what it means to chase the life—and love—of your dreams, from the bestselling author of <i>The Unsinkable Greta James</i></b> <br /><br /><i>A life-changing year. One month at a time.</i> <br /><br />As the clock counts down to midnight on New Year’s Eve, Billie—thirty-nine, single, an American film editor on a girls’ trip to Florence—makes a decision: This is the year she’s going to have a baby on her own. Less than an hour later, she meets Arthur—forty-four, single, a Scottish conservationist celebrating a friend’s stag party—who seems perfect, except for his conviction that kids are not for him.<br /><br />Over the next year, Billie finds herself pursuing both versions of her life, moving back and forth between visits to fertility clinics and romantic getaways around the world as she tries to figure out what she wants most. But as she approaches the inevitable fork in the road, she’ll discover that it’s not so easy to follow your heart when it’s pulling you in two very different directions.<br /><br />Full of Jennifer E. Smith’s signature heart and warmth, <i>Rabbit Rabbit</i> is a powerful romantic novel about paths not taken . . . and what happens when you meet the right person at the wrong time.",
+      "formattedPrice": "$13.99",
+      "averageUserRating": 5,
+      "userRatingCount": 7,
+      "country": "USA"
+    }
+  ]
+}

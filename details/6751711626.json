@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1507938667
+      ],
+      "artistId": 1507938667,
+      "artistName": "Eugénie Dielens",
+      "genres": [
+        "Romance",
+        "Livres",
+        "Jeunes adultes",
+        "Fiction pour jeunes adultes",
+        "Romance pour jeunes adultes"
+      ],
+      "trackId": 6751711626,
+      "trackName": "Shattered Dreams",
+      "releaseDate": "2024-09-12T07:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "11165",
+        "11177",
+        "11194"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Lors du match de hockey le plus important de sa carrière, Nola se blesse gravement et voit tous ses rêves se briser. Contrainte d’arrêter le sport pendant une durée indéterminé, elle se retrouve à devoir entrainer une équipe masculine universitaire alors qu’elle n’a qu’un objectif : retourner sur la glace. Mais son arrivée n’est pas bien vue de tous, surtout du capitaine qui pense qu’elle ne sera rien de plus qu’une distraction pour eux. Il compte bien lui faire savoir qu’elle n’est pas la bienvenue sans se douter de ce qu’elle a pu traverser. Au milieu de la compétition acharnée sur la glace, des rivalités naissantes et des drames personnels, l'amour et la passion pour le hockey se mêlent, mettant en jeu bien plus que la victoire...",
+      "formattedPrice": "7,99 €",
+      "trackCensoredName": "Shattered Dreams",
+      "artistViewUrl": "https://books.apple.com/fr/artist/eug%C3%A9nie-dielens/1507938667?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/shattered-dreams/id6751711626?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/64/5f/a6/645fa6dd-e6d8-fcb8-aec2-4b1d0e4b43cf/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/64/5f/a6/645fa6dd-e6d8-fcb8-aec2-4b1d0e4b43cf/cover.jpg/100x100bb.jpg",
+      "price": 7.99,
+      "averageUserRating": 3.5,
+      "userRatingCount": 5,
+      "country": "FRA"
+    }
+  ]
+}

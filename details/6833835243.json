@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1451836166
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1451836166,
+      "artistName": "Daniel Tappeiner",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Sachbücher",
+        "Wahre Kriminalfälle",
+        "Sozialwissenschaft",
+        "Gesellschaft"
+      ],
+      "price": 4.99,
+      "releaseDate": "2026-12-10T08:00:00Z",
+      "trackId": 6833835243,
+      "trackName": "Schwesterherz, lauf",
+      "genreIds": [
+        "9032",
+        "38",
+        "9002",
+        "10149",
+        "10120",
+        "11076"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Er war der Grund, warum ihre Schwester gestorben ist. Jetzt hat er es auf sie abgesehen …<br /><br /></b><br /><br />Vor einundzwanzig Jahren <b>überlebt Tamara </b>nur knapp dem gewaltvollen <b>Angriff</b> eines maskierten Mannes. Kurze Zeit später wird ein weiteres Mädchen ermordet. Der Mann wird nie gefasst. Tamara zerbricht an dem, was ihr angetan wurde und <b>nimmt sich das Leben.</b><br /><br />Heute arbeitet ihre <b>jüngere Schwester Lorena</b> als Psychologin. Sie ist Tamara wie aus dem Gesicht geschnitten. Doch als Lorena eine <b>geflüsterte Audiobotschaft</b> erhält, holt sie die Vergangenheit mit einem Mal ein:&#xa0;<br /><br />Es ist der Mann, der das Leben ihrer Schwester zerstört hat<b>. Und er ist hinter Lorena her.</b><br /><br />Gemeinsam mit dem Polizisten Dominico, einem ihrer Patienten, begibt sich Lorena auf die Suche nach Antworten. Doch je näher sie der Wahrheit kommt, desto mehr gerät ihr Leben ins Wanken. Und schon bald merkt sie, dass der <b>psychopathische Killer näher ist, als sie denkt.&#xa0;</b><br /><br />Und vielleicht hat er nie aufgehört, sie zu beobachten.<br />\n<br /><b>Sie hört die Stimme eines Mörders und die Erinnerungen holen sie wieder ein. Der düstere Thriller über menschliche Abgründe und psychologische Spannung ist für alle, die schlaflose Nächte mit nervenaufreibenden Geschichten verbringen wollen. Fans von Catherine Shepherd oder Sebastian Fitzek können sich auf pure Gänsehautmomente freuen.</b><br />\n<br /><i>Dies ist eine überarbeitete Neuauflage des bereits erschienenen Titels</i><b> </b>Mädchenseelen.<br /><br /><b>TROPES</b>:<br />Serienmörder<br />Privatdetektiv<br />Stalker<br />Psycho<br /><br /><b>Erste Leser:innenstimmen</b><br /><i>„Packend, beklemmend und unmöglich zur Seite zu legen!“</i><br /><i>„Dieser psychologische Thriller ist nichts für schwache Nerven, dafür unglaublich spannend und fesselnd.“</i><br /><i>„Für Fans von düsteren Spannungsromanen ist die Lektüre ein Muss!“</i><br /><i>„Kriminalthriller mit beeindruckenden Charakteren und schlüssiger Handlung.“</i>",
+      "trackCensoredName": "Schwesterherz, lauf",
+      "artistViewUrl": "https://books.apple.com/de/artist/daniel-tappeiner/1451836166?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/schwesterherz-lauf/id6833835243?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/25/b8/bc/25b8bc26-c9c3-43b0-37f5-c71b4eeafe14/9783694053217.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/25/b8/bc/25b8bc26-c9c3-43b0-37f5-c71b4eeafe14/9783694053217.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

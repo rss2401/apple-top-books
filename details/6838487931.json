@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "12,99 €",
+      "artistIds": [
+        6782938654
+      ],
+      "artistId": 6782938654,
+      "artistName": "Asht Thorn",
+      "trackId": 6838487931,
+      "trackName": "Départ avec un talent de rang SSS",
+      "genres": [
+        "Fantasy",
+        "Livres",
+        "SF et fantasy",
+        "Épopées fantasy"
+      ],
+      "price": 12.99,
+      "releaseDate": "2026-11-21T08:00:00Z",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11002"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Un coup du sort précipita Jonas Duroy dans un monde inconnu : une terre envahie de bêtes démoniaques, où des races monstrueuses régnaient sur tous les recoins, et où l’humanité ne survivait plus que d’un fil. Homme ordinaire, Jonas endurait une misère écrasante, broyé sous la botte des privilégiés, survivant tant bien que mal des maigres restes qu’il parvenait à glaner.<br /><br />À dix-huit ans, disait-on, tout être humain pouvait éveiller un talent et devenir un Éveillé redoutable — assez fort pour tenir tête aux hordes démoniaques, assez fort pour s’arracher à la misère. C’était l’unique chance pour Jonas de réécrire son destin.<br /><br />Pourtant, toutes les ressources de perfectionnement et tous les trésors d’éveil étaient prisonniers de la poigne de fer des maisons nobles.<br /><br />Jonas échoua lors de son éveil. Désespéré de ne pouvoir mettre la main sur ne serait-ce qu’une seule pierre d’éveil élémentaire, il joua sa vie et se lança dans un jeu de chasse mortel organisé par une faction noble.<br /><br />Il n’était qu’un jouet entre les mains des nobles, scruté et hué par la foule depuis les gradins de l’arène. Aux yeux de tous, il était mort d’avance.<br /><br />Mais nul ne s’y attendait. Sans crier gare, il éveilla un système de rang SSS : le Système de Multiplicateur Infini !<br /><br />Tuez un monstre. Récupérez votre récompense. Multiplicateur aléatoire : de x3 à x100 !<br /><br />[Loup redoutable tué. Vitalité +2. Système de Multiplicateur activé. Vitalité +200.]<br /><br />[Ours de Rage-Terrestre tué. Pierre d’éveil élémentaire de terre, rang F, obtenue. Système de Multiplicateur activé. Pierre d’éveil élémentaire de terre, rang S, obtenue.]<br /><br />[Spectre de flammes tué. Compétence acquise : Boule de feu. Système de Multiplicateur activé. Sort interdit débloqué : Incinération des Enfers.]<br /><br />…<br /><br />Des décennies plus tard, le chaos déchira le continent. Les Portes de l’Enfer s’ouvrirent grandes. Un Seigneur Démon imparable s’abattit sur le monde, et toute l’existence vacilla au bord de l’anéantissement.<br /><br />Mais ce qui attendit le Seigneur Démon, ce fut une grêle implacable de sorts interdits, décochés par Jonas.<br /><br />Le Seigneur Démon se tint la tête et s’enfuit dans une terreur panique.<br /><br />« On disait qu’il n’y avait plus de dieux dans ce monde ! Mais c’est qui ce gosse ? ! Faites-moi sortir d’ici — je retourne en Enfer… »<br /><br />Toutes les races, tous les empires, toutes les factions qui avaient été témoins de la scène s’inclinèrent en soumission devant Jonas.<br /><br />L’Empereur saint : « Seigneur Jonas, je vous cède la moitié des territoires de mon empire. Je ne demande rien d’autre que votre protection. »<br /><br />Le grand pontife de l’Église de Lumière : « Dieu existe bel et bien. Dès aujourd’hui, seigneur Jonas sera l’unique vrai dieu que notre Église vénère. »<br /><br />Le roi elfe : « Humain, je vous offre la main de ma fille en mariage. Tout ce que je demande en retour, c’est votre alliance. »",
+      "trackCensoredName": "Départ avec un talent de rang SSS",
+      "artistViewUrl": "https://books.apple.com/fr/artist/asht-thorn/6782938654?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/d%C3%A9part-avec-un-talent-de-rang-sss/id6838487931?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ca/c3/4e/cac34e95-abcb-9662-60f7-657886c864d7/6610001568634.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ca/c3/4e/cac34e95-abcb-9662-60f7-657886c864d7/6610001568634.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

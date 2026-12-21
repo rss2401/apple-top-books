@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1253472583,
+        1435753862,
+        918380904
+      ],
+      "artistId": 1253472583,
+      "artistName": "Lana, 南野海風 & Laruha",
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "releaseDate": "2026-12-22T08:00:00Z",
+      "trackId": 6843851274,
+      "trackName": "魔術師クノンは見えている 9",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "クノン、そして特級の生徒4人が身を削って研究した結果、『魔術を入れる箱』改め、『魔帯箱』の試作品を作ることに成功した。<br/>\nひとまず研究は一時停止させ、互いに「いつか必ず完成に近づける開発をする」ことを願いながら、別の探求に挑むことに……。<br/>\n<br/>\nと思った翌日、毎日通っている道を通って校舎に向かったのだが、その校舎が見当たらない。<br/>\n校舎があった場所は、なんと森になっていた。<br/>\n森、緑──。クノンは一人だけこの騒動の原因となりうる人物に心当たりがあった。<br/>\nそう、聖女の力を使って栽培を何よりも楽しんでいたレイエスだった。<br/>\n一方そのレイエスは、この騒動を引き起こしたことを謝るどころか、自分が育てた植物が大きく成長したことに感涙していた…。<br/>\n<br/>\n生徒や一般職員だけでは太刀打ちできないこの状況を打破するため、立ち上がったのは<br/>\nなんと、世界一の魔術師である、グレイ・ルーヴァだった──!?",
+      "trackCensoredName": "魔術師クノンは見えている 9",
+      "artistViewUrl": "https://books.apple.com/jp/artist/lana-%E5%8D%97%E9%87%8E%E6%B5%B7%E9%A2%A8-laruha/1253472583?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%AD%94%E8%A1%93%E5%B8%AB%E3%82%AF%E3%83%8E%E3%83%B3%E3%81%AF%E8%A6%8B%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B-9/id6843851274?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/55/fe/cf/55fecfbf-2452-d247-4a2f-f40b0c224fd8/04660685A26666400000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/55/fe/cf/55fecfbf-2452-d247-4a2f-f40b0c224fd8/04660685A26666400000.jpg/100x100bb.jpg",
+      "country": "JPN"
+    }
+  ]
+}

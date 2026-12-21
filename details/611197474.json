@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "0,99 €",
+      "artistIds": [
+        31470939
+      ],
+      "artistId": 31470939,
+      "artistName": "Friedrich Nietzsche",
+      "trackId": 611197474,
+      "trackName": "Le gai savoir",
+      "genres": [
+        "Philosophie",
+        "Livres",
+        "Essais et sciences humaines"
+      ],
+      "price": 0.99,
+      "releaseDate": "2013-03-01T08:00:00Z",
+      "genreIds": [
+        "10091",
+        "38",
+        "9002"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Le Gai Savoir est un ouvrage de Friedrich Nietzsche, publié en 1882, sous le titre original Die fröhliche Wissenschaft, la gaya scienza. Dans sa préface à la seconde édition, Nietzsche contextualise son projet : de ses provenances toutes de soupçons et de souffrances morales, faisant explicitement référence à une certaine appréhension de la psychologie en tant que libératrice des affres de la maladie, à l'antiquité grecque qu'il affectionne particulièrement pour ce que les Grecs anciens auraient été, de son avis philologique, « superficiels... par profondeurs ! », en passant par la conjecture que les personnes de sa trempe sont destinées à vivre une existence tragique, ressentie comme délivrance, par opposition « au troupeau », qui se nourrirait de certitudes satisfaites.<br /><br />\nNietzsche introduit son ouvrage avec la citation suivante:<br /><br /><i>J’habite ma propre demeure,<br />\nJamais je n’ai imité personne,<br />\nEt je me ris de tous les maîtres<br />\nQui ne se moquent pas d’eux-mêmes.</i><br /><br />\nÉcrit au-dessus de ma porte",
+      "trackCensoredName": "Le gai savoir",
+      "artistViewUrl": "https://books.apple.com/fr/artist/friedrich-nietzsche/31470939?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-gai-savoir/id611197474?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/89/23/79/8923794d-1741-329a-26e2-cf7fc1bd9efe/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/89/23/79/8923794d-1741-329a-26e2-cf7fc1bd9efe/cover.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 7,
+      "country": "FRA"
+    }
+  ]
+}

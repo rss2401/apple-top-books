@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "G. F. Unger 2407",
+      "artistViewUrl": "https://books.apple.com/de/artist/g-f-unger/609482092?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/g-f-unger-2407/id6834728679?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a0/cc/5c/a0cc5c35-2e17-a8a9-f96a-cccc228f1a45/9783819809989.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a0/cc/5c/a0cc5c35-2e17-a8a9-f96a-cccc228f1a45/9783819809989.jpg/100x100bb.jpg",
+      "artistIds": [
+        609482092
+      ],
+      "artistId": 609482092,
+      "artistName": "G. F. Unger",
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Historische Romane",
+        "Klassiker",
+        "Krimis und Thriller",
+        "Action und Abenteuer"
+      ],
+      "price": 2.49,
+      "genreIds": [
+        "9031",
+        "38",
+        "10047",
+        "10042",
+        "9032",
+        "10039"
+      ],
+      "releaseDate": "2026-12-19T08:00:00Z",
+      "trackId": 6834728679,
+      "trackName": "G. F. Unger 2407",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Logan Earp unternimmt erst gar nicht den Versuch, dem Sergeant den Pfeil aus der Brust zu ziehen. Er kniet nur neben dem Sterbenden nieder und lädt dabei seine beiden großen Colts nach. Währenddessen sieht er in Tom Shanes Augen und kommt zu der Erkenntnis, dass dieser »Drei-Winkel-Soldat« eigentlich ein prächtiger Bursche war und auch jetzt noch in seinen letzten Sekunden ein richtiger Mann ist.<br /><br />Tom Shane grinst ihn an. Obwohl er gleich tot sein wird, klingt seine Stimme ruhig.<br /><br />Und er sagt: »Nun, Bruderherz, jetzt habe ich es gleich hinter mir, nicht wahr? Um mich wird niemand trauern, und dieses Wissen macht es mir leicht. Gib es den Roten noch einmal ordentlich, Bruder. Und wenn du dich beeilst, dann holst du mich auf dem Weg ins Schattenreich bald ein. Ich werde langsam reiten.«<br /><br />Nach diesen Worten grinst der rothaarige Sergeant und bewegt leicht seine Hand. Dann ist er tot ...",
+      "formattedPrice": "2,49 €",
+      "country": "DEU"
+    }
+  ]
+}

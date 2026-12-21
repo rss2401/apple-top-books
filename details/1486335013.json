@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1274964819
+      ],
+      "genres": [
+        "Law",
+        "Books",
+        "Professional & Technical",
+        "Biography",
+        "Non-Fiction",
+        "True Crime",
+        "Reference",
+        "Study Aids"
+      ],
+      "price": 0.99,
+      "artistId": 1274964819,
+      "artistName": "The Secret Barrister",
+      "releaseDate": "2020-09-03T07:00:00Z",
+      "trackName": "Fake Law",
+      "trackId": 1486335013,
+      "genreIds": [
+        "10083",
+        "38",
+        "9029",
+        "9008",
+        "9002",
+        "10149",
+        "9033",
+        "10136"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The Secret Barrister's first novel, <i>The Cut Throat Trial</i>, is available now.<br />_____<br /><br />The Top Ten <i>Sunday Times</i> Bestseller<br />'A compelling, eye-opening read' </b>– <i>Daily Express</i><br /><b>'A powerful polemic' </b>– <i>The Sunday Times</i><br /><br /><b>The Secret Barrister returns to debunk the biggest legal lies of our time. Taking you from your own home to the halls of Westminster, this is the truth about justice in an age of fake law.</b><br /><br />– Did an illegal immigrant avoid deportation because he had a cat?<br />– Is the law on the side of the burglar who enters your home?<br />– Are unelected judges ‘enemies of the people’?<br /><br />Most of us think the law is only relevant to criminals, if we even think of it at all. But the law touches every area of our lives: from intimate family matters to the biggest issues in our society.<br /><br />Our unfamiliarity is dangerous because it makes us vulnerable to media spin, political lies and the kind of misinformation that frequently comes from loud-mouthed amateurs and those with vested interests. This 'fake law' allows the powerful and the ignorant to corrupt justice without our knowledge – worse, we risk letting them make us complicit.<br /><br /><b>Thankfully, The Secret Barrister is back to reveal the stupidity, malice and incompetence behind many of the biggest legal stories of recent years. In <i>Fake Law</i>, The Secret Barrister debunks the lies and builds a defence against the abuse of our law, our rights and our democracy that is as entertaining as it is vital.</b>",
+      "artistViewUrl": "https://books.apple.com/gb/artist/the-secret-barrister/1274964819?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/b1/e8/fa/b1e8fa41-3093-d5c0-8643-9ae919c93643/9781529009965.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/b1/e8/fa/b1e8fa41-3093-d5c0-8643-9ae919c93643/9781529009965.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackCensoredName": "Fake Law",
+      "trackViewUrl": "https://books.apple.com/gb/book/fake-law/id1486335013?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 42,
+      "country": "GBR"
+    }
+  ]
+}

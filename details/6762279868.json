@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        683267945
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 683267945,
+      "artistName": "Helen Phifer",
+      "genres": [
+        "Historische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Belletristik und Literatur",
+        "Familienbelletristik und Literatur"
+      ],
+      "price": 4.99,
+      "releaseDate": "2026-12-08T08:00:00Z",
+      "trackId": 6762279868,
+      "trackName": "Der geheime Buchladen",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein altes Geheimnis und eine Gabe, die über Leben und Tod entscheidet.</b>&#xa0;<br /><br />Salem, 1692: In einer Situation höchster Not versteckt die junge Isadora in einem verborgenen Buchladen ihre geheimen Gedanken. London, heute: Dora besitzt die Gabe, das Schicksal anderer in Düften zu lesen. Als ihre Tante sie nach Salem mitnimmt, um endlich das Geheimnis ihrer Herkunft zu enthüllen, ist Dora zunächst überglücklich. Doch was zunächst als harmlose Reise begann, wird bald zum Alptraum: Plötzlich schwebt der Mensch in Gefahr, der ihr mehr als alles andere in ihrem Leben bedeutet. Dora muss ein uraltes Erbe antreten und erkennt, welch mächtige Kraft den Frauen ihrer Familie innewohnt ...&#xa0;<br /> Helen Phifer erzählt fesselnd und emotional von historischer Magie, die bis in die Gegenwart reicht und von einer jungen Frau, die die verborgene Macht ihrer Vorfahren erkennt.",
+      "trackCensoredName": "Der geheime Buchladen",
+      "artistViewUrl": "https://books.apple.com/de/artist/helen-phifer/683267945?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/der-geheime-buchladen/id6762279868?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/72/d6/3572d6a8-06d9-b2ac-51bc-e30537818359/9783841241382.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/72/d6/3572d6a8-06d9-b2ac-51bc-e30537818359/9783841241382.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

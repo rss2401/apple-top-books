@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        3349749
+      ],
+      "artistId": 3349749,
+      "artistName": "Philip Pullman",
+      "trackId": 731095737,
+      "trackName": "Les royaumes du Nord",
+      "genres": [
+        "SF et fantasy",
+        "Livres",
+        "Jeunes adultes",
+        "Fiction pour jeunes adultes"
+      ],
+      "price": 4.99,
+      "releaseDate": "2013-10-21T07:00:00Z",
+      "genreIds": [
+        "9020",
+        "38",
+        "11165",
+        "11177"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "La jeune Lyra, élevée à Oxford au sein du prestigieux Jordan College, dans le monde austère des Érudits, mène entre ces vénérables murs une existence intrépide de sauvageonne, en compagnie de Roger, le marmiton. Depuis quelque temps, une invisible menace semble planer sur le monde connu, une mystérieuse Poussière qui tombe du ciel. Des expéditions sont organisées vers les régions lointaines et inhospitalières du Nord, d&#39;où semble venir le fléau. Existe-t-il un lien entre la Poussière et les nombreuses disparitions d&#39;enfants que leurs ravisseurs semblent conduire vers le Nord, pour leur faire subir, dit-on, d&#39;atroces mutilations? Quand Roger disparaît à son tour, Lyra n&#39;hésite pas à se lancer sur ses traces, aidée par le peuple des gitans… Un voyage vers le Grand Nord, périlleux et exaltant, qui lui apportera la révélation de ses extraordinaires pouvoirs et la conduira à la frontière d&#39;un autre monde.",
+      "trackCensoredName": "Les royaumes du Nord",
+      "artistViewUrl": "https://books.apple.com/fr/artist/philip-pullman/3349749?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-royaumes-du-nord/id731095737?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/a1/66/ad/a166ad9a-bf06-5832-bdbc-a66a9ed6dc98/9782075037662.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/a1/66/ad/a166ad9a-bf06-5832-bdbc-a66a9ed6dc98/9782075037662.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 63,
+      "country": "FRA"
+    }
+  ]
+}

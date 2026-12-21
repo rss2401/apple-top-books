@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        365482291
+      ],
+      "artistId": 365482291,
+      "artistName": "Kevin Roose",
+      "genres": [
+        "Computers & Internet",
+        "Books",
+        "Science & Nature",
+        "Professional & Technical",
+        "Engineering"
+      ],
+      "price": 16.99,
+      "releaseDate": "2026-10-06T07:00:00Z",
+      "genreIds": [
+        "9027",
+        "38",
+        "9019",
+        "9029",
+        "10137"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>AN INSTANT <i>NEW YORK TIMES </i>BESTSELLER</b><br /><b>One of <i>Publishers Weekly</i>'s Ten Best Books of the Year</b><br /><b>One of <i>Vanity Fair</i>'s 23 Best Books of 2026 | </b><b>A <i>Globe and Mail </i>Best Book of the Year<br /><br /></b><b>\"Exciting and brilliantly reported . . . Roose makes the technology understandable while also conveying the historic nature of a new world being born.\" —Walter Isaacson, author of <i>Elon Musk</i></b><br /><br /><b>\"[Kevin Roose] came out with the most important story in AI: how a few executives, and the relationships between them, somehow came to determine the future of everything.” </b><b>—David Pierce, <i>The Verge</i></b><br /><br /><b>This is the story of the twenty-first century’s Manhattan Project: the race to create artificial general intelligence.</b><br /><br />For the last decade, a handful of AI companies have been racing to build the most powerful technology in history: artificial general intelligence, or AGI—a computer system capable of outdoing humans at almost anything. Some of them hoped AGI would cure diseases and heal the planet. Others feared it could kill everyone on Earth. They decided to build it anyway.<br /><br />Kevin Roose’s <i>The AGI Chronicles</i> is the definitive, behind-the-scenes account of the trillion-dollar sprint to create AGI. Drawing on more than 150 interviews with insiders at OpenAI, Anthropic, and Google DeepMind, as well as unpublished company documents and research memos, Roose reconstructs the most consequential decade in tech history. He takes us inside the rooms where researchers watch large language models learn to talk, reason, and code at superhuman speed. He brings us to the White House, where top officials grapple with a technology that is improving too fast to understand, let alone regulate. He offers new details on the disagreements that led the founders of Anthropic to defect from OpenAI, and fresh reporting on Sam Altman’s dramatic firing—and equally dramatic reinstatement—as CEO. He gives us the inside story of Google’s frantic attempt to catch up to the AI frontier. And he ushers us into the San Francisco AI scene, where “accelerationists” in hacker houses and “doomers” at AI safety summits battle each other for supremacy.<br /><br />With reportorial rigor and page-turning suspense, <i>The AGI Chronicles </i>reveals the true story of the most high-stakes technological quest in human history—an audacious attempt to create a new, alien form of intelligence that could either save humanity or destroy it.",
+      "formattedPrice": "$16.99",
+      "trackCensoredName": "The AGI Chronicles",
+      "artistViewUrl": "https://books.apple.com/us/artist/kevin-roose/365482291?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-agi-chronicles/id6758016545?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/44/2f/cf/442fcf28-dd8d-5d96-8603-2a89674d5faf/9780374618766.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/44/2f/cf/442fcf28-dd8d-5d96-8603-2a89674d5faf/9780374618766.jpg/100x100bb.jpg",
+      "trackId": 6758016545,
+      "trackName": "The AGI Chronicles",
+      "averageUserRating": 5,
+      "userRatingCount": 47,
+      "country": "USA"
+    }
+  ]
+}

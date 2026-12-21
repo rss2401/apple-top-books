@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        607689371,
+        869335273,
+        1156319078
+      ],
+      "formattedPrice": "無料",
+      "genres": [
+        "マンガ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 0,
+      "releaseDate": "2019-09-12T07:00:00Z",
+      "trackId": 1478838580,
+      "trackName": "即死チートが最強すぎて、異世界のやつらがまるで相手にならないんですが。-ΑΩ- 3",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "不死VS即死。<br /><br />\n「支配者」のクラスメイト・橘裕樹を退けた夜霧。<br />\nだがその直後、ホテルの外へ出ると辺りはファンタジー世界に似つかわしくない<br />\nゾンビ達で溢れかえっていた――!! その裏では、夜霧の能力に目を付け始めた<br />\n賢者・レインの影が迫っており!?<br />\n「小説家になろう」発、異世界チートコメディコミカライズ、緊迫の第3巻!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%B4%8D%E9%83%BD%E8%8A%B1%E4%B8%B8-%E8%97%A4%E5%AD%9D%E5%89%9B%E5%BF%97-%E6%88%90%E7%80%AC%E3%81%A1%E3%81%95%E3%81%A8/607689371?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%8D%B3%E6%AD%BB%E3%83%81%E3%83%BC%E3%83%88%E3%81%8C%E6%9C%80%E5%BC%B7%E3%81%99%E3%81%8E%E3%81%A6-%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%84%E3%81%A4%E3%82%89%E3%81%8C%E3%81%BE%E3%82%8B%E3%81%A7%E7%9B%B8%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%81%8C-%CE%B1%CF%89-3/id1478838580?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/bc/c0/7d/bcc07dd1-10bf-0d6e-cbe3-e4c4eec026c6/JAMTV000000000000532.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/bc/c0/7d/bcc07dd1-10bf-0d6e-cbe3-e4c4eec026c6/JAMTV000000000000532.jpg/100x100bb.jpg",
+      "trackCensoredName": "即死チートが最強すぎて、異世界のやつらがまるで相手にならないんですが。-ΑΩ- 3",
+      "genreIds": [
+        "10016",
+        "38",
+        "9026",
+        "11341"
+      ],
+      "artistId": 607689371,
+      "artistName": "納都花丸, 藤孝剛志 & 成瀬ちさと",
+      "averageUserRating": 4,
+      "userRatingCount": 116,
+      "country": "JPN"
+    }
+  ]
+}

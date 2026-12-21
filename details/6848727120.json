@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        6848727138
+      ],
+      "genres": [
+        "Paranormale Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "artistName": "Livia Falkner",
+      "artistId": 6848727138,
+      "price": 0,
+      "genreIds": [
+        "10058",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6848727120,
+      "trackName": "Erwählt vom Milliardärs-Alpha",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Sie weigert sich, ihr Gutachten zu fälschen. Er erkennt in einer einzigen Sekunde, dass sie ihm gehört.Als die unabhängige Botanikerin Hannah Lindholm im zweiundfünfzigsten Stock des Donovan Towers ihr ökologisches Gutachten für ein abgelegenes Bergtal in den Nord-Kaskaden verteidigt, rechnet sie mit einem arroganten Bauleiter. Stattdessen betritt Gabriel Donovan den Raum: Milliardär, unnahbarer Herrscher über Donovan Timber &amp; Estates und heimlicher Alpha des Rudels von Alder Ridge.Bei der ersten flüchtigen Berührung friert Gabriel ein. Der Duft von wildem Honig und frischem Harz verrät seinem Wolf die unumstößliche Wahrheit: Diese stolze Menschenfrau ist seine einzige, schicksalsbestimmte Gefährtin.Um sie vor einem skrupellosen rivalisierenden Alpha zu schützen, bringt Gabriel Hannah in die verschneite Berglodge von Alder Ridge. Zwischen dampfenden Gewächshäusern, nächtlichen Schneestürmen und einem Geheimnis, das über Leben und Tod entscheidet, bröckelt Gabriels eiserne Zurückhaltung Stück für Stück.Was dich erwartet:• Milliardärs-Alpha und Fated Mates (Schicksalsgefährten)• Beschützerinstinkt und Forced Proximity in einer verschneiten Berglodge• Starke, unabhängige Heldin und tiefes Geheimnis ihrer Herkunft• Dual POV (Hannah und Gabriel)• Abgeschlossene Geschichte mit garantiertem Happy EndErwählt vom Milliardärs-Alpha ist Band 1 der Trilogie Die Donovan-Alphas. Alle Bände sind eigenständig lesbar, entfalten ihre volle Spannung jedoch in der richtigen Reihenfolge.Empfohlen für Leserinnen und Leser ab 18 Jahren.",
+      "trackCensoredName": "Erwählt vom Milliardärs-Alpha",
+      "artistViewUrl": "https://books.apple.com/de/artist/livia-falkner/6848727138?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/erw%C3%A4hlt-vom-milliard%C3%A4rs-alpha/id6848727120?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/3a/2a/f83a2a9f-43e2-16ce-cb9e-741892838a70/969e0749-042b-4650-9965-12a75d6e96bd_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/3a/2a/f83a2a9f-43e2-16ce-cb9e-741892838a70/969e0749-042b-4650-9965-12a75d6e96bd_cover_image.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

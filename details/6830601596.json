@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "3,99 €",
+      "artistIds": [
+        1734145425
+      ],
+      "artistId": 1734145425,
+      "artistName": "Alessa Steel",
+      "trackId": 6830601596,
+      "trackName": "Kazar: Mafia et Dark Romance",
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance"
+      ],
+      "price": 3.99,
+      "releaseDate": "2026-11-02T08:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>WREN</b><br /><br />La veille de Noël, j'étais seule à la tribune de St. Sophia's et j'ai regardé un homme mourir sur les marches, en contrebas.<br /><br />J'ai vu le visage de l'homme qui lui a tiré dessus.<br /><br />Il a vu le mien.<br /><br />Depuis quatre mois, je n'en ai parlé à personne. Je ferme ma porte à clé. Je donne des cours de piano aux enfants des voisins. Et quelqu'un dépose des choses sur mon piano pendant que je dors. Un gant que j'avais perdu. Une serrure neuve. Une carte qui dit <i>Ne chante pas le dimanche.</i><br /><br /><b>J'ai continué à chanter.</b><br /><br />Aujourd'hui, il y a une nouvelle carte. <i>Fais ton sac, ptichka.</i><br /><br />Et l'homme qui frappe à ma porte de derrière en pleine nuit est le plus jeune des frères Zorovsky. Celui qui s'assied au dernier banc. Celui que les gens évitent en changeant de trottoir.<br /><br /><b>Il ne demande pas.</b><br /><br /><b>KAZAR</b><br /><br />La nuit où mon père est mort, j'ai levé les yeux vers l'église et j'ai vu le visage blanc d'une fille à la fenêtre de la tribune.<br /><br />Elle a tout vu. Ça fait d'elle la seule chose entre ma famille et l'homme qui veut nous achever.<br /><br />Depuis, je la garde depuis l'ombre. Elle n'a jamais su mon nom.<br /><br />Aujourd'hui, je connais sur mon propre sang un secret qui pourrait faire brûler cette ville, et le prix à payer pour la garder en vie, c'est de laisser mes frères croire que je les ai trahis.<br /><br />Alors je vais l'emmener. De l'autre côté de Death's Door, sur l'île de ma mère, là où personne ne peut nous suivre.<br /><br /><b>Touchez-la, et vous découvrirez ce que je suis vraiment.</b><br /><br /><i>Ceci est le troisième tome de la série «&#xa0;The Zorovsky Brothers&#xa0;». Ordre de lecture&#xa0;:</i><br /><br /><i>Niko.</i><br /><br /><i>Artur.</i><br /><br /><i>Kazar.</i>",
+      "trackCensoredName": "Kazar: Mafia et Dark Romance",
+      "artistViewUrl": "https://books.apple.com/fr/artist/alessa-steel/1734145425?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/kazar-mafia-et-dark-romance/id6830601596?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a3/61/e9/a361e9e2-abcd-30c6-786d-ec5d8d643773/6610001514006.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a3/61/e9/a361e9e2-abcd-30c6-786d-ec5d8d643773/6610001514006.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

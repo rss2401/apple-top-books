@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1440705894
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/8c/9a/4e8c9a3f-b99c-7cf1-330d-c85e7fa2c21e/BT000111603902002001900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/8c/9a/4e8c9a3f-b99c-7cf1-330d-c85e7fa2c21e/BT000111603902002001900203.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%B3%A2%E5%88%87%E6%95%A6/1440705894?uo=4",
+      "trackCensoredName": "レッドブルー(20)",
+      "formattedPrice": "¥590",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%83%AC%E3%83%83%E3%83%89%E3%83%96%E3%83%AB%E3%83%BC-20/id6847094359?uo=4",
+      "artistId": 1440705894,
+      "artistName": "波切敦",
+      "genres": [
+        "スポーツ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "少年"
+      ],
+      "price": 590,
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackName": "レッドブルー(20)",
+      "trackId": 6847094359,
+      "genreIds": [
+        "50000087",
+        "38",
+        "9026",
+        "10016",
+        "11337"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "100万部突破、唯一無二のMMA復讐譚!<br /><br />織間圭VS鈴木青葉、タイトルマッチが遂に開幕!<br />無敗の絶対王者へ挑む、問題児グラップラー・・・<br />磨き上げてきた寝技は「地球最強」の格闘家にも通じるのか!?",
+      "country": "JPN"
+    }
+  ]
+}

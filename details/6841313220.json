@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "ジョジョの奇妙な冒険 19",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-19/id6841313220?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e7/a6/3b/e7a63ba7-311d-83fd-6b46-d9f5a642b3bb/08X10000000075427800.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e7/a6/3b/e7a63ba7-311d-83fd-6b46-d9f5a642b3bb/08X10000000075427800.jpg/100x100bb.jpg",
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1990-12-04T08:00:00Z",
+      "trackId": 6841313220,
+      "trackName": "ジョジョの奇妙な冒険 19",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】夢を操り襲ってくるスタンド「死神13」。夢の中でスタンド能力を発揮できずに危機に陥るジョジョたちだったが、敵の正体が赤ん坊だと気づいていた花京院が撃破する! そして、エジプトへ向け紅海を横断中にジョセフは「ある人物」に会うために小島に立ち寄る。そこにはアヴドゥルの父親が暮らしていて… 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 19』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

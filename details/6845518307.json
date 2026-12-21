@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1472733131
+      ],
+      "artistId": 1472733131,
+      "artistName": "四方山貴史",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "青年",
+        "異世界"
+      ],
+      "price": 720,
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6845518307,
+      "trackName": "終の退魔師 ―エンダーガイスター―<無修正ver.>(28)",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016",
+        "11338",
+        "11345"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「お前の為にもここで消してやるよ」<br /><br />アキラ達の前に次々と現れた新たな刺客。<br />それぞれが戦いに身を投じる中、アキラの前に立ち塞がったのは彼の師匠だった。<br /><br />魔人の力を手に入れ、老龍すら倒したアキラに対し、<br />師匠が手にした武器は「スリッパ」。<br /><br />突如始まった師弟対決の行方やいかに…<br />そして敵対する師匠・ナディンの目的とは?<br /><br />想像を絶する師弟対決、そして仲間達の超次元バトルが始まる!",
+      "trackCensoredName": "終の退魔師 ―エンダーガイスター―<無修正ver.>(28)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%9B%9B%E6%96%B9%E5%B1%B1%E8%B2%B4%E5%8F%B2/1472733131?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E7%B5%82%E3%81%AE%E9%80%80%E9%AD%94%E5%B8%AB-%E3%82%A8%E3%83%B3%E3%83%80%E3%83%BC%E3%82%AC%E3%82%A4%E3%82%B9%E3%82%BF%E3%83%BC-%E7%84%A1%E4%BF%AE%E6%AD%A3ver-28/id6845518307?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/16/e6/bb/16e6bbb7-3db4-6611-aeda-199e3a67b1bc/BT000072661102802801900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/16/e6/bb/16e6bbb7-3db4-6611-aeda-199e3a67b1bc/BT000072661102802801900203.jpg/100x100bb.jpg",
+      "formattedPrice": "¥720",
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "ジョジョの奇妙な冒険 9",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-9/id6841302619?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/e8/e1/bce8e185-59a6-6472-9c06-72c1fb0a755e/08X10000000075426800.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/e8/e1/bce8e185-59a6-6472-9c06-72c1fb0a755e/08X10000000075426800.jpg/100x100bb.jpg",
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1989-04-10T07:00:00Z",
+      "trackId": 6841302619,
+      "trackName": "ジョジョの奇妙な冒険 9",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】厳しい修業の最終試験の地でジョジョを待っていたのは、「柱の男」が真の究極生物になるために必要な「エイジャの赤石」をリサリサが持っていることに気付いたエシディシだった! 機転を利かせてエシディシに勝利したジョジョだが、エシディシの残骸に操られた少女の手で「エイジャの赤石」はスイスに送られてしまうッ!! 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 9』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

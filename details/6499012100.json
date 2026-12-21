@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        380128356,
+        491553968
+      ],
+      "formattedPrice": "11,99 €",
+      "artistId": 380128356,
+      "artistName": "Elle Kennedy & Silvia Gleißner",
+      "genres": [
+        "New Adult-Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane",
+        "Belletristik und Literatur"
+      ],
+      "price": 11.99,
+      "releaseDate": "2024-08-30T07:00:00Z",
+      "trackId": 6499012100,
+      "trackName": "The Graham Effect",
+      "genreIds": [
+        "11040",
+        "38",
+        "9003",
+        "10057",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Zwei Hockeytalente und ein Deal, der alles verändert<br /><br />Gigi Graham hat drei Ziele: sich für die Eishockeynationalmannschaft der Frauen qualifizieren, olympisches Gold gewinnen und aus dem Schatten ihres berühmten Vaters treten, der eine Hockeylegende ist. Dafür braucht Gigi Hilfe von Luke Ryder. Der neue Co-Kapitän des Hockeyteams musste mit seiner Mannschaft an die rivalisierende Briar University wechseln. Da Luke es geschafft hat, sich bei Gigis Vater in die Nesseln zu setzen, erklärt er sich bereit, Gigi zu helfen, in die Nationalmannschaft zu kommen, wenn sie bei ihrem Dad ein gutes Wort für ihn einlegt. Und obwohl die beiden ihre Beziehung professionell halten wollen, wird die knisternde Spannung zwischen ihnen immer stärker ...<br /><br />»Dieses Buch war für mich der Beginn meiner ›booktok hockey era‹.« THE GLOSS BOOK CLUB<br /><br />Die TIKTOK-Sensation von SPIEGEL-Besteller-Autorin Elle Kennedy",
+      "trackCensoredName": "The Graham Effect",
+      "artistViewUrl": "https://books.apple.com/de/artist/elle-kennedy-silvia-glei%C3%9Fner/380128356?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-graham-effect/id6499012100?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cd/3f/6d/cd3f6d73-309f-5882-5e8a-1b426864b8d6/9783736323971.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cd/3f/6d/cd3f6d73-309f-5882-5e8a-1b426864b8d6/9783736323971.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 77,
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "trackCensoredName": "Tattered Loyalties",
+      "artistViewUrl": "https://books.apple.com/us/artist/carrie-ann-ryan/570485682?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/tattered-loyalties/id1032984830?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/4d/ed/984deda8-b064-97af-f07a-eac0ca8ff08b/e700a284-a564-4153-afb8-c2c80e2c114f_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/4d/ed/984deda8-b064-97af-f07a-eac0ca8ff08b/e700a284-a564-4153-afb8-c2c80e2c114f_cover_image.jpg/100x100bb.jpg",
+      "artistIds": [
+        570485682
+      ],
+      "artistName": "Carrie Ann Ryan",
+      "genres": [
+        "Paranormal Romance",
+        "Books",
+        "Romance"
+      ],
+      "price": 0,
+      "trackId": 1032984830,
+      "trackName": "Tattered Loyalties",
+      "releaseDate": "2015-08-22T07:00:00Z",
+      "genreIds": [
+        "10058",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "With one look, he knows she’s his fated mate. One problem? She’s the daughter of his rival Alpha.\n\nGideon Brentwood is the new Alpha of the Talon Pack. He must rise from the ashes of his former legacy and fight against this new enemy who seems to know too much about them.\n\nOnly as soon as he spots Brie in the distance, however, he knows she’s for him.\n\nBut she’s a submissive wolf and he’s as dominant as they come. He knows he’ll break her even if he holds back.\n\nYet Brie isn’t going to back down and Gideon’s wolf can’t say no. The human half of him will have to learn control once again, because if he doesn’t, the Pack will lose more than it’s Alpha.\n\nThey’ll lose everything.",
+      "formattedPrice": "Free",
+      "artistId": 570485682,
+      "averageUserRating": 4,
+      "userRatingCount": 662,
+      "country": "USA"
+    },
+    {
+      "artistIds": [
+        570485682
+      ],
+      "artistId": 570485682,
+      "artistName": "Carrie Ann Ryan",
+      "genres": [
+        "Paranormal Romance",
+        "Books",
+        "Romance"
+      ],
+      "price": 0,
+      "trackName": "Tattered Loyalties",
+      "trackId": 1032984830,
+      "releaseDate": "2015-08-22T07:00:00Z",
+      "genreIds": [
+        "10058",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "With one look, he knows she’s his fated mate. One problem? She’s the daughter of his rival Alpha.\n\nGideon Brentwood is the new Alpha of the Talon Pack. He must rise from the ashes of his former legacy and fight against this new enemy who seems to know too much about them.\n\nOnly as soon as he spots Brie in the distance, however, he knows she’s for him.\n\nBut she’s a submissive wolf and he’s as dominant as they come. He knows he’ll break her even if he holds back.\n\nYet Brie isn’t going to back down and Gideon’s wolf can’t say no. The human half of him will have to learn control once again, because if he doesn’t, the Pack will lose more than it’s Alpha.\n\nThey’ll lose everything.",
+      "trackCensoredName": "Tattered Loyalties",
+      "artistViewUrl": "https://books.apple.com/gb/artist/carrie-ann-ryan/570485682?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/tattered-loyalties/id1032984830?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/4d/ed/984deda8-b064-97af-f07a-eac0ca8ff08b/e700a284-a564-4153-afb8-c2c80e2c114f_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/4d/ed/984deda8-b064-97af-f07a-eac0ca8ff08b/e700a284-a564-4153-afb8-c2c80e2c114f_cover_image.jpg/100x100bb.jpg",
+      "formattedPrice": "Free",
+      "averageUserRating": 4.5,
+      "userRatingCount": 115,
+      "country": "GBR"
+    }
+  ]
+}

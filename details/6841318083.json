@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "ジョジョの奇妙な冒険 24",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-24/id6841318083?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/10/5e/41/105e41ef-7c95-f7e4-a6f2-249b384eac76/08X10000000075428300.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/10/5e/41/105e41ef-7c95-f7e4-a6f2-249b384eac76/08X10000000075428300.jpg/100x100bb.jpg",
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1991-11-08T08:00:00Z",
+      "trackId": 6841318083,
+      "trackName": "ジョジョの奇妙な冒険 24",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】ジョジョたちに一度敗れたホル・ホースは、未来を予知するマンガを持つボインゴと組んで再戦に挑むも、ジョジョの強運は彼らの攻撃を退ける! そんな時、イギーは偶然にもDIOの館の前を通りがかり、館を守るハヤブサのスタンド使い、ペット・ショップに遭遇する…! 犬好きの子供を守るために死闘が始まるッ!! 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 24』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

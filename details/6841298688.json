@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "formattedPrice": "¥100",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1988-10-07T07:00:00Z",
+      "trackId": 6841298688,
+      "trackName": "ジョジョの奇妙な冒険 6",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】イギリスからアメリカへとやって来たジョナサンの孫、ジョセフ(ジョジョ)。彼の前にかつてジョナサンとともにディオと戦いながらも、石仮面の力に魅了され新たに吸血鬼となったストレイツォが現れる! 石仮面の存在を知る者を消そうとするストレイツォとの対決の中で、ジョジョは石仮面に連なる究極生物、「柱の男」の存在を知る! 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 6』を底本としています】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-6/id6841298688?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/b9/77/78b977e6-2693-9886-8c0c-62046e6e7eae/08X10000000075426500.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/b9/77/78b977e6-2693-9886-8c0c-62046e6e7eae/08X10000000075426500.jpg/100x100bb.jpg",
+      "trackCensoredName": "ジョジョの奇妙な冒険 6",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "country": "JPN"
+    }
+  ]
+}

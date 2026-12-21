@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        519074956
+      ],
+      "formattedPrice": "7,99 €",
+      "artistId": 519074956,
+      "artistName": "Fabcaro",
+      "genres": [
+        "Comics und Graphic Novels",
+        "Bücher"
+      ],
+      "price": 7.99,
+      "releaseDate": "2025-10-23T07:00:00Z",
+      "trackId": 6752312823,
+      "trackName": "Asterix 41",
+      "genreIds": [
+        "9026",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Asterix und Obelix auf großer Reise im 41. Abenteuer!</b><br />\n   &#xa0;<br />\n   An einem schönen Frühlingsmorgen taucht ein Fremder namens Schnurres im Dorf auf. Er kommt aus Lusitanien, dem sonnenverwöhnten Land westlich von Hispanien, das ebenfalls unter der Herrschaft Roms steht. Schnurres bittet die unbeugsamen Gallier um Hilfe, da er die mächtige Wirkung des Zaubertranks kennt. Sein Freund Schãoprozes wird verdächtigt, Cäsar vergiften zu wollen! Dahinter steckt ein Komplott, das Asterix und Obelix aufdecken müssen. Sie reisen ins <b>heutige Portugal</b>, bekannt für seine Gastfreundschaft sowie Fado, Fliesen und Fischgerichte. Eine Herausforderung für Obelix, denn mit Kabeljau kann er so gar nichts anfangen …<br />\n   &#xa0;<br />\n   Mit Die Weiße Iris legten Zeichner Didier Conrad und der neue Texter Fabcaro 2023 ein von Kritik und Publikum gefeiertes Album vor. Ihr zweiter gemeinsamer Streich Asterix in Lusitanien ist das <b>Comic-Event des Jahres</b>!<br /><br />Dieser Titel wird im sog. Fixed-Layout-Format angeboten und ist daher nur auf Geräten und Leseprogrammen nutzbar, die die Darstellung von Fixed-Layout-eBooks im epub- oder mobi/KF8-Format unterstützen. Wir empfehlen in jedem Fall die Darstellung auf Tablets und anderen Geräten mit Farbbildschirm.",
+      "trackCensoredName": "Asterix 41",
+      "artistViewUrl": "https://books.apple.com/de/artist/fabcaro/519074956?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/asterix-41/id6752312823?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9d/37/aa/9d37aa26-9ff9-8f97-78bd-a64fb4803af8/9783841391414.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9d/37/aa/9d37aa26-9ff9-8f97-78bd-a64fb4803af8/9783841391414.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 111,
+      "country": "DEU"
+    }
+  ]
+}

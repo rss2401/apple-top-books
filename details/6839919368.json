@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        765380040,
+        1020666881
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f2/d2/f1/f2d2f1b9-837f-77bb-6ec6-4a9ba61bf9c8/27313_132214675_001_001_artwork_20261216121914.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f2/d2/f1/f2d2f1b9-837f-77bb-6ec6-4a9ba61bf9c8/27313_132214675_001_001_artwork_20261216121914.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%97%A4%E5%A0%82%E8%A3%95-%E6%98%8E%E6%99%BA%E6%86%B2%E4%B8%89%E9%83%8E/765380040?uo=4",
+      "trackCensoredName": "信長を殺した男～日輪のデマルカシオン～ 11",
+      "formattedPrice": "¥880",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E4%BF%A1%E9%95%B7%E3%82%92%E6%AE%BA%E3%81%97%E3%81%9F%E7%94%B7-%E6%97%A5%E8%BC%AA%E3%81%AE%E3%83%87%E3%83%9E%E3%83%AB%E3%82%AB%E3%82%B7%E3%82%AA%E3%83%B3-11/id6839919368?uo=4",
+      "artistId": 765380040,
+      "artistName": "藤堂裕 & 明智憲三郎",
+      "genres": [
+        "歴史",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "price": 880,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "trackName": "信長を殺した男～日輪のデマルカシオン～ 11",
+      "trackId": 6839919368,
+      "genreIds": [
+        "50000079",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "李舜臣は“不滅の伝説”へ――神軍(かみいくさ)、発動!!!!! 圧倒的な再侵攻が始まる「慶長の役」。その戦の果てに残された耳塚は、血と死の記憶を静かに封じている。一方、1400年誰もその姿を見たことがない、絶対秘仏の遷座。そこに隠されていたのは、背筋が凍るような恐るべきプロパガンダだった。さらに、李舜臣が挑む決死の歴史的海戦。そして舞台は蔚山城へ。激闘、死闘、戦火はついに、想像を超える領域へ拡大する。秀吉を待つのは栄光か、挫折か…!?",
+      "country": "JPN"
+    }
+  ]
+}

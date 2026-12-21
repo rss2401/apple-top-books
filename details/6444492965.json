@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1519363682,
+        1439857974,
+        943349667,
+        1036066050
+      ],
+      "formattedPrice": "無料",
+      "genres": [
+        "青年",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "ファンタジー"
+      ],
+      "price": 0,
+      "releaseDate": "2022-11-18T08:00:00Z",
+      "trackId": 6444492965,
+      "trackName": "【電子限定版】服飾師ルチアはあきらめない ～今日から始める幸服計画～ 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "地味な容姿の自分は、かわいくなれないと思っていたルチア。しかし、幼少期の出会いをきっかけに、彼女は、自分が好きなものを好きであり続けると決心する。将来は自身の工房をと服を作り続けるルチアは、友人の魔導具師ダリヤに頼まれて作った靴下がきっかけで、服飾魔導工房の工房長に大抜擢!<br />ルチアは仕事のかたわら、服飾ギルドを訪れる人々のお悩みも解決していく。<br />『魔導具師ダリヤ』シリーズの人気キャラ・ルチアの物語をコミカライズ!<br />いつか素敵な服で王都を埋め尽くすために、服飾師ルチアの幸服計画がここからはじまる!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%87%BC%E5%9C%9F%E3%81%8D%E3%81%AD-%E7%94%98%E5%B2%B8%E4%B9%85%E5%BC%A5-%E9%9B%A8%E5%A3%B1%E7%B5%B5%E7%A9%B9-%E6%99%AF/1519363682?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E7%89%88-%E6%9C%8D%E9%A3%BE%E5%B8%AB%E3%83%AB%E3%83%81%E3%82%A2%E3%81%AF%E3%81%82%E3%81%8D%E3%82%89%E3%82%81%E3%81%AA%E3%81%84-%E4%BB%8A%E6%97%A5%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E5%B9%B8%E6%9C%8D%E8%A8%88%E7%94%BB-1/id6444492965?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/97/8e/76/978e766f-8e62-0c83-f4a7-cde5291cd9a1/BT000125686200100101900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/97/8e/76/978e766f-8e62-0c83-f4a7-cde5291cd9a1/BT000125686200100101900209.jpg/100x100bb.jpg",
+      "trackCensoredName": "【電子限定版】服飾師ルチアはあきらめない ～今日から始める幸服計画～ 1",
+      "genreIds": [
+        "11338",
+        "38",
+        "9026",
+        "10016",
+        "50000074"
+      ],
+      "artistId": 1519363682,
+      "artistName": "臼土きね, 甘岸久弥, 雨壱絵穹 & 景",
+      "averageUserRating": 4.5,
+      "userRatingCount": 28,
+      "country": "JPN"
+    }
+  ]
+}

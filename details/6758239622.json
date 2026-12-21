@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Arthur",
+      "artistViewUrl": "https://books.apple.com/gb/artist/amy-jeffs/1549625535?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/arthur/id6758239622?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/9e/57/339e5785-39a2-1ced-1594-473ff2265f21/9781529431704.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/9e/57/339e5785-39a2-1ced-1594-473ff2265f21/9781529431704.jpg/100x100bb.jpg",
+      "formattedPrice": "£17.99",
+      "artistIds": [
+        1549625535
+      ],
+      "artistId": 1549625535,
+      "artistName": "Amy Jeffs",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "History",
+        "Non-Fiction",
+        "Social Science",
+        "Fairy Tales, Myths & Fables",
+        "European History",
+        "Religion & Spirituality"
+      ],
+      "price": 17.99,
+      "trackId": 6758239622,
+      "trackName": "Arthur",
+      "releaseDate": "2026-09-10T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "9015",
+        "9002",
+        "10120",
+        "11049",
+        "10075",
+        "9018"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>'Jeffs creates an Arthur who is volatile, complicated and even more compelling than Malory's heroic king' <i>TLS</i></b><br /><b>'This is a book you will return to over and over again' Dan Jones</b><br /><br /><i><b>It is said that a monument now stands before the high church of Caerleon: an anvil pierced through with a sword. It is said that the sword can only be taken by the Britons' rightful king...</b></i><br /><br /> 'This is a book you will return to over and over again' Dan Jones<br /><br />From <i>Sunday Times</i> bestseller Amy Jeffs', <i>Arthur: A New Life</i> mines the deep, elusive seams of a story we think we all know: the legend of King Arthur.<br /><br />But here he is anew: a larger-than-life warlord, a hero raised by fairies, a leader of the wild hunt, a monster-slayer, lying wounded under the ash cloud, longing to rise again. <br /><br />Tracing an epic story from Merlin's conception and the building of the Round Table to the abduction of Guinevere and King Arthur's ambitious quest for Empire, this Arthur is as real as any other, brought back to life from the earliest sources. <br /><br />Drawing out the dark and beautiful stories from the original medieval and early modern texts, Amy guides the reader from citadels through forests, into volcanoes, caves and riverbanks and beyond, even as far as Hell and the Otherworld. Going further than merely the stories, she provides incisive commentary about each tale, emphasising the legends' crafted nature and their symbiotic relationship with the political cultures of contemporary medieval Europe.<br /><br /><b>Twenty-five original linocut illustrations map the inky Arthurian myth-scape, darkened by time, familiar as a dream.</b>",
+      "country": "GBR"
+    }
+  ]
+}

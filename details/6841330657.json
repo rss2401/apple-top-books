@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/61/c6/7b61c6d8-e930-e55b-c37b-b1f471807b6b/08X10000000075429400.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/61/c6/7b61c6d8-e930-e55b-c37b-b1f471807b6b/08X10000000075429400.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackCensoredName": "ジョジョの奇妙な冒険 35",
+      "formattedPrice": "¥100",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-35/id6841330657?uo=4",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1993-11-04T08:00:00Z",
+      "trackName": "ジョジョの奇妙な冒険 35",
+      "trackId": 6841330657,
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】作品を面白くするために手段を選ばない漫画家、岸辺露伴は、リアリティのためにそのスタンド能力で康一を翻弄する! 康一を助けるために乗り込んだ億泰と仗助だが!? そして、町に潜むより危険なスタンド使い、それはまさかのネズミ! 承太郎と仗助はネズミを狩るため怪しい農家に向かう…! 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 35』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

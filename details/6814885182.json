@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1377458737,
+        571283001
+      ],
+      "formattedPrice": "22,99 €",
+      "artistId": 1377458737,
+      "artistName": "Norma Zvolsky & Anja Möller",
+      "genres": [
+        "Haustiere",
+        "Bücher",
+        "Lifestyle und Wohnen"
+      ],
+      "price": 22.99,
+      "releaseDate": "2026-12-21T08:00:00Z",
+      "trackId": 6814885182,
+      "trackName": "Dummytraining - Basics",
+      "genreIds": [
+        "10090",
+        "38",
+        "9024"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Alle Basics des Dummytrainings - exakt am Fuß laufen, Abstoppen, Such-Signal, Voran, Back, Rechts/Links, Markieren und Verlorensuche - werden Schritt-für-Schritt erklärt und aufgebaut. Ob mit dem Welpen, Junghund oder bereits erwachsenen Hund - in jedem Level (Woche) gibt es in allen Fächern Übungen, die aufeinander aufbauen, sodass die Grundlagen der Dummyarbeit nach ca. 12 Monaten gefestigt sind. So ist der Fortschritt garantiert und der Hund wächst mit seinen Aufgaben. Für alle Retriever und Hunde, die Freude am Apportieren haben.",
+      "trackCensoredName": "Dummytraining - Basics",
+      "artistViewUrl": "https://books.apple.com/de/artist/norma-zvolsky-anja-m%C3%B6ller/1377458737?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/dummytraining-basics/id6814885182?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/11/e3/8811e373-abd3-c956-d2d6-25d68c591367/1064844564.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/11/e3/8811e373-abd3-c956-d2d6-25d68c591367/1064844564.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

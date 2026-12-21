@@ -1,0 +1,77 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/3f/ad/843fad1e-46b9-7585-9fce-7e13d7722544/0004319467.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/3f/ad/843fad1e-46b9-7585-9fce-7e13d7722544/0004319467.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/us/artist/blake-bishop/1623022004?uo=4",
+      "trackCensoredName": "No Hope",
+      "trackViewUrl": "https://books.apple.com/us/book/no-hope/id6784394346?uo=4",
+      "formattedPrice": "Free",
+      "artistIds": [
+        1623022004
+      ],
+      "artistId": 1623022004,
+      "artistName": "Blake Bishop",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Mysteries & Thrillers"
+      ],
+      "price": 0,
+      "trackId": 6784394346,
+      "trackName": "No Hope",
+      "releaseDate": "2026-06-25T07:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "9031",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Savannah Winslow trusts no one. Fleeing an abusive ex-boyfriend who refuses to let her go, she returns to her hometown of Stillwater and rents an apartment from Sheriff Rhett McAllister. She needs a place to hide—and the protection only he can provide.<br /><br />When a woman bearing a chilling resemblance to Savannah is found murdered in the town square, it raises a terrifying question: is a killer hunting at random—or sending Savannah a warning?<br /><br />Rhett promises to protect her, but as threatening messages appear and the danger closes in, it becomes clear someone has Savannah in their sights.<br /><br />And if he can't uncover the truth in time, the next body left on display may be hers...<br /><br /><i>Please note: No Hope is a clean romantic thriller with minimal swearing and mild depictions of violence. Enjoy!</i><br /><br /><b>Don't miss the other books in the Stillwater Secrets Series!</b><br /><br />No Hope - Rhett and Savannah<br /><br />No Fear - Weston and Summer<br /><br />No Mercy - Levi and Serena",
+      "averageUserRating": 3.5,
+      "userRatingCount": 13,
+      "country": "USA"
+    },
+    {
+      "trackCensoredName": "No Hope",
+      "artistViewUrl": "https://books.apple.com/gb/artist/blake-bishop/1623022004?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/no-hope/id6784394346?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/3f/ad/843fad1e-46b9-7585-9fce-7e13d7722544/0004319467.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/3f/ad/843fad1e-46b9-7585-9fce-7e13d7722544/0004319467.jpg/100x100bb.jpg",
+      "artistIds": [
+        1623022004
+      ],
+      "artistId": 1623022004,
+      "artistName": "Blake Bishop",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Crime & Thrillers"
+      ],
+      "price": 0,
+      "releaseDate": "2026-06-25T07:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "9031",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Savannah Winslow trusts no one. Fleeing an abusive ex-boyfriend who refuses to let her go, she returns to her hometown of Stillwater and rents an apartment from Sheriff Rhett McAllister. She needs a place to hide—and the protection only he can provide.<br /><br />When a woman bearing a chilling resemblance to Savannah is found murdered in the town square, it raises a terrifying question: is a killer hunting at random—or sending Savannah a warning?<br /><br />Rhett promises to protect her, but as threatening messages appear and the danger closes in, it becomes clear someone has Savannah in their sights.<br /><br />And if he can't uncover the truth in time, the next body left on display may be hers...<br /><br /><i>Please note: No Hope is a clean romantic thriller with minimal swearing and mild depictions of violence. Enjoy!</i><br /><br /><b>Don't miss the other books in the Stillwater Secrets Series!</b><br /><br />No Hope - Rhett and Savannah<br /><br />No Fear - Weston and Summer<br /><br />No Mercy - Levi and Serena",
+      "formattedPrice": "Free",
+      "trackId": 6784394346,
+      "trackName": "No Hope",
+      "country": "GBR"
+    }
+  ]
+}

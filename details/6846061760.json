@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1109078875
+      ],
+      "formattedPrice": "0,99 €",
+      "artistId": 1109078875,
+      "artistName": "Mia Kingsley",
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Romantische Thriller"
+      ],
+      "price": 0.99,
+      "releaseDate": "2026-12-09T08:00:00Z",
+      "trackId": 6846061760,
+      "trackName": "The Syndicate's Killer",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ich mag der jüngste Redlake sein, doch plötzlich hängt das Wohl der Familie von mir ab …&#xa0;</b><br /><br />Die Uni-Professorin Amelia Rose Stone sollte gar nicht wissen, dass wir Redlakes existieren, geschweige denn Details unserer Familiengeschäfte kennen.<br />Ich übernehme die Aufgabe, herauszufinden, wie viel sie genau weiß. Sollte ich zu dem Schluss kommen, dass sie gefährlich für uns werden könnte, muss ich das Problem lösen – egal, wie anziehend, verführerisch und reizvoll ich sie finde, weil ich schon immer eine Schwäche für ältere Frauen hatte.<br />Denn ob es mir gefällt oder nicht: Die Familie geht vor …<br /><br />Willkommen in der Welt der Redlakes. Blutige Mafiadeals, skrupellose Männer und unbezwingbare Frauen.<br />Dark Mafia Romance. Düstere Themen. Eindeutige Szenen. Deutliche Sprache. Alle Teile der Reihe sind in sich abgeschlossen und durch wiederkehrende Figuren verbunden.&#xa0;",
+      "trackCensoredName": "The Syndicate's Killer",
+      "artistViewUrl": "https://books.apple.com/de/artist/mia-kingsley/1109078875?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-syndicates-killer/id6846061760?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/97/37/d0/9737d02d-4a04-d98a-f2d7-30270db2445c/1070710536.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/97/37/d0/9737d02d-4a04-d98a-f2d7-30270db2445c/1070710536.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

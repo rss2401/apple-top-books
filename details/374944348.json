@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Die Patin",
+      "artistViewUrl": "https://books.apple.com/de/artist/kerstin-gier/267061663?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-patin/id374944348?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/e7/d3/81/e7d38181-4937-4c95-8990-6504200076f8/9783838700670.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/e7/d3/81/e7d38181-4937-4c95-8990-6504200076f8/9783838700670.jpg/100x100bb.jpg",
+      "artistIds": [
+        267061663
+      ],
+      "artistId": 267061663,
+      "artistName": "Kerstin Gier",
+      "genres": [
+        "Liebesromane",
+        "Bücher"
+      ],
+      "price": 1.99,
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "releaseDate": "2009-03-17T07:00:00Z",
+      "trackId": 374944348,
+      "trackName": "Die Patin",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Wer sagt denn, dass der Pate immer alt, übergewichtig und männlich sein und mit heiserer Stimme sprechen muss? Nichts gegen Marlon Brando, aber warum sollte der Job nicht auch mal von einer Frau gemacht werden? Einer Blondine. Mit langen Beinen. Gestählt durch die Erziehung einer pubertierenden Tochter und eines vierjährigen Sohnes. Und wahnsinnig verliebt in Anton, den bestaussehenden Anwalt der Stadt. <br /><br />\nConstanze ist \"die Patin\" der streng geheimen Mütter-Mafia. Gegen intrigante Super-Mamis, fremdgehende Ehemänner und bösartige Sorgerechtsschmarotzer kommen die Waffen der Frauen zum Einsatz. <br /><br />\nEin Angriff auf Ihre Lachmuskulatur.",
+      "formattedPrice": "1,99 €",
+      "averageUserRating": 4,
+      "userRatingCount": 310,
+      "country": "DEU"
+    }
+  ]
+}

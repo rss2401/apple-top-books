@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "3,99 €",
+      "artistIds": [
+        1796404588
+      ],
+      "artistId": 1796404588,
+      "artistName": "Cécile Mury",
+      "trackId": 6742027140,
+      "trackName": "Paris-Hollywood",
+      "genres": [
+        "Romance",
+        "Livres",
+        "Romance contemporaine",
+        "Comédies romantiques"
+      ],
+      "price": 3.99,
+      "releaseDate": "2025-04-16T07:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057",
+        "11042"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Paris, hôtel Meurice. Marianne Corvo, journaliste ciné pour un hebdo culturel, se prépare à interviewer son fantasme numéro un&#xa0;: Ben Whyte, dieu ombrageux du box-office et sex-symbol planétaire. Mais une fois devant LE monstre sacré, l’envoyée (un peu trop) spéciale perd le nord, enchaîne les gaffes et provoque l’hilarité de l’acteur, séduit par sa maladresse. C’est le début d’une histoire d’amour irrésistible et semée d’embûches, entre Paris et Hollywood. \nUne comédie romantique au charme fou et débordante d’humour.\n\n« Une comédie romantique pleine de rebondissements, de quiproquos et d’émotions ! »\nBIBLIOTECA MAGAZINE\n\n« Un premier roman à mourir de rire »\nMADAME FIGARO\n\n« On ne boude pas notre plaisir à lire ce premier roman drôle, intelligent, concentré de pop culture »\nLE JOURNAL DU DIMANCHE\n\n« Dégustez cette comédie romantique irrésistible d’intelligence et de drôlerie. »\nAUJOURD'HUI EN FRANCE WEEK-END\n« Une comédie romantique bien écrite sur les coulisses du septième art »\nTELE STAR\n\n« La comédie romantique que vous attendiez »\nLE POINT\n\n« Une vraie, bonne comédie romantique »\nRTL MATIN WEEK-END\n\n« Côté narration, tout est réussi. Encore fallait-il trouver le ton juste, c'est là le miracle opéré par Cécile Mury : son style n'est ni pauvre, ni artificiel, mais intelligent, spontané, dynamique, bourré de références et très drôle. »\nLE POINT\n\n« Ce livre d’une grande subtilité […] fait du bien. Il est drôlissime, il est bourré de références cinématographiques et musicales. Il se dévore d’une traite dans son canapé. »\nFRANCE INFO / 23H INFO\n\n« Paris-Hollywood remet un peu de soleil dans notre quotidien »\nLE PARISIEN\n\n« Une romance drôle et pétillante »\nLE COURRIER DU LOIRET",
+      "trackCensoredName": "Paris-Hollywood",
+      "artistViewUrl": "https://books.apple.com/fr/artist/c%C3%A9cile-mury/1796404588?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/paris-hollywood/id6742027140?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e3/bc/fc/e3bcfccd-17ba-d788-accb-3f2b9ecf2da6/9782080461766.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e3/bc/fc/e3bcfccd-17ba-d788-accb-3f2b9ecf2da6/9782080461766.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 24,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        318952872,
+        382347432
+      ],
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "trackId": 6847758337,
+      "trackName": "4 Action Krimis: Niemand killt für sich allein",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "4 Action Krimis: Niemand killt für sich allein<br/>\nvon Alfred Bekker, A. F. Morland<br/>\n<br/>\n<br/>\n<br/>\nDieses Buch enthält folgende vier Krimis:<br/>\nAlfred Bekker: Kommissar Jörgensen und der demente Killer: Hamburg Krimi<br/>\nAlfred Bekker: Verschwörung der Killer<br/>\nA. F. Morland: Der Amok-Mann<br/>\nA. F. Morland: Um null Uhr stirbt New York<br/>\n<br/>\nAls die Leiche des berüchtigten Richters Dr. Conrad Oldenburg aus der Elbe gezogen wird, scheint alles auf einen klaren Racheakt aus dem Milieu hinzudeuten. Doch der Mord ist zu bizarr, die Spuren zu perfekt. Jörgensens Instinkt schreit: Inszenierung.<br/>\nUm die Wahrheit hinter der Fassade aus Macht und Geld zu finden, muss er erneut in die Schattenwelt hinabsteigen. Doch diesmal ist sein einziger Verbündeter auch sein Hauptverdächtiger. Gefangen zwischen seinem misstrauischen Partner, der ihn zur Strecke bringen will, und einem neuen, unsichtbaren Feind in den höchsten Kreisen der Stadt, muss Jörgensen alles riskieren.",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/9e/e7/609ee77e-6bfe-3efd-1fed-0e5ab929a58f/1070790132.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/9e/e7/609ee77e-6bfe-3efd-1fed-0e5ab929a58f/1070790132.jpg/100x100bb.jpg",
+      "trackCensoredName": "4 Action Krimis: Niemand killt für sich allein",
+      "artistViewUrl": "https://books.apple.com/de/artist/alfred-bekker-a-f-morland/318952872?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/4-action-krimis-niemand-killt-f%C3%BCr-sich-allein/id6847758337?uo=4",
+      "formattedPrice": "Gratis",
+      "artistId": 318952872,
+      "artistName": "Alfred Bekker & A. F. Morland",
+      "country": "DEU"
+    }
+  ]
+}

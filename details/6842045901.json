@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6788884362
+      ],
+      "artistId": 6788884362,
+      "artistName": "Rick Jones",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Action und Abenteuer"
+      ],
+      "trackId": 6842045901,
+      "trackName": "ERZENGEL (Die Ritter des Vatikan 24)",
+      "releaseDate": "2027-03-12T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10039"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der Kardinal, der ihn vor ein Kriegsgericht bringen wollte, braucht jetzt seine Hilfe.</b><br /><br />Kimball Hayden hat einst die Vatikanritter angeführt. Dann jagte er gegen alle Regeln einen Terroristen in Afghanistan, und Kardinal Gallo sorgte dafür, dass er seinen Platz bei den Rittern verlor. Heute lebt Kimball unter falschem Namen in Los Angeles und arbeitet schwarz in einer Fabrik. Seit Monaten trinkt er nicht mehr, aber es fällt ihm schwer.<br /><br />Dann verschwindet Gallos Nichte Michelle aus einem Nachtclub. Albanische Menschenhändler bieten sie Käufern im Nahen Osten an, die Gebote steigen in die Millionen, und in zwei Tagen soll sie verkauft sein. Der Papst schickt die Ritter nicht los, weil keine ihrer Einsatzregeln greift. Also wendet sich der Kardinal an den Mann, den er zu Fall bringen wollte.<br /><br />Doch Kimball wird längst selbst gejagt. Für die Homeland Security ist er eine Bedrohung für das ganze Land. Shari Cohen, die Frau, die er liebt, hat einen anderen geheiratet. Sie ahnt nicht, dass ihr Mann ein Killer der Regierung ist, angesetzt, um Kimball aus seinem Versteck zu locken. Dann zerreißt eine Bombe ihren Blumenladen.<br /><br />Um Michelle zu retten, muss Kimball aus dem Schatten treten. Genau darauf warten seine Jäger.",
+      "artistViewUrl": "https://books.apple.com/de/artist/rick-jones/6788884362?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/erzengel-die-ritter-des-vatikan-24/id6842045901?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bd/74/e3/bd74e3b0-986b-d0f1-0981-9a6867f035fe/1070500499.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bd/74/e3/bd74e3b0-986b-d0f1-0981-9a6867f035fe/1070500499.jpg/100x100bb.jpg",
+      "trackCensoredName": "ERZENGEL (Die Ritter des Vatikan 24)",
+      "country": "DEU"
+    }
+  ]
+}

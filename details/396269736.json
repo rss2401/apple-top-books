@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Chapterhouse: Dune",
+      "artistViewUrl": "https://books.apple.com/us/artist/frank-herbert/296898111?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/chapterhouse-dune/id396269736?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/39/53/92/395392d6-a757-06d3-8098-8d20b33c4ae7/9781440619236.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/39/53/92/395392d6-a757-06d3-8098-8d20b33c4ae7/9781440619236.jpg/100x100bb.jpg",
+      "artistIds": [
+        296898111
+      ],
+      "genres": [
+        "Science Fiction",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Epic Fantasy",
+        "Fiction & Literature",
+        "Classics"
+      ],
+      "artistId": 296898111,
+      "artistName": "Frank Herbert",
+      "price": 1.99,
+      "trackId": 396269736,
+      "trackName": "Chapterhouse: Dune",
+      "releaseDate": "1985-04-22T08:00:00Z",
+      "genreIds": [
+        "10063",
+        "38",
+        "9020",
+        "10044",
+        "11002",
+        "9031",
+        "10042"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Frank Herbert's Final Novel in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time</b><br /><br />The desert planet Arrakis, called Dune, has been destroyed. The remnants of the Old Empire have been consumed by the violent matriarchal cult known as the Honored Matres. Only one faction remains a viable threat to their total conquest—the Bene Gesserit, heirs to Dune’s power.<br /><br />Under the leadership of Mother Superior Darwi Odrade, the Bene Gesserit have colonized a green world on the planet Chapterhouse and are turning it into a desert, mile by scorched mile. And once they’ve mastered breeding sandworms, the Sisterhood will control the production of the greatest commodity in the known galaxy—the spice melange. But their true weapon remains a man who has lived countless lifetimes—a man who served under the God Emperor Paul Muad’Dib....",
+      "formattedPrice": "$1.99",
+      "averageUserRating": 4.5,
+      "userRatingCount": 717,
+      "country": "USA"
+    }
+  ]
+}

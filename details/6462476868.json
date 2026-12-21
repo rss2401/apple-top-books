@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Take Me Please, Cowboy",
+      "artistViewUrl": "https://books.apple.com/us/artist/jane-porter/82860595?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/take-me-please-cowboy/id6462476868?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5b/ec/4d/5bec4d5b-cd5a-b4e0-6cf7-bc75e8d41d21/TakeMePleaseCowboy-rebrand-noseal-300dpi.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5b/ec/4d/5bec4d5b-cd5a-b4e0-6cf7-bc75e8d41d21/TakeMePleaseCowboy-rebrand-noseal-300dpi.jpg/100x100bb.jpg",
+      "artistIds": [
+        82860595
+      ],
+      "artistName": "Jane Porter",
+      "genres": [
+        "Western Romance",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "trackId": 6462476868,
+      "trackName": "Take Me Please, Cowboy",
+      "releaseDate": "2023-09-05T07:00:00Z",
+      "genreIds": [
+        "10062",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Two worlds. One love. No compromise.</b><br /><br />\nProfessional rodeo cowboy&#xa0;Rye Calhoun&#xa0;has been the primary breadwinner for his family since he was seventeen. Now thirty, there’s still no time for romance, and there certainly isn’t room for beautiful Texan Ansley Campbell, an artist with big dreams…dreams that don’t align with his.<br /><br />\nWhen<b>&#xa0;</b>Ansley Campbell’s&#xa0;ailing uncle needs someone to help him at Cold Canyon Ranch in Paradise Valley, Ansley volunteers, eager for some breathing space from her family of overbearing men.&#xa0; But when her uncle Clyde has an accident the weekend of the&#xa0;Copper Mountain Rodeo, handsome cowboy Rye Calhoun is there to help.<br /><br />\nFrom&#xa0;the moment Rye and Ansley meet, their chemistry sizzles, but their worlds are nothing alike and neither of them is in a position to compromise. Is love really enough, or are they asking to have their hearts broken?",
+      "formattedPrice": "Free",
+      "artistId": 82860595,
+      "averageUserRating": 4.5,
+      "userRatingCount": 269,
+      "country": "USA"
+    }
+  ]
+}

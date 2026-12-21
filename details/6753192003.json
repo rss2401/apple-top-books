@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "3,99 €",
+      "artistIds": [
+        1451198708,
+        1473010428
+      ],
+      "artistId": 1451198708,
+      "artistName": "Mélodie Chavin & Camilla Simon",
+      "trackId": 6753192003,
+      "trackName": "Christmas Fake Lovers",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "price": 3.99,
+      "releaseDate": "2025-10-09T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Faux couple, vrais sentiments : la magie de Noël frappe là où on ne l'attend\npas ! Elyssa Brown et Zane Andrews sont l'opposé l'un de l'autre. Elle est une mannequin\npétillante et gaffeuse, lui, un PDG sérieux et pragmatique. Mais ils partagent un même objectif : qu'on leur fiche la paix avec leur célibat ! <br />Alors pourquoi pas jouer les faux fiancés le temps des fêtes de Noël ? Une simple formalité, juste quelques dîners de famille à traverser... enfin, en théorie. Car entre les maladresses d'Elyssa, la famille coincée de son « fiancé » et des sentiments qui s'invitent au pire moment, rien ne se passe comme prévu. <br />Mais lorsque les regards s'attardent un peu trop et que les baisers de façade commencent à sembler étrangement réels, leur petit jeu menace de devenir un\npiège...",
+      "trackCensoredName": "Christmas Fake Lovers",
+      "artistViewUrl": "https://books.apple.com/fr/artist/m%C3%A9lodie-chavin-camilla-simon/1451198708?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/christmas-fake-lovers/id6753192003?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/be/b9/71/beb97171-5650-1cdb-3966-c70125dbd993/9791025761526-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/be/b9/71/beb97171-5650-1cdb-3966-c70125dbd993/9791025761526-001-x.jpeg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

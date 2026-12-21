@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "5,49 €",
+      "artistIds": [
+        409106476
+      ],
+      "artistId": 409106476,
+      "artistName": "Benoîte Groult",
+      "trackId": 373337228,
+      "trackName": "Les vaisseaux du coeur",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "price": 5.49,
+      "releaseDate": "2014-04-01T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Qui saura, entre homme et femme, inventer une passion qui ne s'use pas ? Qui saura, malgré le temps qui passe, préserver les belles amours de leurs disgrâces quotidiennes ? Tel est, au fond, le secret de ces deux êtres que tout sépare, mais que d'intenses ferveurs rapprochent. Lui, c'est un marin breton, elle est une intellectuelle parisienne. Ils ne se ressemblent guère, un monde d'usages ou de convenances aurait dû les rendre étrangers l'un à l'autre. De complicités en étreintes, de brèves rencontres en rendez-vous lointains, le destin va leur offrir une liaison improbable et souveraine. Quelques jours, quelques semaines dispersées tout au long de la vie seront les seules et brûlantes étapes d'une histoire qui commence sur la peau et se prolonge dans le coeur. A travers cette passion, toute de tendresse et de sensualité, Benoîte Groult a voulu faire le portrait d'un amour glorieux et d'une femme libre. Avec les vrais mots de l'impudeur, elle donne à vivre le roman d'un désir toujours et miraculeusement intact.",
+      "trackCensoredName": "Les vaisseaux du coeur",
+      "artistViewUrl": "https://books.apple.com/fr/artist/beno%C3%AEte-groult/409106476?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-vaisseaux-du-coeur/id373337228?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication2/v4/10/1b/ce/101bce65-b105-9b62-88c0-02c1fbb3e428/9782246399599-X.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication2/v4/10/1b/ce/101bce65-b105-9b62-88c0-02c1fbb3e428/9782246399599-X.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 33,
+      "country": "FRA"
+    }
+  ]
+}

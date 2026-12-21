@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        276424006
+      ],
+      "genres": [
+        "Paranormale Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Science-Fiction und Fantasy",
+        "Fantasy",
+        "Paranormale Fantasy"
+      ],
+      "artistName": "Tim O’Rourke",
+      "artistId": 276424006,
+      "price": 0,
+      "genreIds": [
+        "10058",
+        "38",
+        "9003",
+        "9020",
+        "10044",
+        "11004"
+      ],
+      "releaseDate": "2026-11-16T18:21:35Z",
+      "trackId": 6835559046,
+      "trackName": "Mondlicht",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Er bot ihr ein Zuhause. Doch seine Geheimnisse könnten sie das Leben kosten.\nMit achtzehn weiß Winnie McCall, wie man auf Londons Straßen überlebt. Doch nichts hat sie auf Thaddeus Blake vorbereitet.\nDer geheimnisvolle Fremde bietet ihr Arbeit, ein warmes Bett und die Chance auf einen Neuanfang. Dafür muss sie ihn nach Cornwall begleiten und sich um sein abgelegenes Haus über dem Meer kümmern. Für Winnie, die kaum noch etwas zu verlieren hat, klingt es wie die Rettung.\nBis sie dort ankommt.\nThaddeus ist ebenso faszinierend wie undurchschaubar. Er schläft am Tag, arbeitet nachts und weicht ihren Fragen über seine Vergangenheit aus. In seinem Haus hängen Porträts von Frauen, deren Ähnlichkeit mit Winnie ihr Angst macht. Und bei Einbruch der Dunkelheit soll sie in Kleidern, die er für sie ausgesucht hat, am Fenster sitzen und lesen.\nDann erscheinen drei blasse Gesichter im Glas.\nWinnie fühlt sich beobachtet. Aus der Dunkelheit hört sie Stimmen. Trotzdem fällt es ihr immer schwerer, den Mann zu verlassen, dessen seltenes Lächeln ihr mehr bedeutet, als sie sich eingestehen will.\nDoch hinter seiner Zärtlichkeit verbirgt sich eine Wahrheit, die sie niemals hätte entdecken sollen. Eine Wahrheit über die Frauen auf den Bildern, die Besucher vor dem Haus – und ihre eigene Rolle in einem tödlichen Spiel.\nThaddeus hat sie von der Straße geholt.\nAber kann er sie vor dem retten, was draußen auf sie wartet?\nPerfekt für Leser, die Dark Romantasy, Vampire und Werwölfe, Dreiecksbeziehungen sowie übernatürliche Slow-Burn- und Enemies-to-Lovers-Liebesromane lieben.",
+      "trackCensoredName": "Mondlicht",
+      "artistViewUrl": "https://books.apple.com/de/artist/tim-orourke/276424006?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/mondlicht/id6835559046?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b6/82/bf/b682bf18-49ef-d615-7a9d-8f31ca86e3e1/f9554cb6-2293-4e83-9a8a-33de25e9ddd5_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b6/82/bf/b682bf18-49ef-d615-7a9d-8f31ca86e3e1/f9554cb6-2293-4e83-9a8a-33de25e9ddd5_cover_image.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

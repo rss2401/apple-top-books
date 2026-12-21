@@ -20,18 +20,18 @@
       ],
       "price": 15.99,
       "trackId": 6829990210,
-      "trackName": "Ce pays dont le prince est un enfant",
       "releaseDate": "2026-11-12T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>L'homme qui n'aurait pas dû être président.<br />Le vrai visage d'Emmanuel Macron par Catherine Nay</b><br /><br />Dix ans après son élection, Emmanuel Macron reste un mystère. Ses décisions, sa façon de gouverner sont incomprises de la plupart des Français. Qui est-il vraiment ? D'où viennent les innombrables fluctuations de sa politique ?<br /><br />Pour Catherine Nay, la réponse est à chercher du côté de son enfance. L'irremplaçable journaliste d'Europe 1 nous livre, avec un brio non dénué d'ironie, le portrait d'un jeune homme pressé, trop préoccupé de lui-même, qui a mis dans l'exercice du pouvoir tout l'acquis d'un acteur né.<br /><br />Une enquête exigeante, dépourvue de partis pris, qui nous dévoile enfin les ressorts intimes et psychologiques du dernier grand personnage romanesque de notre histoire, et qui affirmait : \" Moi, je suis toujours un enfant ! \"",
+      "trackName": "Ce pays dont le prince est un enfant",
       "genreIds": [
         "9034",
         "38",
         "9008"
       ],
-      "kind": "ebook",
-      "currency": "EUR",
-      "description": "<b>L'homme qui n'aurait pas dû être président.<br />Le vrai visage d'Emmanuel Macron par Catherine Nay</b><br /><br />Dix ans après son élection, Emmanuel Macron reste un mystère. Ses décisions, sa façon de gouverner sont incomprises de la plupart des Français. Qui est-il vraiment ? D'où viennent les innombrables fluctuations de sa politique ?<br /><br />Pour Catherine Nay, la réponse est à chercher du côté de son enfance. L'irremplaçable journaliste d'Europe 1 nous livre, avec un brio non dénué d'ironie, le portrait d'un jeune homme pressé, trop préoccupé de lui-même, qui a mis dans l'exercice du pouvoir tout l'acquis d'un acteur né.<br /><br />Une enquête exigeante, dépourvue de partis pris, qui nous dévoile enfin les ressorts intimes et psychologiques du dernier grand personnage romanesque de notre histoire, et qui affirmait : \" Moi, je suis toujours un enfant ! \"",
-      "averageUserRating": 3.5,
-      "userRatingCount": 19,
+      "averageUserRating": 4,
+      "userRatingCount": 22,
       "country": "FRA"
     }
   ]

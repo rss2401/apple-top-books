@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        588126500
+      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/94/33/c1/9433c10b-d0b5-c40b-87f8-49cff15ec063/08X10000000075429900.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/94/33/c1/9433c10b-d0b5-c40b-87f8-49cff15ec063/08X10000000075429900.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/588126500?uo=4",
+      "trackCensoredName": "ジョジョの奇妙な冒険 40",
+      "formattedPrice": "¥100",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-40/id6841336835?uo=4",
+      "artistId": 588126500,
+      "artistName": "荒木飛呂彦",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "releaseDate": "1995-01-11T08:00:00Z",
+      "trackName": "ジョジョの奇妙な冒険 40",
+      "trackId": 6841336835,
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【雑誌連載時のカラーページを全て収録! 全ページ、文字やイラストもより細部まで鮮明に!】ギリギリまで吉良を追い詰めた仗助たちだったが、吉良はエステティシャン・辻彩の力で別人へと成り代わり姿を消した…。その頃、吉良を守ろうとする父親は、自身が持つ「弓と矢」の力でスタンド使いとなる仲間を増やそうとする。そして「弓と矢」に選ばれた少年はある日、露伴にジャンケンで勝負を挑む… 【本電子書籍はジャンプコミックス判の『ジョジョの奇妙な冒険 40』を底本としています】",
+      "country": "JPN"
+    }
+  ]
+}

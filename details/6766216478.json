@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "The Nightshift Before Christmas",
+      "artistViewUrl": "https://books.apple.com/us/artist/amy-andrews/392647848?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-nightshift-before-christmas/id6766216478?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/1e/e0/6b1ee0fd-6796-2cf0-f9ef-b97a11a5cd07/9781806566372.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/1e/e0/6b1ee0fd-6796-2cf0-f9ef-b97a11a5cd07/9781806566372.jpg/100x100bb.jpg",
+      "artistIds": [
+        392647848
+      ],
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Family Fiction & Literature"
+      ],
+      "artistId": 392647848,
+      "artistName": "Amy Andrews",
+      "price": 0.99,
+      "trackId": 6766216478,
+      "trackName": "The Nightshift Before Christmas",
+      "releaseDate": "2026-08-30T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "This Christmas things are about to get steamy<br /><br />Maggie Green thought she had her life under control. After years of heartbreak, the Peadiatric nurse has built a world that’s safe with strictly no complications.<br /><br />Then Dr. Nash Reece crashes into her nightshift. Charming and dangerously attractive, Nash is only in Brisbane for three months before heading to London. No ties, no promises… and no intention of behaving. From their first clash the sparks between them are impossible to ignore and far too hot for comfort.<br /><br />Maggie knows better than to risk her hard-won peace on a younger man with one foot out the door. But long nights and undeniable chemistry begin to erode her resolve. And then one night changes everything.<br /><br />Their secret becomes a surprise neither can ignore, and as Christmas approaches, Maggie must decide if she can risk her heart again… or watch Nash walk away.",
+      "formattedPrice": "$0.99",
+      "country": "USA"
+    }
+  ]
+}

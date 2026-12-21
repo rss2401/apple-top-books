@@ -11,7 +11,6 @@
         "Policier et suspense",
         "Livres"
       ],
-      "price": 4.99,
       "trackId": 6762785970,
       "trackName": "Le Divorce parfait",
       "releaseDate": "2026-05-21T07:00:00Z",
@@ -28,6 +27,7 @@
       "trackViewUrl": "https://books.apple.com/fr/book/le-divorce-parfait/id6762785970?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/b6/b1/38b6b16f-afac-a737-e7ba-3c274731c267/a904cc24-2412-438d-bb7e-702e52b0a87b_cover_image.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/b6/b1/38b6b16f-afac-a737-e7ba-3c274731c267/a904cc24-2412-438d-bb7e-702e52b0a87b_cover_image.jpg/100x100bb.jpg",
+      "price": 4.99,
       "averageUserRating": 4,
       "userRatingCount": 44,
       "country": "FRA"

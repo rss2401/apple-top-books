@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratis",
+      "artistIds": [
+        1894625026
+      ],
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "artistName": "Tom Willhaus",
+      "artistId": 1894625026,
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "trackId": 6849185412,
+      "trackName": "Klare Küste und flaches Wasser: Ostfrieslandkrimi",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Eine gläserne Glocke aus Hitze, ein knietiefes Grab und ein mörderisches Geheimnis im Moor.\n\n\n\nSeit Wochen brennt die Julisonne unbarmherzig über Ostfriesland. Die Weiden dorren aus, die Gräben liegen trocken – und in einer abgelegenen Schilfbucht am Großen Meer machen zwei Angler eine grausige Entdeckung: Klaas Hinrichsen, der akribische Geschäftsführer des Entwässerungsverbands Südbrookmerland, liegt tot neben seinem gekenterten Kanu.\n\n\n\nWährend die Kurverwaltung um die Feriensaison bangt und auf einen unglücklichen Hitzschlag hofft, nimmt Hauptkommissar Keno Behrends die Ermittlungen auf. In knietiefem Wasser ertrinkt ein geübter Kanute nicht ohne Grund. Die Rechtsmedizin bringt bald die erschreckende Wahrheit ans Licht: Hinrichsen starb an einer stumpfen Kopfverletzung und ertrank in gechlortem Poolwasser – die Leiche wurde erst danach im Schilf abgelegt.\n\n\n\nGemeinsam mit seinem Kollegen Holger Jansen deckt Behrends ein Geflecht aus Skrupellosigkeit und Geldgier auf. Nächtliche Schöpfwerksmanipulationen lassen das Grundwasser dramatisch absinken, um den Baugrund für das sündhaft teure Luxus-Resort Lagune Südbrook trocken zulegen – während die historischen Häuser der Einheimischen bereits Risse bekommen. Klaas Hinrichsen war der Wahrheit zu nah gekommen …",
+      "trackCensoredName": "Klare Küste und flaches Wasser: Ostfrieslandkrimi",
+      "artistViewUrl": "https://books.apple.com/de/artist/tom-willhaus/1894625026?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/klare-k%C3%BCste-und-flaches-wasser-ostfrieslandkrimi/id6849185412?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2a/ea/29/2aea297b-d46b-67b6-c934-bdb614f53c04/9783757254414.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2a/ea/29/2aea297b-d46b-67b6-c934-bdb614f53c04/9783757254414.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

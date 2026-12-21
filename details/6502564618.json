@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "We All Live Here",
+      "artistViewUrl": "https://books.apple.com/us/artist/jojo-moyes/252160838?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/we-all-live-here/id6502564618?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8e/96/75/8e9675d1-e87c-ccd8-c748-64547085c454/9781984879332.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8e/96/75/8e9675d1-e87c-ccd8-c748-64547085c454/9781984879332.d.jpg/100x100bb.jpg",
+      "artistIds": [
+        252160838
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance",
+        "Family Fiction & Literature"
+      ],
+      "artistId": 252160838,
+      "artistName": "Jojo Moyes",
+      "price": 2.99,
+      "trackId": 6502564618,
+      "trackName": "We All Live Here",
+      "releaseDate": "2025-02-11T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>The #1<i> New York Times</i> bestselling author, whose books so many love, brings us a fresh, contemporary story of a woman and her unruly blended family<br /><br />“Nobody writes women the way Jojo Moyes does.” —Jodi Picoult</b><br /><br />Lila Kennedy has a lot on her plate. A broken marriage, two wayward daughters, a house that is falling apart, and an elderly stepfather who seems to have quietly moved in. Her career is in freefall and her love life is . . . complicated. So when her real dad—a man she has barely seen since he ran off to Hollywood thirty-five years ago—suddenly appears on her doorstep, it feels like the final straw. But it turns out even the family you thought you could never forgive might have something to teach you: about love, and what it actually means to be family.",
+      "formattedPrice": "$2.99",
+      "averageUserRating": 4,
+      "userRatingCount": 856,
+      "country": "USA"
+    }
+  ]
+}

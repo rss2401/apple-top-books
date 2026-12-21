@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        955075785
+      ],
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance",
+        "Holiday Romance",
+        "Romantic Comedies"
+      ],
+      "price": 0.99,
+      "artistId": 955075785,
+      "artistName": "Heidi Swain",
+      "releaseDate": "2024-10-10T07:00:00Z",
+      "trackName": "Home for Christmas",
+      "trackId": 6475882563,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "11231",
+        "11042"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Bella is living her best life in Wynbridge, with her beloved Spaniel, Tink. She’s found a way to keep the house she inherited from her grandparents while expanding her dream business – Away With the Fairies – and she’s ecstatic that Christmas is on the horizon!<br /> &#xa0;<br /> In fact, everything is perfect until family friend, Catherine Connelly asks Bella if she’d be willing to rent part of the house to freelance author, Jude who is researching the history of the Connelly Clan and Wynthorpe Hall ahead of turning his findings into a book. The plan had been for Jude to stay at the hall, but he can’t cope with the chaos and Bella reluctantly agrees to open her door to him.<br /> &#xa0;<br /> Initially, the pair clash but then friendlier feelings begin to grow and Bella finds herself wondering if Jude could become more than just another guest before it’s time for him to leave. That is, until he announces he has no time for Christmas!<br /> &#xa0;<br /> With her favourite time of the year suddenly in jeopardy, will Bella ever feel like she’s home for Christmas?<br /> &#xa0;",
+      "artistViewUrl": "https://books.apple.com/gb/artist/heidi-swain/955075785?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/0a/9c/6b0a9c5f-d55f-d9c9-f5d5-8a202621fc7d/9781398519619.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/0a/9c/6b0a9c5f-d55f-d9c9-f5d5-8a202621fc7d/9781398519619.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
+      "trackCensoredName": "Home for Christmas",
+      "trackViewUrl": "https://books.apple.com/gb/book/home-for-christmas/id6475882563?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 305,
+      "country": "GBR"
+    }
+  ]
+}
