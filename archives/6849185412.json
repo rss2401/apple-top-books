@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 42,
+      "artistName": "Tom Willhaus",
+      "id": "6849185412",
+      "name": "Klare Küste und flaches Wasser: Ostfrieslandkrimi",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1894625026",
+      "artistUrl": "https://books.apple.com/de/author/tom-willhaus/id1894625026",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2a/ea/29/2aea297b-d46b-67b6-c934-bdb614f53c04/9783757254414.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/klare-k%C3%BCste-und-flaches-wasser-ostfrieslandkrimi/id6849185412"
+    }
+  ]
+}

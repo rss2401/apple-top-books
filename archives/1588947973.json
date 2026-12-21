@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 94,
+      "artistName": "Louis Segond",
+      "id": "1588947973",
+      "name": "La Sainte Bible",
+      "releaseDate": "2021-10-05",
+      "kind": "books",
+      "artistId": "431237480",
+      "artistUrl": "https://books.apple.com/fr/author/louis-segond/id431237480",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/c9/d2/74/c9d27422-8403-969a-7326-2f68f1ff173c/La_Sainte_Bible_-_Louis_Segond_1910_-_Front.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "10003",
+          "name": "Bible",
+          "url": "https://itunes.apple.com/fr/genre/id10003"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9018",
+          "name": "Religion et spiritualité",
+          "url": "https://itunes.apple.com/fr/genre/id9018"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/la-sainte-bible/id1588947973"
+    }
+  ]
+}

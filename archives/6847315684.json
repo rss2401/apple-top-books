@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 48,
+      "artistName": "Watchman Nee",
+      "id": "6847315684",
+      "name": "The God of Abraham, Isaac, and Jacob",
+      "releaseDate": "2026-12-14",
+      "kind": "books",
+      "artistId": "301481292",
+      "artistUrl": "https://books.apple.com/de/author/watchman-nee/id301481292",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/32/e3/8032e345-40e9-7b53-0594-f2dfd82b42cb/fca63e0d-2283-4821-b89a-2aecc55dd7f2_cover_image.png/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "10107",
+          "name": "Christentum",
+          "url": "https://itunes.apple.com/de/genre/id10107"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9018",
+          "name": "Religion und Spiritualität",
+          "url": "https://itunes.apple.com/de/genre/id9018"
+        },
+        {
+          "genreId": "10105",
+          "name": "Bibelstudium",
+          "url": "https://itunes.apple.com/de/genre/id10105"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-god-of-abraham-isaac-and-jacob/id6847315684"
+    }
+  ]
+}

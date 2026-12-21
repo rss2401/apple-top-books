@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 81,
+      "artistName": "Rebecca Serle",
+      "id": "1469978288",
+      "name": "In Five Years",
+      "releaseDate": "2020-03-10",
+      "kind": "books",
+      "artistId": "449566163",
+      "artistUrl": "https://books.apple.com/us/author/rebecca-serle/id449566163",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cc/5b/5e/cc5b5e26-fb1e-8c94-53ee-af514f1e61e8/9781982137465.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/in-five-years/id1469978288"
+    }
+  ]
+}

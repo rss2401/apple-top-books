@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 67,
+      "artistName": "Rebecca Gablé",
+      "id": "433467567",
+      "name": "Das zweite Königreich",
+      "releaseDate": "2011-04-21",
+      "kind": "books",
+      "artistId": "272145094",
+      "artistUrl": "https://books.apple.com/de/author/rebecca-gabl%C3%A9/id272145094",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/17/39/231739de-599d-a00d-3b45-6c752e5f4ebe/9783838709499.jpg/100x149bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historische Romane",
+          "url": "https://itunes.apple.com/de/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/das-zweite-k%C3%B6nigreich/id433467567"
+    }
+  ]
+}

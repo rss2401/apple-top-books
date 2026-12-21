@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 1,
+      "artistName": "Natalie Chandler",
+      "id": "6754895725",
+      "name": "Voices. Ich kann euch hören",
+      "releaseDate": "2026-03-02",
+      "kind": "books",
+      "artistId": "464224581",
+      "artistUrl": "https://books.apple.com/de/author/natalie-chandler/id464224581",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/14/31/07143127-6925-9bf8-3c93-bad54474a19a/1062262462.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literarische Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/voices-ich-kann-euch-h%C3%B6ren/id6754895725"
+    }
+  ]
+}

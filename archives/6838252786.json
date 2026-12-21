@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 48,
+      "artistName": "ZIRKEL DER LUST",
+      "id": "6838252786",
+      "name": "Sieben Tage mit meinem besten Freund",
+      "releaseDate": "2026-11-23",
+      "kind": "books",
+      "artistId": "6817049917",
+      "artistUrl": "https://books.apple.com/de/author/zirkel-der-lust/id6817049917",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/74/c9/d3/74c9d321-7b32-0735-ac02-780b8a387b27/0004521356.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11233",
+          "name": "Militär-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11233"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10060",
+          "name": "Romantische Kurzgeschichten",
+          "url": "https://itunes.apple.com/de/genre/id10060"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/sieben-tage-mit-meinem-besten-freund/id6838252786"
+    }
+  ]
+}

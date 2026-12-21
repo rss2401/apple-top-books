@@ -1,0 +1,91 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 2,
+      "artistName": "Blake Bishop",
+      "id": "6784394346",
+      "name": "No Hope",
+      "releaseDate": "2026-06-25",
+      "kind": "books",
+      "artistId": "1623022004",
+      "artistUrl": "https://books.apple.com/gb/author/blake-bishop/id1623022004",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/3f/ad/843fad1e-46b9-7585-9fce-7e13d7722544/0004319467.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/gb/genre/id10061"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/no-hope/id6784394346"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 2,
+      "artistName": "Blake Bishop",
+      "id": "6784394346",
+      "name": "No Hope",
+      "releaseDate": "2026-06-25",
+      "kind": "books",
+      "artistId": "1623022004",
+      "artistUrl": "https://books.apple.com/us/author/blake-bishop/id1623022004",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/3f/ad/843fad1e-46b9-7585-9fce-7e13d7722544/0004319467.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/no-hope/id6784394346"
+    }
+  ]
+}

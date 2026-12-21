@@ -1,0 +1,54 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 66,
+      "artistName": "マサイ & 奇仙",
+      "id": "6845955587",
+      "name": "NTREVENGE(10)",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1863493200",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%83%9E%E3%82%B5%E3%82%A4/id1863493200",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/62/1c/c1621c59-66fc-2daa-fdd5-9a2c3b7122d3/BT000145996501001001900206.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11052",
+          "name": "ヒューマンドラマ",
+          "url": "https://itunes.apple.com/jp/genre/id11052"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000073",
+          "name": "アダルト",
+          "url": "https://itunes.apple.com/jp/genre/id50000073"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/ntrevenge-10/id6845955587"
+    }
+  ]
+}

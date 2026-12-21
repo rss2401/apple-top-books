@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 2,
+      "artistName": "Sebastian Fitzek",
+      "id": "6483938172",
+      "name": "Das Kalendermädchen",
+      "releaseDate": "2024-10-23",
+      "kind": "books",
+      "artistId": "258171023",
+      "artistUrl": "https://books.apple.com/de/author/sebastian-fitzek/id258171023",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3c/f6/3b/3cf63bcd-57be-cbc3-1845-61e39052ba88/1044702767.jpg/100x162bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/das-kalenderm%C3%A4dchen/id6483938172"
+    }
+  ]
+}

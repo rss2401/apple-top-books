@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 52,
+      "artistName": "Eiichiro Oda",
+      "id": "6812302234",
+      "name": "One Piece - Édition originale - Tome 114",
+      "releaseDate": "2026-12-02",
+      "kind": "books",
+      "artistId": "482541986",
+      "artistUrl": "https://books.apple.com/fr/author/eiichiro-oda/id482541986",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ec/09/ba/ec09ba48-a3a3-6dcc-7877-dfe8ddb6cde9/9782331089633-001-x.jpeg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "Manga : Action",
+          "url": "https://itunes.apple.com/fr/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "BD et mangas",
+          "url": "https://itunes.apple.com/fr/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "Manga",
+          "url": "https://itunes.apple.com/fr/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/one-piece-%C3%A9dition-originale-tome-114/id6812302234"
+    }
+  ]
+}

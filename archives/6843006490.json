@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 84,
+      "artistName": "Savannah Hart",
+      "id": "6843006490",
+      "name": "Eine Hütte",
+      "releaseDate": "2026-11-19",
+      "kind": "books",
+      "artistId": "1669250549",
+      "artistUrl": "https://books.apple.com/de/author/savannah-hart/id1669250549",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b3/64/9c/b3649c85-17b6-4d95-d39e-7ca0018d3468/6610001620417.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11231",
+          "name": "Urlaubsliebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11231"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/eine-h%C3%BCtte/id6843006490"
+    }
+  ]
+}

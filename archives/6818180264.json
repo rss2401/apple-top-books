@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 38,
+      "artistName": "Jean-Christian Petitfils",
+      "id": "6818180264",
+      "name": "Le mystère Jésus",
+      "releaseDate": "2026-11-05",
+      "kind": "books",
+      "artistId": "420891603",
+      "artistUrl": "https://books.apple.com/fr/author/jean-christian-petitfils/id420891603",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2f/8a/5d/2f8a5df9-fe20-2cdb-584d-044a85fbe8cf/9791021068803.png/100x147bb.png",
+      "genres": [
+        {
+          "genreId": "10072",
+          "name": "Antiquité",
+          "url": "https://itunes.apple.com/fr/genre/id10072"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9015",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id9015"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/le-myst%C3%A8re-j%C3%A9sus/id6818180264"
+    }
+  ]
+}

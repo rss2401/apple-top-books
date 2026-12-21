@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 47,
+      "artistName": "Susan Cooper",
+      "id": "666882071",
+      "name": "The Dark is Rising",
+      "releaseDate": "2013-08-01",
+      "kind": "books",
+      "artistId": "3259946",
+      "artistUrl": "https://books.apple.com/gb/author/susan-cooper/id3259946",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/09/ef/3e/09ef3e5c-6f85-8bd1-3993-2fdd3464c699/9781448162994.jpg/100x147bb.png",
+      "genres": [
+        {
+          "genreId": "11119",
+          "name": "Fantasy for Kids",
+          "url": "https://itunes.apple.com/gb/genre/id11119"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "11086",
+          "name": "Kids",
+          "url": "https://itunes.apple.com/gb/genre/id11086"
+        },
+        {
+          "genreId": "11112",
+          "name": "Fiction for Kids",
+          "url": "https://itunes.apple.com/gb/genre/id11112"
+        },
+        {
+          "genreId": "11124",
+          "name": "Monsters & Ghosts in Kids Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id11124"
+        },
+        {
+          "genreId": "11118",
+          "name": "Family & Relationships in Kids Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id11118"
+        },
+        {
+          "genreId": "11123",
+          "name": "Holidays & Celebrations in Kids Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id11123"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-dark-is-rising/id666882071"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 62,
+      "artistName": "Julie Johnson",
+      "id": "6737054656",
+      "name": "The Wind Weaver",
+      "releaseDate": "2025-05-02",
+      "kind": "books",
+      "artistId": "187601886",
+      "artistUrl": "https://books.apple.com/de/author/julie-johnson/id187601886",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/23/0c/e2/230ce2ad-5754-4572-19a8-39794f449b6b/9783989780378.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id10044"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "11002",
+          "name": "Epische Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id11002"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-wind-weaver/id6737054656"
+    }
+  ]
+}

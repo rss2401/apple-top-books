@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 42,
+      "artistName": "石見翔子, 泉里侑希 & タムラヨウ",
+      "id": "6844316921",
+      "name": "死ぬ運命にある悪役令嬢の兄に転生したので、妹を育てて未来を変えたいと思います 4",
+      "releaseDate": "2026-12-20",
+      "kind": "books",
+      "artistId": "882442584",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%9F%B3%E8%A6%8B%E7%BF%94%E5%AD%90/id882442584",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/53/18/ac/5318ac19-5222-fd7a-8798-9e48bd3e328b/K536102.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11337",
+          "name": "少年",
+          "url": "https://itunes.apple.com/jp/genre/id11337"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E6%AD%BB%E3%81%AC%E9%81%8B%E5%91%BD%E3%81%AB%E3%81%82%E3%82%8B%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2%E3%81%AE%E5%85%84%E3%81%AB%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7-%E5%A6%B9%E3%82%92%E8%82%B2%E3%81%A6%E3%81%A6%E6%9C%AA%E6%9D%A5%E3%82%92%E5%A4%89%E3%81%88%E3%81%9F%E3%81%84%E3%81%A8%E6%80%9D%E3%81%84%E3%81%BE%E3%81%99-4/id6844316921"
+    }
+  ]
+}

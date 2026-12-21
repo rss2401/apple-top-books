@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 54,
+      "artistName": "Eugénie Dielens",
+      "id": "6751711626",
+      "name": "Shattered Dreams",
+      "releaseDate": "2024-09-12",
+      "kind": "books",
+      "artistId": "1507938667",
+      "artistUrl": "https://books.apple.com/fr/author/eug%C3%A9nie-dielens/id1507938667",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/64/5f/a6/645fa6dd-e6d8-fcb8-aec2-4b1d0e4b43cf/cover.jpg/100x149bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Fiction pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11177"
+        },
+        {
+          "genreId": "11194",
+          "name": "Romance pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11194"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/shattered-dreams/id6751711626"
+    }
+  ]
+}

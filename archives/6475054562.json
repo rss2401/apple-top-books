@@ -135,7 +135,7 @@
       "country": "de",
       "mediaType": "books",
       "feed": "top-free",
-      "rank": 37,
+      "rank": 47,
       "artistName": "Krinke Rehberg",
       "id": "6475054562",
       "name": "SYLTKRIMI Dünengrab",
@@ -159,11 +159,6 @@
           "genreId": "10050",
           "name": "Hard-boiled-Krimis",
           "url": "https://itunes.apple.com/de/genre/id10050"
-        },
-        {
-          "genreId": "11259",
-          "name": "Cosy Crime",
-          "url": "https://itunes.apple.com/de/genre/id11259"
         },
         {
           "genreId": "10052",

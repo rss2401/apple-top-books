@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 51,
+      "artistName": "Mia Kingsley",
+      "id": "6846061760",
+      "name": "The Syndicate's Killer",
+      "releaseDate": "2026-12-09",
+      "kind": "books",
+      "artistId": "1109078875",
+      "artistUrl": "https://books.apple.com/de/author/mia-kingsley/id1109078875",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/97/37/d0/9737d02d-4a04-d98a-f2d7-30270db2445c/1070710536.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantische Thriller",
+          "url": "https://itunes.apple.com/de/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-syndicates-killer/id6846061760"
+    }
+  ]
+}

@@ -82,7 +82,7 @@
       "country": "us",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 17,
+      "rank": 12,
       "artistName": "Lee Child & Andrew Child",
       "id": "6758229442",
       "name": "Chain Reaction",
@@ -90,7 +90,7 @@
       "kind": "books",
       "artistId": "17506452",
       "artistUrl": "https://books.apple.com/us/author/lee-child/id17506452",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
       "genres": [
         {
           "genreId": "9032",

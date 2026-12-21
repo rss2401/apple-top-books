@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 93,
+      "artistName": "Alex Stone",
+      "id": "6755237817",
+      "name": "The Jealous Girl",
+      "releaseDate": "2026-09-10",
+      "kind": "books",
+      "artistId": "366777627",
+      "artistUrl": "https://books.apple.com/gb/author/alex-stone/id366777627",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7a/53/0c/7a530ce3-7545-9c90-2660-81bf72eb4083/9781805499107.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-jealous-girl/id6755237817"
+    }
+  ]
+}

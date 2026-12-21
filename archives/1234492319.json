@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 35,
+      "artistName": "Mona Kasten",
+      "id": "1234492319",
+      "name": "Save Me",
+      "releaseDate": "2018-02-23",
+      "kind": "books",
+      "artistId": "936264288",
+      "artistUrl": "https://books.apple.com/de/author/mona-kasten/id936264288",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0c/52/91/0c5291ed-5ba7-fa70-72d5-63d3d38cfc0b/9783736306431.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        },
+        {
+          "genreId": "11194",
+          "name": "Liebesromane für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11194"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/save-me/id1234492319"
+    }
+  ]
+}

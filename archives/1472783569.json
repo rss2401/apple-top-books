@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 53,
+      "artistName": "Susan Kiernan-Lewis",
+      "id": "1472783569",
+      "name": "Murder in St-Rémy",
+      "releaseDate": "2019-09-10",
+      "kind": "books",
+      "artistId": "371317146",
+      "artistUrl": "https://books.apple.com/us/author/susan-kiernan-lewis/id371317146",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/ad/b8/b5/adb8b5cb-ed0c-caba-8012-7f1911efdb7f/7.11.19.StRemy.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/us/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cozy Mysteries",
+          "url": "https://itunes.apple.com/us/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/murder-in-st-r%C3%A9my/id1472783569"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 27,
+      "artistName": "The Secret Barrister",
+      "id": "1486335013",
+      "name": "Fake Law",
+      "releaseDate": "2020-09-03",
+      "kind": "books",
+      "artistId": "1274964819",
+      "artistUrl": "https://books.apple.com/gb/author/the-secret-barrister/id1274964819",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/b1/e8/fa/b1e8fa41-3093-d5c0-8643-9ae919c93643/9781529009965.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10083",
+          "name": "Law",
+          "url": "https://itunes.apple.com/gb/genre/id10083"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9029",
+          "name": "Professional & Technical",
+          "url": "https://itunes.apple.com/gb/genre/id9029"
+        },
+        {
+          "genreId": "9008",
+          "name": "Biography",
+          "url": "https://itunes.apple.com/gb/genre/id9008"
+        },
+        {
+          "genreId": "9002",
+          "name": "Non-Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id9002"
+        },
+        {
+          "genreId": "10149",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/gb/genre/id10149"
+        },
+        {
+          "genreId": "9033",
+          "name": "Reference",
+          "url": "https://itunes.apple.com/gb/genre/id9033"
+        },
+        {
+          "genreId": "10136",
+          "name": "Study Aids",
+          "url": "https://itunes.apple.com/gb/genre/id10136"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/fake-law/id1486335013"
+    }
+  ]
+}

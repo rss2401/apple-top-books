@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 44,
+      "artistName": "Zogarth",
+      "id": "6677029130",
+      "name": "Primal Hunter - Tome 1 : une aventure de LitRPG. Saga de science-fiction et fantasy aux deux millions de lecteurs (version française)",
+      "releaseDate": "2024-11-07",
+      "kind": "books",
+      "artistId": "1598443521",
+      "artistUrl": "https://books.apple.com/fr/author/zogarth/id1598443521",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/50/0b/80/500b80b3-2836-6d8e-4556-c8ef4c52669d/9782487700024.jpg/100x146bb.png",
+      "genres": [
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id10044"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id9020"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/primal-hunter-tome-1-une-aventure-de-litrpg-saga/id6677029130"
+    }
+  ]
+}

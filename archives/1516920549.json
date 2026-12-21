@@ -6,7 +6,7 @@
       "country": "us",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 83,
+      "rank": 96,
       "artistName": "Harlan Coben",
       "id": "1516920549",
       "name": "Win",
@@ -25,6 +25,16 @@
           "genreId": "38",
           "name": "Books",
           "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10039",
+          "name": "Action & Adventure",
+          "url": "https://itunes.apple.com/us/genre/id10039"
         }
       ],
       "url": "https://books.apple.com/us/book/win/id1516920549"

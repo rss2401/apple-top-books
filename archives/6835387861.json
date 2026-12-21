@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 81,
+      "artistName": "Maren Calderwood",
+      "id": "6835387861",
+      "name": "A Bride for the Highland Warden",
+      "releaseDate": "2026-11-16",
+      "kind": "books",
+      "artistId": "6835388096",
+      "artistUrl": "https://books.apple.com/us/author/maren-calderwood/id6835388096",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f9/35/17/f93517a8-751c-6366-9039-f75fb5e3bdad/0004510865.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10059",
+          "name": "Historical Romance",
+          "url": "https://itunes.apple.com/us/genre/id10059"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/a-bride-for-the-highland-warden/id6835387861"
+    }
+  ]
+}

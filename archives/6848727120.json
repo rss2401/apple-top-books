@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 59,
+      "artistName": "Livia Falkner",
+      "id": "6848727120",
+      "name": "Erwählt vom Milliardärs-Alpha",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "6848727138",
+      "artistUrl": "https://books.apple.com/de/author/livia-falkner/id6848727138",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/3a/2a/f83a2a9f-43e2-16ce-cb9e-741892838a70/969e0749-042b-4650-9965-12a75d6e96bd_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormale Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/erw%C3%A4hlt-vom-milliard%C3%A4rs-alpha/id6848727120"
+    }
+  ]
+}

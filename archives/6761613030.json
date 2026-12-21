@@ -77,7 +77,7 @@
       "country": "de",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 26,
+      "rank": 41,
       "artistName": "Charlotte Link",
       "id": "6761613030",
       "name": "Kalte Tage",
@@ -103,9 +103,9 @@
           "url": "https://itunes.apple.com/de/genre/id10052"
         },
         {
-          "genreId": "9031",
-          "name": "Belletristik und Literatur",
-          "url": "https://itunes.apple.com/de/genre/id9031"
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
         }
       ],
       "url": "https://books.apple.com/de/book/kalte-tage/id6761613030"

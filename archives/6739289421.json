@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 15,
+      "artistName": "Loi de l'Attraction",
+      "id": "6739289421",
+      "name": "Loi de l'Attraction",
+      "releaseDate": "2024-12-11",
+      "kind": "books",
+      "artistId": "1784700273",
+      "artistUrl": "https://books.apple.com/fr/author/loi-de-lattraction/id1784700273",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5c/0c/46/5c0c46f2-3d7e-7979-2f6d-cd1f2ed55c07/2cec6632-b432-4e6c-bbb3-30a5261e6207_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10119",
+          "name": "Développement personnel",
+          "url": "https://itunes.apple.com/fr/genre/id10119"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id9025"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/loi-de-lattraction/id6739289421"
+    }
+  ]
+}

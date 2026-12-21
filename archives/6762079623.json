@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 48,
+      "artistName": "Jennifer E. Smith",
+      "id": "6762079623",
+      "name": "Rabbit Rabbit",
+      "releaseDate": "2026-12-15",
+      "kind": "books",
+      "artistId": "358483732",
+      "artistUrl": "https://books.apple.com/us/author/jennifer-e-smith/id358483732",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/80/32/7480323d-46dc-b52f-5c50-094964f099e5/9798217375202.d.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/rabbit-rabbit/id6762079623"
+    }
+  ]
+}

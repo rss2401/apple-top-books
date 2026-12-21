@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 90,
+      "artistName": "Émile Zola",
+      "id": "666320966",
+      "name": "La Fortune des Rougon",
+      "releaseDate": "2013-06-25",
+      "kind": "books",
+      "artistId": "40772803",
+      "artistUrl": "https://books.apple.com/fr/author/%C3%A9mile-zola/id40772803",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/35/53/c3/3553c3c6-5dc6-6726-5182-0b9457d95066/PDFR001014.jpg/100x143bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/la-fortune-des-rougon/id666320966"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 90,
+      "artistName": "荒緒択",
+      "id": "6843972331",
+      "name": "再会の勇者(4)",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1668319223",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E7%B7%92%E6%8A%9E/id1668319223",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/37/f2/b8/37f2b826-5e63-dae0-6958-1ace72ed08c8/BT000220056100400401900206.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        },
+        {
+          "genreId": "50000085",
+          "name": "ラブコメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000085"
+        },
+        {
+          "genreId": "11345",
+          "name": "異世界",
+          "url": "https://itunes.apple.com/jp/genre/id11345"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%86%8D%E4%BC%9A%E3%81%AE%E5%8B%87%E8%80%85-4/id6843972331"
+    }
+  ]
+}

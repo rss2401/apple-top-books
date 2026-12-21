@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 75,
+      "artistName": "佐々木健 & 谷将貴",
+      "id": "6847095828",
+      "name": "KING GOLF(45)",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "258008690",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%BD%90%E3%80%85%E6%9C%A8%E5%81%A5/id258008690",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ac/d0/2c/acd02cc8-30a4-efbc-a66c-f08337b3a172/BT000020966604504501900203.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "50000087",
+          "name": "スポーツ",
+          "url": "https://itunes.apple.com/jp/genre/id50000087"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11337",
+          "name": "少年",
+          "url": "https://itunes.apple.com/jp/genre/id11337"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/king-golf-45/id6847095828"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 19,
+      "artistName": "荒木飛呂彦",
+      "id": "6841310341",
+      "name": "ジョジョの奇妙な冒険 17",
+      "releaseDate": "1990-08-08",
+      "kind": "books",
+      "artistId": "588126500",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/59/5d/34595d55-74ab-5659-a457-4336e3a7e96a/08X10000000075427600.jpg/100x136bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-17/id6841310341"
+    }
+  ]
+}

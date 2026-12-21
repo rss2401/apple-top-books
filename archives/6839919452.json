@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 73,
+      "artistName": "吉田聡",
+      "id": "6839919452",
+      "name": "湘南爆走族 ファースト フラッグ 7",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "675781050",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%90%89%E7%94%B0%E8%81%A1/id675781050",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/75/91/73/7591731f-f180-d1b5-58e8-9fdddbe8a302/27313_132214682_001_001_artwork_20261216121914.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11052",
+          "name": "ヒューマンドラマ",
+          "url": "https://itunes.apple.com/jp/genre/id11052"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E6%B9%98%E5%8D%97%E7%88%86%E8%B5%B0%E6%97%8F-%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88-%E3%83%95%E3%83%A9%E3%83%83%E3%82%B0-7/id6839919452"
+    }
+  ]
+}

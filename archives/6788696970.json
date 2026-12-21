@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 29,
+      "artistName": "Saka Mikami",
+      "id": "6788696970",
+      "name": "Bloom T12",
+      "releaseDate": "2026-09-16",
+      "kind": "books",
+      "artistId": "1741280683",
+      "artistUrl": "https://books.apple.com/fr/author/saka-mikami/id1741280683",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/17/73/54177346-db8f-9b57-e83b-1996fab640a9/9782384967186-001-x.jpeg/100x139bb.png",
+      "genres": [
+        {
+          "genreId": "10016",
+          "name": "Manga",
+          "url": "https://itunes.apple.com/fr/genre/id10016"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "BD et mangas",
+          "url": "https://itunes.apple.com/fr/genre/id9026"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/bloom-t12/id6788696970"
+    }
+  ]
+}

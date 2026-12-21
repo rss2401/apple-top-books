@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 40,
+      "artistName": "Livia Falkner",
+      "id": "6848730997",
+      "name": "Die Donovan-Alphas: Sammelband Band 1-3 + Exklusiver Bonus",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "6848727138",
+      "artistUrl": "https://books.apple.com/de/author/livia-falkner/id6848727138",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4d/5e/6f/4d5e6f47-ba45-1177-7c2f-8429a27d0598/ee5b3c6c-281b-4b50-aa47-d04164951be7_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormale Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-donovan-alphas-sammelband-band-1-3-exklusiver-bonus/id6848730997"
+    }
+  ]
+}

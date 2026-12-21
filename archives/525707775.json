@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 100,
+      "artistName": "Cornelia Funke",
+      "id": "525707775",
+      "name": "Tintenwelt 1. Tintenherz",
+      "releaseDate": "2003-08-01",
+      "kind": "books",
+      "artistId": "3500268",
+      "artistUrl": "https://books.apple.com/de/author/cornelia-funke/id3500268",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/89/b0/e0/89b0e0f2-75e4-8ace-ce6c-63cdee65f162/9700118554655.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "11185",
+          "name": "Fantasy für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11185"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id10044"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/tintenwelt-1-tintenherz/id525707775"
+    }
+  ]
+}

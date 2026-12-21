@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 79,
+      "artistName": "George Orwell",
+      "id": "6756741696",
+      "name": "1984: Dystopischer Roman",
+      "releaseDate": "2025-12-18",
+      "kind": "books",
+      "artistId": "2632114",
+      "artistUrl": "https://books.apple.com/de/author/george-orwell/id2632114",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/f3/95/daf39532-34a9-0139-1b4f-6ae8f3c180ef/9783757246761.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10063",
+          "name": "Science-Fiction",
+          "url": "https://itunes.apple.com/de/genre/id10063"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/1984-dystopischer-roman/id6756741696"
+    }
+  ]
+}

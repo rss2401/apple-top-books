@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 39,
+      "artistName": "Ed Church",
+      "id": "6772247735",
+      "name": "Operation Echo: A Detective Brook Deelman Mystery",
+      "releaseDate": "2026-05-22",
+      "kind": "books",
+      "artistId": "1676137387",
+      "artistUrl": "https://books.apple.com/gb/author/ed-church/id1676137387",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/39/98/20/39982033-37fd-9b69-c7b0-ee5256c8d710/0004275052.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10054",
+          "name": "Detective Novels",
+          "url": "https://itunes.apple.com/gb/genre/id10054"
+        },
+        {
+          "genreId": "10051",
+          "name": "Historical Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id10051"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/operation-echo-a-detective-brook-deelman-mystery/id6772247735"
+    }
+  ]
+}

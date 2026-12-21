@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 47,
+      "artistName": "櫻井マコト, Y.A. & 緒方剛志",
+      "id": "6443906140",
+      "name": "異世界帰りのパラディンは、最強の除霊師となる 1",
+      "releaseDate": "2022-10-18",
+      "kind": "books",
+      "artistId": "685958597",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%AB%BB%E4%BA%95%E3%83%9E%E3%82%B3%E3%83%88/id685958597",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/b0/0c/45/b00c4528-6f80-c8a9-ae9e-3b0ab60ebb8a/BT000124019900100101900209.jpg/100x143bb.png",
+      "genres": [
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E7%95%B0%E4%B8%96%E7%95%8C%E5%B8%B0%E3%82%8A%E3%81%AE%E3%83%91%E3%83%A9%E3%83%87%E3%82%A3%E3%83%B3%E3%81%AF-%E6%9C%80%E5%BC%B7%E3%81%AE%E9%99%A4%E9%9C%8A%E5%B8%AB%E3%81%A8%E3%81%AA%E3%82%8B-1/id6443906140"
+    }
+  ]
+}

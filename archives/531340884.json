@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 93,
+      "artistName": "Otfried Preußler",
+      "id": "531340884",
+      "name": "Krabat: Roman",
+      "releaseDate": "1992-01-01",
+      "kind": "books",
+      "artistId": "68437630",
+      "artistUrl": "https://books.apple.com/de/author/otfried-preu%C3%9Fler/id68437630",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/39/40/69/394069a4-56db-899f-7bcf-c93a0fc7b474/9783522620536.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "11185",
+          "name": "Fantasy für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11185"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/krabat-roman/id531340884"
+    }
+  ]
+}

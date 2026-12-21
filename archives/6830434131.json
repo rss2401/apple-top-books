@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 65,
+      "artistName": "三河ごーすと, 今野ユウキ, ユーキあきら & 瑞色来夏",
+      "id": "6830434131",
+      "name": "地味なおじさん、実は英雄でした。～自覚がないまま無双してたら、姪のダンジョン配信で晒されてたようです～ 4",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "1039758169",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%B8%89%E6%B2%B3%E3%81%94%E3%83%BC%E3%81%99%E3%81%A8/id1039758169",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4a/f3/d4/4af3d428-f12b-71a5-71e8-d9fc3b671754/08X10000000076092200.jpg/100x124bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%9C%B0%E5%91%B3%E3%81%AA%E3%81%8A%E3%81%98%E3%81%95%E3%82%93-%E5%AE%9F%E3%81%AF%E8%8B%B1%E9%9B%84%E3%81%A7%E3%81%97%E3%81%9F-%E8%87%AA%E8%A6%9A%E3%81%8C%E3%81%AA%E3%81%84%E3%81%BE%E3%81%BE%E7%84%A1%E5%8F%8C%E3%81%97%E3%81%A6%E3%81%9F%E3%82%89-%E5%A7%AA%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E9%85%8D%E4%BF%A1%E3%81%A7%E6%99%92%E3%81%95%E3%82%8C%E3%81%A6%E3%81%9F%E3%82%88%E3%81%86%E3%81%A7%E3%81%99-4/id6830434131"
+    }
+  ]
+}

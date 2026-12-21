@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 62,
+      "artistName": "さんかく",
+      "id": "6836162850",
+      "name": "魔女ギャルの好きぴ!【分冊版】 3",
+      "releaseDate": "2026-11-20",
+      "kind": "books",
+      "artistId": "1023655083",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%95%E3%82%93%E3%81%8B%E3%81%8F/id1023655083",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b9/2d/a1/b92da1f2-8dfc-c5a3-3c38-17c0c10e635b/04000000A28016100000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%AD%94%E5%A5%B3%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%AE%E5%A5%BD%E3%81%8D%E3%81%B4-%E5%88%86%E5%86%8A%E7%89%88-3/id6836162850"
+    }
+  ]
+}

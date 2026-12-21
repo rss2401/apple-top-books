@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 80,
+      "artistName": "Norma Zvolsky & Anja Möller",
+      "id": "6814885182",
+      "name": "Dummytraining - Basics",
+      "releaseDate": "2026-12-21",
+      "kind": "books",
+      "artistId": "1377458737",
+      "artistUrl": "https://books.apple.com/de/author/norma-zvolsky/id1377458737",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/11/e3/8811e373-abd3-c956-d2d6-25d68c591367/1064844564.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "10090",
+          "name": "Haustiere",
+          "url": "https://itunes.apple.com/de/genre/id10090"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9024",
+          "name": "Lifestyle und Wohnen",
+          "url": "https://itunes.apple.com/de/genre/id9024"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/dummytraining-basics/id6814885182"
+    }
+  ]
+}

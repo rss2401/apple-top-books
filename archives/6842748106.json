@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 99,
+      "artistName": "紬いろと, 久川航璃 & あいるむ",
+      "id": "6842748106",
+      "name": "拝啓見知らぬ旦那様、離婚していただきます VII",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "1716471068",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%B4%AC%E3%81%84%E3%82%8D%E3%81%A8/id1716471068",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c6/87/65/c68765d4-d248-6bd5-c7b9-a3ceb3f8af52/04660729A26819200000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E6%8B%9D%E5%95%93%E8%A6%8B%E7%9F%A5%E3%82%89%E3%81%AC%E6%97%A6%E9%82%A3%E6%A7%98-%E9%9B%A2%E5%A9%9A%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99-vii/id6842748106"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 16,
+      "artistName": "Robert Gruber",
+      "id": "6848371916",
+      "name": "Dampfmoser - eiskalt abgeräumt: Alpenkrimi: Kommissar Dampfmoser ermittelt 34",
+      "releaseDate": "2026-12-13",
+      "kind": "books",
+      "artistId": "1051670829",
+      "artistUrl": "https://books.apple.com/de/author/robert-gruber/id1051670829",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/39/fa/da39faad-7ed0-b650-b563-5519f0c8b95e/9783757254216.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/dampfmoser-eiskalt-abger%C3%A4umt-alpenkrimi-kommissar-dampfmoser/id6848371916"
+    }
+  ]
+}

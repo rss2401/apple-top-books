@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 30,
+      "artistName": "Jodi Picoult",
+      "id": "801516886",
+      "name": "Leaving Time (with bonus novella Larger Than Life)",
+      "releaseDate": "2014-10-14",
+      "kind": "books",
+      "artistId": "14907223",
+      "artistUrl": "https://books.apple.com/us/author/jodi-picoult/id14907223",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/ff/52/31ff5234-d851-1b17-e11a-7f09c3f4f9d5/9780345544933.d.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/leaving-time-with-bonus-novella-larger-than-life/id801516886"
+    }
+  ]
+}

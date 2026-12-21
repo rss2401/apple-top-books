@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 46,
+      "artistName": "Amy Andrews",
+      "id": "6766216478",
+      "name": "The Nightshift Before Christmas",
+      "releaseDate": "2026-08-30",
+      "kind": "books",
+      "artistId": "392647848",
+      "artistUrl": "https://books.apple.com/us/author/amy-andrews/id392647848",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/1e/e0/6b1ee0fd-6796-2cf0-f9ef-b97a11a5cd07/9781806566372.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-nightshift-before-christmas/id6766216478"
+    }
+  ]
+}

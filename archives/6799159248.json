@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 20,
+      "artistName": "Jonathan Hickman",
+      "id": "6799159248",
+      "name": "Avengers Secret Wars [Marvel Premier Collection]",
+      "releaseDate": "2026-08-19",
+      "kind": "books",
+      "artistId": "309416844",
+      "artistUrl": "https://books.apple.com/us/author/jonathan-hickman/id309416844",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f8/d0/2f/f8d02fb8-1960-80bf-1608-10a3f80c10bc/SCWARS2015MPC_9781302536497.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "Comics & Graphic Novels",
+          "url": "https://itunes.apple.com/us/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/avengers-secret-wars-marvel-premier-collection/id6799159248"
+    }
+  ]
+}

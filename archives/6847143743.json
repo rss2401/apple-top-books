@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 74,
+      "artistName": "河本ほむら & 塩塚誠",
+      "id": "6847143743",
+      "name": "魔女大戦 32人の異才の魔女は殺し合う 17巻【特典イラスト付き】",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1089475370",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%B2%B3%E6%9C%AC%E3%81%BB%E3%82%80%E3%82%89/id1089475370",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f3/cc/f8/f3ccf87a-6dfa-eb95-7dd1-4d7374e8b0f0/BT000096125001701701900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%AD%94%E5%A5%B3%E5%A4%A7%E6%88%A6-32%E4%BA%BA%E3%81%AE%E7%95%B0%E6%89%8D%E3%81%AE%E9%AD%94%E5%A5%B3%E3%81%AF%E6%AE%BA%E3%81%97%E5%90%88%E3%81%86-17%E5%B7%BB-%E7%89%B9%E5%85%B8%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E4%BB%98%E3%81%8D/id6847143743"
+    }
+  ]
+}

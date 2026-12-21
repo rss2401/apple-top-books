@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 15,
+      "artistName": "Robert Gruber",
+      "id": "6848372208",
+      "name": "Alle Neune für Dampfmoser: Alpenkrimi: Kommissar Dampfmoser ermittelt 35",
+      "releaseDate": "2026-12-16",
+      "kind": "books",
+      "artistId": "1051670829",
+      "artistUrl": "https://books.apple.com/de/author/robert-gruber/id1051670829",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c3/2d/af/c32dafde-75ee-c4de-c02b-6f4cf1d2b772/9783757254360.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/alle-neune-f%C3%BCr-dampfmoser-alpenkrimi-kommissar-dampfmoser/id6848372208"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 76,
+      "artistName": "A. F. Morland",
+      "id": "6847757963",
+      "name": "Sammelband 7 Gruselromane Dämonenhasser Tony Ballard Band 100 bis 106",
+      "releaseDate": "2026-12-13",
+      "kind": "books",
+      "artistId": "382347432",
+      "artistUrl": "https://books.apple.com/de/author/a-f-morland/id382347432",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/c3/82/95c3824e-bbad-79fd-09de-4fa34e37aa65/1070629660.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10048",
+          "name": "Horror",
+          "url": "https://itunes.apple.com/de/genre/id10048"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/sammelband-7-gruselromane-d%C3%A4monenhasser-tony-ballard/id6847757963"
+    }
+  ]
+}

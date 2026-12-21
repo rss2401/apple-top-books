@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 87,
+      "artistName": "Alfred Bekker, Lee J. Slater, Pete Hackett, B. M. Bower, Thomas West & Timothy Stahl",
+      "id": "6848547207",
+      "name": "9 Brandheiße Top Western im Sammelband Dezember 2026",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "318952872",
+      "artistUrl": "https://books.apple.com/de/author/alfred-bekker/id318952872",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/15/56/76/155676b5-d5d5-fb95-9bc7-5bf4716d84ac/1070832173.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/9-brandhei%C3%9Fe-top-western-im-sammelband-dezember-2026/id6848547207"
+    }
+  ]
+}

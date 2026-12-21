@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 40,
+      "artistName": "David Grann",
+      "id": "6443283580",
+      "name": "The Wager",
+      "releaseDate": "2023-05-11",
+      "kind": "books",
+      "artistId": "203632526",
+      "artistUrl": "https://books.apple.com/gb/author/david-grann/id203632526",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/44/a9/5b/44a95b2c-27bb-fdab-1317-6bf2e67fd738/9781471183690.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10078",
+          "name": "Military History",
+          "url": "https://itunes.apple.com/gb/genre/id10078"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9015",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id9015"
+        },
+        {
+          "genreId": "9002",
+          "name": "Non-Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id9002"
+        },
+        {
+          "genreId": "10138",
+          "name": "Transportation",
+          "url": "https://itunes.apple.com/gb/genre/id10138"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-wager/id6443283580"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 56,
+      "artistName": "Blake Crouch",
+      "id": "6744685565",
+      "name": "Récursion",
+      "releaseDate": "2025-05-21",
+      "kind": "books",
+      "artistId": "409273200",
+      "artistUrl": "https://books.apple.com/fr/author/blake-crouch/id409273200",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cc/94/c6/cc94c6a2-417b-b27e-24f7-470474f47309/9782290430217.jpg/100x162bb.png",
+      "genres": [
+        {
+          "genreId": "10063",
+          "name": "Science-fiction",
+          "url": "https://itunes.apple.com/fr/genre/id10063"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id9020"
+        },
+        {
+          "genreId": "10064",
+          "name": "Science‑fiction",
+          "url": "https://itunes.apple.com/fr/genre/id10064"
+        },
+        {
+          "genreId": "11007",
+          "name": "SF et High‑tech",
+          "url": "https://itunes.apple.com/fr/genre/id11007"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/r%C3%A9cursion/id6744685565"
+    }
+  ]
+}

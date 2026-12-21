@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 50,
+      "artistName": "Kathryn Shay",
+      "id": "1594729952",
+      "name": "Never My Love",
+      "releaseDate": "2022-02-01",
+      "kind": "books",
+      "artistId": "365507971",
+      "artistUrl": "https://books.apple.com/gb/author/kathryn-shay/id365507971",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/89/04/f0/8904f090-6664-6d22-7ee6-2c87d854c113/Never-My-Love2500.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/never-my-love/id1594729952"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 6,
+      "artistName": "Kathryn Shay",
+      "id": "1594729952",
+      "name": "Never My Love",
+      "releaseDate": "2022-02-01",
+      "kind": "books",
+      "artistId": "365507971",
+      "artistUrl": "https://books.apple.com/us/author/kathryn-shay/id365507971",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/89/04/f0/8904f090-6664-6d22-7ee6-2c87d854c113/Never-My-Love2500.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/never-my-love/id1594729952"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 61,
+      "artistName": "九堂絹, 巴里の黒猫 & 日下コウ",
+      "id": "6446363847",
+      "name": "【電子限定版】お茶屋さんは賢者見習い 1",
+      "releaseDate": "2023-03-17",
+      "kind": "books",
+      "artistId": "1623581901",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%B9%9D%E5%A0%82%E7%B5%B9/id1623581901",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/b8/87/2f/b8872f4c-eec9-ec26-3494-0a8a85406aaa/BT000132076000100101900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E7%89%88-%E3%81%8A%E8%8C%B6%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AF%E8%B3%A2%E8%80%85%E8%A6%8B%E7%BF%92%E3%81%84-1/id6446363847"
+    }
+  ]
+}

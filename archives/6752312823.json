@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 81,
+      "artistName": "Fabcaro",
+      "id": "6752312823",
+      "name": "Asterix 41",
+      "releaseDate": "2025-10-23",
+      "kind": "books",
+      "artistId": "519074956",
+      "artistUrl": "https://books.apple.com/de/author/fabcaro/id519074956",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9d/37/aa/9d37aa26-9ff9-8f97-78bd-a64fb4803af8/9783841391414.jpg/100x132bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "Comics und Graphic Novels",
+          "url": "https://itunes.apple.com/de/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/asterix-41/id6752312823"
+    }
+  ]
+}

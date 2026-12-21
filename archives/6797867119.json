@@ -1,0 +1,31 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 37,
+      "artistName": "Disney",
+      "id": "6797867119",
+      "name": "Lustiges Taschenbuch Premium 52",
+      "releaseDate": "2026-12-21",
+      "kind": "books",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/67/85/c5/6785c592-7a78-db79-37cb-1517e59515ad/1066961549.jpg/100x145bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "Comics und Graphic Novels",
+          "url": "https://itunes.apple.com/de/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/lustiges-taschenbuch-premium-52/id6797867119"
+    }
+  ]
+}

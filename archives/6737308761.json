@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 40,
+      "artistName": "ミキモトマイ & ズレット編集部",
+      "id": "6737308761",
+      "name": "かわいく啼きなよ、松浦くん～チャラわんことトロあま発情バトル～(4)",
+      "releaseDate": "2024-11-01",
+      "kind": "books",
+      "artistId": "1474851289",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%83%9F%E3%82%AD%E3%83%A2%E3%83%88%E3%83%9E%E3%82%A4/id1474851289",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3e/b1/0f/3eb10fa3-f900-9509-4e3e-2273c7326581/BT000170862200400401900209.jpg/100x140bb.png",
+      "genres": [
+        {
+          "genreId": "11340",
+          "name": "女性",
+          "url": "https://itunes.apple.com/jp/genre/id11340"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%8F%E5%95%BC%E3%81%8D%E3%81%AA%E3%82%88-%E6%9D%BE%E6%B5%A6%E3%81%8F%E3%82%93-%E3%83%81%E3%83%A3%E3%83%A9%E3%82%8F%E3%82%93%E3%81%93%E3%81%A8%E3%83%88%E3%83%AD%E3%81%82%E3%81%BE%E7%99%BA%E6%83%85%E3%83%90%E3%83%88%E3%83%AB-4/id6737308761"
+    }
+  ]
+}

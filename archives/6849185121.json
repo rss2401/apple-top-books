@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 93,
+      "artistName": "Alfred Bekker",
+      "id": "6849185121",
+      "name": "Robert Hallstrom und das Imperium des Lichts: Science Fiction: Robert Hallstroms Zeitkugel 70",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "318952872",
+      "artistUrl": "https://books.apple.com/de/author/alfred-bekker/id318952872",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d0/4a/e8/d04ae8c2-00b0-b6a6-9179-a51efb41cf49/9783757254391.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "11006",
+          "name": "Abenteuer und Science-Fiction",
+          "url": "https://itunes.apple.com/de/genre/id11006"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "10064",
+          "name": "Science-Fiction",
+          "url": "https://itunes.apple.com/de/genre/id10064"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10063",
+          "name": "Science-Fiction",
+          "url": "https://itunes.apple.com/de/genre/id10063"
+        },
+        {
+          "genreId": "11007",
+          "name": "High-Tech Science-Fiction",
+          "url": "https://itunes.apple.com/de/genre/id11007"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/robert-hallstrom-und-das-imperium-des-lichts-science/id6849185121"
+    }
+  ]
+}

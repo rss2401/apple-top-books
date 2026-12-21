@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 60,
+      "artistName": "藤堂裕 & 明智憲三郎",
+      "id": "6839919368",
+      "name": "信長を殺した男～日輪のデマルカシオン～ 11",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "765380040",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%97%A4%E5%A0%82%E8%A3%95/id765380040",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f2/d2/f1/f2d2f1b9-837f-77bb-6ec6-4a9ba61bf9c8/27313_132214675_001_001_artwork_20261216121914.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000079",
+          "name": "歴史",
+          "url": "https://itunes.apple.com/jp/genre/id50000079"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E4%BF%A1%E9%95%B7%E3%82%92%E6%AE%BA%E3%81%97%E3%81%9F%E7%94%B7-%E6%97%A5%E8%BC%AA%E3%81%AE%E3%83%87%E3%83%9E%E3%83%AB%E3%82%AB%E3%82%B7%E3%82%AA%E3%83%B3-11/id6839919368"
+    }
+  ]
+}

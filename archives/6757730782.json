@@ -1,0 +1,81 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 53,
+      "artistName": "Winter Travers",
+      "id": "6757730782",
+      "name": "Hodge's Sacrifice",
+      "releaseDate": "2026-12-21",
+      "kind": "books",
+      "artistId": "1098902509",
+      "artistUrl": "https://books.apple.com/gb/author/winter-travers/id1098902509",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/37/98/40/379840df-3c2f-8e13-816f-f7b504f4ad49/0004077000.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/gb/genre/id10061"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult Romance",
+          "url": "https://itunes.apple.com/gb/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/hodges-sacrifice/id6757730782"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 21,
+      "artistName": "Winter Travers",
+      "id": "6757730782",
+      "name": "Hodge's Sacrifice",
+      "releaseDate": "2026-12-21",
+      "kind": "books",
+      "artistId": "1098902509",
+      "artistUrl": "https://books.apple.com/us/author/winter-travers/id1098902509",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/37/98/40/379840df-3c2f-8e13-816f-f7b504f4ad49/0004077000.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult Romance",
+          "url": "https://itunes.apple.com/us/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/hodges-sacrifice/id6757730782"
+    }
+  ]
+}

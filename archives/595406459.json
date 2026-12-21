@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 54,
+      "artistName": "Elizabeth Strout",
+      "id": "595406459",
+      "name": "Olive Kitteridge",
+      "releaseDate": "2013-04-12",
+      "kind": "books",
+      "artistId": "160620087",
+      "artistUrl": "https://books.apple.com/gb/author/elizabeth-strout/id160620087",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/88/0b/04880bdd-a810-f365-4afa-1c34e425adf2/9781471128653.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/olive-kitteridge/id595406459"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 86,
+      "artistName": "Michael Lewis",
+      "id": "6730113297",
+      "name": "Who Is Government?",
+      "releaseDate": "2025-03-18",
+      "kind": "books",
+      "artistId": "292492956",
+      "artistUrl": "https://books.apple.com/us/author/michael-lewis/id292492956",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f8/31/cf/f831cf1c-740d-d0c4-b923-4c25577ab98e/9798217047819.d.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "11264",
+          "name": "Political Science",
+          "url": "https://itunes.apple.com/us/genre/id11264"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9034",
+          "name": "Politics & Current Events",
+          "url": "https://itunes.apple.com/us/genre/id9034"
+        },
+        {
+          "genreId": "9009",
+          "name": "Business & Personal Finance",
+          "url": "https://itunes.apple.com/us/genre/id9009"
+        },
+        {
+          "genreId": "10010",
+          "name": "Careers",
+          "url": "https://itunes.apple.com/us/genre/id10010"
+        },
+        {
+          "genreId": "11265",
+          "name": "Public Administration",
+          "url": "https://itunes.apple.com/us/genre/id11265"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/who-is-government/id6730113297"
+    }
+  ]
+}

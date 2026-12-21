@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 81,
+      "artistName": "杉浦次郎 & うめ丸",
+      "id": "6843854991",
+      "name": "ニセモノの錬金術師 6",
+      "releaseDate": "2026-12-23",
+      "kind": "books",
+      "artistId": "1498155236",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%9D%89%E6%B5%A6%E6%AC%A1%E9%83%8E/id1498155236",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2a/04/fd/2a04fd54-22af-21f8-240d-b9f74cac0b05/04660816A27020300000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8E%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB-6/id6843854991"
+    }
+  ]
+}

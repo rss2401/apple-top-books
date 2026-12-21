@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 20,
+      "artistName": "Hyuganatsu",
+      "id": "6740888426",
+      "name": "Les carnets de l'apothicaire - Tome 5",
+      "releaseDate": "2025-02-06",
+      "kind": "books",
+      "artistId": "1785236513",
+      "artistUrl": "https://books.apple.com/fr/author/hyuganatsu/id1785236513",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/08/d0/5208d033-37b1-7da5-6f3a-bc7e7a8ca86a/9782371024922.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "11185",
+          "name": "Fantasy pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11185"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Fiction pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11177"
+        },
+        {
+          "genreId": "11086",
+          "name": "Enfants",
+          "url": "https://itunes.apple.com/fr/genre/id11086"
+        },
+        {
+          "genreId": "11112",
+          "name": "Fiction pour enfants",
+          "url": "https://itunes.apple.com/fr/genre/id11112"
+        },
+        {
+          "genreId": "11119",
+          "name": "Fantasy pour enfants",
+          "url": "https://itunes.apple.com/fr/genre/id11119"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-carnets-de-lapothicaire-tome-5/id6740888426"
+    }
+  ]
+}

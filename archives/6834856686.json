@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 76,
+      "artistName": "Gemma Vance",
+      "id": "6834856686",
+      "name": "Enforcer's Vow",
+      "releaseDate": "2026-11-14",
+      "kind": "books",
+      "artistId": "6819084225",
+      "artistUrl": "https://books.apple.com/gb/author/gemma-vance/id6819084225",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/81/b4/25/81b42577-a93f-ec47-1f52-16af0ac180e3/0004508404.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "11231",
+          "name": "Holiday Romance",
+          "url": "https://itunes.apple.com/gb/genre/id11231"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/enforcers-vow/id6834856686"
+    }
+  ]
+}

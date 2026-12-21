@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 62,
+      "artistName": "Sophie Jomain",
+      "id": "6445600300",
+      "name": "Les étoiles brillent plus fort en hiver",
+      "releaseDate": "2021-10-19",
+      "kind": "books",
+      "artistId": "587354914",
+      "artistUrl": "https://books.apple.com/fr/author/sophie-jomain/id587354914",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/64/ce/ff/64ceffda-858e-c37b-1ec6-99c1da5fc078/9782368125687.jpg/100x163bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-%C3%A9toiles-brillent-plus-fort-en-hiver/id6445600300"
+    }
+  ]
+}

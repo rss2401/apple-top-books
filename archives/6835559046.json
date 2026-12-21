@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 49,
+      "artistName": "Tim O’Rourke",
+      "id": "6835559046",
+      "name": "Mondlicht",
+      "releaseDate": "2026-11-16",
+      "kind": "books",
+      "artistId": "276424006",
+      "artistUrl": "https://books.apple.com/de/author/tim-orourke/id276424006",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b6/82/bf/b682bf18-49ef-d615-7a9d-8f31ca86e3e1/f9554cb6-2293-4e83-9a8a-33de25e9ddd5_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormale Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id10044"
+        },
+        {
+          "genreId": "11004",
+          "name": "Paranormale Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id11004"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/mondlicht/id6835559046"
+    }
+  ]
+}

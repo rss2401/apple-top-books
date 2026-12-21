@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 99,
+      "artistName": "Lori Inglis Hall",
+      "id": "6748727090",
+      "name": "The Shock of the Light",
+      "releaseDate": "2026-02-12",
+      "kind": "books",
+      "artistId": "1821346046",
+      "artistUrl": "https://books.apple.com/gb/author/lori-inglis-hall/id1821346046",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/29/00/30/29003048-ac29-4b6b-47af-069154ba4def/9780008701338.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10047"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        },
+        {
+          "genreId": "10039",
+          "name": "Action & Adventure",
+          "url": "https://itunes.apple.com/gb/genre/id10039"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-shock-of-the-light/id6748727090"
+    }
+  ]
+}

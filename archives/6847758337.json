@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 74,
+      "artistName": "Alfred Bekker & A. F. Morland",
+      "id": "6847758337",
+      "name": "4 Action Krimis: Niemand killt für sich allein",
+      "releaseDate": "2026-12-14",
+      "kind": "books",
+      "artistId": "318952872",
+      "artistUrl": "https://books.apple.com/de/author/alfred-bekker/id318952872",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/9e/e7/609ee77e-6bfe-3efd-1fed-0e5ab929a58f/1070790132.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/4-action-krimis-niemand-killt-f%C3%BCr-sich-allein/id6847758337"
+    }
+  ]
+}

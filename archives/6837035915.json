@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 44,
+      "artistName": "Margaret Ellington",
+      "id": "6837035915",
+      "name": "Wie man einen Highland-Laird vergiftet",
+      "releaseDate": "2026-11-17",
+      "kind": "books",
+      "artistId": "6817388504",
+      "artistUrl": "https://books.apple.com/de/author/margaret-ellington/id6817388504",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/06/c8/88/06c8883d-77c0-fbf6-4459-faa4f73c08a8/0004513122.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10059",
+          "name": "Historische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10059"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/wie-man-einen-highland-laird-vergiftet/id6837035915"
+    }
+  ]
+}

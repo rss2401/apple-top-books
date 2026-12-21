@@ -1,0 +1,88 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 40,
+      "artistName": "Lori Gottlieb",
+      "id": "1602671221",
+      "name": "Maybe You Should Talk to Someone",
+      "releaseDate": "2019-04-02",
+      "kind": "books",
+      "artistId": "353217944",
+      "artistUrl": "https://books.apple.com/us/author/lori-gottlieb/id353217944",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bb/01/7e/bb017e18-3c6c-c76e-f5a5-7fa67d2e060a/9781328663047.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9008",
+          "name": "Biographies & Memoirs",
+          "url": "https://itunes.apple.com/us/genre/id9008"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9002",
+          "name": "Nonfiction",
+          "url": "https://itunes.apple.com/us/genre/id9002"
+        },
+        {
+          "genreId": "10038",
+          "name": "Family & Relationships",
+          "url": "https://itunes.apple.com/us/genre/id10038"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health, Mind & Body",
+          "url": "https://itunes.apple.com/us/genre/id9025"
+        },
+        {
+          "genreId": "10119",
+          "name": "Self-Improvement",
+          "url": "https://itunes.apple.com/us/genre/id10119"
+        },
+        {
+          "genreId": "10094",
+          "name": "Psychology",
+          "url": "https://itunes.apple.com/us/genre/id10094"
+        },
+        {
+          "genreId": "10120",
+          "name": "Social Science",
+          "url": "https://itunes.apple.com/us/genre/id10120"
+        },
+        {
+          "genreId": "11076",
+          "name": "Society",
+          "url": "https://itunes.apple.com/us/genre/id11076"
+        },
+        {
+          "genreId": "9029",
+          "name": "Professional & Technical",
+          "url": "https://itunes.apple.com/us/genre/id9029"
+        },
+        {
+          "genreId": "10086",
+          "name": "Medical",
+          "url": "https://itunes.apple.com/us/genre/id10086"
+        },
+        {
+          "genreId": "11310",
+          "name": "Psychiatry",
+          "url": "https://itunes.apple.com/us/genre/id11310"
+        },
+        {
+          "genreId": "11274",
+          "name": "Love & Romance",
+          "url": "https://itunes.apple.com/us/genre/id11274"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/maybe-you-should-talk-to-someone/id1602671221"
+    }
+  ]
+}

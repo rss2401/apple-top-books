@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 76,
+      "artistName": "Heather Horrocks",
+      "id": "6496679779",
+      "name": "Bah, Humbug!",
+      "releaseDate": "2024-04-12",
+      "kind": "books",
+      "artistId": "487820187",
+      "artistUrl": "https://books.apple.com/us/author/heather-horrocks/id487820187",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/62/ab/c6/62abc654-f53b-0257-fdce-45b9e617ccd5/0001396768.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/us/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/bah-humbug/id6496679779"
+    }
+  ]
+}

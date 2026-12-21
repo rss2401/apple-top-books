@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 22,
+      "artistName": "Maren Grote",
+      "id": "6812652243",
+      "name": "Grenzen in der Hundeerziehung",
+      "releaseDate": "2026-12-21",
+      "kind": "books",
+      "artistId": "1667806077",
+      "artistUrl": "https://books.apple.com/de/author/maren-grote/id1667806077",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/a3/a6/d5a3a6ac-3271-2720-036d-ea11674ba328/1067950277.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "10090",
+          "name": "Haustiere",
+          "url": "https://itunes.apple.com/de/genre/id10090"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9024",
+          "name": "Lifestyle und Wohnen",
+          "url": "https://itunes.apple.com/de/genre/id9024"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/grenzen-in-der-hundeerziehung/id6812652243"
+    }
+  ]
+}

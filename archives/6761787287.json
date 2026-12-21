@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202611",
@@ -7,6 +7,39 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 55,
+      "artistName": "Andreas Winkelmann",
+      "id": "6761787287",
+      "name": "Moorland. Die Braut",
+      "releaseDate": "2026-11-02",
+      "kind": "books",
+      "artistId": "368149611",
+      "artistUrl": "https://books.apple.com/de/author/andreas-winkelmann/id368149611",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/dc/d4/9fdcd4a9-8a5b-403a-cd16-6039958ea727/1065013946.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/moorland-die-braut/id6761787287"
+    },
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 74,
       "artistName": "Andreas Winkelmann",
       "id": "6761787287",
       "name": "Moorland. Die Braut",

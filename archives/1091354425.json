@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 30,
+      "artistName": "Jonathan Hickman",
+      "id": "1091354425",
+      "name": "Secret Wars",
+      "releaseDate": "2016-03-02",
+      "kind": "books",
+      "artistId": "309416844",
+      "artistUrl": "https://books.apple.com/gb/author/jonathan-hickman/id309416844",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10015",
+          "name": "Graphic Novels",
+          "url": "https://itunes.apple.com/gb/genre/id10015"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "Comics & Graphic Novels",
+          "url": "https://itunes.apple.com/gb/genre/id9026"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/secret-wars/id1091354425"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 6,
+      "artistName": "Jonathan Hickman",
+      "id": "1091354425",
+      "name": "Secret Wars",
+      "releaseDate": "2016-03-02",
+      "kind": "books",
+      "artistId": "309416844",
+      "artistUrl": "https://books.apple.com/us/author/jonathan-hickman/id309416844",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10015",
+          "name": "Graphic Novels",
+          "url": "https://itunes.apple.com/us/genre/id10015"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "Comics & Graphic Novels",
+          "url": "https://itunes.apple.com/us/genre/id9026"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/secret-wars/id1091354425"
+    }
+  ]
+}

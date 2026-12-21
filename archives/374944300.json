@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 44,
+      "artistName": "Kerstin Gier",
+      "id": "374944300",
+      "name": "Die Mütter-Mafia",
+      "releaseDate": "2009-03-17",
+      "kind": "books",
+      "artistId": "267061663",
+      "artistUrl": "https://books.apple.com/de/author/kerstin-gier/id267061663",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/09/53/f3/0953f348-bb75-3f82-6de2-969ec696e3fa/9783838700663.jpg/100x149bb.png",
+      "genres": [
+        {
+          "genreId": "11050",
+          "name": "Familienbelletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id11050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-m%C3%BCtter-mafia/id374944300"
+    }
+  ]
+}

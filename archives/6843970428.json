@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 96,
+      "artistName": "くずしろ",
+      "id": "6843970428",
+      "name": "笑顔のたえない職場です。(16)",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "882444463",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%8F%E3%81%9A%E3%81%97%E3%82%8D/id882444463",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/81/64/a7/8164a7c2-67e3-a800-c1d8-ac3334726584/BT000069337401601601900206.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000072",
+          "name": "ギャグ／コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000072"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E7%AC%91%E9%A1%94%E3%81%AE%E3%81%9F%E3%81%88%E3%81%AA%E3%81%84%E8%81%B7%E5%A0%B4%E3%81%A7%E3%81%99-16/id6843970428"
+    }
+  ]
+}

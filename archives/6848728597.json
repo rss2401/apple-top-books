@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 67,
+      "artistName": "Livia Falkner",
+      "id": "6848728597",
+      "name": "Verstoßen vom dunklen Alpha",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "6848727138",
+      "artistUrl": "https://books.apple.com/de/author/livia-falkner/id6848727138",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/88/b2/c0/88b2c095-78f3-cb1e-3f35-cba737d198b0/864dab2d-fdbc-48f8-a844-07cc96fb0022_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormale Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/versto%C3%9Fen-vom-dunklen-alpha/id6848728597"
+    }
+  ]
+}

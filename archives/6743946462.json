@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202611",
+      "month": "202612",
       "country": "de",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 88,
+      "rank": 72,
       "artistName": "Virginia Evans",
       "id": "6743946462",
       "name": "Die Briefeschreiberin",
@@ -14,7 +14,7 @@
       "kind": "books",
       "artistId": "269549820",
       "artistUrl": "https://books.apple.com/de/author/virginia-evans/id269549820",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/01/c1/1901c15d-aaa6-ee2c-4d4e-02648a3a0657/9783641323707.jpg/100x148bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e0/03/d2/e003d2c3-d4c4-245b-2528-98314d4e1839/9783641323707.jpg/100x151bb.png",
       "genres": [
         {
           "genreId": "9031",

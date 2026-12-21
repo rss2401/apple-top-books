@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 24,
+      "artistName": "Fern Michaels",
+      "id": "599072502",
+      "name": "Weekend Warriors",
+      "releaseDate": "2012-08-15",
+      "kind": "books",
+      "artistId": "27741177",
+      "artistUrl": "https://books.apple.com/us/author/fern-michaels/id27741177",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/7b/29/b7/7b29b743-5cf6-0c2f-ebdc-12b8bda6e929/9781420132663.jpg/100x164bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10039",
+          "name": "Action & Adventure",
+          "url": "https://itunes.apple.com/us/genre/id10039"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/weekend-warriors/id599072502"
+    }
+  ]
+}

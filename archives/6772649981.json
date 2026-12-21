@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 54,
+      "artistName": "C. J. Box",
+      "id": "6772649981",
+      "name": "The Missing",
+      "releaseDate": "2027-02-23",
+      "kind": "books",
+      "artistId": "271620937",
+      "artistUrl": "https://books.apple.com/us/author/c-j-box/id271620937",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6e/e6/e4/6ee6e4a2-db5f-6982-576c-40219b5ab673/9780593851142.d.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-missing/id6772649981"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 21,
+      "artistName": "Daniel Sellers",
+      "id": "6756487691",
+      "name": "The Knapdale Murders",
+      "releaseDate": "2026-03-01",
+      "kind": "books",
+      "artistId": "1492875835",
+      "artistUrl": "https://books.apple.com/gb/author/daniel-sellers/id1492875835",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/bf/ec/20bfec74-2b2f-214b-99af-1f5541c9a407/9781806562855.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10052",
+          "name": "Police Procedural",
+          "url": "https://itunes.apple.com/gb/genre/id10052"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        },
+        {
+          "genreId": "10050",
+          "name": "Hard-Boiled Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id10050"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-knapdale-murders/id6756487691"
+    }
+  ]
+}

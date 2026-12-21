@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 8,
+      "artistName": "のりしろちゃん & 魚住さかな",
+      "id": "6847141180",
+      "name": "オタクに優しいギャルはいない!? 14巻【特典イラスト付き】",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1614452839",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%AE%E3%82%8A%E3%81%97%E3%82%8D%E3%81%A1%E3%82%83%E3%82%93/id1614452839",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5b/b1/b0/5bb1b0fb-7e6d-3af0-c7d0-24a265ab9d02/BT000107673101401401900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000085",
+          "name": "ラブコメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000085"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%AA%E3%82%BF%E3%82%AF%E3%81%AB%E5%84%AA%E3%81%97%E3%81%84%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%AF%E3%81%84%E3%81%AA%E3%81%84-14%E5%B7%BB-%E7%89%B9%E5%85%B8%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E4%BB%98%E3%81%8D/id6847141180"
+    }
+  ]
+}

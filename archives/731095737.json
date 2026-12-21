@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 89,
+      "artistName": "Philip Pullman",
+      "id": "731095737",
+      "name": "Les royaumes du Nord",
+      "releaseDate": "2013-10-21",
+      "kind": "books",
+      "artistId": "3349749",
+      "artistUrl": "https://books.apple.com/fr/author/philip-pullman/id3349749",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/a1/66/ad/a166ad9a-bf06-5832-bdbc-a66a9ed6dc98/9782075037662.jpg/100x143bb.png",
+      "genres": [
+        {
+          "genreId": "9020",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id9020"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Fiction pour jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11177"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-royaumes-du-nord/id731095737"
+    }
+  ]
+}

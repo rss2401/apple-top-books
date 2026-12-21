@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 40,
+      "artistName": "Gemma Vance",
+      "id": "6819116371",
+      "name": "Sin",
+      "releaseDate": "2026-10-09",
+      "kind": "books",
+      "artistId": "6819084225",
+      "artistUrl": "https://books.apple.com/gb/author/gemma-vance/id6819084225",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ab/68/cd/ab68cd88-9226-0c9e-59d2-24c230689bb5/0004451389.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/gb/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/sin/id6819116371"
+    }
+  ]
+}

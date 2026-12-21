@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 46,
+      "artistName": "Tanja Köhler",
+      "id": "6803370970",
+      "name": "Rauhnächte – 12 Tage nur für dich",
+      "releaseDate": "2023-10-12",
+      "kind": "books",
+      "artistId": "505993191",
+      "artistUrl": "https://books.apple.com/de/author/tanja-k%C3%B6hler/id505993191",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/00/93/29/009329c7-abc6-ea2a-6140-def3808156cc/1066616945.jpg/100x137bb.png",
+      "genres": [
+        {
+          "genreId": "10004",
+          "name": "Spiritualität",
+          "url": "https://itunes.apple.com/de/genre/id10004"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Gesundheit, Körper und Geist",
+          "url": "https://itunes.apple.com/de/genre/id9025"
+        },
+        {
+          "genreId": "9033",
+          "name": "Nachschlagewerke",
+          "url": "https://itunes.apple.com/de/genre/id9033"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/rauhn%C3%A4chte-12-tage-nur-f%C3%BCr-dich/id6803370970"
+    }
+  ]
+}

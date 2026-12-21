@@ -135,7 +135,7 @@
       "country": "de",
       "mediaType": "books",
       "feed": "top-free",
-      "rank": 39,
+      "rank": 34,
       "artistName": "Krinke Rehberg",
       "id": "6742842727",
       "name": "NORDSEEKRIMI - Aenne Feddersen und der vergessene Tod: Küstenkrimi",
@@ -154,11 +154,6 @@
           "genreId": "38",
           "name": "Bücher",
           "url": "https://itunes.apple.com/de/genre/id38"
-        },
-        {
-          "genreId": "11259",
-          "name": "Cosy Crime",
-          "url": "https://itunes.apple.com/de/genre/id11259"
         },
         {
           "genreId": "10052",

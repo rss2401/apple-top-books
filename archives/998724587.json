@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 84,
+      "artistName": "Liz Dean",
+      "id": "998724587",
+      "name": "Switchwords",
+      "releaseDate": "2015-10-22",
+      "kind": "books",
+      "artistId": "949600596",
+      "artistUrl": "https://books.apple.com/us/author/liz-dean/id949600596",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication41/v4/71/bc/fd/71bcfd6a-3ea1-9e9b-6bfe-ad48a7b550d4/mzm.vnzhyzxk.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10004",
+          "name": "Spirituality",
+          "url": "https://itunes.apple.com/us/genre/id10004"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health, Mind & Body",
+          "url": "https://itunes.apple.com/us/genre/id9025"
+        },
+        {
+          "genreId": "10119",
+          "name": "Self-Improvement",
+          "url": "https://itunes.apple.com/us/genre/id10119"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/switchwords/id998724587"
+    }
+  ]
+}

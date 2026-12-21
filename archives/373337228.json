@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "Benoîte Groult",
+      "id": "373337228",
+      "name": "Les vaisseaux du coeur",
+      "releaseDate": "2014-04-01",
+      "kind": "books",
+      "artistId": "409106476",
+      "artistUrl": "https://books.apple.com/fr/author/beno%C3%AEte-groult/id409106476",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication2/v4/10/1b/ce/101bce65-b105-9b62-88c0-02c1fbb3e428/9782246399599-X.jpg/100x166bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-vaisseaux-du-coeur/id373337228"
+    }
+  ]
+}

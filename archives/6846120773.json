@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 95,
+      "artistName": "A. F. Morland",
+      "id": "6846120773",
+      "name": "Tony Ballard #124 - Auf der Todesgaleere",
+      "releaseDate": "2026-12-11",
+      "kind": "books",
+      "artistId": "382347432",
+      "artistUrl": "https://books.apple.com/de/author/a-f-morland/id382347432",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/43/df/8a/43df8a01-936a-82e3-abc8-4cc703bf6dfc/1070655160.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10048",
+          "name": "Horror",
+          "url": "https://itunes.apple.com/de/genre/id10048"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/tony-ballard-124-auf-der-todesgaleere/id6846120773"
+    }
+  ]
+}

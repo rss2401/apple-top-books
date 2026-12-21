@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 33,
+      "artistName": "Jonathan Hickman",
+      "id": "1194058705",
+      "name": "Secret Wars PB",
+      "releaseDate": "2017-02-13",
+      "kind": "books",
+      "artistId": "309416844",
+      "artistUrl": "https://books.apple.com/de/author/jonathan-hickman/id309416844",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e2/48/dd/e248ddd7-bc89-b615-9ede-0ce84272dadb/1017710557.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "Comics und Graphic Novels",
+          "url": "https://itunes.apple.com/de/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10015",
+          "name": "Graphic Novels",
+          "url": "https://itunes.apple.com/de/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/secret-wars-pb/id1194058705"
+    }
+  ]
+}

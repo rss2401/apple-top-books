@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 76,
+      "artistName": "石田勝紀",
+      "id": "6820888540",
+      "name": "子どものスマホとゲームに振り回される毎日が笑顔に変わる本",
+      "releaseDate": "2026-10-13",
+      "kind": "books",
+      "artistId": "584799859",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%9F%B3%E7%94%B0%E5%8B%9D%E7%B4%80/id584799859",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/89/f8/64/89f8647f-4c6c-42d0-5465-2bd7b4314ab8/BT000247086700100101900209.jpg/100x147bb.png",
+      "genres": [
+        {
+          "genreId": "9030",
+          "name": "子育て",
+          "url": "https://itunes.apple.com/jp/genre/id9030"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9029",
+          "name": "職業／技術",
+          "url": "https://itunes.apple.com/jp/genre/id9029"
+        },
+        {
+          "genreId": "10037",
+          "name": "教育",
+          "url": "https://itunes.apple.com/jp/genre/id10037"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%AD%90%E3%81%A9%E3%82%82%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%9B%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AB%E6%8C%AF%E3%82%8A%E5%9B%9E%E3%81%95%E3%82%8C%E3%82%8B%E6%AF%8E%E6%97%A5%E3%81%8C%E7%AC%91%E9%A1%94%E3%81%AB%E5%A4%89%E3%82%8F%E3%82%8B%E6%9C%AC/id6820888540"
+    }
+  ]
+}
