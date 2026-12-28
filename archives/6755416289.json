@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 73,
+      "artistName": "百々地ぱむ & 藍上イオタ",
+      "id": "6755416289",
+      "name": "ひねくれ公爵は呪われ乙女に口説かれる 第2話【単話版】",
+      "releaseDate": "2025-11-20",
+      "kind": "books",
+      "artistId": "1853759226",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%99%BE%E3%80%85%E5%9C%B0%E3%81%B1%E3%82%80/id1853759226",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/ee/86/86ee8617-631f-8aa1-d46b-1de869fbfd7a/20427_129913536_001_001_artwork_20251118123241.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%81%B2%E3%81%AD%E3%81%8F%E3%82%8C%E5%85%AC%E7%88%B5%E3%81%AF%E5%91%AA%E3%82%8F%E3%82%8C%E4%B9%99%E5%A5%B3%E3%81%AB%E5%8F%A3%E8%AA%AC%E3%81%8B%E3%82%8C%E3%82%8B-%E7%AC%AC2%E8%A9%B1-%E5%8D%98%E8%A9%B1%E7%89%88/id6755416289"
+    }
+  ]
+}

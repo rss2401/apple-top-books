@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 42,
+      "artistName": "Susanna Clarke",
+      "id": "1504159680",
+      "name": "Piranesi",
+      "releaseDate": "2020-09-15",
+      "kind": "books",
+      "artistId": "81123103",
+      "artistUrl": "https://books.apple.com/us/author/susanna-clarke/id81123103",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/2c/2e/b4/2c2eb4b8-6a28-c926-b0ed-03fbd7ed2ce0/1031214040.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/piranesi/id1504159680"
+    }
+  ]
+}

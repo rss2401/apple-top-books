@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 49,
+      "artistName": "Claudia Burgoa",
+      "id": "1493616899",
+      "name": "Us After You",
+      "releaseDate": "2020-03-05",
+      "kind": "books",
+      "artistId": "988026144",
+      "artistUrl": "https://books.apple.com/us/author/claudia-burgoa/id988026144",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/13/9e/b2/139eb275-1194-1ff8-dc09-495ca20b762f/UsAfterYou_AMAZON.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/us/genre/id11042"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/us-after-you/id1493616899"
+    }
+  ]
+}

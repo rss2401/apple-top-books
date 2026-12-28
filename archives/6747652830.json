@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 21,
+      "artistName": "Makiya & 橘ハルシ",
+      "id": "6747652830",
+      "name": "色褪せ令嬢は似合わない婚約を破棄したい。【電子単行本版】 / 1",
+      "releaseDate": "2025-07-02",
+      "kind": "books",
+      "artistId": "1468315503",
+      "artistUrl": "https://books.apple.com/jp/author/makiya/id1468315503",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6d/a2/83/6da283b6-e491-52de-c213-c19b66cc3e4e/29257_128803428_001_001_artwork_20250623114352.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E8%89%B2%E8%A4%AA%E3%81%9B%E4%BB%A4%E5%AC%A2%E3%81%AF%E4%BC%BC%E5%90%88%E3%82%8F%E3%81%AA%E3%81%84%E5%A9%9A%E7%B4%84%E3%82%92%E7%A0%B4%E6%A3%84%E3%81%97%E3%81%9F%E3%81%84-%E9%9B%BB%E5%AD%90%E5%8D%98%E8%A1%8C%E6%9C%AC%E7%89%88-1/id6747652830"
+    }
+  ]
+}

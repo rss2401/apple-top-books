@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 99,
+      "artistName": "Jolanda Garcia",
+      "id": "6819079769",
+      "name": "Kleine Eule auf dem Baum",
+      "releaseDate": "2026-10-04",
+      "kind": "books",
+      "artistId": "6813988353",
+      "artistUrl": "https://books.apple.com/de/author/jolanda-garcia/id6813988353",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/17/d9/0f/17d90f18-a846-17bf-fffa-72b2781986ec/9257fb0e-ca50-4cb1-929a-e1cbc26e6ee3_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "11114",
+          "name": "Tiergeschichten für Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11114"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11086",
+          "name": "Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11086"
+        },
+        {
+          "genreId": "11112",
+          "name": "Belletristik für Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11112"
+        },
+        {
+          "genreId": "11152",
+          "name": "Lesen lernen für Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11152"
+        },
+        {
+          "genreId": "11154",
+          "name": "Erstlesebücher für Kinder",
+          "url": "https://itunes.apple.com/de/genre/id11154"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/kleine-eule-auf-dem-baum/id6819079769"
+    }
+  ]
+}

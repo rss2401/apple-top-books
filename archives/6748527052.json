@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 7,
+      "artistName": "John Carson",
+      "id": "6748527052",
+      "name": "Broken Bones",
+      "releaseDate": "2025-11-11",
+      "kind": "books",
+      "artistId": "204671323",
+      "artistUrl": "https://books.apple.com/us/author/john-carson/id204671323",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/57/a8/61/57a8614b-54c4-2ca8-a436-189599fee7ef/9781805573654.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10052",
+          "name": "Police Procedural",
+          "url": "https://itunes.apple.com/us/genre/id10052"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/broken-bones/id6748527052"
+    }
+  ]
+}

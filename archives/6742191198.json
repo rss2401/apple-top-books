@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 58,
+      "artistName": "Oliver Burkeman",
+      "id": "6742191198",
+      "name": "4000 semaines - Anti-manuel de gestion du temps à l'usage des mortels",
+      "releaseDate": "2025-02-27",
+      "kind": "books",
+      "artistId": "408872471",
+      "artistUrl": "https://books.apple.com/fr/author/oliver-burkeman/id408872471",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/fa/f2/dafaf2d1-ead3-66bb-1559-292b5b64a899/9782412100844.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "10119",
+          "name": "Développement personnel",
+          "url": "https://itunes.apple.com/fr/genre/id10119"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id9025"
+        },
+        {
+          "genreId": "9002",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id9002"
+        },
+        {
+          "genreId": "10038",
+          "name": "Famille et relations",
+          "url": "https://itunes.apple.com/fr/genre/id10038"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/4000-semaines-anti-manuel-de-gestion-du-temps-%C3%A0/id6742191198"
+    }
+  ]
+}

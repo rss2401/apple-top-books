@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 74,
+      "artistName": "James Patterson",
+      "id": "6762499199",
+      "name": "Bulldog",
+      "releaseDate": "2026-12-23",
+      "kind": "books",
+      "artistId": "2087446",
+      "artistUrl": "https://books.apple.com/gb/author/james-patterson/id2087446",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/38/68/55/386855db-15e4-9c94-1323-71b04c2d67fa/9781804948965.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/bulldog/id6762499199"
+    }
+  ]
+}

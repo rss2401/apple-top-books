@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 47,
+      "artistName": "Roman Voosen & Kerstin Signe Danielsson",
+      "id": "6484402016",
+      "name": "Tode, die wir sterben",
+      "releaseDate": "2024-07-01",
+      "kind": "books",
+      "artistId": "535997106",
+      "artistUrl": "https://books.apple.com/de/author/roman-voosen/id535997106",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/1a/44/ff1a4461-0836-33b7-b30d-ec2d23afb6c3/1044830493.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/tode-die-wir-sterben/id6484402016"
+    }
+  ]
+}

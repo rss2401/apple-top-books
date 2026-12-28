@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 40,
+      "artistName": "Sally Smith",
+      "id": "6557061372",
+      "name": "A Case of Life and Limb",
+      "releaseDate": "2025-07-17",
+      "kind": "books",
+      "artistId": "2695938",
+      "artistUrl": "https://books.apple.com/gb/author/sally-smith/id2695938",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5e/e8/69/5ee8695b-79ce-0cd4-89d8-df6b3723d56f/1046051049.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10051",
+          "name": "Historical Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id10051"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "10045",
+          "name": "LGBTQIA+ Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10045"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/a-case-of-life-and-limb/id6557061372"
+    }
+  ]
+}

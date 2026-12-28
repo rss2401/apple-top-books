@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 14,
+      "artistName": "Dr Rangan Chatterjee",
+      "id": "1593507037",
+      "name": "Happy Mind, Happy Life",
+      "releaseDate": "2022-03-31",
+      "kind": "books",
+      "artistId": "1235034297",
+      "artistUrl": "https://books.apple.com/gb/author/dr-rangan-chatterjee/id1235034297",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/a7/f4/eca7f4bd-2121-41e8-2b16-34b57a6ae08c/9780241397879.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10119",
+          "name": "Self Help",
+          "url": "https://itunes.apple.com/gb/genre/id10119"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health & Well-Being",
+          "url": "https://itunes.apple.com/gb/genre/id9025"
+        },
+        {
+          "genreId": "10094",
+          "name": "Psychology",
+          "url": "https://itunes.apple.com/gb/genre/id10094"
+        },
+        {
+          "genreId": "10069",
+          "name": "Health & Fitness",
+          "url": "https://itunes.apple.com/gb/genre/id10069"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/happy-mind-happy-life/id1593507037"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 92,
+      "artistName": "Kevin C. Morris",
+      "id": "6755986252",
+      "name": "Untamed Coast",
+      "releaseDate": "2026-09-01",
+      "kind": "books",
+      "artistId": "1857859409",
+      "artistUrl": "https://books.apple.com/us/author/kevin-c-morris/id1857859409",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/05/ee/2605ee38-58ff-0ec8-1150-6885c8122566/9798217298556.d.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/untamed-coast/id6755986252"
+    }
+  ]
+}

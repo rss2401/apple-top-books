@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 62,
+      "artistName": "Rachel Reid & Martha Sonnenburg",
+      "id": "6759391960",
+      "name": "Time to Shine – Landon & Casey",
+      "releaseDate": "2025-02-20",
+      "kind": "books",
+      "artistId": "89696985",
+      "artistUrl": "https://books.apple.com/de/author/rachel-reid/id89696985",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/3c/66/c23c6616-4440-0b54-1b7f-d0b6bcc06e35/9783989984967.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "9035",
+          "name": "Sport und Freizeit",
+          "url": "https://itunes.apple.com/de/genre/id9035"
+        },
+        {
+          "genreId": "10135",
+          "name": "Wintersport",
+          "url": "https://itunes.apple.com/de/genre/id10135"
+        },
+        {
+          "genreId": "11043",
+          "name": "LGBTQIA+ Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11043"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/time-to-shine-landon-casey/id6759391960"
+    }
+  ]
+}

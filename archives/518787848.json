@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 79,
+      "artistName": "Ken Follett",
+      "id": "518787848",
+      "name": "Winter der Welt",
+      "releaseDate": "2012-09-18",
+      "kind": "books",
+      "artistId": "41828779",
+      "artistUrl": "https://books.apple.com/de/author/ken-follett/id41828779",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a7/c2/c2/a7c2c244-3d2d-5bda-f6c4-cee4b7a9caed/9783838709079.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historische Romane",
+          "url": "https://itunes.apple.com/de/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/winter-der-welt/id518787848"
+    }
+  ]
+}

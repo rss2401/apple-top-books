@@ -1,0 +1,59 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 66,
+      "artistName": "原田重光 & 電磁猫楽団",
+      "id": "6836216708",
+      "name": "俺と聖女がデキてることがバレたらこのパーティーは崩壊する【電子限定おまけ付き】 3巻",
+      "releaseDate": "2026-12-25",
+      "kind": "books",
+      "artistId": "830380325",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%8E%9F%E7%94%B0%E9%87%8D%E5%85%89/id830380325",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ab/86/27/ab8627aa-d5b8-5d0f-f1dc-078db54424a7/BT000212445200300301900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000072",
+          "name": "ギャグ／コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000072"
+        },
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E4%BF%BA%E3%81%A8%E8%81%96%E5%A5%B3%E3%81%8C%E3%83%87%E3%82%AD%E3%81%A6%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%83%90%E3%83%AC%E3%81%9F%E3%82%89%E3%81%93%E3%81%AE%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%81%AF%E5%B4%A9%E5%A3%8A%E3%81%99%E3%82%8B-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D-3%E5%B7%BB/id6836216708"
+    }
+  ]
+}

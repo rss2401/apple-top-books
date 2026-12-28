@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 50,
+      "artistName": "Ian O. Lewis",
+      "id": "6748961795",
+      "name": "The Naughty Professor",
+      "releaseDate": "2025-10-16",
+      "kind": "books",
+      "artistId": "1368050101",
+      "artistUrl": "https://books.apple.com/us/author/ian-o-lewis/id1368050101",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/90/e3/7f/90e37f1c-441c-36ba-9770-10502d24c9f0/0003057160.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11043",
+          "name": "LGBTQIA+ Romance",
+          "url": "https://itunes.apple.com/us/genre/id11043"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/us/genre/id11042"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10045",
+          "name": "LGBTQIA+ Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10045"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-naughty-professor/id6748961795"
+    }
+  ]
+}

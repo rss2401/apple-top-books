@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "Christian Montillon",
+      "id": "6756897308",
+      "name": "Perry Rhodan 3410: Gefängnis der Kosmokraten",
+      "releaseDate": "2026-12-23",
+      "kind": "books",
+      "artistId": "270864639",
+      "artistUrl": "https://books.apple.com/de/author/christian-montillon/id270864639",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a4/04/b5/a404b5b9-807e-76a0-71a0-1e03e790e0fb/1062888605.jpg/100x146bb.png",
+      "genres": [
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/perry-rhodan-3410-gef%C3%A4ngnis-der-kosmokraten/id6756897308"
+    }
+  ]
+}

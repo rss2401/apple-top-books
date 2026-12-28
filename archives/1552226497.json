@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 70,
+      "artistName": "Jay Kristoff",
+      "id": "1552226497",
+      "name": "Empire of the Vampire",
+      "releaseDate": "2021-09-14",
+      "kind": "books",
+      "artistId": "511027567",
+      "artistUrl": "https://books.apple.com/us/author/jay-kristoff/id511027567",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/84/7d/35/847d3589-f836-dc67-d6bb-81d8712f1d8e/9781250245298.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id10044"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id9020"
+        },
+        {
+          "genreId": "11002",
+          "name": "Epic Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id11002"
+        },
+        {
+          "genreId": "11004",
+          "name": "Paranormal Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id11004"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/empire-of-the-vampire/id1552226497"
+    }
+  ]
+}

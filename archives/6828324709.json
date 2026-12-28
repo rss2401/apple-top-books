@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 76,
+      "artistName": "栗井茶",
+      "id": "6828324709",
+      "name": "プラスチック姉さん 31巻",
+      "releaseDate": "2026-12-25",
+      "kind": "books",
+      "artistId": "1447203528",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%A0%97%E4%BA%95%E8%8C%B6/id1447203528",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/ae/7f/ffae7f1e-d073-6f7f-adfa-083042d661f8/BT000021101003103101900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000072",
+          "name": "ギャグ／コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000072"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        },
+        {
+          "genreId": "11051",
+          "name": "学園",
+          "url": "https://itunes.apple.com/jp/genre/id11051"
+        },
+        {
+          "genreId": "11347",
+          "name": "メディア化",
+          "url": "https://itunes.apple.com/jp/genre/id11347"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%A7%89%E3%81%95%E3%82%93-31%E5%B7%BB/id6828324709"
+    }
+  ]
+}

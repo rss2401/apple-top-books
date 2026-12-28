@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 98,
+      "artistName": "Daniel Silva",
+      "id": "6498632163",
+      "name": "Coup de maître",
+      "releaseDate": "2024-06-12",
+      "kind": "books",
+      "artistId": "1242746354",
+      "artistUrl": "https://books.apple.com/fr/author/daniel-silva/id1242746354",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d8/72/7e/d8727ed0-befd-3e7d-9380-b8a456f75c6d/9791033917823-001-x.jpeg/100x166bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/coup-de-ma%C3%AEtre/id6498632163"
+    }
+  ]
+}

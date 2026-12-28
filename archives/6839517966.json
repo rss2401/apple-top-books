@@ -1,0 +1,59 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 6,
+      "artistName": "Rachel Reid & Jessica Koch",
+      "id": "6839517966",
+      "name": "The Shots You Take",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "89696985",
+      "artistUrl": "https://books.apple.com/de/author/rachel-reid/id89696985",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/6a/ec/036aecb3-f82b-93fa-1b55-02d953fd27a9/9783690907170.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10056",
+          "name": "Erotische Romane",
+          "url": "https://itunes.apple.com/de/genre/id10056"
+        },
+        {
+          "genreId": "11043",
+          "name": "LGBTQIA+ Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11043"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "9035",
+          "name": "Sport und Freizeit",
+          "url": "https://itunes.apple.com/de/genre/id9035"
+        },
+        {
+          "genreId": "10135",
+          "name": "Wintersport",
+          "url": "https://itunes.apple.com/de/genre/id10135"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-shots-you-take/id6839517966"
+    }
+  ]
+}

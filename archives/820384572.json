@@ -1,0 +1,68 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 85,
+      "artistName": "Patricia Highsmith",
+      "id": "820384572",
+      "name": "Carol",
+      "releaseDate": "2014-03-06",
+      "kind": "books",
+      "artistId": "14777249",
+      "artistUrl": "https://books.apple.com/gb/author/patricia-highsmith/id14777249",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/cb/df/d8/cbdfd822-026a-e9d4-8e7e-9881dda349c0/9780349004686.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10045",
+          "name": "LGBTQIA+ Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10045"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10049"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "11043",
+          "name": "LGBTQIA+ Romance",
+          "url": "https://itunes.apple.com/gb/genre/id11043"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/gb/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/carol/id820384572"
+    }
+  ]
+}

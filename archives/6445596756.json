@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 92,
+      "artistName": "Ryan Holiday, Danielle Lafarge & Stephen Hanselman",
+      "id": "6445596756",
+      "name": "365 jours avec les stoïciens",
+      "releaseDate": "2021-11-10",
+      "kind": "books",
+      "artistId": "499954451",
+      "artistUrl": "https://books.apple.com/fr/author/ryan-holiday/id499954451",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e3/85/72/e385727d-19f7-d17f-7fcc-1a0699f76ddd/9782379352140.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "10119",
+          "name": "Développement personnel",
+          "url": "https://itunes.apple.com/fr/genre/id10119"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id9025"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/365-jours-avec-les-sto%C3%AFciens/id6445596756"
+    }
+  ]
+}

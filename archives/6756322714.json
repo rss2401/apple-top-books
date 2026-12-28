@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 5,
+      "artistName": "Abigail Owen",
+      "id": "6756322714",
+      "name": "The Wrath Gods Reap – Schattenverführt",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "587939214",
+      "artistUrl": "https://books.apple.com/de/author/abigail-owen/id587939214",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b8/10/48/b8104828-ec8b-6029-728d-e98f2a62664a/1063313330.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormale Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id10044"
+        },
+        {
+          "genreId": "11001",
+          "name": "Zeitgenössisch",
+          "url": "https://itunes.apple.com/de/genre/id11001"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-wrath-gods-reap-schattenverf%C3%BChrt/id6756322714"
+    }
+  ]
+}

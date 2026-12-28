@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 96,
+      "artistName": "片山陽介",
+      "id": "6830977810",
+      "name": "株式会社 神かくし(13)【電子特典付】",
+      "releaseDate": "2026-12-25",
+      "kind": "books",
+      "artistId": "1109943471",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%89%87%E5%B1%B1%E9%99%BD%E4%BB%8B/id1109943471",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cd/4c/70/cd4c70c6-8c32-3fc2-6e0e-120340c13a15/20036_132014099_001_001_artwork_20261222134321.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "50000081",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000081"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E7%A5%9E%E3%81%8B%E3%81%8F%E3%81%97-13-%E9%9B%BB%E5%AD%90%E7%89%B9%E5%85%B8%E4%BB%98/id6830977810"
+    }
+  ]
+}

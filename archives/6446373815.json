@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 61,
+      "artistName": "Vivian Porter",
+      "id": "6446373815",
+      "name": "The Wishing Well",
+      "releaseDate": "2023-03-16",
+      "kind": "books",
+      "artistId": "1446137896",
+      "artistUrl": "https://books.apple.com/us/author/vivian-porter/id1446137896",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/0e/5d/da/0e5dda26-59fd-bc63-dd04-10dead56cd21/0001032229.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult Romance",
+          "url": "https://itunes.apple.com/us/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-wishing-well/id6446373815"
+    }
+  ]
+}

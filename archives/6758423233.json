@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 13,
+      "artistName": "Audrey Niffenegger",
+      "id": "6758423233",
+      "name": "Life Out of Order",
+      "releaseDate": "2026-10-13",
+      "kind": "books",
+      "artistId": "3259012",
+      "artistUrl": "https://books.apple.com/gb/author/audrey-niffenegger/id3259012",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d2/47/48/d2474821-222d-1274-7ba1-5ade070e0e52/9781529994292.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "9020",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/gb/genre/id9020"
+        },
+        {
+          "genreId": "10063",
+          "name": "Science Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10063"
+        },
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10058"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/life-out-of-order/id6758423233"
+    }
+  ]
+}

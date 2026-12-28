@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 26,
+      "artistName": "Lynda La Plante",
+      "id": "6743289019",
+      "name": "The Scene of the Crime",
+      "releaseDate": "2025-07-31",
+      "kind": "books",
+      "artistId": "80833190",
+      "artistUrl": "https://books.apple.com/gb/author/lynda-la-plante/id80833190",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b2/1a/64/b21a6473-7632-9f96-9fd9-bf90b136c2f3/9781838779962.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "10052",
+          "name": "Police Procedural",
+          "url": "https://itunes.apple.com/gb/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-scene-of-the-crime/id6743289019"
+    }
+  ]
+}

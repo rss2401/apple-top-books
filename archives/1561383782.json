@@ -1,0 +1,81 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 92,
+      "artistName": "Jennifer Faye",
+      "id": "1561383782",
+      "name": "Love Blooms: A Firefighter Small Town Romance",
+      "releaseDate": "2021-04-13",
+      "kind": "books",
+      "artistId": "653082261",
+      "artistUrl": "https://books.apple.com/gb/author/jennifer-faye/id653082261",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/76/9a/26/769a2625-2ee1-2766-89cd-89330e676bc5/0000689911.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/love-blooms-a-firefighter-small-town-romance/id1561383782"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 31,
+      "artistName": "Jennifer Faye",
+      "id": "1561383782",
+      "name": "Love Blooms: A Firefighter Small Town Romance",
+      "releaseDate": "2021-04-13",
+      "kind": "books",
+      "artistId": "653082261",
+      "artistUrl": "https://books.apple.com/us/author/jennifer-faye/id653082261",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/76/9a/26/769a2625-2ee1-2766-89cd-89330e676bc5/0000689911.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/love-blooms-a-firefighter-small-town-romance/id1561383782"
+    }
+  ]
+}

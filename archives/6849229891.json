@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 26,
+      "artistName": "Robert Gruber",
+      "id": "6849229891",
+      "name": "Dampfmoser und der Mörder-Käse: Alpenkrimi: Kommissar Dampfmoser ermittelt 35",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1051670829",
+      "artistUrl": "https://books.apple.com/de/author/robert-gruber/id1051670829",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fd/23/70/fd2370cf-3dd3-e8f6-1138-2a6b4fac4ee3/9783757254438.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/dampfmoser-und-der-m%C3%B6rder-k%C3%A4se-alpenkrimi-kommissar/id6849229891"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 11,
+      "artistName": "かじきすい, ゆいレギナ & あかつき聖",
+      "id": "6474945346",
+      "name": "3分聖女の幸せぐーたら生活 「きみを愛することはない」と言う生真面目次期公爵様と演じる3分だけのラブラブ夫婦。あとは自由!やっほい!! 1 【電子書店共通特典イラスト付】",
+      "releaseDate": "2024-01-12",
+      "kind": "books",
+      "artistId": "1530782356",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%8B%E3%81%98%E3%81%8D%E3%81%99%E3%81%84/id1530782356",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/f7/3a/28/f73a286e-b59a-19ec-1420-98774a0365c6/JAMTVAP0000000001201.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/3%E5%88%86%E8%81%96%E5%A5%B3%E3%81%AE%E5%B9%B8%E3%81%9B%E3%81%90%E3%83%BC%E3%81%9F%E3%82%89%E7%94%9F%E6%B4%BB-%E3%81%8D%E3%81%BF%E3%82%92%E6%84%9B%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AF%E3%81%AA%E3%81%84-%E3%81%A8%E8%A8%80%E3%81%86%E7%94%9F%E7%9C%9F%E9%9D%A2%E7%9B%AE%E6%AC%A1%E6%9C%9F%E5%85%AC%E7%88%B5%E6%A7%98%E3%81%A8%E6%BC%94%E3%81%98%E3%82%8B3%E5%88%86%E3%81%A0%E3%81%91%E3%81%AE%E3%83%A9%E3%83%96%E3%83%A9%E3%83%96%E5%A4%AB%E5%A9%A6/id6474945346"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 73,
+      "artistName": "三藤孝太郎, 桃季憂 & jimmy",
+      "id": "6843855840",
+      "name": "男女比1:5の世界でも普通に生きられると思った? ～激重感情な彼女たちが無自覚男子に翻弄されたら～ 5",
+      "releaseDate": "2026-12-24",
+      "kind": "books",
+      "artistId": "1727975342",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%B8%89%E8%97%A4%E5%AD%9D%E5%A4%AA%E9%83%8E/id1727975342",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7e/17/50/7e17504c-eab8-c169-1b06-25998f2830af/04118061A27112900000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E7%94%B7%E5%A5%B3%E6%AF%941-5%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%A7%E3%82%82%E6%99%AE%E9%80%9A%E3%81%AB%E7%94%9F%E3%81%8D%E3%82%89%E3%82%8C%E3%82%8B%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F-%E6%BF%80%E9%87%8D%E6%84%9F%E6%83%85%E3%81%AA%E5%BD%BC%E5%A5%B3%E3%81%9F%E3%81%A1%E3%81%8C%E7%84%A1%E8%87%AA%E8%A6%9A%E7%94%B7%E5%AD%90%E3%81%AB%E7%BF%BB%E5%BC%84%E3%81%95%E3%82%8C%E3%81%9F%E3%82%89-5/id6843855840"
+    }
+  ]
+}

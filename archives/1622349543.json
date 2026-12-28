@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 53,
+      "artistName": "Catherine Bardon",
+      "id": "1622349543",
+      "name": "La fille de l'ogre",
+      "releaseDate": "2022-08-18",
+      "kind": "books",
+      "artistId": "490461235",
+      "artistUrl": "https://books.apple.com/fr/author/catherine-bardon/id490461235",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/12/73/9a/12739a18-83ac-643f-28f5-3bd1202ce775/9782365697613.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/la-fille-de-logre/id1622349543"
+    }
+  ]
+}

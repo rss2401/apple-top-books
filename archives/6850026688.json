@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 44,
+      "artistName": "Tom Willhaus",
+      "id": "6850026688",
+      "name": "Klare Küste und die letzte Tasse Tee: Ostfrieslandkrimi",
+      "releaseDate": "2026-12-21",
+      "kind": "books",
+      "artistId": "1894625026",
+      "artistUrl": "https://books.apple.com/de/author/tom-willhaus/id1894625026",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/73/c9/c073c91c-8851-b172-5d2d-eae0ff6ee1ae/9783757254575.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/klare-k%C3%BCste-und-die-letzte-tasse-tee-ostfrieslandkrimi/id6850026688"
+    }
+  ]
+}

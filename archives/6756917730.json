@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 26,
+      "artistName": "Julie Soto",
+      "id": "6756917730",
+      "name": "Vine of Hearts",
+      "releaseDate": "2026-12-23",
+      "kind": "books",
+      "artistId": "1635094026",
+      "artistUrl": "https://books.apple.com/de/author/julie-soto/id1635094026",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/22/81/23228121-5bb8-8a93-2459-cfeb02c3ed93/9783641342852.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10058",
+          "name": "Paranormale Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10058"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/vine-of-hearts/id6756917730"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 82,
+      "artistName": "Anashin",
+      "id": "6827528705",
+      "name": "You're my soulmate T08",
+      "releaseDate": "2026-12-02",
+      "kind": "books",
+      "artistId": "1177774271",
+      "artistUrl": "https://books.apple.com/fr/author/anashin/id1177774271",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/29/23/8a/29238a09-5bba-c0ec-4df4-9242702a23d3/9791043311796-001-x.jpeg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "Manga : Romance",
+          "url": "https://itunes.apple.com/fr/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "BD et mangas",
+          "url": "https://itunes.apple.com/fr/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "Manga",
+          "url": "https://itunes.apple.com/fr/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/youre-my-soulmate-t08/id6827528705"
+    }
+  ]
+}

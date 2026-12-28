@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 98,
+      "artistName": "Catherine Walsh",
+      "id": "6748014124",
+      "name": "How to Write a Love Story",
+      "releaseDate": "2026-03-10",
+      "kind": "books",
+      "artistId": "366035653",
+      "artistUrl": "https://books.apple.com/gb/author/catherine-walsh/id366035653",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/8c/0b/f18c0ba7-3945-5c61-d0d8-7f5887465609/9781408734124.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/gb/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/how-to-write-a-love-story/id6748014124"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 19,
+      "artistName": "Katie Fforde",
+      "id": "6745231528",
+      "name": "A Cottage in the Country",
+      "releaseDate": "2026-02-12",
+      "kind": "books",
+      "artistId": "126325885",
+      "artistUrl": "https://books.apple.com/gb/author/katie-fforde/id126325885",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/61/fe/ad61fe3c-08d6-770a-56b7-04f5fc1658ba/1056342676.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/a-cottage-in-the-country/id6745231528"
+    }
+  ]
+}

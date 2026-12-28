@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 16,
+      "artistName": "苺谷しげる & むらさき葡萄",
+      "id": "6815953733",
+      "name": "媚薬を盛った犯人になった結果、初恋の人に迫られています。 2",
+      "releaseDate": "2026-09-29",
+      "kind": "books",
+      "artistId": "1332996653",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%8B%BA%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B/id1332996653",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/39/d4/d1/39d4d131-e450-240d-47c5-438ffa7f8559/20427_131723216_001_001_artwork_20260925125719.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%AA%9A%E8%96%AC%E3%82%92%E7%9B%9B%E3%81%A3%E3%81%9F%E7%8A%AF%E4%BA%BA%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%B5%90%E6%9E%9C-%E5%88%9D%E6%81%8B%E3%81%AE%E4%BA%BA%E3%81%AB%E8%BF%AB%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-2/id6815953733"
+    }
+  ]
+}

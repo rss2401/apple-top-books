@@ -1,0 +1,68 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 17,
+      "artistName": "Jon Ronson",
+      "id": "6754420646",
+      "name": "The Castle",
+      "releaseDate": "2026-08-20",
+      "kind": "books",
+      "artistId": "295238900",
+      "artistUrl": "https://books.apple.com/gb/author/jon-ronson/id295238900",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a7/b8/97/a7b89729-6238-ec45-6d1d-1e49c57960f2/9781405977289.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "10120",
+          "name": "Social Science",
+          "url": "https://itunes.apple.com/gb/genre/id10120"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9002",
+          "name": "Non-Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id9002"
+        },
+        {
+          "genreId": "11010",
+          "name": "Communications & Media",
+          "url": "https://itunes.apple.com/gb/genre/id11010"
+        },
+        {
+          "genreId": "11012",
+          "name": "Digital Media",
+          "url": "https://itunes.apple.com/gb/genre/id11012"
+        },
+        {
+          "genreId": "9012",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/gb/genre/id9012"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health & Well-Being",
+          "url": "https://itunes.apple.com/gb/genre/id9025"
+        },
+        {
+          "genreId": "10094",
+          "name": "Psychology",
+          "url": "https://itunes.apple.com/gb/genre/id10094"
+        },
+        {
+          "genreId": "11076",
+          "name": "Society",
+          "url": "https://itunes.apple.com/gb/genre/id11076"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-castle/id6754420646"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 48,
+      "artistName": "Amelia Blackwell",
+      "id": "6736609786",
+      "name": "A Crime Through Time",
+      "releaseDate": "2025-07-10",
+      "kind": "books",
+      "artistId": "359772603",
+      "artistUrl": "https://books.apple.com/gb/author/amelia-blackwell/id359772603",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f7/f6/6f/f7f66f46-ae57-7660-8da0-e07c35002d73/9781035054121.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id11259"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10058"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/a-crime-through-time/id6736609786"
+    }
+  ]
+}

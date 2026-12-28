@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 14,
+      "artistName": "山森森木 & 湯葉",
+      "id": "6839919555",
+      "name": "「魔王倒したし帰るか」 1",
+      "releaseDate": "2026-12-24",
+      "kind": "books",
+      "artistId": "1740455981",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%B1%B1%E6%A3%AE%E6%A3%AE%E6%9C%A8/id1740455981",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/05/24/89/0524896e-9827-c9ec-d739-e1862f75745d/27313_132214750_001_001_artwork_20261222134321.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%AD%94%E7%8E%8B%E5%80%92%E3%81%97%E3%81%9F%E3%81%97%E5%B8%B0%E3%82%8B%E3%81%8B-1/id6839919555"
+    }
+  ]
+}

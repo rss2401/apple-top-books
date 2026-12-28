@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 63,
+      "artistName": "Pierre Martin",
+      "id": "6830373505",
+      "name": "Madame le Commissaire und der stumme Zeuge",
+      "releaseDate": "2027-04-01",
+      "kind": "books",
+      "artistId": "570499290",
+      "artistUrl": "https://books.apple.com/de/author/pierre-martin/id570499290",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bd/be/6a/bdbe6ab4-f7d1-1c24-bfaf-1df8d13bd7a4/1069195772.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/madame-le-commissaire-und-der-stumme-zeuge/id6830373505"
+    }
+  ]
+}

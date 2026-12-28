@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 68,
+      "artistName": "小菊えりか, ごーわん & エイトデザイン株式会社",
+      "id": "6828323507",
+      "name": "古民家ギャルとリノベ暮らし 1巻",
+      "releaseDate": "2026-12-25",
+      "kind": "books",
+      "artistId": "1767528130",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%B0%8F%E8%8F%8A%E3%81%88%E3%82%8A%E3%81%8B/id1767528130",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5e/0b/4e/5e0b4ecd-e74a-c688-6f84-6e412fb9b440/BT000250938300100101900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11052",
+          "name": "ヒューマンドラマ",
+          "url": "https://itunes.apple.com/jp/genre/id11052"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        },
+        {
+          "genreId": "50000085",
+          "name": "ラブコメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000085"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%8F%A4%E6%B0%91%E5%AE%B6%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%A8%E3%83%AA%E3%83%8E%E3%83%99%E6%9A%AE%E3%82%89%E3%81%97-1%E5%B7%BB/id6828323507"
+    }
+  ]
+}

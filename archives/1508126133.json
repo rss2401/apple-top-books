@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 76,
+      "artistName": "Kennedy Ryan",
+      "id": "1508126133",
+      "name": "Let you love me",
+      "releaseDate": "2020-06-17",
+      "kind": "books",
+      "artistId": "766817302",
+      "artistUrl": "https://books.apple.com/fr/author/kennedy-ryan/id766817302",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/d1/4b/ed/d14bedf1-159b-8cbf-99ef-2521e15c71ad/9782280447102-001-x.jpeg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/let-you-love-me/id1508126133"
+    }
+  ]
+}

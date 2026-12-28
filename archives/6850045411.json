@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 83,
+      "artistName": "柊木楸",
+      "id": "6850045411",
+      "name": "主人公様の妹に愛されているけど、しっかりヤンデレ。【分冊版】 1",
+      "releaseDate": "2026-12-24",
+      "kind": "books",
+      "artistId": "6843855097",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%9F%8A%E6%9C%A8%E6%A5%B8/id6843855097",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/23/1d/09231d93-e494-59f1-07c1-0a8cf743929d/04000000A28452400000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000081",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000081"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E4%B8%BB%E4%BA%BA%E5%85%AC%E6%A7%98%E3%81%AE%E5%A6%B9%E3%81%AB%E6%84%9B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%91%E3%81%A9-%E3%81%97%E3%81%A3%E3%81%8B%E3%82%8A%E3%83%A4%E3%83%B3%E3%83%87%E3%83%AC-%E5%88%86%E5%86%8A%E7%89%88-1/id6850045411"
+    }
+  ]
+}

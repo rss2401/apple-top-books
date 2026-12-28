@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 66,
+      "artistName": "Samantha Wilde",
+      "id": "6795222281",
+      "name": "Wraith",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "420726301",
+      "artistUrl": "https://books.apple.com/us/author/samantha-wilde/id420726301",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a9/0d/7e/a90d7e27-5ad6-1915-527a-c980e7ba2b3b/0004360898.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "11233",
+          "name": "Military Romance",
+          "url": "https://itunes.apple.com/us/genre/id11233"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/wraith/id6795222281"
+    }
+  ]
+}

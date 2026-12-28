@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 33,
+      "artistName": "Lucy Diamond",
+      "id": "1042259091",
+      "name": "The Secrets of Happiness",
+      "releaseDate": "2016-01-28",
+      "kind": "books",
+      "artistId": "328429991",
+      "artistUrl": "https://books.apple.com/gb/author/lucy-diamond/id328429991",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/6b/49/786b4958-11ec-426d-80b4-210e3812cb13/9781447299103.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-secrets-of-happiness/id1042259091"
+    }
+  ]
+}

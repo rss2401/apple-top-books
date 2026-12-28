@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 83,
+      "artistName": "Hélène Gestern",
+      "id": "6478489946",
+      "name": "Cézembre",
+      "releaseDate": "2024-03-27",
+      "kind": "books",
+      "artistId": "535710902",
+      "artistUrl": "https://books.apple.com/fr/author/h%C3%A9l%C3%A8ne-gestern/id535710902",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e6/58/92/e6589257-4792-9159-f7ba-4922fab20832/9782246836131-001-x.jpeg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/c%C3%A9zembre/id6478489946"
+    }
+  ]
+}

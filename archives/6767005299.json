@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 89,
+      "artistName": "Connor Hartwell",
+      "id": "6767005299",
+      "name": "CLAUDE-CODE FÜR ANFÄNGER EINFACH GEMACHT",
+      "releaseDate": "2026-05-06",
+      "kind": "books",
+      "artistId": "1896344669",
+      "artistUrl": "https://books.apple.com/de/author/connor-hartwell/id1896344669",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/58/9f/d6/589fd6cf-cca0-8635-aeb3-ce1841720ed4/80f19af4-85b4-4ce6-8834-d9f50df34b21_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10020",
+          "name": "Internet",
+          "url": "https://itunes.apple.com/de/genre/id10020"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9027",
+          "name": "Computer und Internet",
+          "url": "https://itunes.apple.com/de/genre/id9027"
+        },
+        {
+          "genreId": "9009",
+          "name": "Business und Finanzen",
+          "url": "https://itunes.apple.com/de/genre/id9009"
+        },
+        {
+          "genreId": "10007",
+          "name": "Kleinbetriebe und Firmengründung",
+          "url": "https://itunes.apple.com/de/genre/id10007"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/claude-code-f%C3%BCr-anf%C3%A4nger-einfach-gemacht/id6767005299"
+    }
+  ]
+}

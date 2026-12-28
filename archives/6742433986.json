@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 10,
+      "artistName": "香月あこ & もり",
+      "id": "6742433986",
+      "name": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 1",
+      "releaseDate": "2025-02-27",
+      "kind": "books",
+      "artistId": "1688671257",
+      "artistUrl": "https://books.apple.com/jp/author/%E9%A6%99%E6%9C%88%E3%81%82%E3%81%93/id1688671257",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5f/d8/c5/5fd8c5b8-3aab-1bcb-6f25-7f5bff97adde/20427_128199580_001_001_artwork_20250225122355.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000072",
+          "name": "ギャグ／コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000072"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/10%E5%9B%9E%E5%A9%9A%E7%B4%84%E7%A0%B4%E6%A3%84%E3%81%95%E3%82%8C%E3%81%9F%E7%A7%81%E3%81%8C%E5%86%B7%E5%BE%B9%E5%85%AC%E7%88%B5%E6%A7%98%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AA%E3%82%93%E3%81%A6%E7%BD%A0%E3%81%A7%E3%81%99%E3%81%8B-1/id6742433986"
+    }
+  ]
+}

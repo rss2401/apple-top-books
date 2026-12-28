@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 3,
+      "artistName": "はのい, 岡村豊蔵 & Parum",
+      "id": "6759278997",
+      "name": "恋愛魔法学院～乙女ゲー世界で最強を目指す～ 1【電子限定おまけ付き】",
+      "releaseDate": "2026-02-27",
+      "kind": "books",
+      "artistId": "1829347194",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%AF%E3%81%AE%E3%81%84/id1829347194",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a1/95/b7/a195b7de-04ea-85aa-093b-460d72e18589/20427_130420565_001_001_artwork_20260226134758.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E6%81%8B%E6%84%9B%E9%AD%94%E6%B3%95%E5%AD%A6%E9%99%A2-%E4%B9%99%E5%A5%B3%E3%82%B2%E3%83%BC%E4%B8%96%E7%95%8C%E3%81%A7%E6%9C%80%E5%BC%B7%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6759278997"
+    }
+  ]
+}

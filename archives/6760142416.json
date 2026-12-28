@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 94,
+      "artistName": "Stacy Hackney & Simone Schroth",
+      "id": "6760142416",
+      "name": "Die hoffnungslosen Fälle von Primrose",
+      "releaseDate": "2026-12-22",
+      "kind": "books",
+      "artistId": "1470002976",
+      "artistUrl": "https://books.apple.com/de/author/stacy-hackney/id1470002976",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/96/82/fc/9682fc0a-8e51-0eff-cbb6-222dac9b4850/9783749910625.jpg/100x149bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-hoffnungslosen-f%C3%A4lle-von-primrose/id6760142416"
+    }
+  ]
+}

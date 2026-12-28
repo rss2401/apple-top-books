@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 31,
+      "artistName": "Evelyn Miller",
+      "id": "6832322964",
+      "name": "Gebrochen",
+      "releaseDate": "2024-10-03",
+      "kind": "books",
+      "artistId": "1144529086",
+      "artistUrl": "https://books.apple.com/de/author/evelyn-miller/id1144529086",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c6/a9/f2/c6a9f24d-7fde-6de3-bf39-da40b8869534/6610001521219.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/gebrochen/id6832322964"
+    }
+  ]
+}

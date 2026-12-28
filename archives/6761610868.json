@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 78,
+      "artistName": "Elsa Swärd & Cornelia Swärd",
+      "id": "6761610868",
+      "name": "Kopflos",
+      "releaseDate": "2026-12-26",
+      "kind": "books",
+      "artistId": "1793740005",
+      "artistUrl": "https://books.apple.com/de/author/elsa-sw%C3%A4rd/id1793740005",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/21/44/9a21440f-6b6c-c8e1-3987-7ae76e64b2bc/9783641339098.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        },
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/kopflos/id6761610868"
+    }
+  ]
+}

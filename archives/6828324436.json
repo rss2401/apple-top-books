@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 43,
+      "artistName": "裕時悠示, とうのきり & 藤真拓哉",
+      "id": "6828324436",
+      "name": "アンタと幼なじみってだけでもイヤなのに!～絶交から始まるS級美少女との学園成り上がり生活～ 3巻",
+      "releaseDate": "2026-12-25",
+      "kind": "books",
+      "artistId": "633804955",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%A3%95%E6%99%82%E6%82%A0%E7%A4%BA/id633804955",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5f/a5/08/5fa50815-4db1-a8df-5aac-40ac34ac9a08/BT000192793200300301900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000085",
+          "name": "ラブコメディ",
+          "url": "https://itunes.apple.com/jp/genre/id50000085"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        },
+        {
+          "genreId": "11051",
+          "name": "学園",
+          "url": "https://itunes.apple.com/jp/genre/id11051"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%A2%E3%83%B3%E3%82%BF%E3%81%A8%E5%B9%BC%E3%81%AA%E3%81%98%E3%81%BF%E3%81%A3%E3%81%A6%E3%81%A0%E3%81%91%E3%81%A7%E3%82%82%E3%82%A4%E3%83%A4%E3%81%AA%E3%81%AE%E3%81%AB-%E7%B5%B6%E4%BA%A4%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8Bs%E7%B4%9A%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%81%A8%E3%81%AE%E5%AD%A6%E5%9C%92%E6%88%90%E3%82%8A%E4%B8%8A%E3%81%8C%E3%82%8A%E7%94%9F%E6%B4%BB-3%E5%B7%BB/id6828324436"
+    }
+  ]
+}

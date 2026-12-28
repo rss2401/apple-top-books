@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 85,
+      "artistName": "ZIRKEL DER LUST",
+      "id": "6844000602",
+      "name": "Mein liebstes Chaos",
+      "releaseDate": "2026-12-07",
+      "kind": "books",
+      "artistId": "6817049917",
+      "artistUrl": "https://books.apple.com/de/author/zirkel-der-lust/id6817049917",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/61/69/49/61694957-0284-15f8-a78e-87a773feb246/0004542400.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11231",
+          "name": "Urlaubsliebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11231"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/mein-liebstes-chaos/id6844000602"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 52,
+      "artistName": "Elina June",
+      "id": "6818486232",
+      "name": "Light Hope - Shade Off Tome 2",
+      "releaseDate": "2026-12-23",
+      "kind": "books",
+      "artistId": "1895351685",
+      "artistUrl": "https://books.apple.com/fr/author/elina-june/id1895351685",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/62/53/24/625324f8-4877-dff0-1491-5a79a4e6ee87/9782017904083-001-x.jpeg/100x162bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/light-hope-shade-off-tome-2/id6818486232"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 50,
+      "artistName": "Bas Kast",
+      "id": "1312249546",
+      "name": "Der Ernährungskompass",
+      "releaseDate": "2018-03-05",
+      "kind": "books",
+      "artistId": "412368772",
+      "artistUrl": "https://books.apple.com/de/author/bas-kast/id412368772",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/79/b5/6e/79b56e4f-1766-8017-2fa1-c83578669404/9783641201074.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "11062",
+          "name": "Ernährung und Diät",
+          "url": "https://itunes.apple.com/de/genre/id11062"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Gesundheit, Körper und Geist",
+          "url": "https://itunes.apple.com/de/genre/id9025"
+        },
+        {
+          "genreId": "9028",
+          "name": "Kochen, Wein und Gastronomie",
+          "url": "https://itunes.apple.com/de/genre/id9028"
+        },
+        {
+          "genreId": "10028",
+          "name": "Kochbücher für Spezialdiäten",
+          "url": "https://itunes.apple.com/de/genre/id10028"
+        },
+        {
+          "genreId": "10069",
+          "name": "Gesundheit und Fitness",
+          "url": "https://itunes.apple.com/de/genre/id10069"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/der-ern%C3%A4hrungskompass/id1312249546"
+    }
+  ]
+}

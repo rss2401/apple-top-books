@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 70,
+      "artistName": "守雨 & katoson",
+      "id": "6848527532",
+      "name": "【電子版限定特典付き】超!!! 天才発明令嬢のパワフル領地改革7",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "1617727381",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%AE%88%E9%9B%A8/id1617727381",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8b/df/d6/8bdfd60a-ec49-dbc7-4557-37eb67ec6eeb/BT000131077100700701900209.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11340",
+          "name": "女性",
+          "url": "https://itunes.apple.com/jp/genre/id11340"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%9B%BB%E5%AD%90%E7%89%88%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E4%BB%98%E3%81%8D-%E8%B6%85-%E5%A4%A9%E6%89%8D%E7%99%BA%E6%98%8E%E4%BB%A4%E5%AC%A2%E3%81%AE%E3%83%91%E3%83%AF%E3%83%95%E3%83%AB%E9%A0%98%E5%9C%B0%E6%94%B9%E9%9D%A97/id6848527532"
+    }
+  ]
+}

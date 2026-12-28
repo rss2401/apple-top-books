@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 33,
+      "artistName": "Sebastian Fitzek",
+      "id": "468076701",
+      "name": "Amokspiel",
+      "releaseDate": "2009-10-02",
+      "kind": "books",
+      "artistId": "258171023",
+      "artistUrl": "https://books.apple.com/de/author/sebastian-fitzek/id258171023",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c6/f0/fc/c6f0fcef-13df-d91a-5144-ba7f30dfbdcc/1019305596.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/amokspiel/id468076701"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 56,
+      "artistName": "となりける & shiryu",
+      "id": "1571070623",
+      "name": "願いを叶えてもらおうと悪魔を召喚したけど、可愛かったので結婚しました〜悪魔の新妻〜 2",
+      "releaseDate": "2021-06-11",
+      "kind": "books",
+      "artistId": "1460234460",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%91%E3%82%8B/id1460234460",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/25/3c/4a/253c4a30-e6e0-d076-5bbb-5d9aee093274/JAMTVAP0000000000743.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11337",
+          "name": "少年",
+          "url": "https://itunes.apple.com/jp/genre/id11337"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%A1%98%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%81%A6%E3%82%82%E3%82%89%E3%81%8A%E3%81%86%E3%81%A8%E6%82%AA%E9%AD%94%E3%82%92%E5%8F%AC%E5%96%9A%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9-%E5%8F%AF%E6%84%9B%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%82%AA%E9%AD%94%E3%81%AE%E6%96%B0%E5%A6%BB-2/id1571070623"
+    }
+  ]
+}

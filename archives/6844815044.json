@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 11,
+      "artistName": "尾野凛, たかた & 日向あずり",
+      "id": "6844815044",
+      "name": "クラスで2番目に可愛い女の子と友だちになった 9",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "1558785752",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%B0%BE%E9%87%8E%E5%87%9B/id1558785752",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/53/dd/48/53dd4813-3a92-51dd-0c76-a17fe21ac503/04972329A27023900000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%A72%E7%95%AA%E7%9B%AE%E3%81%AB%E5%8F%AF%E6%84%9B%E3%81%84%E5%A5%B3%E3%81%AE%E5%AD%90%E3%81%A8%E5%8F%8B%E3%81%A0%E3%81%A1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F-9/id6844815044"
+    }
+  ]
+}

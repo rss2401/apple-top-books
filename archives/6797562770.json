@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 84,
+      "artistName": "Tanja Kokoska",
+      "id": "6797562770",
+      "name": "Was haben Sie für einen Wunsch?",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "651972418",
+      "artistUrl": "https://books.apple.com/de/author/tanja-kokoska/id651972418",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/f2/36/0bf236f9-c767-4b2a-db76-36db1649c6ec/1067797827.jpg/100x162bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Literarische Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/was-haben-sie-f%C3%BCr-einen-wunsch/id6797562770"
+    }
+  ]
+}

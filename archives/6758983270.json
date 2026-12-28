@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 31,
+      "artistName": "Rahul Bharti",
+      "id": "6758983270",
+      "name": "L'école de l'âme - Là où la vie enseigne et l'âme mûrit",
+      "releaseDate": "2026-04-16",
+      "kind": "books",
+      "artistId": "538630829",
+      "artistUrl": "https://books.apple.com/fr/author/rahul-bharti/id538630829",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dc/c4/54/dcc4546f-6d0b-a029-9bd3-d54eacdced3b/9782813237101.jpg/100x135bb.png",
+      "genres": [
+        {
+          "genreId": "9018",
+          "name": "Religion et spiritualité",
+          "url": "https://itunes.apple.com/fr/genre/id9018"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/l%C3%A9cole-de-l%C3%A2me-l%C3%A0-o%C3%B9-la-vie-enseigne-et-l%C3%A2me-m%C3%BBrit/id6758983270"
+    }
+  ]
+}

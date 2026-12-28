@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 80,
+      "artistName": "Meghan Quinn",
+      "id": "6670192724",
+      "name": "Les Frères Cane - e-book \"édition spéciale illustrée\" - Tome 03 Un amour plus que prévisible",
+      "releaseDate": "2024-10-10",
+      "kind": "books",
+      "artistId": "975042306",
+      "artistUrl": "https://books.apple.com/fr/author/meghan-quinn/id975042306",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/d1/d0/0bd1d058-24b6-2fe6-c218-2c5b081677c7/9782385660710.jpg/100x145bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        },
+        {
+          "genreId": "11040",
+          "name": "Romance jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-fr%C3%A8res-cane-e-book-%C3%A9dition-sp%C3%A9ciale-illustr%C3%A9e-tome/id6670192724"
+    }
+  ]
+}

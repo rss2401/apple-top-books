@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 79,
+      "artistName": "Elizabeth Berg",
+      "id": "1355460589",
+      "name": "Night of Miracles",
+      "releaseDate": "2018-11-13",
+      "kind": "books",
+      "artistId": "2072552",
+      "artistUrl": "https://books.apple.com/us/author/elizabeth-berg/id2072552",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/fb/82/75/fb8275f8-ebd1-b8f0-ec6f-1aaab26555cb/9780525509516.d.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id11050"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/night-of-miracles/id1355460589"
+    }
+  ]
+}

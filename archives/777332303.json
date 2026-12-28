@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 72,
+      "artistName": "James A. Michener & Steve Berry",
+      "id": "777332303",
+      "name": "Poland",
+      "releaseDate": "1983-08-12",
+      "kind": "books",
+      "artistId": "419973932",
+      "artistUrl": "https://books.apple.com/us/author/james-a-michener/id419973932",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/72/78/b8/7278b877-fb58-3cc7-1aff-67638cbd3ce5/9780804151450.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10039",
+          "name": "Action & Adventure",
+          "url": "https://itunes.apple.com/us/genre/id10039"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/poland/id777332303"
+    }
+  ]
+}

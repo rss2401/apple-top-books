@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 82,
+      "artistName": "Leia Rose",
+      "id": "6803574169",
+      "name": "More than a Game",
+      "releaseDate": "2026-12-10",
+      "kind": "books",
+      "artistId": "1827187680",
+      "artistUrl": "https://books.apple.com/de/author/leia-rose/id1827187680",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e8/f2/1e/e8f21e88-173c-444e-5900-7180fbb59c5e/9783690908658.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        },
+        {
+          "genreId": "9035",
+          "name": "Sport und Freizeit",
+          "url": "https://itunes.apple.com/de/genre/id9035"
+        },
+        {
+          "genreId": "10132",
+          "name": "Fußball",
+          "url": "https://itunes.apple.com/de/genre/id10132"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/more-than-a-game/id6803574169"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 90,
+      "artistName": "Anonyme & Antoine Galland",
+      "id": "975625397",
+      "name": "Les mille et une nuits - Texte intégral",
+      "releaseDate": "2016-01-07",
+      "kind": "books",
+      "artistId": "1173710908",
+      "artistUrl": "https://books.apple.com/fr/author/anonyme/id1173710908",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/28/3c/ed/283ced51-9b7d-226b-0a25-ce314816e2f1/cover.jpg/100x143bb.png",
+      "genres": [
+        {
+          "genreId": "10042",
+          "name": "Classiques",
+          "url": "https://itunes.apple.com/fr/genre/id10042"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-mille-et-une-nuits-texte-int%C3%A9gral/id975625397"
+    }
+  ]
+}

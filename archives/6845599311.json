@@ -1,0 +1,83 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 27,
+      "artistName": "Daisy Bloom",
+      "id": "6845599311",
+      "name": "Shooting Star: A Hockey Romance",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1758423300",
+      "artistUrl": "https://books.apple.com/gb/author/daisy-bloom/id1758423300",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/33/74/16/337416a8-dc7e-e809-a25f-b14246a57098/6610001657314.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/gb/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/shooting-star-a-hockey-romance/id6845599311"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 49,
+      "artistName": "Daisy Bloom",
+      "id": "6845599311",
+      "name": "Shooting Star: A Hockey Romance",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1758423300",
+      "artistUrl": "https://books.apple.com/us/author/daisy-bloom/id1758423300",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/33/74/16/337416a8-dc7e-e809-a25f-b14246a57098/6610001657314.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/us/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/shooting-star-a-hockey-romance/id6845599311"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
       "country": "gb",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 43,
+      "rank": 86,
       "artistName": "Morgan Housel",
       "id": "6775531219",
       "name": "The Psychology of Money",
@@ -40,6 +40,11 @@
           "genreId": "10012",
           "name": "Investing",
           "url": "https://itunes.apple.com/gb/genre/id10012"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health & Well-Being",
+          "url": "https://itunes.apple.com/gb/genre/id9025"
         }
       ],
       "url": "https://books.apple.com/gb/book/the-psychology-of-money/id6775531219"

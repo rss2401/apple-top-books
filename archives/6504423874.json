@@ -1,0 +1,88 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 89,
+      "artistName": "George Orwell",
+      "id": "6504423874",
+      "name": "Animal Farm",
+      "releaseDate": "2024-06-14",
+      "kind": "books",
+      "artistId": "2632114",
+      "artistUrl": "https://books.apple.com/de/author/george-orwell/id2632114",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/92/1e9a927e-84c5-b698-0275-d5750a65b0c6/Hum-Books-Red-Cover.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10042",
+          "name": "Klassiker",
+          "url": "https://itunes.apple.com/de/genre/id10042"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "11049",
+          "name": "Märchen, Mythen und Fabeln",
+          "url": "https://itunes.apple.com/de/genre/id11049"
+        },
+        {
+          "genreId": "9034",
+          "name": "Politik und Zeitgeschehen",
+          "url": "https://itunes.apple.com/de/genre/id9034"
+        },
+        {
+          "genreId": "11264",
+          "name": "Politologie",
+          "url": "https://itunes.apple.com/de/genre/id11264"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        },
+        {
+          "genreId": "11185",
+          "name": "Fantasy für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11185"
+        },
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id10044"
+        },
+        {
+          "genreId": "11180",
+          "name": "Klassiker für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11180"
+        },
+        {
+          "genreId": "11183",
+          "name": "Dystopische Romane für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11183"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/animal-farm/id6504423874"
+    }
+  ]
+}

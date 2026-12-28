@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 95,
+      "artistName": "枝豆ずんだ, MAMAKOTO & 鴉羽凛燈",
+      "id": "6847539234",
+      "name": "千夜千食物語 ～敗国の姫ですが氷の皇子殿下がどうも溺愛してくれています～(5)",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "1455163332",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%9E%9D%E8%B1%86%E3%81%9A%E3%82%93%E3%81%A0/id1455163332",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/16/bc/bc16bc82-ccce-ac3f-d12b-247065ff9f5c/BT000173018900500501900206.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11339",
+          "name": "少女",
+          "url": "https://itunes.apple.com/jp/genre/id11339"
+        },
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "11345",
+          "name": "異世界",
+          "url": "https://itunes.apple.com/jp/genre/id11345"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%8D%83%E5%A4%9C%E5%8D%83%E9%A3%9F%E7%89%A9%E8%AA%9E-%E6%95%97%E5%9B%BD%E3%81%AE%E5%A7%AB%E3%81%A7%E3%81%99%E3%81%8C%E6%B0%B7%E3%81%AE%E7%9A%87%E5%AD%90%E6%AE%BF%E4%B8%8B%E3%81%8C%E3%81%A9%E3%81%86%E3%82%82%E6%BA%BA%E6%84%9B%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-5/id6847539234"
+    }
+  ]
+}

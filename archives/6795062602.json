@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 95,
+      "artistName": "Manu Larcenet",
+      "id": "6795062602",
+      "name": "L'Insensé",
+      "releaseDate": "2026-10-02",
+      "kind": "books",
+      "artistId": "519092381",
+      "artistUrl": "https://books.apple.com/fr/author/manu-larcenet/id519092381",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bb/e3/01/bbe301e7-4206-77cb-e72b-625cc699c83d/9782205217711.jpg/100x131bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "BD et mangas",
+          "url": "https://itunes.apple.com/fr/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/linsens%C3%A9/id6795062602"
+    }
+  ]
+}

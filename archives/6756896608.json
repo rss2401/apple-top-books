@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 100,
+      "artistName": "Jérôme Loubry",
+      "id": "6756896608",
+      "name": "Le Garçon éternel - Prix Polar+ 2026",
+      "releaseDate": "2026-01-02",
+      "kind": "books",
+      "artistId": "1282948917",
+      "artistUrl": "https://books.apple.com/fr/author/j%C3%A9r%C3%B4me-loubry/id1282948917",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/ce/75/86ce756e-76ac-7960-fc3d-fb2a137d1309/cover.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/le-gar%C3%A7on-%C3%A9ternel-prix-polar-2026/id6756896608"
+    }
+  ]
+}

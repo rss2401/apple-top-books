@@ -6,7 +6,7 @@
       "country": "us",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 40,
+      "rank": 31,
       "artistName": "Lori Gottlieb",
       "id": "1602671221",
       "name": "Maybe You Should Talk to Someone",
@@ -62,6 +62,11 @@
           "url": "https://itunes.apple.com/us/genre/id11076"
         },
         {
+          "genreId": "11274",
+          "name": "Love & Romance",
+          "url": "https://itunes.apple.com/us/genre/id11274"
+        },
+        {
           "genreId": "9029",
           "name": "Professional & Technical",
           "url": "https://itunes.apple.com/us/genre/id9029"
@@ -75,11 +80,6 @@
           "genreId": "11310",
           "name": "Psychiatry",
           "url": "https://itunes.apple.com/us/genre/id11310"
-        },
-        {
-          "genreId": "11274",
-          "name": "Love & Romance",
-          "url": "https://itunes.apple.com/us/genre/id11274"
         }
       ],
       "url": "https://books.apple.com/us/book/maybe-you-should-talk-to-someone/id1602671221"

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 16,
+      "artistName": "おだやか, クレハ & ボダックス",
+      "id": "6844813479",
+      "name": "結界師の一輪華 9",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "1435861787",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%8A%E3%81%A0%E3%82%84%E3%81%8B/id1435861787",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/20/99/46/209946d4-9b14-4bed-6042-615126a30440/04500378A27405200000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E7%B5%90%E7%95%8C%E5%B8%AB%E3%81%AE%E4%B8%80%E8%BC%AA%E8%8F%AF-9/id6844813479"
+    }
+  ]
+}

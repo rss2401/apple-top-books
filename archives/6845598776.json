@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 52,
+      "artistName": "Daisy Bloom",
+      "id": "6845598776",
+      "name": "Marrying the Boss: A Billionaire Boss Romance",
+      "releaseDate": "2026-12-01",
+      "kind": "books",
+      "artistId": "1758423300",
+      "artistUrl": "https://books.apple.com/gb/author/daisy-bloom/id1758423300",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/16/77/3a/16773a9c-8156-dc05-784f-804a8e91867b/6610001657284.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/gb/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/marrying-the-boss-a-billionaire-boss-romance/id6845598776"
+    }
+  ]
+}

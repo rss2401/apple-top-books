@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 69,
+      "artistName": "Jørn Lier Horst & Jan-Erik Fjell",
+      "id": "6758204290",
+      "name": "Spürst du die Angst?",
+      "releaseDate": "2026-12-23",
+      "kind": "books",
+      "artistId": "362648180",
+      "artistUrl": "https://books.apple.com/de/author/j%C3%B8rn-lier-horst/id362648180",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/6f/11/f66f1162-548d-6bbd-6e27-ba73b46efde1/9783641331184.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/sp%C3%BCrst-du-die-angst/id6758204290"
+    }
+  ]
+}

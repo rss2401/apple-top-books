@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 42,
+      "artistName": "Moose Toys",
+      "id": "6798980376",
+      "name": "Grown with Luv! - French Edition",
+      "releaseDate": "2026-08-06",
+      "kind": "books",
+      "artistId": "6793044560",
+      "artistUrl": "https://books.apple.com/fr/author/moose-toys/id6793044560",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/6b/38/886b3808-fbe7-a8da-dc06-ebb7e04edeec/c9e1c209-d7ea-4fa6-bfde-5a2d8770784b_cover_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "11154",
+          "name": "Premières lectures pour enfants",
+          "url": "https://itunes.apple.com/fr/genre/id11154"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "11086",
+          "name": "Enfants",
+          "url": "https://itunes.apple.com/fr/genre/id11086"
+        },
+        {
+          "genreId": "11152",
+          "name": "Apprendre à lire pour enfants",
+          "url": "https://itunes.apple.com/fr/genre/id11152"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/grown-with-luv-french-edition/id6798980376"
+    }
+  ]
+}

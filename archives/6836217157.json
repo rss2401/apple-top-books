@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 69,
+      "artistName": "sora",
+      "id": "6836217157",
+      "name": "墜落JKと廃人教師-エピローグ-",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1271325976",
+      "artistUrl": "https://books.apple.com/jp/author/sora/id1271325976",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/08/d9/1f/08d91f74-b574-265c-3571-607438528a95/BT000049410302102101900209.jpg/100x157bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11339",
+          "name": "少女",
+          "url": "https://itunes.apple.com/jp/genre/id11339"
+        },
+        {
+          "genreId": "11051",
+          "name": "学園",
+          "url": "https://itunes.apple.com/jp/genre/id11051"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%A2%9C%E8%90%BDjk%E3%81%A8%E5%BB%83%E4%BA%BA%E6%95%99%E5%B8%AB-%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0/id6836217157"
+    }
+  ]
+}

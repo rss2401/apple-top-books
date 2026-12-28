@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 75,
+      "artistName": "Cormac McCarthy & Marlon James",
+      "id": "420534127",
+      "name": "Blood Meridian",
+      "releaseDate": "1992-05-05",
+      "kind": "books",
+      "artistId": "32476479",
+      "artistUrl": "https://books.apple.com/us/author/cormac-mccarthy/id32476479",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/99/e9/c5/99e9c5a3-0818-b79a-e4c7-f815120388b1/9780307762528.d.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10047"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/blood-meridian/id420534127"
+    }
+  ]
+}
