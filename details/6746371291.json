@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1626725175
+      ],
+      "artistId": 1626725175,
+      "artistName": "B.K. Borison",
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "releaseDate": "2026-02-24T08:00:00Z",
+      "trackId": 6746371291,
+      "trackName": "And Now, Back to You",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>“Promises plenty of Borison’s signature banter, emotional nuance, and snowed-in charm.”—<i>New York Times<br /></i><br />A 2026 GOODREADS CHOICE NOMINEE!<br /><br />Two competing meteorologists are forced to find common ground in this opposites attract, <i>When Harry Met Sally </i>inspired romance, from #1 <i>New York Times </i>bestselling author B.K. Borison.</b><br /><br />Jackson Clark and Delilah Stewart have had their fair share of run-ins over the years, often ending in disaster. While Jackson thrives on routine and organization from the comfort of his radio booth, Delilah loves the spontaneity and adventure out in the field. When they’re partnered against their will to cover a historic snowstorm, they find themselves scrambling to figure out how to work together.<br /><br />Eager to be taken seriously as a journalist, Delilah offers Jackson a deal: If he can help her ace this assignment, she’ll help him rediscover his long-lost fun side. With unexplored chemistry burning beneath their clashes, the unlikely partnership quickly tumbles into an easy and surprising friendship.<br /><br />But when other feelings start to enter the equation, can Jackson and Delilah withstand the storm? Or does what happens in the mountains stay in the mountains?",
+      "trackViewUrl": "https://books.apple.com/us/book/and-now-back-to-you/id6746371291?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e2/94/f6/e294f6d8-66dc-25e3-d159-2692f2cc9673/9780593953150.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e2/94/f6/e294f6d8-66dc-25e3-d159-2692f2cc9673/9780593953150.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$9.99",
+      "trackCensoredName": "And Now, Back to You",
+      "artistViewUrl": "https://books.apple.com/us/artist/b-k-borison/1626725175?uo=4",
+      "price": 9.99,
+      "averageUserRating": 4,
+      "userRatingCount": 107,
+      "country": "USA"
+    }
+  ]
+}

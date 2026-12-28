@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        267061663
+      ],
+      "artistId": 267061663,
+      "artistName": "Kerstin Gier",
+      "genres": [
+        "Fantasy",
+        "Bücher",
+        "Science-Fiction und Fantasy",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "9003",
+        "10057"
+      ],
+      "releaseDate": "2015-10-08T07:00:00Z",
+      "trackId": 990439619,
+      "trackName": "Silber - Das dritte Buch der Träume",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Das große Finale der Bestseller-Trilogie: »Silber – Das dritte Buch der Träume« <br />Es ist März, in London steht der Frühling vor der Tür – und Liv Silber vor drei Problemen. Erstens: Sie hat Henry angelogen. Zweitens: Die Sache mit den Träumen wird immer gefährlicher. Arthur hat Geheimnisse der Traumwelt ergründet, durch die er unfassbares Unheil anrichten kann. Er muss unbedingt aufgehalten werden. Drittens: Livs Mutter Ann und Graysons Vater Ernest wollen im Juni heiraten. Und das böse Bocker, die Großmutter von Grayson, hat für die Hochzeit ihres Sohnes große Pläne, allerdings ganz andere als die Braut. <br />Liv hat wirklich alle Hände voll zu tun, um die drohenden Katastrophen abzuwenden …",
+      "trackCensoredName": "Silber - Das dritte Buch der Träume",
+      "artistViewUrl": "https://books.apple.com/de/artist/kerstin-gier/267061663?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/silber-das-dritte-buch-der-tr%C3%A4ume/id990439619?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/0b/99/180b9957-c9ba-abd5-882c-b034accd14b3/1019078094.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/0b/99/180b9957-c9ba-abd5-882c-b034accd14b3/1019078094.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 213,
+      "country": "DEU"
+    }
+  ]
+}

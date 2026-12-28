@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "God Emperor of Dune",
+      "artistViewUrl": "https://books.apple.com/gb/artist/frank-herbert/296898111?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/god-emperor-of-dune/id413802450?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/c1/19/33c1197c-52e7-b7aa-824e-8178973a9c8d/9780575104440.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/c1/19/33c1197c-52e7-b7aa-824e-8178973a9c8d/9780575104440.jpg/100x100bb.jpg",
+      "artistIds": [
+        296898111
+      ],
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Books",
+        "Science Fiction"
+      ],
+      "artistId": 296898111,
+      "artistName": "Frank Herbert",
+      "trackId": 413802450,
+      "trackName": "God Emperor of Dune",
+      "releaseDate": "2010-12-30T08:00:00Z",
+      "genreIds": [
+        "9020",
+        "38",
+        "10063"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The epic that began with the HUGO and NEBULA Award-winning classic DUNE continues ...</b><br /><br />\nMore than three thousand years have passed since the first events recorded in DUNE. Only one link survives with those tumultuous times: the grotesque figure of Leto Atreides, son of the prophet Paul Muad'Dib, and now the virtually immortal God Emperor of Dune.<br /><br />\nHe alone understands the future, and he knows with a terrible certainty that the evolution of his race is at an end unless he can breed new qualities into his species.<br /><br />\nBut to achieve his final victory, Leto Atreides must also bring about his own downfall ...",
+      "formattedPrice": "£0.99",
+      "price": 0.99,
+      "averageUserRating": 4,
+      "userRatingCount": 95,
+      "country": "GBR"
+    }
+  ]
+}

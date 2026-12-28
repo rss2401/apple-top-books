@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2072552
+      ],
+      "artistId": 2072552,
+      "artistName": "Elizabeth Berg",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Family Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "releaseDate": "2018-11-13T08:00:00Z",
+      "trackId": 1355460589,
+      "trackName": "Night of Miracles",
+      "genreIds": [
+        "9031",
+        "38",
+        "11050",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>The feel-good book of the year: a delightful novel of friendship, community, and the way small acts of kindness can change your life, by the bestselling author of&#xa0;<i>The Story of Arthur Truluv</i></b><br /> &#xa0;<br /> Lucille Howard is getting on in years, but she stays busy. Thanks to the inspiration of her dearly departed friend Arthur Truluv, she has begun to teach baking classes, sharing the secrets to her delicious classic Southern yellow cake, the perfect pinwheel cookies, and other sweet essentials. Her classes have become so popular that she’s hired Iris, a new resident of Mason, Missouri, as an assistant. Iris doesn’t know how to bake but she needs to keep her mind off a big decision she sorely regrets.<br /><br />When a new family moves in next door and tragedy strikes, Lucille begins to look out for Lincoln, their son. Lincoln’s parents aren’t the only ones in town facing hard choices and uncertain futures. In these difficult times, the residents of Mason come together and find the true power of community—just when they need it the most.<br /><br /> “Elizabeth Berg’s characters jump right off the page and into your heart” said Fannie Flagg about <i>The Story of Arthur Truluv</i>. The same could be said about <i>Night of Miracles,</i> a heartwarming novel that reminds us that the people we come to love are often the ones we don’t expect.<br /><br /><b>Praise for <i>Night of Miracles</i></b><br /><br />“Happy, sad, sweet and slyly funny, [<i>Night of Miracles</i>] celebrates the nourishing comfort of community and provides a delightfully original take on the cycles of life.”<b>—<i>People </i>(Book of the Week)</b><br /><br /> “Find refuge in Mason, a place blessedly free of the political chaos we now know as ‘real life.’ In Berg’s charming but far from shallow alternative reality, the focus is on the things that make life worth living: the human connections that light the way through the dark of aging, bereavement, illness and our own mistakes. . . . As the endearing, odd-lot characters of Mason, Missouri, coalesce into new families, dessert is served: a plateful of chocolate-and-vanilla pinwheel cookies for the soul.”<b>—<i>USA Today</i></b><br /><br /> “Full of empathy and charm, every chapter infuses the heart with a renewed sense of hope.”<b> —<i>Woman’s World</i></b>",
+      "trackViewUrl": "https://books.apple.com/us/book/night-of-miracles/id1355460589?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/fb/82/75/fb8275f8-ebd1-b8f0-ec6f-1aaab26555cb/9780525509516.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/fb/82/75/fb8275f8-ebd1-b8f0-ec6f-1aaab26555cb/9780525509516.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "Night of Miracles",
+      "artistViewUrl": "https://books.apple.com/us/artist/elizabeth-berg/2072552?uo=4",
+      "price": 2.99,
+      "averageUserRating": 4,
+      "userRatingCount": 343,
+      "country": "USA"
+    }
+  ]
+}

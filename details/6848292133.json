@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        535070
+      ],
+      "artistId": 535070,
+      "artistName": "Steve Goldstein",
+      "genres": [
+        "Crime & Thrillers",
+        "Books"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Margaret Anstruther waits thirty years to admit she stole a teacup. By the next morning, she’s dead at the foot of the village museum stairs.\n\nThe police are interested in a loose stair carpet. Hercule Poirot is interested in a jug of water. The chipped porcelain cup Margaret brought in had a tiny drainage hole, as Miss Marple remembers from the days when Edith Anstruther grew a geranium in it. But when Poirot fills the cup from the locked display case, the blotter underneath stays dry. Someone has switched the cups.\n\nEdith disappeared thirty years ago, and St. Mary Mead has had the same story about her departure ever since. Now a recorded confession and an old photograph give Miss Marple and Poirot reason to look again. Who wanted the village to forget Edith, and what did Margaret remember that made her worth silencing?",
+      "formattedPrice": "Free",
+      "trackCensoredName": "Miss Marple and Hercule Poirot: The Mystery of the Wrong Teacup.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/steve-goldstein/535070?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/miss-marple-and-hercule-poirot-the-mystery/id6848292133?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e4/c0/6b/e4c06b3e-4cee-0e8c-ccc7-11454da5106e/6f56805e-8611-478c-b2db-2deea28221ca_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e4/c0/6b/e4c06b3e-4cee-0e8c-ccc7-11454da5106e/6f56805e-8611-478c-b2db-2deea28221ca_cover_image.jpg/100x100bb.jpg",
+      "trackId": 6848292133,
+      "trackName": "Miss Marple and Hercule Poirot: The Mystery of the Wrong Teacup.",
+      "country": "GBR"
+    }
+  ]
+}

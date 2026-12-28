@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        725314417
+      ],
+      "trackCensoredName": "Love is in the snow",
+      "artistViewUrl": "https://books.apple.com/fr/artist/alfreda-enwy/725314417?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/love-is-in-the-snow/id1530172542?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/d5/0d/c7/d50dc765-d434-8ed3-c785-cb880aac90d7/9782280454667-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/d5/0d/c7/d50dc765-d434-8ed3-c785-cb880aac90d7/9782280454667-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 725314417,
+      "artistName": "Alfreda Enwy",
+      "price": 3.49,
+      "releaseDate": "2020-11-04T08:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Elle pensait en avoir fini avec l'amour, jusqu'à ce qu'il croise sa route.<br /><br />Quel est le comble pour une autrice de romance à succès ? Se faire larguer par celui qu’elle pensait être le héros de sa propre vie. Si Juliette n’était pas atteinte depuis par le syndrome de la page blanche, elle en rirait : sa vie ressemble vraiment à une mauvaise blague. Heureusement, sa meilleure amie lui a réservé des vacances dans un sublime chalet à la montagne pour l’aider à retrouver l’inspiration. Mais, alors qu’elle se pensait seule au milieu des forêts enneigées et des lacs gelés, Juliette fait la connaissance de Sawyer, un jeune père célibataire qui incarne parfaitement le fantasme du bûcheron et habite à deux pas de chez elle. Quand le hasard les fait se croiser à plusieurs reprises, Juliette comprend que ce séjour s’annonce plus agité que prévu. Car Sawyer lui redonne certes l’envie d’écrire… mais aussi de briser la promesse qu’elle s’est faite après sa rupture : rester loin des hommes.\"J'ai beaucoup aimé la façon dont Alfreda Enwy nous emmenait dans ces montagnes avec toute la panoplie des petits bonheurs de noël: gourmandises, neige, décorations etc.,&#xa0; et surtout un beau bûcheron un peu bourru au cœur tendre.\" Blog Parfum de livres&#xa0; \"Je ne peux que vous recommander cette romance pour vous évader dans un lieu où l’on peut croire en la magie de Noël.\" Blog All over the books&#xa0; \" Que diriez-vous de partir pour une escapade en montagne ? (...) Une romance de Noël, mais aussi une romance doudou, de celles que l’on lit, blottie dans son plaid.\" Blog Livre sa vie<br />&#xa0; A propos de l’autrice&#xa0; :<br />Passionnée de livres et de mots, Alfreda Enwy aime s’inventer des histoires et a souvent la tête dans les nuages. Irrécupérable sentimentale et addict aux romances, elle s’est décidée à écrire les siennes. Qu’il s’agisse de romance contemporaine ou de New Adult, Alfreda se plonge avec délectation dans les univers de ses romans et tombe régulièrement amoureuse de ses hommes de papier…",
+      "formattedPrice": "3,49 €",
+      "trackId": 1530172542,
+      "trackName": "Love is in the snow",
+      "averageUserRating": 4.5,
+      "userRatingCount": 164,
+      "country": "FRA"
+    }
+  ]
+}

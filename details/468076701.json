@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        258171023
+      ],
+      "trackCensoredName": "Amokspiel",
+      "artistViewUrl": "https://books.apple.com/de/artist/sebastian-fitzek/258171023?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/amokspiel/id468076701?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c6/f0/fc/c6f0fcef-13df-d91a-5144-ba7f30dfbdcc/1019305596.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c6/f0/fc/c6f0fcef-13df-d91a-5144-ba7f30dfbdcc/1019305596.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "artistId": 258171023,
+      "artistName": "Sebastian Fitzek",
+      "releaseDate": "2009-10-02T07:00:00Z",
+      "trackId": 468076701,
+      "trackName": "Amokspiel",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein packender Psychothriller bis zur letzten Seite</b><br /><br />»Romane, die man wegen ihrer Spannung nicht aus der Hand legen kann [...] nennt man Reißer. Sebastian Fitzeks 'Amokspiel' ist ein solches Buch - packend in jedem Kapitel.« <b>Focus Online </b><br /><br /><b>Heute ist ein guter Tag zum Sterben: </b>Dieser Tag soll ihr letzter sein. Die Kriminalpsychologin Ira Samin hat ihren Selbstmord sorgfältig vorbereitet – zu schwer lastet der Tod ihrer Tochter auf ihrem Gewissen. Doch dann wird sie in einen Radiosender gerufen, zu einem brutalen Geiseldrama: Ein Psychopath spielt ein makabres Spiel: er legt das Leben der Geiseln in die Hände wahllos angerufener Zuhörer. Und er verlangt, dass seine Verlobte zu ihm ins Studio kommt – doch die ist seit Monaten tot. Ira beginnt mit einer aussichtslosen Verhandlung, bei der ihr Millionen Menschen zuhören …<br /><br /><b>Überraschende Wendungen und Suspense vom Feinsten</b><br /><br />In seinem zweiten Buch »Amokspiel« lässt Sebastian Fitzek die Leser gemeinsam mit Ira Samin immer tiefer in die Hintergründe des Geiseldramas eintauchen. Ein Plot voll überraschender Enthüllungen und packender Wendungen entfaltet sich – das perfekte Buch für alle, die clever konstruierte Psychothriller lieben.<br /><br />»Dieses Buch geht einfach unter die Haut, doch der Schluss ist einfach verblüffend. <b>Ein Psychothriller vom Feinsten.</b>« Der Nordschleswiger",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "price": 4.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 237,
+      "country": "DEU"
+    }
+  ]
+}

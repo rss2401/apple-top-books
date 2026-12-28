@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/de/artist/george-orwell/2632114?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/animal-farm/id6504423874?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/92/1e9a927e-84c5-b698-0275-d5750a65b0c6/Hum-Books-Red-Cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/92/1e9a927e-84c5-b698-0275-d5750a65b0c6/Hum-Books-Red-Cover.jpg/100x100bb.jpg",
+      "trackCensoredName": "Animal Farm",
+      "artistId": 2632114,
+      "artistName": "George Orwell",
+      "genres": [
+        "Klassiker",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Märchen, Mythen und Fabeln",
+        "Politik und Zeitgeschehen",
+        "Politologie",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Fantasy für Jugendliche",
+        "Science-Fiction und Fantasy",
+        "Fantasy",
+        "Klassiker für Jugendliche",
+        "Dystopische Romane für Jugendliche"
+      ],
+      "price": 0,
+      "releaseDate": "2024-06-14T07:00:00Z",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031",
+        "11049",
+        "9034",
+        "11264",
+        "11165",
+        "11177",
+        "11185",
+        "9020",
+        "10044",
+        "11180",
+        "11183"
+      ],
+      "artistIds": [
+        2632114
+      ],
+      "trackId": 6504423874,
+      "trackName": "Animal Farm",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>ALL ANIMALS ARE EQUAL</b> <b>BUT SOME ANIMALS ARE&#xa0;MORE EQUAL THAN OTHERS</b><br />\nA farm is taken over by its overworked, mistreated animals. With flaming idealism and stirring slogans, they set out to create a paradise of progress, justice, and equality. Thus the stage is set for one of the most telling satiric fables ever penned-a razor-edged fairy tale for grown-ups that records the evolution from revolution against tyranny to a totalitarianism just as terrible.&#xa0;<br />\nWhen Animal Farm was first published fifty years ago, Stalinist Russia was seen as its target. Today it is devastatingly clear that wherever an whenever freedom is attacked, under whatever banner, the cutting clarity and savage comedy of George Orwell's masterpiece has meaning and message still ferociously fresh.",
+      "formattedPrice": "Gratis",
+      "averageUserRating": 4.5,
+      "userRatingCount": 38,
+      "country": "DEU"
+    }
+  ]
+}

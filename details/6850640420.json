@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1003698216
+      ],
+      "price": 760,
+      "genres": [
+        "スポーツ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "青年"
+      ],
+      "artistId": 1003698216,
+      "artistName": "小林有吾",
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "trackName": "アオアシ シアターズ ～アオアシ スピンオフ集～",
+      "trackId": 6850640420,
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "珠玉の『アオアシ』外伝シリーズ!!<br /><br />あの人気キャラ達の知られざるエピソード!! 必読の外伝読切シリーズ開幕!!<br /><br />元ヤンキーの異色のセンターバック・冨樫慶司が、暴走族時代の恩人と再会する「湘南トゥルーライズ」。<br /><br />U-18日本代表ヘッドコーチに就任した、エスペリオンの名参謀・伊達望の初任務を描く「異邦のひと」。<br /><br />そして、中村平が夜中に寮の仲間達に絶品料理をふるまう、『アオアシ』36集・37集に掲載の「ミッドナイト・ダイナー」。<br /><br />感動必至の3作に加えて、さらに本コミックスでは大ボリューム描き下ろし「ミッドナイト・ダイナー ～アンコール～」16ページも特別収録!!!!",
+      "trackCensoredName": "アオアシ シアターズ ～アオアシ スピンオフ集～",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%B0%8F%E6%9E%97%E6%9C%89%E5%90%BE/1003698216?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%82%BA-%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E3%82%B9%E3%83%94%E3%83%B3%E3%82%AA%E3%83%95%E9%9B%86/id6850640420?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/ed/e5/04ede509-ee93-2726-e29b-3e0ab0020a5d/BT000255712200100101900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/ed/e5/04ede509-ee93-2726-e29b-3e0ab0020a5d/BT000255712200100101900203.jpg/100x100bb.jpg",
+      "formattedPrice": "¥760",
+      "genreIds": [
+        "50000087",
+        "38",
+        "9026",
+        "10016",
+        "11338"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

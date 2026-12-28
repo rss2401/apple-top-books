@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "trackId": 6848246159,
+      "trackName": "The Boss's Mistake: A Billionaire Boss Romance",
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061"
+      ],
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-11T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "LYRA<br /><br />One night. No names. No jobs. No sad stories.<br /><br />Three weeks before my wedding, my fiancé told me I was too much. So I moved to Boston with two thousand dollars and a broken heart, and on the worst weekend of my life I sat down next to the most beautiful stranger in the bar.<br /><br />He didn't smile. Then he did. And I made the best bad decision of my life.<br /><br />On Monday I start a new temp job as assistant to the CEO of a billion-dollar empire.<br /><br />He's the man from the bar.<br /><br />Or he isn't. Because there are two of them. Identical billionaire twins. One is a cold, buttoned-up boss who looks at me like a number that won't add up. The other is the charming one every woman in the city knows by name.<br /><br />I need this job. I need to know which one I slept with.<br /><br />And I really need to stop falling for the wrong one.<br /><br />ALARIC<br /><br />I don't do one-night stands. I don't do anything but work.<br /><br />Then a woman in a ridiculous green sweater sat down next to me on the one night of the year I couldn't stand to be myself, and for a few hours I wasn't.<br /><br />She was gone before I woke up. No name. No number.<br /><br />Now she's sitting outside my office, answering my phone, and she thinks it was my brother.<br /><br />I should tell her. She needs this job, I'm her boss, and my board is waiting for one mistake.<br /><br />So I let her believe it. I let her blush for him. I let her fall asleep on my chest in a snowstorm while she swears it can never happen again.<br /><br />I've spent my whole life being the twin nobody picks.<br /><br />Now the only woman I want has to choose me, knowing exactly who I am.<br /><br />This is the first book in The Hargreave Heir Series. Reading order:<br /><br />The Boss's Mistake.<br /><br />The Boss's Scandal.<br /><br />The Boss's Baby.",
+      "trackViewUrl": "https://books.apple.com/us/book/the-bosss-mistake-a-billionaire-boss-romance/id6848246159?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/45/c7/91/45c791f7-315f-d3d5-f7e9-b6b955d80f86/6610001706937.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/45/c7/91/45c791f7-315f-d3d5-f7e9-b6b955d80f86/6610001706937.jpg/100x100bb.jpg",
+      "trackCensoredName": "The Boss's Mistake: A Billionaire Boss Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/alice-fox/6800474551?uo=4",
+      "artistIds": [
+        6800474551
+      ],
+      "country": "USA"
+    }
+  ]
+}

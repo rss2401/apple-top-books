@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/de/artist/r-s-moule/1668413590?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-hunger-of-empires/id6762195916?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9b/8f/5c/9b8f5c2c-c753-ab9d-322e-9f1e56c9fcb0/1065451757.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9b/8f/5c/9b8f5c2c-c753-ab9d-322e-9f1e56c9fcb0/1065451757.jpg/100x100bb.jpg",
+      "trackCensoredName": "The Hunger of Empires",
+      "artistId": 1668413590,
+      "artistName": "R.S. Moule",
+      "genres": [
+        "Fantasy",
+        "Bücher",
+        "Science-Fiction und Fantasy",
+        "Belletristik und Literatur",
+        "Literarische Belletristik"
+      ],
+      "price": 10.99,
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "9031",
+        "10049"
+      ],
+      "artistIds": [
+        1668413590
+      ],
+      "trackId": 6762195916,
+      "trackName": "The Hunger of Empires",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein erbarmungsloser Feind erhebt sich</b><br /><br />Erland liegt in Trümmern. Zwei Könige erheben Anspruch auf den Thron, und der neue Bürgerkrieg zerreißt das Reich. Im Westen sammelt König Rymund seine Truppen, während Ulvatia Erlands Schwäche wittert und seine Legionen bereit macht. Und hoch oben am Eryispek sucht Pherri nach den Ursprüngen ihrer Magie. Dort stößt sie auf seit Jahrhunderten gefangene Götter, deren Erwachen jeden sterblichen Krieg bedeutungslos machen könnte.<b></b><br /><br /><b>Das epische High-Fantasy-Abenteuer geht weiter&#xa0; – perfekt für Fans von George R.R. Martin, John Gwynne und Robert Jordan</b><br /><br />Die Erland-Saga bei dtv:&#xa0;<br />›The Fury of Kings‹›The Hunger of Empires‹",
+      "formattedPrice": "10,99 €",
+      "country": "DEU"
+    }
+  ]
+}

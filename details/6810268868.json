@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1384960417
+      ],
+      "formattedPrice": "£0.99",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "artistId": 1384960417,
+      "artistName": "Toni Denise",
+      "price": 0.99,
+      "releaseDate": "2026-09-09T07:00:00Z",
+      "trackId": 6810268868,
+      "trackName": "Framing Elise",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Book 5 in the Guardian Legion Security Series\nShe's fighting to prove she's innocent. He's assigned to make sure she survives long enough to do it.\nElise Durant has spent her career solving problems no one else could fix. Quietly. Efficiently. Without recognition. That's exactly what makes her the perfect scapegoat.\nWhen a devastating cyberattack brings a powerful corporation to its knees, every piece of evidence points to Elise. Her credentials were used. Her access logs match. The case against her is airtight.\nThere's just one problem.\nShe didn't do it.\nWith nowhere else to turn, Elise reaches out to the one person she hopes will believe her. Instead, Guardian Legion Security steps in before the people hunting her can make sure she never gets the chance to prove her innocence.\nChristian Vance's assignment is simple: keep Elise alive. Whether she's guilty or not isn't his job. But his technical expertise makes it impossible to ignore the holes in the evidence against her. And the longer they're forced to stay one step ahead of a relentless enemy, the more convinced he becomes that someone went to extraordinary lengths to frame her.\nNow the truth is buried beneath lies, the danger is closing in, and the only way to clear Elise's name is to survive long enough to uncover who wanted her blamed in the first place.\nPerfect for readers who love:\nRomantic suspense\nProtective heroes\nWrongly accused heroines\nForced proximity\nCyber crime thrillers\nSlow-burn romance\nHigh-stakes danger\nHappily ever after",
+      "trackCensoredName": "Framing Elise",
+      "artistViewUrl": "https://books.apple.com/gb/artist/toni-denise/1384960417?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/framing-elise/id6810268868?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/79/a3/04/79a30492-fd37-9ec3-9eeb-edd22177e00e/f732500e-ce63-4782-b7a6-7965904937d4_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/79/a3/04/79a30492-fd37-9ec3-9eeb-edd22177e00e/f732500e-ce63-4782-b7a6-7965904937d4_cover_image.jpg/100x100bb.jpg",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "country": "GBR"
+    }
+  ]
+}

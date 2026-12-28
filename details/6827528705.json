@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1177774271
+      ],
+      "trackCensoredName": "You're my soulmate T08",
+      "artistViewUrl": "https://books.apple.com/fr/artist/anashin/1177774271?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/youre-my-soulmate-t08/id6827528705?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/29/23/8a/29238a09-5bba-c0ec-4df4-9242702a23d3/9791043311796-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/29/23/8a/29238a09-5bba-c0ec-4df4-9242702a23d3/9791043311796-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Manga : Romance",
+        "Livres",
+        "BD et mangas",
+        "Manga"
+      ],
+      "artistId": 1177774271,
+      "artistName": "Anashin",
+      "price": 4.49,
+      "releaseDate": "2026-12-02T08:00:00Z",
+      "genreIds": [
+        "50000084",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "« Tout ce que j’ai à faire, c’est de lui dire sincèrement ce que je ressens. »<br />Après une visite soudaine du père de Yûki, le couple décide de se rendre chez ses parents afin d’obtenir leur approbation. Malgré quelques imprévus, ils parviennent à fêter le Nouvel An sans encombre. Iori profite alors de l’absence de Yûki pour dévoiler à ses parents son intention de l’épouser plus tard… Quelle sera leur réaction ? De son côté, Yûki se retrouve à devoir gérer le même jour une rencontre avec le père d’Iori ainsi qu’une opportunité professionnelle…",
+      "formattedPrice": "4,49 €",
+      "trackId": 6827528705,
+      "trackName": "You're my soulmate T08",
+      "country": "FRA"
+    }
+  ]
+}

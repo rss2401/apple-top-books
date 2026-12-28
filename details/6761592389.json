@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1242470849
+      ],
+      "trackCensoredName": "La Fabrique du mal - Finaliste du Prix des Maisons de la Presse 2026 - Par l'autrice du best-seller Mémoires d'un expert psychiatre",
+      "artistViewUrl": "https://books.apple.com/fr/artist/ang%C3%A9lina-delcroix/1242470849?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-fabrique-du-mal-finaliste-du-prix-des-maisons-de/id6761592389?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d4/a9/c2d4a964-8541-6642-a2a0-40f69b0e2828/9782749965857.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d4/a9/c2d4a964-8541-6642-a2a0-40f69b0e2828/9782749965857.jpg/100x100bb.jpg",
+      "price": 6.99,
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "artistId": 1242470849,
+      "artistName": "Angélina DELCROIX",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "trackName": "La Fabrique du mal - Finaliste du Prix des Maisons de la Presse 2026 - Par l'autrice du best-seller Mémoires d'un expert psychiatre",
+      "trackId": 6761592389,
+      "releaseDate": "2026-05-13T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Le nouveau thriller événement d'Angelina Delcroix après le best-seller<i>Mémoires d'un expert psychiatre</i>.<br /><br />\"Un chef d'oeuvre. Terrifiant, magistralement écrit, inoubliable.\" Jean-Michel Barland, La Provence</b><br /><br /><b>À quinze ans, on devrait encore être un enfant.<br />Pas un tueur.<br /><br />Un thriller glaçant et contemporain</b>",
+      "formattedPrice": "6,99 €",
+      "averageUserRating": 4,
+      "userRatingCount": 29,
+      "country": "FRA"
+    }
+  ]
+}

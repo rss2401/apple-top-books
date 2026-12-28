@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1050853982
+      ],
+      "artistId": 1050853982,
+      "artistName": "Flynn Berry",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "releaseDate": "2021-04-06T07:00:00Z",
+      "trackId": 1526998468,
+      "trackName": "Northern Spy: Reese's Book Club",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b><b><b>Reese’s Book Club Pick<br /> Instant <i>New York Times </i>Bestseller<br /> A <i>New York Times Book Review</i> Top 10 Thriller of 2021<br /> A <i>Washington Post </i>Top 10 Thriller or Mystery of 2021<br /></b> &#xa0;<br /> <b>“If you love a mystery, then you’ll devour [<i>Northern Spy</i>] . . . I loved this thrill ride of a book.” —Reese Witherspoon</b><br /><br /><b>“A chilling, gorgeously written tale . . . Berry keeps the tension almost unbearably high.” <b>—</b><i>The New York Times Book Review</i></b><br /><br />The acclaimed author of <i>Under the Harrow</i> and <i>A Double Life </i>returns with her most riveting novel to date: the story of two sisters who become entangled with the IRA</b></b><br /><br />A producer at the BBC and mother to a new baby, Tessa is at work in Belfast one day when the news of another raid comes on the air. The IRA may have gone underground in the two decades since the Good Friday Agreement, but they never really went away, and lately bomb threats, security checkpoints, and helicopters floating ominously over the city have become features of everyday life. As the news reporter requests the public's help in locating those responsible for the robbery, security footage reveals Tessa's sister, Marian, pulling a black ski mask over her face. <br /><br />The police believe Marian has joined the IRA, but Tessa is convinced she must have been abducted or coerced; the sisters have always opposed the violence enacted in the name of uniting Ireland. And besides, Marian is vacationing on the north coast. Tessa just spoke to her yesterday.<br /><br />When the truth about Marian comes to light, Tessa is faced with impossible choices that will test the limits of her ideals, the bonds of her family, her notions of right and wrong, and her identity as a sister and a mother. Walking an increasingly perilous road, she wants nothing more than to protect the one person she loves more fiercely than her sister: her infant son, Finn. <br /><br />Riveting, atmospheric, and exquisitely written, <i>Northern Spy</i> is at once a heart-pounding story of the contemporary IRA and a moving portrait of sister- and motherhood, and of life in a deeply divided society.",
+      "trackViewUrl": "https://books.apple.com/us/book/northern-spy-reeses-book-club/id1526998468?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/78/84/c4/7884c4e3-e334-08ac-c172-84d9cddd7a6f/9780735225008.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/78/84/c4/7884c4e3-e334-08ac-c172-84d9cddd7a6f/9780735225008.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "Northern Spy: Reese's Book Club",
+      "artistViewUrl": "https://books.apple.com/us/artist/flynn-berry/1050853982?uo=4",
+      "price": 2.99,
+      "averageUserRating": 4,
+      "userRatingCount": 865,
+      "country": "USA"
+    }
+  ]
+}

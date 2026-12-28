@@ -1,0 +1,75 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "trackId": 6747324448,
+      "trackName": "In Search of Spell Caster - Part 1: Clarity",
+      "artistId": 1580160950,
+      "artistName": "S.R. Marks",
+      "genreIds": [
+        "11002",
+        "38",
+        "9020",
+        "10044",
+        "9031"
+      ],
+      "genres": [
+        "Epic Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Fiction & Literature"
+      ],
+      "price": 0,
+      "releaseDate": "2026-01-27T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Of course they're not like other girls, but that doesn't mean they know what they're going to do with the rest of their lives.</b><br /><br />Sabine is months away from her forced retirement at twenty years old. Her job as an Elemental, to protect humanity from vampires and other aspects of the magical world, will come to an end. She's never been that great at her job, never able to call or command the fire she should be using. She's never considered what she'll do once she retires and has no idea what she wants to do with the rest of her life.<br /><br />Carly is convinced she's on the path to get what she wants. She has a summer job that will have her on a movie set, she has a hot boyfriend who's a medical student, and she's learning to use her magic. She thinks her summer will be spent helping Sabine discover how to spend the rest of her life, but…<br /><br />All their plans change after a chance encounter with another Elemental in a New Orleans cemetery. Sabine sees this as a sign to learn from another Elemental. This seems like a great idea until Carly's plans start to blow up in her face. The first explosion - her boyfriend Andy has secretly been trying to start a war within New Orlean's magical world.<br /><br />In Search of Spell Caster is a three part miniseries of The Enduring fantasy series. Fans of Buffy the Vampire Slayer and Interview with a Vampire will enjoy this fast paced, new adult fantasy story full of magic, mystery, and vampires who wish they were as cool as Lestat.",
+      "trackViewUrl": "https://books.apple.com/us/book/in-search-of-spell-caster-part-1-clarity/id6747324448?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/36/e0/98/36e098fb-586a-4589-a88e-d9b974ddea75/0002999052.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/36/e0/98/36e098fb-586a-4589-a88e-d9b974ddea75/0002999052.jpg/100x100bb.jpg",
+      "trackCensoredName": "In Search of Spell Caster - Part 1: Clarity",
+      "artistViewUrl": "https://books.apple.com/us/artist/s-r-marks/1580160950?uo=4",
+      "artistIds": [
+        1580160950
+      ],
+      "country": "USA"
+    },
+    {
+      "artistIds": [
+        1580160950
+      ],
+      "artistId": 1580160950,
+      "artistName": "S.R. Marks",
+      "genres": [
+        "Epic Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Fiction & Literature"
+      ],
+      "price": 0,
+      "releaseDate": "2026-01-27T08:00:00Z",
+      "genreIds": [
+        "11002",
+        "38",
+        "9020",
+        "10044",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Of course they're not like other girls, but that doesn't mean they know what they're going to do with the rest of their lives.</b><br /><br />Sabine is months away from her forced retirement at twenty years old. Her job as an Elemental, to protect humanity from vampires and other aspects of the magical world, will come to an end. She's never been that great at her job, never able to call or command the fire she should be using. She's never considered what she'll do once she retires and has no idea what she wants to do with the rest of her life.<br /><br />Carly is convinced she's on the path to get what she wants. She has a summer job that will have her on a movie set, she has a hot boyfriend who's a medical student, and she's learning to use her magic. She thinks her summer will be spent helping Sabine discover how to spend the rest of her life, but…<br /><br />All their plans change after a chance encounter with another Elemental in a New Orleans cemetery. Sabine sees this as a sign to learn from another Elemental. This seems like a great idea until Carly's plans start to blow up in her face. The first explosion - her boyfriend Andy has secretly been trying to start a war within New Orlean's magical world.<br /><br />In Search of Spell Caster is a three part miniseries of The Enduring fantasy series. Fans of Buffy the Vampire Slayer and Interview with a Vampire will enjoy this fast paced, new adult fantasy story full of magic, mystery, and vampires who wish they were as cool as Lestat.",
+      "formattedPrice": "Free",
+      "trackCensoredName": "In Search of Spell Caster - Part 1: Clarity",
+      "artistViewUrl": "https://books.apple.com/gb/artist/s-r-marks/1580160950?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/in-search-of-spell-caster-part-1-clarity/id6747324448?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/36/e0/98/36e098fb-586a-4589-a88e-d9b974ddea75/0002999052.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/36/e0/98/36e098fb-586a-4589-a88e-d9b974ddea75/0002999052.jpg/100x100bb.jpg",
+      "trackId": 6747324448,
+      "trackName": "In Search of Spell Caster - Part 1: Clarity",
+      "country": "GBR"
+    }
+  ]
+}

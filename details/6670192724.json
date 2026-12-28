@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        975042306
+      ],
+      "trackCensoredName": "Les Frères Cane - e-book \"édition spéciale illustrée\" - Tome 03 Un amour plus que prévisible",
+      "artistViewUrl": "https://books.apple.com/fr/artist/meghan-quinn/975042306?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-fr%C3%A8res-cane-e-book-%C3%A9dition-sp%C3%A9ciale-illustr%C3%A9e-tome/id6670192724?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/d1/d0/0bd1d058-24b6-2fe6-c218-2c5b081677c7/9782385660710.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0b/d1/d0/0bd1d058-24b6-2fe6-c218-2c5b081677c7/9782385660710.jpg/100x100bb.jpg",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance",
+        "Romance jeunes adultes"
+      ],
+      "artistId": 975042306,
+      "artistName": "Meghan Quinn",
+      "price": 7.99,
+      "releaseDate": "2024-10-10T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "11040"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Sa meilleure amie est sur le point de se marier, et il compte bien être le fiancé.</b><br /><br />Véritables geeks, Breaker et Lia sont inséparables depuis leur rencontre à l'université dans un club de Scrabble. Lorsque Brian, le petit ami de Lia, lui demande sa main, et que celle-ci se retrouve face à sa belle-mère tyrannique pour organiser le mariage, Breaker se propose comme damoiseau d'honneur afin de pouvoir l'aider et la soutenir.<br /><br />Or plus les préparatifs avancent, plus Breaker se sent troublé. Il a toujours trouvé Lia jolie, mais la voir essayer des robes de mariée lui coupe carrément le souffle. Les semaines passent, et il découvre son amie sous un nouveau jour. Bouleversé, il comprend alors que ce qu'il prenait pour une forte amitié est en réalité de l'amour.<br /><br />La date du mariage approche. Aux abois, Breaker se met alors en tête de tout faire pour prouver à Lia qu'il est l'homme qu'il lui faut. Mais le temps est compté... Breaker arrivera-t-il à conquérir le cœur de sa meilleure amie avant qu'il ne soit trop tard ?<br /><br /><i>Traduit de l'anglais par Zeynep Diker</i><br /><br /><b>RÉSERVÉ À UN PUBLIC AVERTI</b>",
+      "formattedPrice": "7,99 €",
+      "trackId": 6670192724,
+      "trackName": "Les Frères Cane - e-book \"édition spéciale illustrée\" - Tome 03 Un amour plus que prévisible",
+      "averageUserRating": 4.5,
+      "userRatingCount": 31,
+      "country": "FRA"
+    }
+  ]
+}

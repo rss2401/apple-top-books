@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        998525615
+      ],
+      "trackCensoredName": "Death in the Arctic",
+      "artistViewUrl": "https://books.apple.com/gb/artist/tom-hindle/998525615?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/death-in-the-arctic/id6498472711?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/b0/80/83b08091-b535-c83d-2ded-46c4c70ac259/9781804949429.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/b0/80/83b08091-b535-c83d-2ded-46c4c70ac259/9781804949429.jpg/100x100bb.jpg",
+      "artistId": 998525615,
+      "artistName": "Tom Hindle",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Women Sleuths"
+      ],
+      "genreIds": [
+        "9032",
+        "38",
+        "10055"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "‘A brilliantly clever puzzle box of a book full of Christie-esque twists, turns and thrills – with a gloriously realised setting’ <b>Lucy Foley</b><br /><br />'A trip into the arctic darkness you won't want to miss!'<b> J M Hall</b><br /><br />'The setting is stunning and the mystery is entertaining.' <b><i>The Guardian</i></b><br /><br />'Terrific... claustrophobic, surreal [and] dazzling'<b><i> The Sunday Times</i></b><br /><br />__________________________________________<br /><br /><b>A frozen wilderness.</b><br /><br /><b>A killer in the skies.</b><br /><br />When aspiring travel writer Chloé Campbell is invited aboard a luxury airship flying to the North Pole, she thinks she’s bagged the opportunity of a lifetime.<br /><br />But she hasn’t had long to admire the dazzling icy views before a fellow passenger is found dead in their cabin.<br /><br />Trapped at the top of the world, the group agrees a tragic accident has occurred. But as the hours tick by, fear turns to doubt.<br /><br /><b>It seems everyone’s a suspect.</b><br /><br /><b>And it isn’t long before the passengers begin to turn on each other . . .</b><br /><br /><b>________________________________________</b><br /><br />'Fiendishly clever'<b> David Goodman</b><br /><br />'With its secrets, suspicions and unusual setting, <i>Death in the Arctic</i> is [Hindle's] best yet!' <b>Anita Frank</b><br /><br />'A clever, classy and unputdownable whodunnit in a wonderful setting.' <i><b>Daily Mirror</b></i><br /><br />'A fantastic locked-room mystery' <b><i>My Weekly</i></b><br /><br />'Chilling'<b><i> Crime Monthly</i></b><br /><br />'This escapist mystery is out of this world!'<b><i> Fabulous</i></b><br /><br />'An intriguing, addictive whodunnit.’ <b><i>Woman’s Weekly</i></b><br /><br /><b>________________________________________</b><br /><br /><b>PRAISE FOR TOM HINDLE</b><br /><br />'A new heir to Agatha Christie . . . classic crime for the 21st century' Ragnar Jónasson<br /><br />'Clever, classy and captivating' Chris Whitaker<br /><br />'One heir to Christie' <i>Daily Mail</i><br /><br />'This is riveting stuff, breathing new life into the traditional locked-room mystery. Hindle puts a 21st century spin on a Golden Age tale that's both captivating and cunning' <i>Sun</i><br /><br />'Tricksy, expertly plotted and kept me guessing till the end' Adam Simcox<br /><br />'Twist after gut-punching twist' M. W. Craven<br /><br /><i>Murder on Lake Garda</i> by Tom Hindle was a <i>Sunday Times</i> bestseller January 2024",
+      "releaseDate": "2025-01-16T08:00:00Z",
+      "trackId": 6498472711,
+      "trackName": "Death in the Arctic",
+      "price": 0.99,
+      "averageUserRating": 3.5,
+      "userRatingCount": 26,
+      "country": "GBR"
+    }
+  ]
+}

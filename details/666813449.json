@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/de/artist/friedrich-nietzsche/31470939?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/g%C3%B6tzen-d%C3%A4mmerung/id666813449?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/e7/1d/d9/e71dd913-eb88-69b4-821d-4063cf02c866/PDDE004710.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/e7/1d/d9/e71dd913-eb88-69b4-821d-4063cf02c866/PDDE004710.jpg/100x100bb.jpg",
+      "trackCensoredName": "Götzen-Dämmerung",
+      "artistId": 31470939,
+      "artistName": "Friedrich Nietzsche",
+      "genres": [
+        "Philosophie",
+        "Bücher",
+        "Sachbücher"
+      ],
+      "price": 0,
+      "releaseDate": "2013-06-26T07:00:00Z",
+      "genreIds": [
+        "10091",
+        "38",
+        "9002"
+      ],
+      "artistIds": [
+        31470939
+      ],
+      "trackId": 666813449,
+      "trackName": "Götzen-Dämmerung",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Inmitten einer düstern und über die Maassen verantwortlichen Sache seine Heiterkeit aufrecht erhalten ist nichts Kleines von - Kunststück: und doch, was wäre nöthiger als Heiterkeit? Kein Ding geräth, an dem nicht der Übermuth seinen Theil hat. Das Zuviel von Kraft erst ist der Beweis der Kraft. - Eine Umwerthung aller Werthe, dies Fragezeichen so schwarz, so ungeheuer, dass es Schatten auf Den wirft, der es setzt - ein solches Schicksal von Aufgabe zwingt jeden Augenblick, in die Sonne zu laufen, einen schweren, allzuschwer gewordnen Ernst von sich zu schütteln. Jedes Mittel ist dazu recht, jeder \"Fall\" ein Glücksfall. Vor Allem der Krieg. Der Krieg war immer die grosse Klugheit aller zu innerlich, zu tief gewordnen Geister; selbst in der Verwundung liegt noch Heilkraft. Ein Spruch, dessen Herkunft ich der gelehrten Neugierde vorenthalte, war seit langem mein Wahlspruch.",
+      "formattedPrice": "Gratis",
+      "averageUserRating": 4.5,
+      "userRatingCount": 12,
+      "country": "DEU"
+    }
+  ]
+}

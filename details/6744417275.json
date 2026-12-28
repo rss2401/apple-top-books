@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "5,99 €",
+      "artistIds": [
+        1804288054
+      ],
+      "artistId": 1804288054,
+      "artistName": "Ryushun Kusanagi",
+      "genres": [
+        "Spiritualität",
+        "Bücher",
+        "Gesundheit, Körper und Geist",
+        "Selbstverwirklichung"
+      ],
+      "price": 5.99,
+      "genreIds": [
+        "10004",
+        "38",
+        "9025",
+        "10119"
+      ],
+      "releaseDate": "2025-11-06T08:00:00Z",
+      "trackId": 6744417275,
+      "trackName": "Die Kunst, nicht auf alles zu reagieren",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Entdecken Sie die befreiende Kraft der Nicht-Reaktion und finden Sie zu einem Leben zurück, das von innerer Ruhe, Zufriedenheit und wahrem Glück erfüllt ist.</b><br /><br />Fühlen Sie sich oft gestresst, überreizt und von den Anforderungen des Alltags erschöpft? Wünschen Sie sich mehr innere Ruhe, aber Ihr Kopf steckt fest im Gedankenkarussell?<br /><br />In unserer modernen Welt, die von ständiger Ablenkung und Stress geprägt ist, haben wir das Gefühl, auf alles reagieren zu müssen: auf jede E-Mail, jede Nachricht, jede Meinung und jede Erwartung. Das Ergebnis: Wir sind unruhig, unzufrieden und machen uns ständig Sorgen um die Zukunft.<br /><br />Basierend auf der zeitlosen Weisheit des Buddhismus vermittelt dieses Buch Ihnen die Werkzeuge, um:<br />Negative Gedankenspiralen zu durchbrechenSouverän mit schwierigen Menschen umzugehenDen ständigen Vergleich mit anderen zu beendenÄngste vor der Zukunft loszulassen<br />Ryushun Kusanagi – einer der derzeit bekanntesten Mönche Asiens für seinen neuen Stil, Buddhismus als mentale Kunst und nicht als Religion zu lehren – zeigt in diesem Bestseller aus Japan einen einfachen und revolutionären Weg, wie Sie unnütze Reaktionen erkennen und bewusst unterlassen.",
+      "trackCensoredName": "Die Kunst, nicht auf alles zu reagieren",
+      "artistViewUrl": "https://books.apple.com/de/artist/ryushun-kusanagi/1804288054?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-kunst-nicht-auf-alles-zu-reagieren/id6744417275?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d3/04/f3/d304f30a-afad-145d-b0b9-7f32d10be65f/1053230023.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d3/04/f3/d304f30a-afad-145d-b0b9-7f32d10be65f/1053230023.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 20,
+      "country": "DEU"
+    }
+  ]
+}

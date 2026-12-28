@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        490461235
+      ],
+      "trackCensoredName": "La fille de l'ogre",
+      "artistViewUrl": "https://books.apple.com/fr/artist/catherine-bardon/490461235?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-fille-de-logre/id1622349543?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/12/73/9a/12739a18-83ac-643f-28f5-3bd1202ce775/9782365697613.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/12/73/9a/12739a18-83ac-643f-28f5-3bd1202ce775/9782365697613.jpg/100x100bb.jpg",
+      "price": 8.99,
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 490461235,
+      "artistName": "Catherine Bardon",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "trackName": "La fille de l'ogre",
+      "trackId": 1622349543,
+      "releaseDate": "2022-08-18T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Prix La Boétie 2024<br />Sélection Grand prix des lecteurs Pocket 2024</b><br /><br /><b>Le bouleversant destin de Flor de Oro Trujillo, la fille d'un des plus sinistres dictateurs que la terre ait portés.</b><br /><br />1915. Flor de Oro naît à San Cristóbal, en République dominicaine. Son père, petit truand devenu militaire, ne vise rien de moins que la tête de l'État. Il est déterminé à faire de sa fille une femme cultivée et sophistiquée, à la hauteur de sa propre ambition. Elle quitte alors sa famille pour devenir pensionnaire en France, dans le très chic collège pour jeunes filles de Bouffémont.<br />Quand son père prend le pouvoir, Flor de Oro rentre dans son île et rencontre celui qui deviendra le premier de ses neuf maris, Porfirio Rubirosa, un play-boy au profil trouble, mi gigolo, mi diplomate-espion, qu'elle épouse à dix-sept ans. Mais Trujillo, seul maître après Dieu, entend contrôler la vie de sa fille. Elle doit lui obéir, comme tous les Dominicains entièrement soumis au Bienfaiteur de la Patrie, ce dictateur sanguinaire.<br />Marquée par l'emprise de ces deux hommes à l'amour nocif, de mariages en exils, de l'Allemagne nazie aux États-Unis, de grâce en disgrâce, Flor de Oro luttera toute sa vie pour se libérer de leur joug.<br /><br />Prix La Boétie 2024<br />Sélection Grand prix des lecteurs Pocket 2024",
+      "formattedPrice": "8,99 €",
+      "averageUserRating": 4,
+      "userRatingCount": 12,
+      "country": "FRA"
+    }
+  ]
+}

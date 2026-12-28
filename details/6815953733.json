@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1332996653,
+        1846255631
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "price": 0,
+      "releaseDate": "2026-09-29T07:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6815953733,
+      "trackName": "媚薬を盛った犯人になった結果、初恋の人に迫られています。 2",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "王太子殿下の依頼で、大好きなライナスのために<br/>\n彼の『女嫌い克服の練習台』として励もうとするフローラ。<br/>\nしかし、練習台に向けるとは思えない彼の甘やかな優しさを受けて<br/>\nフローラは複雑な気持ちになり……。<br/>\n<br/>\n一方、そんな誤解が起きていることを知る由もないライナスは、<br/>\n日に日に彼女への溺愛を加速させていき――!?",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8B%BA%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B-%E3%82%80%E3%82%89%E3%81%95%E3%81%8D%E8%91%A1%E8%90%84/1332996653?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/39/d4/d1/39d4d131-e450-240d-47c5-438ffa7f8559/20427_131723216_001_001_artwork_20260925125719.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/39/d4/d1/39d4d131-e450-240d-47c5-438ffa7f8559/20427_131723216_001_001_artwork_20260925125719.jpg/100x100bb.jpg",
+      "trackCensoredName": "媚薬を盛った犯人になった結果、初恋の人に迫られています。 2",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%AA%9A%E8%96%AC%E3%82%92%E7%9B%9B%E3%81%A3%E3%81%9F%E7%8A%AF%E4%BA%BA%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%B5%90%E6%9E%9C-%E5%88%9D%E6%81%8B%E3%81%AE%E4%BA%BA%E3%81%AB%E8%BF%AB%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-2/id6815953733?uo=4",
+      "formattedPrice": "無料",
+      "artistId": 1332996653,
+      "artistName": "苺谷しげる & むらさき葡萄",
+      "country": "JPN"
+    }
+  ]
+}

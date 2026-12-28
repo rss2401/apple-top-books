@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        1827187680
+      ],
+      "artistId": 1827187680,
+      "artistName": "Leia Rose",
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "New Adult-Liebesromane",
+        "Sport und Freizeit",
+        "Fußball",
+        "Zeitgenössische Liebesromane",
+        "Belletristik und Literatur"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "9003",
+        "38",
+        "11040",
+        "9035",
+        "10132",
+        "10057",
+        "9031"
+      ],
+      "releaseDate": "2026-12-10T08:00:00Z",
+      "trackId": 6803574169,
+      "trackName": "More than a Game",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Er sollte ihr nur Fußball beibringen – nicht ihr Herz stehlen<br />Der romantische Auftakt der Cumberford United-Reihe von Leia Rose</b><br /><br /><b>Gracie</b> hat sich geschworen, nie wieder jemandem ihr Herz zu schenken. Doch ausgerechnet für die größte Chance ihrer Schauspielkarriere muss sie in nur vier Wochen Fußball spielen lernen – und der Einzige, der ihr helfen kann, ist <b>Aspen: der arrogante beste Freund ihres Bruders.</b><br /><br />Aspen erklärt sich nur unter einer Bedingung bereit, ihr Trainer zu werden: Gracie soll seine <b>Fake-Date-Begleitung</b> spielen, um seiner Ex zu beweisen, dass er längst über sie hinweg ist. Was als Zweckgemeinschaft beginnt, entwickelt sich schnell zu einem Schlagabtausch voller bissiger Sprüche, explosiver Chemie und Gefühle, die beide um jeden Preis vermeiden wollten.<br /><br />Je mehr Zeit Gracie und Aspen miteinander verbringen, desto schwerer fällt es ihnen, zwischen Fake und echten Gefühlen zu unterscheiden. Doch während sie beide versuchen, ihre Vergangenheit hinter sich zu lassen, stellt sich die Frage: <b>Haben sie den Mut, ihr Herz noch einmal zu riskieren?</b><br />\n<br /><b>Eine gefühlvolle Sports Romance voller knisternder Dialoge und emotionaler Tiefe – perfekt für alle, die New Adult Romance, Brother's Best Friend, Fake Dating, Slow Burn, starke Heldinnen, emotionale Liebesgeschichten, Football- und Fußball-Romane sowie romantische Wohlfühlbücher mit Happy End lieben.</b><br />\n<br /><b>Tropes</b><br />\nFake Dating\nForced Proximity\nOpposites Attract\nHaters to Lovers\nBrother's Best Friend\nNerd Girl x Bad Boy\n\n<br /><b>Erste Leser:innenstimmen</b><br /><i>„Die perfekte Mischung aus Enemies to Lovers, Fake Dating, Humor und ganz viel Herz!“</i><br /><i>„Knisternde Gefühle, schlagfertige Dialoge und ein Fußballstar zum Verlieben – absolute Suchtgefahr!“</i><br /><i>„Wer Haters to Lovers, verletzliche Charaktere und Romantik liebt, wird diesen Liebesroman verschlingen.“</i><br /><i>„Das perfekte Buch für Fans von College Setting, Sports Romance und authentischen Charakteren.“</i>",
+      "trackCensoredName": "More than a Game",
+      "artistViewUrl": "https://books.apple.com/de/artist/leia-rose/1827187680?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/more-than-a-game/id6803574169?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e8/f2/1e/e8f21e88-173c-444e-5900-7180fbb59c5e/9783690908658.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e8/f2/1e/e8f21e88-173c-444e-5900-7180fbb59c5e/9783690908658.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

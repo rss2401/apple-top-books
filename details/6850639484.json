@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        694548456
+      ],
+      "price": 760,
+      "genres": [
+        "ヒューマンドラマ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "青年"
+      ],
+      "artistId": 694548456,
+      "artistName": "真造圭伍",
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "trackName": "ひらやすみ(11)",
+      "trackId": 6850639484,
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "最終集!!アニメ放送2027年1月から!<br /><br />「やりたいこと」を見つけたヒロト。<br />プロ漫画家に挑戦中のなつみちゃん。<br /><br />モラトリアムは終わりつつあるけれど、<br />ふたりの日々は続いていく。<br /><br />山形でヒデキと再会したり、<br />よもぎさんと釣り堀で遭遇したり、<br />石川に新しい恋が芽生えたり――<br /><br />移ろいゆく人生と、<br />「ずっと」じゃない繋がりの中、<br />阿佐ヶ谷にある”ひらやすみ”。<br /><br />再び春をむかえる、<br />最終集です。",
+      "trackCensoredName": "ひらやすみ(11)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%9C%9F%E9%80%A0%E5%9C%AD%E4%BC%8D/694548456?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%81%B2%E3%82%89%E3%82%84%E3%81%99%E3%81%BF-11/id6850639484?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d0/d0/9e/d0d09e9e-ff84-d4cc-b7b3-548b50dccb0d/BT000100320801101101900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d0/d0/9e/d0d09e9e-ff84-d4cc-b7b3-548b50dccb0d/BT000100320801101101900203.jpg/100x100bb.jpg",
+      "formattedPrice": "¥760",
+      "genreIds": [
+        "11052",
+        "38",
+        "9026",
+        "10016",
+        "11338"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

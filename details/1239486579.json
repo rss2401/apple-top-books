@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        441590824,
+        1151532096
+      ],
+      "trackCensoredName": "Le rêve d'un homme ridicule",
+      "artistViewUrl": "https://books.apple.com/fr/artist/andr%C3%A9-markowicz-fedor-dostoievski/441590824?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-r%C3%AAve-dun-homme-ridicule/id1239486579?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication19/v4/9e/35/8a/9e358ae0-e3c2-7597-b42b-293d7049877e/9782330083465.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication19/v4/9e/35/8a/9e358ae0-e3c2-7597-b42b-293d7049877e/9782330083465.jpg/100x100bb.jpg",
+      "price": 5.49,
+      "genres": [
+        "Fiction et littérature",
+        "Livres",
+        "Romans et littérature"
+      ],
+      "artistId": 441590824,
+      "artistName": "André Markowicz & Fedor Dostoievski",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031"
+      ],
+      "trackName": "Le rêve d'un homme ridicule",
+      "trackId": 1239486579,
+      "releaseDate": "2017-05-24T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "La fuite du héros dostoïevskien vers le mysticisme.",
+      "formattedPrice": "5,49 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 22,
+      "country": "FRA"
+    }
+  ]
+}

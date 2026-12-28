@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        420726301
+      ],
+      "artistId": 420726301,
+      "artistName": "Samantha Wilde",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance",
+        "Contemporary Romance",
+        "Military Romance"
+      ],
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "trackId": 6795222281,
+      "trackName": "Wraith",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "10057",
+        "11233"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<i>Saving her just became his most important mission . . .</i><br /><br /><i><b>For Keir \"Wraith\" Draven, failure's never an option.</b></i><br /><br /><i>He almost has his target in the crosshairs when someone rushes him from behind. Not just anyone . . . a woman. A very sick lass who passes out before he can find out why she's alone, and attacking him in the mountainside of Turkey.</i><br /><br /><i>His boss orders Keir to interrogate her—but first he needs to get her medical attention.</i><br /><br /><i>Keir quickly learns Reece isn't who she seems. He can't get enough of the way she looks at him. The blush to her cheeks and the sparkle in her eyes makes him forget the reason he's on a mission in the first place.</i><br /><br /><i>But her smart mouth and wary demeanor tell him she won't cooperate without a fight.</i><br /><br /><i>He'd met his match—and was enjoying it.</i><br /><br /><i><b>Fifteen years of searching.</b></i><br /><br /><i>Reece has a vendetta and nothing will get in her way . . . not even a hot Scot with an infuriating smirk.</i><br /><br /><i>The way he calls her lass does all kinds of things to her insides. Things she doesn't need distracting her when she's this close to her goal.</i><br /><br /><i>All she wants is to know what happened to her sister after that fateful night on the island in northern Michigan. The place that had changed everything.</i><br /><br /><i>One piece at a time, Reece unravels the truth.</i><br /><br /><i>A truth—and a possessive alpha soldier—she doesn't know if she can handle.</i><br /><br />&#xa0;<br /><br /><i><b>He's the alpha they send when failure isn't an option.</b></i><br /><br /><i>One kill mission.</i><br /><i>A fiery woman.</i><br /><i>And an alpha who won't let go.</i><br /><br /><i><b>Wraith </b>is the fourth book in the pulse-pounding, steamy Phantom Ops series.</i>",
+      "trackViewUrl": "https://books.apple.com/us/book/wraith/id6795222281?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a9/0d/7e/a90d7e27-5ad6-1915-527a-c980e7ba2b3b/0004360898.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a9/0d/7e/a90d7e27-5ad6-1915-527a-c980e7ba2b3b/0004360898.jpg/100x100bb.jpg",
+      "formattedPrice": "$0.99",
+      "trackCensoredName": "Wraith",
+      "artistViewUrl": "https://books.apple.com/us/artist/samantha-wilde/420726301?uo=4",
+      "price": 0.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 9,
+      "country": "USA"
+    }
+  ]
+}

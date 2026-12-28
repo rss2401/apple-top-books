@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "3,99 €",
+      "artistIds": [
+        1058510069
+      ],
+      "trackCensoredName": "Inspektor Takeda und die Toten von Altona",
+      "artistViewUrl": "https://books.apple.com/de/artist/henrik-siebold/1058510069?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/inspektor-takeda-und-die-toten-von-altona/id1058509510?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1f/33/18/1f331815-92fa-545e-62b7-45de984cce5c/9783841210784.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1f/33/18/1f331815-92fa-545e-62b7-45de984cce5c/9783841210784.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Polizeiromane",
+        "Belletristik und Literatur"
+      ],
+      "artistId": 1058510069,
+      "artistName": "Henrik Siebold",
+      "releaseDate": "2016-05-16T07:00:00Z",
+      "trackId": 1058509510,
+      "trackName": "Inspektor Takeda und die Toten von Altona",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Wie alles begann: der legendäre erste Fall für Kenjiro Takeda Als ein Ehepaar tot in seiner Wohnung in Hamburg-Altona gefunden wird, scheint der Fall klar: Suizid. Also wird Inspektor Kenjiro Takeda, Mitarbeiter der Mordkommission Tokio und zurzeit als Hospitant in Deutschland tätig, zum Tatort geschickt. Doch der ist skeptisch. Zu Recht, wie sich herausstellt: Diverse Spuren deuten auf Mord hin, und auch Verdächtige gibt es zuhauf. Gemeinsam mit seiner deutschen Partnerin, Hauptkommissarin Claudia Harms, nimmt Takeda – auf seine Weise – die Ermittlungen auf.",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "9031"
+      ],
+      "price": 3.99,
+      "averageUserRating": 4,
+      "userRatingCount": 164,
+      "country": "DEU"
+    }
+  ]
+}

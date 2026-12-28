@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Solace House",
+      "artistViewUrl": "https://books.apple.com/gb/artist/will-maclean/1234405513?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/solace-house/id6752271533?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d0/4a/95/d04a95e4-7c1f-3396-ea02-8d484aed04c3/1061536569.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d0/4a/95/d04a95e4-7c1f-3396-ea02-8d484aed04c3/1061536569.jpg/100x100bb.jpg",
+      "artistIds": [
+        1234405513
+      ],
+      "genres": [
+        "Horror",
+        "Books",
+        "Fiction & Literature"
+      ],
+      "artistId": 1234405513,
+      "artistName": "Will Maclean",
+      "trackId": 6752271533,
+      "trackName": "Solace House",
+      "releaseDate": "2026-05-07T07:00:00Z",
+      "genreIds": [
+        "10048",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>THE WILDEST TRIP YOU'LL TAKE THIS YEAR...</b><br /><br /><b>'Whoa. I think I just read my favourite book of the year. Maybe ever'</b><br /><b>'Utterly brilliant, a genre-defying masterpiece'</b><br /><b>'A future classic... mind-blowing'</b><br /><br />IN THE SUMMER OF 1993, broke student Alex Lane joins a team clearing out Solace House, a Victorian mansion bequeathed to the university by a reclusive hoarder called Flayne. The other students are a mixed bunch, but Alex quickly falls into a close friendship with the lively, redheaded Ella.<br /><br />When the crew begins sorting through piles of junk, they stumble upon Flayne's journals, in which he details his obsession with his missing mother, his discovery of a place called Bewise, and - most mysteriously - his belief in another realm lying parallel to ours, along with coded instructions as to how it might be reached.<br /><br />As the students delve deeper into the house's secrets, one of them becomes obsessed with deciphering Flayne's strange opus and its promise of another world... and they may be willing to sacrifice everything, and everyone, to get there.",
+      "formattedPrice": "£0.99",
+      "price": 0.99,
+      "averageUserRating": 4,
+      "userRatingCount": 40,
+      "country": "GBR"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "6,99 €",
+      "artistIds": [
+        412368772
+      ],
+      "trackCensoredName": "Der Ernährungskompass",
+      "artistViewUrl": "https://books.apple.com/de/artist/bas-kast/412368772?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/der-ern%C3%A4hrungskompass/id1312249546?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/79/b5/6e/79b56e4f-1766-8017-2fa1-c83578669404/9783641201074.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/79/b5/6e/79b56e4f-1766-8017-2fa1-c83578669404/9783641201074.jpg/100x100bb.jpg",
+      "genres": [
+        "Ernährung und Diät",
+        "Bücher",
+        "Gesundheit, Körper und Geist",
+        "Kochen, Wein und Gastronomie",
+        "Kochbücher für Spezialdiäten",
+        "Gesundheit und Fitness"
+      ],
+      "artistId": 412368772,
+      "artistName": "Bas Kast",
+      "releaseDate": "2018-03-05T08:00:00Z",
+      "trackId": 1312249546,
+      "trackName": "Der Ernährungskompass",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der Millionenbestseller – jetzt erweitert um ein neues Kapitel und Beispielrezepte</b><br /><br />Bas Kast, Autor und Wissenschaftsjournalist, war erst 40 Jahre alt, als er mit Schmerzen in der Brust zusammenbrach. Danach fasste er den Entschluss, seine Ernährung radikal umzustellen. Aus Tausenden von Studien hat er die wissenschaftlich gesicherten Erkenntnisse über eine wirklich gesunde Kost herausgefiltert, die wichtigsten Aspekte leicht verständlich zusammengestellt – und damit einen ungeheuren Erfolg gelandet: Mehr als eine Million Mal hat sich der \"Ernährungskompass\" seit Erscheinen 2018 verkauft. In seinem Bestseller räumt Kast mit dem Diätenchaos auf, entlarvt Ernährungsmythen und beschreibt die Grundlagen einer Kost, die uns vor Altersleiden schützt und unser Leben verlängert – ein einmaliges Fazit aller wissenschaftlichen Studien zum Thema Ernährung, jetzt mit einem neuen Kapitel darüber, welche Lebensmittel stimmungsaufhellend wirken können, und Beispielrezepten. Mit zahlreichen Abbildungen.",
+      "genreIds": [
+        "11062",
+        "38",
+        "9025",
+        "9028",
+        "10028",
+        "10069"
+      ],
+      "price": 6.99,
+      "averageUserRating": 4,
+      "userRatingCount": 472,
+      "country": "DEU"
+    }
+  ]
+}

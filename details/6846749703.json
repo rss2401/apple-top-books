@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        1519719222
+      ],
+      "artistId": 1519719222,
+      "artistName": "Oksana Reed",
+      "genres": [
+        "Romance",
+        "Livres",
+        "Romance érotique"
+      ],
+      "price": 0,
+      "genreIds": [
+        "9003",
+        "38",
+        "10056"
+      ],
+      "releaseDate": "2026-12-13T08:00:00Z",
+      "trackName": "Dans la Cabine d'Essayage",
+      "trackId": 6846749703,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Alors que je vais dans une cabine d’essayage avec 2 jeans et une chemise, je tombe sur ce couple, la cabine d'à côté, ils ont laissé le rideau ouvert…\n\nUn couple, la trentaine, elle hyper bien gaulé, je n’arrête pas d’essayer de matter. Mais je me fais griller.\n\nÀ ma grande stupéfaction, son mec n’est pas énervé, bien au contraire, il semble content de la situation et me lance un sourire. Puis il chuchotte quelques mots à sa femme.\n\nQuelques secondes, c’est elle, qui.. en sous-vêtements, passe une tête pour me matter.\n\nMais.. que se passe-t-il ? C’est le monde à l’envers !?!\n\nEn partant des cabines d’essayages, ils me tendent une carte de visite avec leurs coordonnées, et écrit au dos “Tu nous plait, rendez-vous à 21h à cette adresse”",
+      "trackCensoredName": "Dans la Cabine d'Essayage",
+      "artistViewUrl": "https://books.apple.com/fr/artist/oksana-reed/1519719222?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/dans-la-cabine-dessayage/id6846749703?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/74/8b/83/748b8327-b4f3-6e76-a21a-b101462835dc/d31fa6b8-2920-4f49-9d4e-32e00ea662ce_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/74/8b/83/748b8327-b4f3-6e76-a21a-b101462835dc/d31fa6b8-2920-4f49-9d4e-32e00ea662ce_cover_image.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

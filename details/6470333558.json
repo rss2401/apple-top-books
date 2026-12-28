@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£1.99",
+      "artistIds": [
+        17506452,
+        1495648255
+      ],
+      "trackCensoredName": "In Too Deep",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lee-child-andrew-child/17506452?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/in-too-deep/id6470333558?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/64/3b/da/643bda70-7341-1a56-e55e-cbe2755893b3/9781529922776.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/64/3b/da/643bda70-7341-1a56-e55e-cbe2755893b3/9781529922776.jpg/100x100bb.jpg",
+      "artistId": 17506452,
+      "artistName": "Lee Child & Andrew Child",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Action & Adventure"
+      ],
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10039"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>**The latest Reacher adventure, CHAIN REACTION, is out now!!**</b><br /><br /><b>____</b><br /><br /><b><i>Reacher had no idea where he was. No idea how he had got there. But someone must have brought him. And shackled him. And whoever had done those things was going to rue the day. That was for damn sure.</i></b><br /><br />Jack Reacher wakes up, alone, in the dark, handcuffed to a makeshift bed. His right arm has suffered some major damage. His few possessions are gone. He has no memory of getting there.<br /><br />The last thing Reacher can recall is the car he hitched a ride in getting run off the road. The driver was killed.<br /><br />His captors assume Reacher was the driver's accomplice and patch up his wounds as they plan to make him talk.<br /><br /><b>A plan that will backfire spectacularly . . .</b><br /><br /><b>'</b>There's only one Jack Reacher. Accept no substitutes.' <b>MICK HERRON</b><br /><br /><i>Although the Jack Reacher novels can be read in any order, In Too Deep is the 29th book in the internationally bestselling series.</i>",
+      "releaseDate": "2024-10-22T07:00:00Z",
+      "trackId": 6470333558,
+      "trackName": "In Too Deep",
+      "price": 1.99,
+      "averageUserRating": 4,
+      "userRatingCount": 418,
+      "country": "GBR"
+    }
+  ]
+}

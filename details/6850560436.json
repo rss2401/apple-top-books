@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        454773032
+      ],
+      "artistId": 454773032,
+      "artistName": "Étienne de La Boétie",
+      "genres": [
+        "Philosophie",
+        "Livres",
+        "Essais et sciences humaines"
+      ],
+      "price": 0,
+      "genreIds": [
+        "10091",
+        "38",
+        "9002"
+      ],
+      "releaseDate": "2026-12-22T08:00:00Z",
+      "trackName": "Discours de la servitude volontaire",
+      "trackId": 6850560436,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Comment un seul homme peut-il tenir sous sa coupe des villes et des nations entières ? La Boétie retourne la question et examine les habitudes, les plaisirs et les petits avantages qui font durer l’obéissance.<br/>\n<br/>\nDiscours de la servitude volontaire · Étienne de La Boétie · Illustrations animées.",
+      "trackCensoredName": "Discours de la servitude volontaire",
+      "artistViewUrl": "https://books.apple.com/fr/artist/%C3%A9tienne-de-la-bo%C3%A9tie/454773032?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/discours-de-la-servitude-volontaire/id6850560436?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e5/a1/22/e5a12245-3357-1cc0-f413-1c08f764ae9e/Servitude-cover-AppleBooks-1600x2400.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e5/a1/22/e5a12245-3357-1cc0-f413-1c08f764ae9e/Servitude-cover-AppleBooks-1600x2400.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

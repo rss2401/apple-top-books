@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        250404008
+      ],
+      "formattedPrice": "£0.99",
+      "artistId": 250404008,
+      "artistName": "Elif Shafak",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Romance"
+      ],
+      "price": 0.99,
+      "trackId": 1547906511,
+      "trackName": "The Island of Missing Trees",
+      "releaseDate": "2021-08-05T07:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>SHORTLISTED FOR THE WOMEN'S PRIZE FOR FICTION 2022</b><br /><b>SHORTLISTED FOR THE COSTA NOVEL AWARD 2021</b><br /><b>THE TOP TEN <i>SUNDAY TIMES</i> BESTSELLER &amp; REESE WITHERSPOON BOOK CLUB PICK</b><br /><br />*****<br /><br /><b><i>You don't fall in love in Cyprus in the summer of 1974. Not here, not now. </i></b><br /><br />In 1974, two teenagers, from opposite sides of a divided Cyprus, meet at a tavern in the city they both call home. The tavern is the only place that Kostas, who is Greek, and Defne who is Turkish, can meet in secret, hidden beneath the leaves of a fig tree growing through the roof of the tavern. This tree will witness their hushed happy meetings, and will be there when the war breaks out and the teenagers vanish.<br /><br />Decades later in north London, sixteen-year-old Ada has never visited the island where her parents were born. She seeks to untangle years of her family's silence, but the only connection she has to the land of her ancestors Is a fig tree growing tin the garden of their home . . .<br /><br /><b>*****</b><br /><br /><b>'This book moved me to tears . . . in the best way. Powerful and poignant' Reese Witherspoon</b><br /><br /><b>'A brilliant novel -- one that rings with Shafak's characteristic compassion' Robert Macfarlane</b><br /><br /><b>'This is an enchanting, compassionate and wise novel and storytelling at its most sublime' Polly Samson</b><br /><br /><b>***ELIF SHAFAK'S NEW NOVEL <i>IN ONE BRIEF MOMENT ALL ETERNITY </i>IS OUT N</b><b>OW ***</b>",
+      "trackCensoredName": "The Island of Missing Trees",
+      "artistViewUrl": "https://books.apple.com/gb/artist/elif-shafak/250404008?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-island-of-missing-trees/id1547906511?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/4a/76/7e/4a767e53-df29-e62f-5a89-788869d1bf1a/9780241988732.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/4a/76/7e/4a767e53-df29-e62f-5a89-788869d1bf1a/9780241988732.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 183,
+      "country": "GBR"
+    }
+  ]
+}

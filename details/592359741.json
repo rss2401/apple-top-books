@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        507286356
+      ],
+      "trackCensoredName": "Mises à mort",
+      "artistViewUrl": "https://books.apple.com/fr/artist/danielle-thi%C3%A9ry/507286356?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/mises-%C3%A0-mort/id592359741?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/c3/b8/b8c3b85f-e271-97b9-36a7-49f4216fb2af/9782361320720.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/c3/b8/b8c3b85f-e271-97b9-36a7-49f4216fb2af/9782361320720.jpg/100x100bb.jpg",
+      "price": 2.49,
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "artistId": 507286356,
+      "artistName": "Danielle Thiéry",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "trackName": "Mises à mort",
+      "trackId": 592359741,
+      "releaseDate": "2013-01-10T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Par l'auteur de Des clous dans le cœur, prix du Quai des Orfèvres 2013.</b><br /><br /><i>Quand la mort sort de l'arène pour s'attaquer aux hommes...</i><br /><br />Une femme aux longs cheveux danse sur le parapet d'un balcon lyonnais, et meurt ; une ancienne gloire de la tauromachie est retrouvée saignée à blanc, sauvagement mutilée, dans une chambre d'hôtel sordide ; à trois cents kilomètres de là, dans des sous-bois, un cadavre aux chairs carbonisées gît, mutilé selon le même rituel...<br /><br />Edwige Marion, jeune commissaire décidée et gourmande de vie, est confrontée à une série de meurtres atroces, apparemment sans mobile. Pour tout indice, des pollens de la forêt des Landes, quelques cheveux et une intuition obsédante : tout semble lié à la corrida.<br /><br /><b>Une histoire de sang et d'angoisse, d'hallucinations et de folie criminelle.</b>",
+      "formattedPrice": "2,49 €",
+      "averageUserRating": 4,
+      "userRatingCount": 59,
+      "country": "FRA"
+    }
+  ]
+}

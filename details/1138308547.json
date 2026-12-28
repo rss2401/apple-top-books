@@ -1,0 +1,60 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        79595314
+      ],
+      "artistId": 79595314,
+      "artistName": "J.K. Rowling",
+      "genres": [
+        "Action & Adventure",
+        "Books",
+        "Fiction & Literature",
+        "Young Adult",
+        "Fiction for Young Adults",
+        "Action & Adventure Fiction for Young Adults",
+        "Fantasy for Young Adults",
+        "Kids",
+        "Fiction for Kids",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Contemporary",
+        "Fantasy for Kids",
+        "Action & Adventure Fiction for Kids"
+      ],
+      "releaseDate": "2015-12-14T08:00:00Z",
+      "trackId": 1138308547,
+      "trackName": "Harry Potter: The Complete Collection (1-7)",
+      "genreIds": [
+        "10039",
+        "38",
+        "9031",
+        "11165",
+        "11177",
+        "11178",
+        "11185",
+        "11086",
+        "11112",
+        "9020",
+        "10044",
+        "11001",
+        "11119",
+        "11113"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "All seven eBooks in the multi-award winning, internationally bestselling Harry Potter series, available as one download with stunning cover art by Olly Moss. Enjoy the stories that have captured the imagination of millions worldwide.<br/>\n<br/>\nPlease note: this is the standard edition of Harry Potter Books 1-7.  The Apple Enhanced Editions are also available as standalone ebooks.",
+      "trackViewUrl": "https://books.apple.com/us/book/harry-potter-the-complete-collection-1-7/id1138308547?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/48/8f/7f/488f7fbb-4bcf-7185-3ff8-32ae298a959a/9781781106471.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/48/8f/7f/488f7fbb-4bcf-7185-3ff8-32ae298a959a/9781781106471.jpg/100x100bb.jpg",
+      "formattedPrice": "$69.99",
+      "trackCensoredName": "Harry Potter: The Complete Collection (1-7)",
+      "artistViewUrl": "https://books.apple.com/us/artist/j-k-rowling/79595314?uo=4",
+      "price": 69.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 1898,
+      "country": "USA"
+    }
+  ]
+}

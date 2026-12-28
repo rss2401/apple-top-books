@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        1793740005,
+        1793740006
+      ],
+      "artistId": 1793740005,
+      "artistName": "Elsa Swärd & Cornelia Swärd",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Polizeiromane",
+        "Weibliche Spürnasen"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "10055"
+      ],
+      "releaseDate": "2026-12-26T08:00:00Z",
+      "trackId": 6761610868,
+      "trackName": "Kopflos",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein perfider Killer. Eine Polizistin und eine Journalistin, die ihm auf der Spur sind. Und ein erbarmungsloser Wettlauf gegen die Zeit</b><br /><br />An einem Septemberabend wird ein kopfloser Toter im Freihafen von Stockholm gefunden, blutleer und makaber drapiert. Kommissarin Margaretha \"Maggan\" Kipowski ist als Erste vor Ort und nimmt zusammen mit ihrem Team die Ermittlungen in dem brisanten Fall auf. Doch auch die Presse hat schon Wind davon bekommen. Ausgerechnet Maggans Partnerin, Journalistin Vera Bonde, verfolgt ebenfalls die Spur des Killers. Als die Forensik eine Verbindung zu einem alten Fall entdeckt, in dem nur ein Kopf gefunden wurde, wird klar, der Täter hat nicht zum ersten Mal zugeschlagen, und weitere Opfer werden bald folgen. Während Maggan immer mehr an ihre Grenzen gerät, ist Vera ihr bereits einen Schritt voraus. Dann verschwindet ein Mitglied aus Maggans Team. Können die beiden den Killer stoppen, bevor er seinen blutigen Plan vollenden kann?",
+      "trackCensoredName": "Kopflos",
+      "artistViewUrl": "https://books.apple.com/de/artist/elsa-sw%C3%A4rd-cornelia-sw%C3%A4rd/1793740005?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/kopflos/id6761610868?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/21/44/9a21440f-6b6c-c8e1-3987-7ae76e64b2bc/9783641339098.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/21/44/9a21440f-6b6c-c8e1-3987-7ae76e64b2bc/9783641339098.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

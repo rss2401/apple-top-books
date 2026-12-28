@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        328429991
+      ],
+      "trackCensoredName": "The Secrets of Happiness",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lucy-diamond/328429991?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-secrets-of-happiness/id1042259091?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/6b/49/786b4958-11ec-426d-80b4-210e3812cb13/9781447299103.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/6b/49/786b4958-11ec-426d-80b4-210e3812cb13/9781447299103.jpg/100x100bb.jpg",
+      "artistId": 328429991,
+      "artistName": "Lucy Diamond",
+      "genres": [
+        "Family Fiction & Literature",
+        "Books",
+        "Fiction & Literature",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "genreIds": [
+        "11050",
+        "38",
+        "9031",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b><i>The Secrets of Happiness</i> is an extraordinary tale of sisterhood, from the author of <i>The Beach Cafe, </i>Lucy Diamond. </b><br /><br /><b>The best things in life might be just around the corner . . . </b><br /><br />Rachel and Becca aren't real sisters, or so they say. They are stepsisters, living far apart, with little in common. Rachel is successful: happily married with three children and a big house, plus an impressive career. Becca, meanwhile, moves from one dead-end job to another, shares a small flat and has given up on love.<br /><br />The two of them have lost touch, but when Rachel doesn't come home one night, Becca is called in to help. She quickly realises that her stepsister's life is not so perfect after all: Rachel's handsome husband has moved out, her children are rebelling, and her glamorous career has taken a nosedive. Worst of all, nobody seems to have a clue where she might be.<br /><br />As Becca begins to untangle Rachel's secrets, she is forced to confront some uncomfortable truths about her own life, and the future seems uncertain.<br /><br /><b>But sometimes, happiness can be found in the most unexpected places . . .</b>",
+      "releaseDate": "2016-01-28T08:00:00Z",
+      "trackId": 1042259091,
+      "trackName": "The Secrets of Happiness",
+      "price": 0.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 40,
+      "country": "GBR"
+    }
+  ]
+}

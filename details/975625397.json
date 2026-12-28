@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1173710908,
+        366142849
+      ],
+      "trackCensoredName": "Les mille et une nuits - Texte intégral",
+      "artistViewUrl": "https://books.apple.com/fr/artist/anonyme-antoine-galland/1173710908?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-mille-et-une-nuits-texte-int%C3%A9gral/id975625397?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/28/3c/ed/283ced51-9b7d-226b-0a25-ce314816e2f1/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/28/3c/ed/283ced51-9b7d-226b-0a25-ce314816e2f1/cover.jpg/100x100bb.jpg",
+      "genres": [
+        "Classiques",
+        "Livres",
+        "Romans et littérature"
+      ],
+      "artistId": 1173710908,
+      "artistName": "Anonyme & Antoine Galland",
+      "price": 1.99,
+      "releaseDate": "2016-01-07T08:00:00Z",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "\" Il n’est pas besoin de prévenir le lecteur sur le mérite et la beauté des Contes qui sont renfermés dans cet ouvrage. Ils portent leur recommandation avec eux : il ne faut que les lire pour demeurer d’accord qu’en ce genre on n’a rien vu de si beau jusqu’à présent dans aucune langue. \"<br /><br />Les mille et une nuits en version intégrale - Traduction d'Antoine Galland.<br /><br />La première traduction française est l'œuvre d'Antoine Galland publiée de 1704 à 1717, mais une partie a été rédigée par lui-même, en s'inspirant des récits que lui avait contés son assesseur syrien. Pour faire prendre corps et esprit au personnage de Shéhérazade, cet antiquaire du roi (puis professeur de langue arabe au Collège de France) s'est inspiré de Madame d'Aulnoy et de la marquise d'O, dame du palais de la duchesse de Bourgogne.<br /><br />Selon Abdelfattah Kilito, cette compilation de récits anonymes ne remplit aucun des critères classiques de la littérature arabe : un style noble, un auteur précis et une forme fixe ; de plus, elle met en avant de nombreux particularismes et dialectes locaux, bien éloignés de l'horizon des lettres, ce qui laisse à penser que si Galland n'avait pas transmis cette mémoire, elle aurait disparu. Antoine Galland a notamment intégré aux Mille et Une Nuits des récits n'y figurant pas à l'origine. Les Aventures de Sinbad, d’Aladin et d'Ali Baba ne faisaient pas partie de l'œuvre en elle-même, si bien que Jacques Finné souligne que Galland est sans doute le seul traducteur de l'histoire « à avoir traduit et donné corps à un texte qui n'existait pas encore officiellement ».",
+      "formattedPrice": "1,99 €",
+      "trackId": 975625397,
+      "trackName": "Les mille et une nuits - Texte intégral",
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        471547737
+      ],
+      "trackCensoredName": "La dame de Reykjavik",
+      "artistViewUrl": "https://books.apple.com/fr/artist/ragnar-j%C3%B3nasson/471547737?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-dame-de-reykjavik/id1519536389?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/56/8c/78/568c7825-b15c-e3a7-5a7f-8306a91e874d/9782732488424.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/56/8c/78/568c7825-b15c-e3a7-5a7f-8306a91e874d/9782732488424.jpg/100x100bb.jpg",
+      "price": 7.99,
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "artistId": 471547737,
+      "artistName": "Ragnar Jónasson",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "trackName": "La dame de Reykjavik",
+      "trackId": 1519536389,
+      "releaseDate": "2019-03-07T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>\" L'inspectrice islandaise Hulda Hermannsdóttir est la meilleure héroïne tragique que nous avons lue depuis longtemps. \" <i>The Times</i></b><br /><br /> \nHulda a tout donné à sa carrière. Mais en faisant toujours cavalier seul. Elle a beau être une des meilleures enquêtrices du poste de police de Reykjavik, à soixante-quatre ans, sa direction la pousse vers la sortie.<br /><br /> \nLa perspective de la retraite l'affole. Tout ce temps et cette solitude qui s'offrent à elle, c'est la porte ouverte aux vieux démons et aux secrets tragiques qu'elle refoule depuis toujours. Et ses échappées dans la magnificence des paysages islandais, pour respirer à plein poumons la sauvagerie de son île, ne suffiront plus, cette fois.<br /> Alors, comme une dernière faveur, elle demande à son patron de rouvrir une affaire non résolue. Elle n'a que quinze jours devant elle. Mais l'enquête sur la mort d'Elena, une jeune russe demandeuse d'asile, bâclée par un de ses collègues, va s'avérer bien plus complexe et risquée que prévu. Hulda a-t-elle vraiment pesé tous les risques ?<br /><br /> \n<b>Par l'auteur de <i>Snjór</i> et des enquêtes de Siglufjördur</b><br /> <b>Ragnar Jónasson </b>est né à Reykjavik en 1976. Grand lecteur d'Agatha Christie, il entreprend, à dix-sept ans, la traduction de ses romans en islandais. Découvert par l'agent d'Henning Mankell, Ragnar a accédé en trois ans seulement au rang des plus grands auteurs de polars internationaux. Son nouveau roman, <i>La Dame de Reykjavik</i>, a été traduit dans vingt-cinq pays.",
+      "formattedPrice": "7,99 €",
+      "averageUserRating": 3.5,
+      "userRatingCount": 127,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1051670829
+      ],
+      "artistViewUrl": "https://books.apple.com/de/artist/robert-gruber/1051670829?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fd/23/70/fd2370cf-3dd3-e8f6-1138-2a6b4fac4ee3/9783757254438.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fd/23/70/fd2370cf-3dd3-e8f6-1138-2a6b4fac4ee3/9783757254438.jpg/100x100bb.jpg",
+      "artistId": 1051670829,
+      "artistName": "Robert Gruber",
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "trackId": 6849229891,
+      "trackName": "Dampfmoser und der Mörder-Käse: Alpenkrimi: Kommissar Dampfmoser ermittelt 35",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein strahlender Maitag, blühende Kastanien, frischer Radi und eine eiskalte Halbe Weißbier – Kriminalhauptkommissar Ludwig Dampfmosers Welt im Berchtesgadener Land könnte so friedlich sein. Doch dann macht ein makelloser Feiertag Pause: Beim „Tag der offenen Milchkanne“ wird der skrupellose Molkerei-Großhändler Xaverl Brandstetter tot im gläsernen Reiferaum der neuen Schaukäserei aufgefunden. Die Tatwaffe? Ein steinharter, fünfzehn Kilo schwerer Laib drei Jahre gereifter Bergkäse.\n\n\n\nDie frisch aus dem Boden gestampfte Soko Käseglocke steht vor einem Rätsel im hellen Tageslicht. Verdächtige gibt es reichlich: den cholerischen Bergbauern Kaspar Eder, der den Toten kurz zuvor lautstark bedroht hat; die stolze Käsemeisterin Leni Oberhofer, die ihr Lebenswerk und eine geheime Großvater-Kulturenrezeptur verteidigen muss; und den aalglatten Lebensmittel-Kontrolleur Herbert Lindemann, dessen Alibi verdächtig ins Wanken gerät.\n\n\n\nWährend Kriminaldirektor Schrotz am liebsten sofort den Bauern hinter Gitter bringen will, setzt Kommissar Dampfmoser auf bayerischen Hausverstand, digitale Klimaprotokolle und einen verräterischen Uhrenabdruck im frisch gepressten Käse.\n\n\n\nEin mörderischer Alpenkrimi voll hintergründigem Witz, bayerischem Lokalkolorit und einem Täter, der die Rechnung ohne Dampfmosers Spürsinn gemacht hat.",
+      "trackCensoredName": "Dampfmoser und der Mörder-Käse: Alpenkrimi: Kommissar Dampfmoser ermittelt 35",
+      "formattedPrice": "Gratis",
+      "trackViewUrl": "https://books.apple.com/de/book/dampfmoser-und-der-m%C3%B6rder-k%C3%A4se-alpenkrimi-kommissar/id6849229891?uo=4",
+      "country": "DEU"
+    }
+  ]
+}

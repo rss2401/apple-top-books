@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        766817302
+      ],
+      "trackCensoredName": "Let you love me",
+      "artistViewUrl": "https://books.apple.com/fr/artist/kennedy-ryan/766817302?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/let-you-love-me/id1508126133?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/d1/4b/ed/d14bedf1-159b-8cbf-99ef-2521e15c71ad/9782280447102-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/d1/4b/ed/d14bedf1-159b-8cbf-99ef-2521e15c71ad/9782280447102-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 766817302,
+      "artistName": "Kennedy Ryan",
+      "price": 3.49,
+      "releaseDate": "2020-06-17T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Gérer la carrière du musicien le plus prometteur de la décennie, Bristol sait le faire&#xa0; : c’est son métier.&#xa0; Mais résister au désir magnétique qui les lie, ça, c’est sa hantise. <br />&#xa0; <br />Bristol doit se rendre à l’évidence&#xa0; : huit ans après la semaine magique qu’elle a passée avec lui, Grip, le meilleur ami de son frère, n’a rien perdu de son talent, ni de son charme. Celui qui composait pour sortir de la misère des ghettos est devenu l’un des plus grands espoirs du hip-hop, et la tentation incarnée. Irrésistible, envoûtant et désormais célèbre, il a réveillé d’un simple regard les sentiments vertigineux qu’elle a longtemps réprimés. Elle a toujours su qu’il réussirait. Tout comme elle a toujours su que leur relation n’avait aucun avenir. Mais aujourd’hui, c’est elle, Bristol, qui va devoir manager sa carrière. Tout en cachant les sensations explosives que Grip provoque encore en elle. Son défi&#xa0;: rester professionnelle. Son problème&#xa0;: Grip n’a aucune intention de renoncer à elle…<br />&#xa0; <br />À propos de l’autrice&#xa0;:<br />Journaliste de profession, Kennedy Ryan a toujours pris soin de consacrer son écriture à de belles causes. Elle est particulièrement engagée dans l’accompagnement des autistes, au point d’avoir créé une fondation dédiée à Atlanta, tout en publiant sur eux de nombreux articles. Quand elle n’écrit pas pour la presse ou les ONG, elle imagine des histoires modernes et addictives, dans lesquelles les héroïnes prennent en main leur destinée. Let You Love Me est son premier livre publié chez &amp;H.",
+      "formattedPrice": "3,49 €",
+      "trackId": 1508126133,
+      "trackName": "Let you love me",
+      "averageUserRating": 4.5,
+      "userRatingCount": 110,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        1842249792
+      ],
+      "trackCensoredName": "Things I Told My Notes App",
+      "artistViewUrl": "https://books.apple.com/gb/artist/milly-goldsmith/1842249792?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/things-i-told-my-notes-app/id6753041339?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1b/d2/a1/1bd2a152-6651-2add-80c5-5caa49e4efe3/9781529978988.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1b/d2/a1/1bd2a152-6651-2add-80c5-5caa49e4efe3/9781529978988.jpg/100x100bb.jpg",
+      "artistId": 1842249792,
+      "artistName": "Milly Goldsmith",
+      "genres": [
+        "Family & Relationships",
+        "Books",
+        "Non-Fiction",
+        "Health & Well-Being",
+        "Health & Fitness",
+        "Psychology",
+        "Self Help",
+        "Biography"
+      ],
+      "genreIds": [
+        "10038",
+        "38",
+        "9002",
+        "9025",
+        "10069",
+        "10094",
+        "10119",
+        "9008"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>THE SUNDAY TIMES BESTSELLER, TOLD STRAIGHT FROM THE DARKEST CORNERS OF HER NOTES APP.</b><br /><br /><b><i>‘THE GEN Z BRIDGET JONES’</i></b><br /><b>THE TIMES</b><br /><br /><i>Things I Told My Notes App</i> is the perfect gift for anyone who has ever waited hopefully for a ‘Merry Christmas, I miss you’ text from the man who ghosted them over the summer, watched their sister hard-launch an engagement over mulled wine, then had their mum explain over dinner that maybe they’re just too picky.<br /><br />From battling imposter syndrome in brand meetings to navigating the chaotic world of serial dating and learning to stop romanticising those brief, heart-fluttering moments with cute strangers on the streets of New York, Milly has been there, overthought it and written it all down.<br /><br /><b>Chapters include:</b><br />‘I Love You’ Feels Like a Swear WordAre You Not Embarrassed?Watching My Notifications Like They’re My Favourite TV ShowFinally Decentring Men (for Real, This Time)<br /><b>Funny, comforting and painfully relatable, this book-shaped dose of real talk and comfort is for anyone figuring out their twenties as they go.</b>",
+      "releaseDate": "2026-06-25T07:00:00Z",
+      "trackId": 6753041339,
+      "trackName": "Things I Told My Notes App",
+      "price": 0.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 10,
+      "country": "GBR"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "14,99 €",
+      "artistIds": [
+        538630829
+      ],
+      "artistId": 538630829,
+      "artistName": "Rahul Bharti",
+      "genres": [
+        "Religion et spiritualité",
+        "Livres"
+      ],
+      "price": 14.99,
+      "genreIds": [
+        "9018",
+        "38"
+      ],
+      "releaseDate": "2026-04-16T07:00:00Z",
+      "trackName": "L'école de l'âme - Là où la vie enseigne et l'âme mûrit",
+      "trackId": 6758983270,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Les enseignements de Rahul Bharti.</b><br /><br />Et si le corps n'était pas qu'un organisme biologique, mais le lieu même où l'âme apprend, transforme et intègre l'expérience humaine ?<br /><br />Dans cet ouvrage inspirant et profondément incarné, Rahul Bharti propose une lecture inédite de l'existence à travers l'architecture énergétique du corps. Il montre comment chaque émotion, chaque épreuve et chaque expérience sont traitées par les centres énergétiques du corps – les chakras – et comment ce qui n'est pas intégré consciemment s'accumule, se répète puis finit par se manifester sous forme de blocages physiques, psychiques ou relationnels.<br /><br />Le corps apparaît alors comme une véritable machine d'apprentissage de l'âme : un système vivant où l'information circule, se métamorphose, ou s'encombre lorsqu'elle n'est pas travaillée intérieurement.<br /><br />Chaque concept théorique est accompagné de pratiques précises et illustrées : exercices corporels, méditations énergétiques, protocoles de nettoyage et disciplines quotidiennes. Autant d'outils concrets pour agir directement sur les blocages, relancer la circulation de l'énergie et accompagner concrètement les processus de transformation intérieure.<br /><br />En faisant du corps un espace d'expérimentation consciente, l'ouvrage offre une voie rare où savoir et action se rejoignent pour produire de réels changements.",
+      "trackCensoredName": "L'école de l'âme - Là où la vie enseigne et l'âme mûrit",
+      "artistViewUrl": "https://books.apple.com/fr/artist/rahul-bharti/538630829?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/l%C3%A9cole-de-l%C3%A2me-l%C3%A0-o%C3%B9-la-vie-enseigne-et-l%C3%A2me-m%C3%BBrit/id6758983270?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dc/c4/54/dcc4546f-6d0b-a029-9bd3-d54eacdced3b/9782813237101.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dc/c4/54/dcc4546f-6d0b-a029-9bd3-d54eacdced3b/9782813237101.jpg/100x100bb.jpg",
+      "country": "FRA"
+    }
+  ]
+}

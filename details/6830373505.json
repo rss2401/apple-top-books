@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        570499290
+      ],
+      "artistId": 570499290,
+      "artistName": "Pierre Martin",
+      "genres": [
+        "Weibliche Spürnasen",
+        "Bücher",
+        "Krimis und Thriller",
+        "Belletristik und Literatur"
+      ],
+      "genreIds": [
+        "10055",
+        "38",
+        "9032",
+        "9031"
+      ],
+      "releaseDate": "2027-04-01T07:00:00Z",
+      "trackId": 6830373505,
+      "trackName": "Madame le Commissaire und der stumme Zeuge",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Heißgeliebt, hochgelobt - die Provence-Bestseller-Krimireihe mit Madame le Commissaire darf im Urlaubsgepäck nicht fehlen!</b><br /><br /><b>Stürmische Zeiten für Madame le Commissaire</b><br /><br />Im 14. <b>Provence-Krimi von Bestseller-Autor Pierre Martin</b> bekommt es Isabelle Bonnet nicht nur mit einem Unwetter zu tun&#xa0;– sie muss auch ihren treuen Assistenten und Freund Apollinaire aus wahrhaft mörderischen Schwierigkeiten retten.<br /><br />Isabelle Bonnet schwant Böses, als ihr ebenso schrulliger wie absolut zuverlässiger Assistent Apollinaire plötzlich spurlos verschwunden ist. Seine Freundin berichtet, er sei nach einem frühmorgendlichen Anruf ohne ein Wort aus dem Haus gestürzt und habe im Wegfahren mit seinem geliebten 2CV sogar noch eine Mauer gestreift. Im Kommissariat fehlt außerdem Apollinaires Dienstwaffe.<br /><br />Spätestens jetzt weiß Madame le Commissaire, dass ihr alter Freund in ernsten Schwierigkeiten steckt. Während sich der Himmel über der sonst so sonnenverwöhnten Provence zu einem heftigen Unwetter verfinstert, macht Isabelle sich auf die Suche nach Apollinaire. Sintflutartiger Regen hat bereits die gepflasterten Sträßchen und Gassen von Bormes-les-Mimosas in wahre Sturzbäche verwandelt, als sie aus einem Müllcontainer dumpfe Schläge hört&#xa0;…<br /><br /><b>Urlaubskrimi zum Wohlfühlen aus der Provence: Ein verzwickter Fall trifft auf idyllische Schauplätze und eine Prise Witz</b><br /><br />Bestseller-Autor und Frankreich-Kenner Pierre Martin nimmt uns diesmal mit nach Aix-en-Provence und ins zauberhafte Bormes-les-Mimosas, das als eines der schönsten Dörfer Frankreichs gilt. Außerdem erfahren wir endlich, was in Apollinaires Leben passiert ist, bevor ihn Isabelle aus seinem dunklen Kellerarchiv nach Fragolin geholt hat. Welche Geheimnisse hütet der liebenswerte Assistent – und wie und warum ist er überhaupt zur Polizei gekommen?<br /><br /><b>Urlaubslektüre für alle Krimi-Fans</b> – Madame le Commissaire und Apollinaire lösen ihre Fälle in folgender Reihenfolge:<br />Madame le Commissaire und der verschwundene EngländerMadame le Commissaire und die späte RacheMadame le Commissaire und der Tod des PolizeichefsMadame le Commissaire und das geheimnisvolle BildMadame le Commissaire und die tote NonneMadame le Commissaire und der tote LiebhaberMadame le Commissaire und die Frau ohne GedächtnisMadame le Commissaire und die panische DivaMadame le Commissaire und die Villa der FrauenMadame le Commissaire und die Mauer des SchweigensMadame le Commissaire und das geheime DossierMadame le Commissaire und die gefährliche BegierdeMadame le Commissaire und die tödliche RallyeMadame le Commissaire und der stumme Zeuge",
+      "trackCensoredName": "Madame le Commissaire und der stumme Zeuge",
+      "artistViewUrl": "https://books.apple.com/de/artist/pierre-martin/570499290?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/madame-le-commissaire-und-der-stumme-zeuge/id6830373505?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bd/be/6a/bdbe6ab4-f7d1-1c24-bfaf-1df8d13bd7a4/1069195772.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bd/be/6a/bdbe6ab4-f7d1-1c24-bfaf-1df8d13bd7a4/1069195772.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

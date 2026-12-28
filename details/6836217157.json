@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1271325976
+      ],
+      "artistId": 1271325976,
+      "artistName": "sora",
+      "genreIds": [
+        "50000084",
+        "38",
+        "9026",
+        "10016",
+        "11339",
+        "11051"
+      ],
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「同じ墓に入りましょうね」と契りを交わした扇言と灰仁。しかし、この2人がすんなり上手くいくわけもなく…?「先生がキスより先を求めないのは…」『墜落JKと廃人教師』完結後の2人を描いた特別編を多数収録!キケンなつり橋効果LOVEをもう一度――",
+      "trackCensoredName": "墜落JKと廃人教師-エピローグ-",
+      "artistViewUrl": "https://books.apple.com/jp/artist/sora/1271325976?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%A2%9C%E8%90%BDjk%E3%81%A8%E5%BB%83%E4%BA%BA%E6%95%99%E5%B8%AB-%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0/id6836217157?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/08/d9/1f/08d91f74-b574-265c-3571-607438528a95/BT000049410302102101900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/08/d9/1f/08d91f74-b574-265c-3571-607438528a95/BT000049410302102101900209.jpg/100x100bb.jpg",
+      "formattedPrice": "¥600",
+      "price": 600,
+      "trackName": "墜落JKと廃人教師-エピローグ-",
+      "genres": [
+        "恋愛／ロマンス",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "少女",
+        "学園"
+      ],
+      "trackId": 6836217157,
+      "country": "JPN"
+    }
+  ]
+}

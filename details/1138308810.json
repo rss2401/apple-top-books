@@ -1,0 +1,61 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "59,99 €",
+      "artistIds": [
+        79595314,
+        488105450
+      ],
+      "trackCensoredName": "Harry Potter: Die Gesamtausgabe (1-7)",
+      "artistViewUrl": "https://books.apple.com/de/artist/j-k-rowling-klaus-fritz/79595314?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/harry-potter-die-gesamtausgabe-1-7/id1138308810?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/19/fa/4b/19fa4b34-d061-3a81-ac67-a6349d0f6aa5/9781781106518.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/19/fa/4b/19fa4b34-d061-3a81-ac67-a6349d0f6aa5/9781781106518.jpg/100x100bb.jpg",
+      "artistId": 79595314,
+      "artistName": "J.K. Rowling & Klaus Fritz",
+      "genres": [
+        "Action und Abenteuer",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Kinder",
+        "Belletristik für Kinder",
+        "Fantasy für Kinder",
+        "Science-Fiction und Fantasy",
+        "Fantasy",
+        "Zeitgenössisch",
+        "Action und Abenteuer für Kinder",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Fantasy für Jugendliche",
+        "Action und Abenteuer für Jugendliche"
+      ],
+      "price": 59.99,
+      "genreIds": [
+        "10039",
+        "38",
+        "9031",
+        "11086",
+        "11112",
+        "11119",
+        "9020",
+        "10044",
+        "11001",
+        "11113",
+        "11165",
+        "11177",
+        "11185",
+        "11178"
+      ],
+      "trackId": 1138308810,
+      "trackName": "Harry Potter: Die Gesamtausgabe (1-7)",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Alle sieben Bücher der vielfach preisgekrönten, internationalen Bestseller-Serie Harry Potter, erhältlich als ein Download mit den überwältigend schönen Cover-Illustrationen von Olly Moss. Erfreut euch an den Geschichten, die bereits Millionen Leser weltweit in ihren fantastischen Bann gezogen haben.<br/>\n<br/>\nHinweis: Dies ist die Standardausgabe der Harry Potter-Reihe, Bände 1-7. Die Apple Enhanced Editions sind auch als eigenständige eBooks erhältlich.",
+      "releaseDate": "2016-01-28T08:00:00Z",
+      "averageUserRating": 4.5,
+      "userRatingCount": 63,
+      "country": "DEU"
+    }
+  ]
+}

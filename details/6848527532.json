@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1617727381,
+        1556021282
+      ],
+      "artistId": 1617727381,
+      "artistName": "守雨 & katoson",
+      "genreIds": [
+        "11340",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "成長著しいロマーン家の子どもたち。<br />ゆくゆくは国王となる長男ハロルドが人生の伴侶を見つける一方、1年に及ぶ諸国巡りから帰国した次男ニコラスは公爵家を継ぐ決意を固めていた。<br />さっそくある村の改革に挑もうとするニコラスだったが、マリアンヌたち家族までついてくることになり…!?<br /><br />村での生活を楽しむ天才発明夫人マリアンヌ一家♪",
+      "trackCensoredName": "【電子版限定特典付き】超!!! 天才発明令嬢のパワフル領地改革7",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%AE%88%E9%9B%A8-katoson/1617727381?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%9B%BB%E5%AD%90%E7%89%88%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E4%BB%98%E3%81%8D-%E8%B6%85-%E5%A4%A9%E6%89%8D%E7%99%BA%E6%98%8E%E4%BB%A4%E5%AC%A2%E3%81%AE%E3%83%91%E3%83%AF%E3%83%95%E3%83%AB%E9%A0%98%E5%9C%B0%E6%94%B9%E9%9D%A97/id6848527532?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8b/df/d6/8bdfd60a-ec49-dbc7-4557-37eb67ec6eeb/BT000131077100700701900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8b/df/d6/8bdfd60a-ec49-dbc7-4557-37eb67ec6eeb/BT000131077100700701900209.jpg/100x100bb.jpg",
+      "formattedPrice": "¥790",
+      "price": 790,
+      "trackName": "【電子版限定特典付き】超!!! 天才発明令嬢のパワフル領地改革7",
+      "genres": [
+        "女性",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "trackId": 6848527532,
+      "country": "JPN"
+    }
+  ]
+}

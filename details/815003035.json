@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        122049187
+      ],
+      "trackCensoredName": "Au-delà du principe de plaisir",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sigmund-freud/122049187?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/au-del%C3%A0-du-principe-de-plaisir/id815003035?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication30/v4/1b/dc/35/1bdc3560-9ee0-312d-7cf2-38ae5f26ac7e/mzm.kwaclhqa.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication30/v4/1b/dc/35/1bdc3560-9ee0-312d-7cf2-38ae5f26ac7e/mzm.kwaclhqa.jpg/100x100bb.jpg",
+      "genres": [
+        "Médecine",
+        "Livres",
+        "Professionnel et technique"
+      ],
+      "artistId": 122049187,
+      "artistName": "Sigmund Freud",
+      "price": 6.99,
+      "releaseDate": "2013-06-01T07:00:00Z",
+      "genreIds": [
+        "10086",
+        "38",
+        "9029"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Texte exceptionnel et troublant, Au-delà du principe du plaisir est un tournant essentiel dans l'oeuvre de Freud.",
+      "formattedPrice": "6,99 €",
+      "trackId": 815003035,
+      "trackName": "Au-delà du principe de plaisir",
+      "country": "FRA"
+    }
+  ]
+}

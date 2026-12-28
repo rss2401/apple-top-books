@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "2,99 €",
+      "artistIds": [
+        6817049917
+      ],
+      "artistId": 6817049917,
+      "artistName": "ZIRKEL DER LUST",
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Urlaubsliebesromane",
+        "New Adult-Liebesromane",
+        "Romantische Komödien"
+      ],
+      "price": 2.99,
+      "genreIds": [
+        "9003",
+        "38",
+        "11231",
+        "11040",
+        "11042"
+      ],
+      "releaseDate": "2026-12-07T08:00:00Z",
+      "trackId": 6844000602,
+      "trackName": "Mein liebstes Chaos",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Sie hat Regeln fürs Daten. Er bringt jede einzelne durcheinander.</b><br /><br />Emmi Bestle hat ihr Leben im Griff: Steuerberaterin mit vierundzwanzig, frisch nach Hamburg gezogen, ein Plan für alles – und ganz unten auf der Liste das Thema Männer. Doch gleich am ersten Arbeitstag bei der Gehring AG späht ausgerechnet Simon Martens über die Trennwand ihrer Arbeitsnische: der Praktikant mit den Grübchen, der Adrenalinjunkie, dem angeblich die Frauen scharenweise hinterherlaufen. Und der hartnäckigste Mann, dem sie je begegnet ist.<br /><br />Also gelten die Bestle-Dating-Regeln: Wenn er bezahlt, ist es ein Date. Wenn er sie küsst, auch. Also bleiben sie Freunde – beim Wandern, beim Kochen, beim lauten Sonntagsessen mit seinen vier neugierigen Schwestern. Nur dass Emmi jedes Mal elektrisiert zusammenzuckt, wenn Simon sie berührt.<br /><br />Während ihre Mutter Anne mit einem süßen Geheimnis kämpft, ein charmanter Wiener Kunstlehrer mit Emmi flirtet und eine eifersüchtige Rivalin aus dem Wanderverein Intrigen spinnt, gerät Emmis wohlgeordnetes Leben gründlich aus den Fugen. Und als Simon sie endlich küsst, stellt sie fest, dass ausgerechnet die vernünftigste Bestle-Tochter keine Regel mehr im Griff hat – vor allem nicht ihr eigenes Herz.<br /><br />\"Mein liebstes Chaos\" ist Band 2 der Reihe \"Alles bleibt in der Familie\": eine Friends-to-Lovers-Romanze mit Office-Romance-Flair, in sich abgeschlossen und mit Happy End. Eine romantische Komödie ohne explizite Szenen – Clean Romance und Feel-Good-Lektüre zum Lachen, Mitfiebern und Seufzen.",
+      "trackCensoredName": "Mein liebstes Chaos",
+      "artistViewUrl": "https://books.apple.com/de/artist/zirkel-der-lust/6817049917?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/mein-liebstes-chaos/id6844000602?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/61/69/49/61694957-0284-15f8-a78e-87a773feb246/0004542400.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/61/69/49/61694957-0284-15f8-a78e-87a773feb246/0004542400.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

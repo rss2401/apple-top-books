@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        650564637
+      ],
+      "artistId": 650564637,
+      "artistName": "Pierce Brown",
+      "genres": [
+        "Adventure Sci-Fi",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Science Fiction",
+        "Fiction & Literature",
+        "Action & Adventure"
+      ],
+      "price": 12.99,
+      "trackId": 1180394538,
+      "trackName": "Iron Gold",
+      "genreIds": [
+        "11006",
+        "38",
+        "9020",
+        "10064",
+        "9031",
+        "10039"
+      ],
+      "releaseDate": "2018-01-16T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b><i>NEW YORK TIMES </i>BESTSELLER •&#xa0;In the epic next chapter of the Red Rising Saga, the #1&#xa0;bestselling author of <i>Morning Star </i>pushes the boundaries of one of the boldest series in fiction.</b><br /><br /><b>“Mature science fiction existing within the frame of blazing space opera . . .&#xa0; done in a style [that] borders on Shakespearean.”—NPR (One of the Best Books of the Year)</b><br /><br /> <i>They call him father, liberator, warlord, Slave King, Reaper. But he feels a boy as he falls toward the war-torn planet, his armor red, his army vast, his heart heavy. It is the tenth year of war and the thirty-third of his life.</i><br /> &#xa0;<br /> A decade ago Darrow was the hero of the revolution he believed would break the chains of the Society. But the Rising has shattered everything: Instead of peace and freedom, it has brought endless war. Now he must risk all he has fought for on one last desperate mission. Darrow still believes he can save everyone, but can he save himself?<br /> &#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0; <br /> And throughout the worlds, other destinies entwine with Darrow’s to change his fate forever:&#xa0;<br /> &#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0; <br /> A young Red girl flees tragedy in her refugee camp, and achieves for herself a new life she could never have imagined.<br /> &#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0; <br /> An ex-soldier broken by grief is forced to steal the most valuable thing in the galaxy—or pay with his life.<br /> &#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0; <br /> And Lysander au Lune, the heir in exile to the Sovereign, wanders the stars with his mentor, Cassius, haunted by the loss of the world that Darrow transformed, and dreaming of what will rise from its ashes.<br /> &#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0; <br /> <i>Red Rising</i> was the story of the end of one universe. <i>Iron Gold</i> is the story of the creation of a new one. Witness the beginning of a stunning new saga of tragedy and triumph from masterly <i>New York Times</i> bestselling author Pierce Brown.<br /><br /><b>Don’t miss any of Pierce Brown’s Red Rising Saga:</b><br /><b>RED RISING •&#xa0;GOLDEN SON •&#xa0;MORNING STAR •&#xa0;IRON GOLD •&#xa0;DARK AGE • LIGHT BRINGER</b>",
+      "trackCensoredName": "Iron Gold",
+      "artistViewUrl": "https://books.apple.com/us/artist/pierce-brown/650564637?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/iron-gold/id1180394538?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/4d/98/e6/4d98e65e-b259-ba7b-ec67-8c248c3b3d7d/9780425285923.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/4d/98/e6/4d98e65e-b259-ba7b-ec67-8c248c3b3d7d/9780425285923.jpg/100x100bb.jpg",
+      "formattedPrice": "$12.99",
+      "averageUserRating": 4.5,
+      "userRatingCount": 2631,
+      "country": "USA"
+    }
+  ]
+}

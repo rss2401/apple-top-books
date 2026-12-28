@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        408872471
+      ],
+      "trackCensoredName": "4000 semaines - Anti-manuel de gestion du temps à l'usage des mortels",
+      "artistViewUrl": "https://books.apple.com/fr/artist/oliver-burkeman/408872471?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/4000-semaines-anti-manuel-de-gestion-du-temps-%C3%A0/id6742191198?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/fa/f2/dafaf2d1-ead3-66bb-1559-292b5b64a899/9782412100844.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/fa/f2/dafaf2d1-ead3-66bb-1559-292b5b64a899/9782412100844.jpg/100x100bb.jpg",
+      "price": 14.99,
+      "genres": [
+        "Développement personnel",
+        "Livres",
+        "Santé et bien-être",
+        "Essais et sciences humaines",
+        "Famille et relations"
+      ],
+      "artistId": 408872471,
+      "artistName": "Oliver Burkeman",
+      "genreIds": [
+        "10119",
+        "38",
+        "9025",
+        "9002",
+        "10038"
+      ],
+      "trackName": "4000 semaines - Anti-manuel de gestion du temps à l'usage des mortels",
+      "trackId": 6742191198,
+      "releaseDate": "2025-02-27T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Que souhaitez-vous vraiment faire de vos journées... et de votre vie ?</b><br /><br />Il faut se rendre à l'évidence : la durée de vie moyenne de l'être humain est scandaleusement courte. Ceux d'entre nous qui atteindront l'âge de 80 ans n'auront vécu qu'un peu plus de 4 000 semaines.<br /><br />Comment vivre sereinement dans un laps de temps aussi court ? Boîtes de réception qui débordent, piles de vêtements à ranger, vacances à organiser... Pris dans la frénésie de notre quotidien, obnubilés par nos<i>to-do</i>listes (ou au contraire paralysé par la montagne à gravir), nous finissons par perdre de vue ce qui compte pour nous.<br /><br />Ancien geek de la productivité repenti, Oliver Burkeman s'est nourri de philosophes, psychologues et maîtres spirituels pour élaborer cet antimanuel de gestion du temps.<b>Une invitation à la fois pratique et profonde à accepter nos limites et à abandonner l'illusion de devoir tout faire.</b><br /><br /><i>\" Ce livre est merveilleux. Au lieu de proposer de nouveaux conseils sur la façon d'en faire plus dans votre journée, il s'interroge sur les raisons pour lesquelles nous ressentons le besoin de le faire... \"</i>(Marianne Power,<i>The Times</i>)<br /><br /><i>\" Quatre mille semaines est rempli de conseils sages et sensés, délivrés avec un humour pince-sans-rire et un ton bienveillant \".</i>(Joe Moran,<i>The Guardian</i>)",
+      "formattedPrice": "14,99 €",
+      "country": "FRA"
+    }
+  ]
+}

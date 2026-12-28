@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1758423300
+      ],
+      "formattedPrice": "Free",
+      "artistId": 1758423300,
+      "artistName": "Daisy Bloom",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance"
+      ],
+      "price": 0,
+      "trackId": 6832503304,
+      "trackName": "Craving You: A Billionaire Romance",
+      "releaseDate": "2026-11-08T08:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>NATALIE</b><br /><br />I never wanted a prince to save me. I built my empire with my own hands, brick by sleepless brick. But when the RJ board sold my future for power, they shackled me to Damian Blackwell — the cold, ruthless heir of the Empire Group. He’s arrogant, broken, six feet of raw dominance, broad shoulders that screamed sin, and eyes that burned like green fire. Arrogant. Cold. Infuriatingly hot.<br /><br />And determined to keep me at arm’s length.<br /><br />&#xa0;I told myself I’d never fall for a man like him. But every clash sparks fire, and every touch burns deeper. In this contract marriage, I might just lose the only thing I swore I’d protect — my heart.<br /><br /><b>DAMIAN</b><br /><br />I don’t believe in love. Not after the childhood I survived. All I know is business, betrayal, and blood. My father bound me to Natalie Prescott, the golden billionaire with the bright smile I don’t deserve. She’s supposed to be a pawn. A shield against our enemies. But her fire is breaking down my walls, and her kindness slices deeper than any whip ever did. She doesn’t understand — if she gets too close, she’ll be burned alive.<br /><br /><b>THE BILLIONAIRE’S CURE SERIES. </b><br /><br />When Camilla Graham, a self-made billionaire fashion mogul, is forced into a contract marriage with Marcus Anderson… the cold, scarred heir of the Empire Group , she expects nothing but resentment. But what begins as a business arrangement soon spirals into something far more dangerous: a war between pride and passion.<br /><br />Together, they’ll battle corporate rivals, family betrayals, and the ghosts of Marcus’s brutal past. Each kiss brings them closer. Each secret threatens to tear them apart.<br /><br />This isn’t a fairy-tale romance.<br /><br />It’s a love story written in fire, scars, and empire-building.<br /><br /><b>And once you fall for a billionaire this broken… there’s no going back.</b><br /><br /><b>Reading Order:</b><br /><br /><b><i>Book 1: Craving You</i></b><br /><br /><b><i>Book 2: Tempting You</i></b><br /><br /><b><i>Book 3: Keeping You</i></b>",
+      "trackCensoredName": "Craving You: A Billionaire Romance",
+      "artistViewUrl": "https://books.apple.com/gb/artist/daisy-bloom/1758423300?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/craving-you-a-billionaire-romance/id6832503304?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/cc/87/09cc87e1-5d60-f67d-1ad7-4589a35450c4/6610001523343.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/cc/87/09cc87e1-5d60-f67d-1ad7-4589a35450c4/6610001523343.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

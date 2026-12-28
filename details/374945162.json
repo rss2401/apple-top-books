@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "5,99 €",
+      "artistIds": [
+        272145094,
+        374945168
+      ],
+      "artistId": 272145094,
+      "artistName": "Rebecca Gablé & Jürgen Speh",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 5.99,
+      "genreIds": [
+        "10047",
+        "38",
+        "9031"
+      ],
+      "releaseDate": "2009-10-09T07:00:00Z",
+      "trackId": 374945162,
+      "trackName": "Hiobs Brüder",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Was dachte Gott sich nur dabei, das geschehen zu lassen?<br /><br />\"War es eine Prüfung? Hatte Gott sich überlegt: Ich schlage dich mit einem Gebrechen, das dich zum Außenseiter macht, und dann schaue ich tatenlos zu, wie die Menschen Schindluder mit dir treiben, um zu sehen, wie fest dein Glaube ist? Waren sie alle, die von der Insel entkommen waren, Hiobs Brüder?\" <br /><br />Er weiß nicht, wer er ist, und so nennen sie ihn Losian. Mit einer Handvoll anderer Jungen und Männer lebt er eingesperrt in einer verfallenen Inselfestung vor der Küste Yorkshires. Als eine Laune der Natur ihnen den Weg in die Freiheit öffnet, wagen sie die Flucht zurück aufs Festland. Ein Abenteuer beginnt und eine Suche - und Losian muss fürchten, dass er den grauenvollen Krieg verschuldet hat, unter dem ganz England leidet ...<br /><br />Von der Bestseller-Autorin der Warringham-Saga",
+      "trackCensoredName": "Hiobs Brüder",
+      "artistViewUrl": "https://books.apple.com/de/artist/rebecca-gabl%C3%A9-j%C3%BCrgen-speh/272145094?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/hiobs-br%C3%BCder/id374945162?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e9/66/0d/e9660d0c-51d8-c061-cf29-c19fa253878d/9783838701165.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e9/66/0d/e9660d0c-51d8-c061-cf29-c19fa253878d/9783838701165.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 442,
+      "country": "DEU"
+    }
+  ]
+}

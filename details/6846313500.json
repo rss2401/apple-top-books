@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        783271794
+      ],
+      "artistId": 783271794,
+      "artistName": "Scott, John",
+      "genres": [
+        "Romance",
+        "Books",
+        "Western Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-12T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10062"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "He promised to always choose her. Then he put another woman first.\n\nCharlotte Blackwood believed marrying billionaire cowboy Alexander Blackwood was the beginning of a beautiful life. Five years later, she finds herself raising their newborn son while her husband gives his time, attention, and financial support to his former fiancée.\n\nWhen Charlotte uncovers a multimillion-dollar secret, she realizes how much she has sacrificed for a marriage that is slowly breaking her heart. Determined to reclaim her independence, she makes the painful decision to walk away.\n\nAlexander has everything money can buy, but he is about to lose the woman he loves. Winning her back will require more than apologies and promises. He must become the husband she deserves.\n\nSet against the beautiful ranchlands of Montana, *The Cowboy Billionaire’s Secret Betrayal* is an emotional contemporary romance about broken trust, regret, self-worth, forgiveness, and the courage to love again.\n\nPerfect for readers who enjoy billionaire cowboys, marriage-in-crisis romance, remorseful heroes, strong heroines, and hard-earned second chances.",
+      "formattedPrice": "Free",
+      "trackCensoredName": "THE COWBOY BILLIONAIRE’S SECRET BETRAYAL",
+      "artistViewUrl": "https://books.apple.com/gb/artist/scott-john/783271794?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-cowboy-billionaires-secret-betrayal/id6846313500?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6f/65/ef/6f65efff-b64e-53fb-50fa-d6c0e713976b/a315a63f-5197-4be1-9b0f-88c1ef7f4a47_cover_image.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6f/65/ef/6f65efff-b64e-53fb-50fa-d6c0e713976b/a315a63f-5197-4be1-9b0f-88c1ef7f4a47_cover_image.png/100x100bb.jpg",
+      "trackId": 6846313500,
+      "trackName": "THE COWBOY BILLIONAIRE’S SECRET BETRAYAL",
+      "country": "GBR"
+    }
+  ]
+}

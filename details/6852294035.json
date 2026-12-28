@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1051670829
+      ],
+      "artistViewUrl": "https://books.apple.com/de/artist/robert-gruber/1051670829?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e4/70/31/e4703197-80f1-37e3-c0e5-2e9eca664171/9783757254841.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e4/70/31/e4703197-80f1-37e3-c0e5-2e9eca664171/9783757254841.jpg/100x100bb.jpg",
+      "artistId": 1051670829,
+      "artistName": "Robert Gruber",
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "price": 0,
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "trackId": 6852294035,
+      "trackName": "Dampfmoser und der letzte Stich beim Schafkopf: Alpenkrimi: Kommissar Dampfmoser ermittelt 37",
+      "releaseDate": "2026-12-26T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein vergifteter Schmalzler, gezinkte Karten und ein tödliches Spiel um alles oder nichts\n\n\n\nNebliger Oktober im Berchtesgadener Land: Eigentlich will Kriminalhauptkommissar Ludwig Dampfmoser im warmen Gasthof „Zum Bierdümpfl“ nur seine Rindsroulade genießen und eine gemütliche Runde Schafkopf spielen. Doch aus dem ruhigen Feierabend wird nichts, als beim traditionsreichen Preis-Schafkopfen im alten Kurhaus der skrupellose Immobilienspekulant Vinzenz Gräf tot zusammenbricht – vergiftet durch eine Prise seines geliebten Schmalzler-Schnupftabaks.\n\n\n\nAn Motiven mangelt es im Tal nicht: Kurz vor der Halbzeitpause kam es an Tisch eins zu einem handfesten Eklat um den allerletzten Stich. Der hoch verschuldete Schreiner Martl Bichler fühlt sich um Haus und Hof betrogen, der Wirtstochter Franzi Wallner droht durch Gräf die Zwangsversteigerung ihres Elternhauses, und auch der nervöse Turnierleiter Quirin Zankl hat offenbar einiges zu verbergen.\n\n\n\nWährend Kriminaldirektor Schrotz und ein hochnäsiger Spielbetrugs-Berater aus München den Täter längst per Wahrscheinlichkeitsrechnung überführt glauben, setzen Dampfmoser und sein Kollege Roderich Berger auf bayerischen Hausverstand, eine Stärkung bei ofenfrischem Leberkäs und einen scharfen Blick auf die Spielkarten – bevor der Mörder seinen letzten Trumpf ausspielt.",
+      "trackCensoredName": "Dampfmoser und der letzte Stich beim Schafkopf: Alpenkrimi: Kommissar Dampfmoser ermittelt 37",
+      "formattedPrice": "Gratis",
+      "trackViewUrl": "https://books.apple.com/de/book/dampfmoser-und-der-letzte-stich-beim-schafkopf-alpenkrimi/id6852294035?uo=4",
+      "country": "DEU"
+    }
+  ]
+}

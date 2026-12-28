@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Grown with Luv! - French Edition",
+      "artistViewUrl": "https://books.apple.com/fr/artist/moose-toys/6793044560?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/grown-with-luv-french-edition/id6798980376?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/6b/38/886b3808-fbe7-a8da-dc06-ebb7e04edeec/c9e1c209-d7ea-4fa6-bfde-5a2d8770784b_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/6b/38/886b3808-fbe7-a8da-dc06-ebb7e04edeec/c9e1c209-d7ea-4fa6-bfde-5a2d8770784b_cover_image.jpg/100x100bb.jpg",
+      "artistIds": [
+        6793044560
+      ],
+      "artistId": 6793044560,
+      "artistName": "Moose Toys",
+      "genres": [
+        "Premières lectures pour enfants",
+        "Livres",
+        "Enfants",
+        "Apprendre à lire pour enfants"
+      ],
+      "price": 0,
+      "genreIds": [
+        "11154",
+        "38",
+        "11086",
+        "11152"
+      ],
+      "releaseDate": "2026-08-06T07:00:00Z",
+      "trackId": 6798980376,
+      "trackName": "Grown with Luv! - French Edition",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Noa était de mauvaise humeur. Les jours de pluie la faisaient se sentir toute petite, toute triste, et très GROGNONNE !\n\nAprès avoir planté quatre graines spéciales dans le jardin, les Luvibubs surgissent de la terre comme par magie, chacun apportant une précieuse leçon de vie sur les émotions.\n\nEn jouant dans le jardin avec les Luvibubs, Noa découvre les forces uniques de chacun de ses amis et réalise que même une journée pluvieuse peut être remplie de joie.",
+      "formattedPrice": "Gratuit",
+      "country": "FRA"
+    }
+  ]
+}

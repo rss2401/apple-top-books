@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        467363983
+      ],
+      "artistId": 467363983,
+      "artistName": "Chuck Wendig",
+      "genres": [
+        "Contemporary",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Fantasy"
+      ],
+      "releaseDate": "2026-08-18T07:00:00Z",
+      "trackId": 6755452294,
+      "trackName": "The Calamities",
+      "genreIds": [
+        "11001",
+        "38",
+        "9020",
+        "10044"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>The heir to one of the world’s most influential families reckons with the demonic secret of their power in this contemporary dark fantasy that melds occult magic with “a devilishly great family drama that feels ready-made for HBO” (<i>Esquire</i>), from the <i>New York Times </i>bestselling author of <i>The Book of Accidents</i>.</b><br /><br /><b>“Vivid, unsettling, and darkly compelling, <i>The Calamities</i> is Chuck Wendig at his best.”—#1 <i>New York Times</i> bestselling author Veronica Roth </b><br /><br />Mourning Mayne knows he’ll one day bear the duty of managing his family’s vast empire of wealth and power. But the feckless Mourning has always struggled to accept this legacy of cruelty, domination, and exploitation . . . and something even darker.<br /><br />Because the Maynes are no ordinary family: Hidden in our world are the fiends—half-human, half-demon, and possessed of a dark magic born from buying human souls—and the Maynes are one of the oldest and most influential fiendish families.<br /><br />But when Mourning’s estranged father, the formidable and terrifying Hadrian Mayne, demands that Mourning return to the fold, he has to decide whether to accept his legacy and embrace his role in the family or to forge his own destiny, and with it, change the course of the world.<br /><br />Because along the way home, he will meet Key, a black-market seller of human souls, and Quinn, an artist who may hold the dark truth behind the fate of the fiends. Alone, they have all struggled with the darkness of their natures . . . but together, they might find a path out of the shadows.<br /><br /><b>Book One of The Fiends</b>",
+      "trackViewUrl": "https://books.apple.com/us/book/the-calamities/id6755452294?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/29/9e/35/299e35d7-c45d-e88b-2272-d3b19d4935f4/9798217091829.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/29/9e/35/299e35d7-c45d-e88b-2272-d3b19d4935f4/9798217091829.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "The Calamities",
+      "artistViewUrl": "https://books.apple.com/us/artist/chuck-wendig/467363983?uo=4",
+      "price": 2.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 17,
+      "country": "USA"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "trackId": 6748961795,
+      "trackName": "The Naughty Professor",
+      "artistId": 1368050101,
+      "artistName": "Ian O. Lewis",
+      "genreIds": [
+        "11043",
+        "38",
+        "9003",
+        "11042",
+        "9031",
+        "10045"
+      ],
+      "genres": [
+        "LGBTQIA+ Romance",
+        "Books",
+        "Romance",
+        "Romantic Comedies",
+        "Fiction & Literature",
+        "LGBTQIA+ Fiction"
+      ],
+      "price": 0,
+      "releaseDate": "2025-10-16T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>One shy professor. One seductive alter-ego. One dangerously sexy experiment.</b><br /><br />Dr. Felix Sterling is a genius in the chemistry lab… and a total disaster everywhere else. Especially when it comes to charming the university's golden boy, Professor Thorne Carr. Felix is awkward, anxious, and secretly head-over-lab goggles for the man—but confidence isn't exactly something you can synthesize… or is it?<br /><br />Desperate to impress, Felix whips up a serum designed to boost his boldness. What he gets is Jax—a dangerously hot, ridiculously smooth alter-ego who turns heads, breaks hearts, and flirts like it's a sport. Jax doesn't just talk to Thorne—he <i>seduces</i> him. Fast.<br /><br />Thorne's hooked. But the closer Jax gets, the more tangled things become. Because juggling a double life is volatile, and Jax's ego isn't just a side effect—it's a full-blown takeover. Felix is left wondering if Thorne's falling for <i>him</i>... or the fantasy he created.<br /><br />Can Felix come clean before the truth detonates? Or is this one experiment destined to blow up in his face?<br /><br /><i>The Naughty Professor is a laugh-out-loud, steam-soaked MM rom-com full of lab shenanigans, fake identities, opposites-attract tension, and explosive chemistry—in and out of the classroom.</i>",
+      "trackViewUrl": "https://books.apple.com/us/book/the-naughty-professor/id6748961795?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/90/e3/7f/90e37f1c-441c-36ba-9770-10502d24c9f0/0003057160.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/90/e3/7f/90e37f1c-441c-36ba-9770-10502d24c9f0/0003057160.jpg/100x100bb.jpg",
+      "trackCensoredName": "The Naughty Professor",
+      "artistViewUrl": "https://books.apple.com/us/artist/ian-o-lewis/1368050101?uo=4",
+      "artistIds": [
+        1368050101
+      ],
+      "country": "USA"
+    }
+  ]
+}

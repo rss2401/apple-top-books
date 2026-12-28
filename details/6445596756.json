@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        499954451,
+        1206654297,
+        1130785258
+      ],
+      "trackCensoredName": "365 jours avec les stoïciens",
+      "artistViewUrl": "https://books.apple.com/fr/artist/ryan-holiday-danielle-lafarge-stephen-hanselman/499954451?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/365-jours-avec-les-sto%C3%AFciens/id6445596756?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e3/85/72/e385727d-19f7-d17f-7fcc-1a0699f76ddd/9782379352140.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e3/85/72/e385727d-19f7-d17f-7fcc-1a0699f76ddd/9782379352140.jpg/100x100bb.jpg",
+      "genres": [
+        "Développement personnel",
+        "Livres",
+        "Santé et bien-être"
+      ],
+      "artistId": 499954451,
+      "artistName": "Ryan Holiday, Danielle Lafarge & Stephen Hanselman",
+      "price": 12.99,
+      "releaseDate": "2021-11-10T08:00:00Z",
+      "genreIds": [
+        "10119",
+        "38",
+        "9025"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>« Regarde au-dedans de toi-même ! » -&#xa0;Marc Aurèle, Pensées</b><br /><br />Comment trouver le bonheur ? Qu’est-ce qu’une vie réussie ? Dans un monde où tout va si vite, comment rester ancré et solide ? <b>Ryan Holiday</b> répond à toutes ces questions existentielles en marchant dans les pas de trois mentors d’exception : Marc Aurèle, Sénèque et Épictète, les plus grands penseurs du stoïcisme.<br /><br />La maîtrise de soi, la persévérance, le pouvoir de l’action et de la volonté sont au cœur de la philosophie stoïcienne, dont les concepts n’auront bientôt plus de secrets pour vous. Au fil des jours et des mois de ce calendrier perpétuel, développez un nouvel art de vivre, épanouissez-vous et déployez enfin tout votre potentiel.<br /><br /><b>Best-seller du Wall Street Journal et du USA Today, 365 Jours avec les stoïciens a déjà conquis plus de 2 millions de lecteurs dans le monde.</b><br /><br />Expert en communication et en marketing, <b>Ryan HOLIDAY</b> est l’auteur des best-sellers : L’Ego est l’ennemi (2019), Le Calme est la clé (2021), Le Choix du courage (2022) et L’Obstacle est le chemin (2025), tous publiés en France chez Alisio.",
+      "formattedPrice": "12,99 €",
+      "trackId": 6445596756,
+      "trackName": "365 jours avec les stoïciens",
+      "country": "FRA"
+    }
+  ]
+}

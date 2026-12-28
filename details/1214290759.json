@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        44885449
+      ],
+      "formattedPrice": "£0.99",
+      "artistId": 44885449,
+      "artistName": "Marian Keyes",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Literary Fiction",
+        "Romance",
+        "Contemporary Romance",
+        "Classics",
+        "Romantic Comedies",
+        "Family Fiction & Literature"
+      ],
+      "price": 0.99,
+      "trackId": 1214290759,
+      "trackName": "The Break",
+      "releaseDate": "2017-09-07T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10049",
+        "9003",
+        "10057",
+        "10042",
+        "11042",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>*** THE BRITISH BOOK AWARDS AUTHOR OF THE YEAR 2022***</b><br /><br /><b>THE <i>SUNDAY TIMES</i> NUMBER ONE BESTSELLER FROM THE BESTSELLING AUTHOR OF <i>GROWN UPS</i>, MARIAN KEYES</b><br /><br /><b>'JUST BRILLIANT' </b><i>SUNDAY TIMES</i><br />___________<br /><br /><i><b>'Myself and Hugh . . . We're taking a break.'</b></i><br /><br /><i><b>'A city-with-fancy-food sort of break?'</b></i><br /><br /><b>If only.</b><br /><br />Amy's husband Hugh says he isn't leaving her.<br /><br />He still loves her, he's just taking a break - from their marriage, their children and, most of all, from their life together.<br /><br />Six months in South-East Asia. And nothing she says can stop him.<br /><br />But when does a break become a break-up?<br /><br />A lot can happen in six months. And it's enough to send Amy and her family of gossips, misfits and troublemakers teetering over the edge.<br /><br /><i>When Hugh returns, if he returns, will he be the same man she married?</i><br /><br /><i>Will Amy be the same woman?</i><br /><br /><b>Because if Hugh is on a break from their marriage, then . . . isn't she on one too?</b><br />_____________<br /><br /><b>'Mercilessly funny'</b> <i>The Times</i><br /><br /><b>'I laughed . . . I cried' </b><i>Daily Mail</i><br /><br /><b>'Full of darkness and light, this is Keyes at her classic and most brilliant best'</b> <i>Red</i><br /><br /><b>SHORTLISTED FOR A NATIONAL BOOK AWARD</b>",
+      "trackCensoredName": "The Break",
+      "artistViewUrl": "https://books.apple.com/gb/artist/marian-keyes/44885449?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-break/id1214290759?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/84/06/ac840618-9729-0a0d-010b-3cbed3805eae/9781405918770.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/84/06/ac840618-9729-0a0d-010b-3cbed3805eae/9781405918770.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 622,
+      "country": "GBR"
+    }
+  ]
+}

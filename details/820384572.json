@@ -1,0 +1,50 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Carol",
+      "artistViewUrl": "https://books.apple.com/gb/artist/patricia-highsmith/14777249?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/carol/id820384572?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/cb/df/d8/cbdfd822-026a-e9d4-8e7e-9881dda349c0/9780349004686.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/cb/df/d8/cbdfd822-026a-e9d4-8e7e-9881dda349c0/9780349004686.jpg/100x100bb.jpg",
+      "artistIds": [
+        14777249
+      ],
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "LGBTQIA+ Fiction",
+        "Literary Fiction",
+        "Family Fiction & Literature",
+        "Romance",
+        "Crime & Thrillers",
+        "LGBTQIA+ Romance",
+        "Romantic Suspense"
+      ],
+      "artistId": 14777249,
+      "artistName": "Patricia Highsmith",
+      "trackId": 820384572,
+      "trackName": "Carol",
+      "releaseDate": "2014-03-06T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10045",
+        "10049",
+        "11050",
+        "9003",
+        "9032",
+        "11043",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>NOW A HUGELY ACCLAIMED, SIX-TIMES OSCAR-NOMINATED FILM STARRING CATE BLANCHETT AND ROONEY MARA</b><br /><br /><b>'Full of tremor and of threat and of her peculiar genius for anxiety' <i>SUNDAY TIMES </i></b><br /><br /><b>'A document of persecuted love . . . perfect' <i>INDEPENDENT </i></b><br /><br /><b>'Some books change lives. This is one of them' VAL MCDERMID </b><br /><br />A groundbreaking American novel for its honest and sensitive portrayal of a lesbian couple in the 1950s, Carol is a truly remarkable story. <br /><br />Therese is just an ordinary sales assistant working in a New York department store when an alluring woman in her thirties walks up to her counter. Standing there, Therese is wholly unprepared for the first shock of love. She is an awkward nineteen-year-old with a job she hates and a boyfriend she doesn't love. Carol is a sophisticated, bored suburban housewife in the throes of a divorce and a custody battle for her only daughter. As Therese becomes irresistibly drawn into Carol's world, she soon realises how much they both stand to lose.<br /><br />First published pseudonymously in 1952 as <i>The Price of Salt</i>, <i>Carol</i> is a hauntingly atmospheric love story set against the backdrop of fifties New York.",
+      "formattedPrice": "£0.99",
+      "price": 0.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 64,
+      "country": "GBR"
+    }
+  ]
+}

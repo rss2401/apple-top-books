@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        57528162
+      ],
+      "trackCensoredName": "La Chute",
+      "artistViewUrl": "https://books.apple.com/fr/artist/albert-camus/57528162?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-chute/id588787169?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/9b/ac/c9/9bacc95c-d751-e521-ba04-b50e99ef16f3/9782072442179.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/9b/ac/c9/9bacc95c-d751-e521-ba04-b50e99ef16f3/9782072442179.jpg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 57528162,
+      "artistName": "Albert Camus",
+      "price": 7.49,
+      "releaseDate": "2012-12-18T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "\"Sur le pont, je passai derrière une forme penchée sur le parapet, et qui semblait regarder le fleuve. De plus près, je distinguai une mince jeune femme, habillée de noir. Entre les cheveux sombres et le col du manteau, on voyait seulement une nuque, fraîche et mouillée, à laquelle je fus sensible. Mais je poursuivis ma route, après une hésitation. [...] J'avais déjà parcouru une cinquantaine de mètres à peu près, lorsque j'entendis le bruit, qui, malgré la distance, me parut formidable dans le silence nocturne, d'un corps qui s'abat sur l'eau. Je m'arrêtai net, mais sans me retourner. Presque aussitôt, j'entendis un cri, plusieurs fois répété, qui descendait lui aussi le fleuve, puis s'éteignit brusquement.\"",
+      "formattedPrice": "7,49 €",
+      "trackId": 588787169,
+      "trackName": "La Chute",
+      "averageUserRating": 4,
+      "userRatingCount": 59,
+      "country": "FRA"
+    }
+  ]
+}

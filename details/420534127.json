@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        32476479,
+        306406733
+      ],
+      "artistId": 32476479,
+      "artistName": "Cormac McCarthy & Marlon James",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Historical Fiction"
+      ],
+      "releaseDate": "1992-05-05T07:00:00Z",
+      "trackId": 420534127,
+      "trackName": "Blood Meridian",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "10047"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>One of <i>The Atlantic</i>’s “Great American Novels of the Past 100 Years,” now with a new introduction by Marlon James </b><br /><br />Widely considered one of the finest novels by a living writer, <i>Blood Meridian</i> is an epic tale of the violence and corruption that attended America’s westward expansion, brilliantly subverting the conventions of the Western novel and the mythology of the “Wild West.” Its wounded hero, the Kid, a fourteen-year-old Tennessean, must confront the extraordinary brutality of the Glanton gang, a murderous cadre on an official mission to scalp Indians. Seeming to preside over this nightmarish world is the diabolical Judge Holden, one of the most unforgettable characters in American fiction.<br /><br />Based on historical events that took place on the Texas-Mexico border in the 1850s, <i>Blood Meridian</i> represents a genius vision of the historical West, one whose stature has only grown in the years since its publication.",
+      "trackViewUrl": "https://books.apple.com/us/book/blood-meridian/id420534127?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/99/e9/c5/99e9c5a3-0818-b79a-e4c7-f815120388b1/9780307762528.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/99/e9/c5/99e9c5a3-0818-b79a-e4c7-f815120388b1/9780307762528.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$12.99",
+      "trackCensoredName": "Blood Meridian",
+      "artistViewUrl": "https://books.apple.com/us/artist/cormac-mccarthy-marlon-james/32476479?uo=4",
+      "price": 12.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 1617,
+      "country": "USA"
+    }
+  ]
+}

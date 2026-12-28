@@ -42,9 +42,15 @@
       "artistIds": [
         535404063
       ],
-      "artistName": "Sarah J. Maas",
-      "price": 14.99,
       "artistId": 535404063,
+      "artistName": "Sarah J. Maas",
+      "genres": [
+        "Paranormal Romance",
+        "Books",
+        "Romance",
+        "Sci-Fi & Fantasy",
+        "Fantasy"
+      ],
       "releaseDate": "2015-05-05T07:00:00Z",
       "genreIds": [
         "10058",
@@ -63,15 +69,9 @@
       "trackViewUrl": "https://books.apple.com/us/book/a-court-of-thorns-and-roses/id1487234733?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/0e/01/f10e0143-7d9a-9656-684d-b503e6bec53c/1029998265.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/0e/01/f10e0143-7d9a-9656-684d-b503e6bec53c/1029998265.jpg/100x100bb.jpg",
-      "genres": [
-        "Paranormal Romance",
-        "Books",
-        "Romance",
-        "Sci-Fi & Fantasy",
-        "Fantasy"
-      ],
+      "price": 14.99,
       "averageUserRating": 4.5,
-      "userRatingCount": 29110,
+      "userRatingCount": 29133,
       "country": "USA"
     }
   ]

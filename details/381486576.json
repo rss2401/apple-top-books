@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        49959447
+      ],
+      "artistId": 49959447,
+      "artistName": "Jude Deveraux",
+      "genres": [
+        "Historical Romance",
+        "Books",
+        "Romance"
+      ],
+      "releaseDate": "2002-04-11T07:00:00Z",
+      "trackId": 381486576,
+      "trackName": "Temptation",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b><i>New York Times</i></b><b> bestselling author Jude Deveraux’s warm and wonderful historical romance set in 1909 Scotland features a feisty heroine, a hidden family treasure, and a Scottish laird who would rather die than be married.</b><br /><br />It is 1909 and Temperance O'Neil is a woman ahead of her time. She's happy and devoted to her career helping single mothers on the streets of New York. But her new stepfather, Angus McCairn, does not approve. He makes her an unlikely offer: to go to the Scottish Highlands, pose as housekeeper to his nephew James, and find him a wife, secretly. If she succeeds, he'll allow her back to New York.<br /><br />Temperance—smart, passionate, as stubborn as her stepfather—is determined at any cost to win her return passage. But she has taken on far more than she expected. James McCairn, Laird of Clan McCairn, is no cultured gentleman but a strapping, rough-mannered farmer, rude and brusque. There are pigeons roosting in the kitchen and chickens in the bedroom. Marriage is the last thing on his mind...",
+      "trackViewUrl": "https://books.apple.com/us/book/temptation/id381486576?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication18/v4/bb/3e/a6/bb3ea64f-71e2-e15c-4403-23ee854fd5cc/9780743459198.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication18/v4/bb/3e/a6/bb3ea64f-71e2-e15c-4403-23ee854fd5cc/9780743459198.jpg/100x100bb.jpg",
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "Temptation",
+      "artistViewUrl": "https://books.apple.com/us/artist/jude-deveraux/49959447?uo=4",
+      "price": 1.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 100,
+      "country": "USA"
+    }
+  ]
+}

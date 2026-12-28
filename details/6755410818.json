@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        485007600
+      ],
+      "formattedPrice": "£0.99",
+      "artistId": 485007600,
+      "artistName": "Rebecca Perry",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Historical Fiction"
+      ],
+      "price": 0.99,
+      "trackId": 6755410818,
+      "trackName": "May We Feed the King",
+      "releaseDate": "2026-01-29T08:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "10047"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>LONGLISTED FOR THE BOOKER PRIZE 2026</b> <br /><b>WINNER OF THE WATERSTONES DEBUT FICTION PRIZE 2026</b><br /><b>AN <i>OBSERVER </i>BEST DEBUT NOVELIST 2026</b><br /><br /><b>BOOKSELLERS ARE SAYING:</b><br /><br /><b><i>\"A unique debut executed with richness and perfection\" Jack at Waterstones Victoria</i></b><br /><b><i>\"Beautiful, artistic, philosophical, curious and soothing\" Helen at Waterstones Leeds</i></b><br /><b><i>\"A story of inspiration, love and finding yourself again\" Oleksandra at Waterstones Bishop's Stortford</i></b><br /><br />She is a curator, who spends her time dressing the rooms of historic buildings to bring them to life. But in the lush private quarters of a medieval palace, she finds herself so transfixed by the reign of an almost-forgotten King that the edges of her life begin to blur.<br /><br />He is a reluctant ruler with no hunger for power, rushed to the throne after the untimely deaths of his older brothers. But it isn't long before whispers begin to fly around the court. And with the growing belief that the King is not fit for the throne comes the idea that another might rule in his stead.<br /><br /><i>May We Feed the King</i> dances between the lives of a historical subject who risks the future of his kingdom and a woman who turns to the past to hide from her present. Laced with desire and longing, it is a playful, stirring meditation on history and storytelling: on what makes a King 'Great', and a life meaningful.",
+      "trackCensoredName": "May We Feed the King",
+      "artistViewUrl": "https://books.apple.com/gb/artist/rebecca-perry/485007600?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/may-we-feed-the-king/id6755410818?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6a/75/10/6a7510d6-eceb-afcc-088f-25c26bf35e27/9781803513881.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6a/75/10/6a7510d6-eceb-afcc-088f-25c26bf35e27/9781803513881.jpg/100x100bb.jpg",
+      "averageUserRating": 3.5,
+      "userRatingCount": 31,
+      "country": "GBR"
+    }
+  ]
+}

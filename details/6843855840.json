@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1727975342,
+        1808338543,
+        1467994979
+      ],
+      "artistId": 1727975342,
+      "artistName": "三藤孝太郎, 桃季憂 & jimmy",
+      "genreIds": [
+        "50000084",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "releaseDate": "2026-12-24T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "由佳からキスをされたことで、自らの無自覚な優しさが彼女達に想像以上の好感情を抱かせていることを思い知った将人。だが、それに気付いたところで、もう時既に遅し。星良からは突如&#34;アフター&#34;に誘われ、将人万事休すか…!! 男女比1:5の世界の洗礼が始まる…!!",
+      "trackCensoredName": "男女比1:5の世界でも普通に生きられると思った? ～激重感情な彼女たちが無自覚男子に翻弄されたら～ 5",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E4%B8%89%E8%97%A4%E5%AD%9D%E5%A4%AA%E9%83%8E-%E6%A1%83%E5%AD%A3%E6%86%82-jimmy/1727975342?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E7%94%B7%E5%A5%B3%E6%AF%941-5%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%A7%E3%82%82%E6%99%AE%E9%80%9A%E3%81%AB%E7%94%9F%E3%81%8D%E3%82%89%E3%82%8C%E3%82%8B%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F-%E6%BF%80%E9%87%8D%E6%84%9F%E6%83%85%E3%81%AA%E5%BD%BC%E5%A5%B3%E3%81%9F%E3%81%A1%E3%81%8C%E7%84%A1%E8%87%AA%E8%A6%9A%E7%94%B7%E5%AD%90%E3%81%AB%E7%BF%BB%E5%BC%84%E3%81%95%E3%82%8C%E3%81%9F%E3%82%89-5/id6843855840?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7e/17/50/7e17504c-eab8-c169-1b06-25998f2830af/04118061A27112900000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7e/17/50/7e17504c-eab8-c169-1b06-25998f2830af/04118061A27112900000.jpg/100x100bb.jpg",
+      "formattedPrice": "¥1,000",
+      "price": 1000,
+      "trackName": "男女比1:5の世界でも普通に生きられると思った? ～激重感情な彼女たちが無自覚男子に翻弄されたら～ 5",
+      "genres": [
+        "恋愛／ロマンス",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "trackId": 6843855840,
+      "averageUserRating": 5,
+      "userRatingCount": 7,
+      "country": "JPN"
+    }
+  ]
+}

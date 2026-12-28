@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        1441895592
+      ],
+      "artistId": 1441895592,
+      "artistName": "Katharina Fuchs",
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Literarische Belletristik"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "9031",
+        "38",
+        "10049"
+      ],
+      "releaseDate": "2025-03-03T08:00:00Z",
+      "trackId": 6737575429,
+      "trackName": "Vor hundert Sommern",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der neue große Generationenroman der Bestsellerautorin, von der Weimarer Republik bis heute</b><br /><br />Lena eckt an, seit sie denken kann: in der Schule, im Studium, in Beziehungen und in ihrem politischen Engagement. Als sie mit ihrer Mutter Anja die Wohnung der Großmutter ausräumt, entdeckt sie das Vermächtnis von Anjas Großtante Clara, über deren Leben stets der Schatten von etwas Unausgesprochenem lag. Im Berlin der 1920er-Jahre interessiert sich die junge Clara kaum für Politik. Selbst als 1933 alle Zeichen auf Sturm stehen, gestattet sie dem idealistischen Revolutionär Aleksei, im Hinterzimmer ihres Hundesalons geheime Treffen abzuhalten – ohne zu ahnen, in welche Gefahr sie sich und ihre Familie dadurch bringt. Endlich erkennt Lena, dass sie nicht die Erste in der Familie ist, die ein konfliktträchtiges Leben führt und dass es um mehr geht als nur um eine verheimlichte Liebe. Schließlich treffen Mutter und Tochter eine Entscheidung, die niemand in ihrer Familie nachvollziehen kann …<br /><br /><b>Ein großer Generationenroman über drei bewegende Frauenschicksale, verbunden&#xa0;durch das generationsübergreifende Band einer Familie</b><br /><br />Einfühlsam und authentisch erzählt Katharina Fuchs von einer außergewöhnlichen Frau in dunklen Zeiten – und von einer jungen Frau, die die Vergangenheit erkennen muss, um ihre&#xa0;eigene Zukunft zu gestalten. Denn Scham, Schuld und die Tragik des Zweiten Weltkriegs&#xa0;werden oft innerhalb einer Familie vererbt.<br /><br />Die Romane von Katharina Fuchs beruhen teilweise auf ihrer eigenen Familiengeschichte:<br />Zwei Handvoll Leben (1914–1953)Neuleben (50er und 60er Jahre)Lebenssekunden (BRD und DDR, 50er und 60er Jahre)Unser kostbares Leben (70er und 80er Jahre[KS1]&#xa0;)[KS2]&#xa0;Der Traum vom Leben (Pariser Mode-Welt der 90er Jahre)Das Flüstern des Lebens (wahre Liebesgeschichte in Tansania)",
+      "trackCensoredName": "Vor hundert Sommern",
+      "artistViewUrl": "https://books.apple.com/de/artist/katharina-fuchs/1441895592?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/vor-hundert-sommern/id6737575429?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c5/bc/12/c5bc12af-db95-a902-223d-902d5028ef46/1050811171.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c5/bc/12/c5bc12af-db95-a902-223d-902d5028ef46/1050811171.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 39,
+      "country": "DEU"
+    }
+  ]
+}

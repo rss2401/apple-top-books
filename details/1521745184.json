@@ -42,26 +42,26 @@
       "artistIds": [
         398223035
       ],
-      "formattedPrice": "Gratis",
       "artistId": 398223035,
+      "artistName": "Lew Tolstoi",
       "genres": [
         "Klassiker",
         "Bücher",
         "Belletristik und Literatur"
       ],
-      "artistName": "Lew Tolstoi",
       "price": 0,
+      "trackId": 1521745184,
+      "trackName": "Krieg und Frieden",
       "releaseDate": "1867-12-30T08:00:00Z",
       "genreIds": [
         "10042",
         "38",
         "9031"
       ],
-      "trackId": 1521745184,
-      "trackName": "Krieg und Frieden",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Dieses monumentale Werk über die russische Gesellschaft zu Zeiten der Napoleonischen Kriege hat seinen Verfasser Lew Tolstoi unsterblich gemacht. Mit unglaublicher historischer Authentizität, erstaunlicher Detailversessenheit und sprachlicher Wucht entwirft der Autor einen gigantischen Figurenkosmos voller Machtkämpfe, Liebesgeschichten und Schicksalsschläge. Er zeigt uns den Schrecken der Schlachtfelder von Austerlitz und Borodino genauso wie das unbeschwerte adlige Leben mit Bällen und Jagdausflügen. Historienroman, Bildungsroman, Familienepos, Gesellschaftskritik – „Krieg und Frieden“ ist all das und noch viel mehr. Ein großes, bedeutendes Buch, dem man sich einfach hingeben muss und das den eigenen Horizont Seite für Seite erweitert.",
+      "formattedPrice": "Gratis",
       "averageUserRating": 4,
       "userRatingCount": 61,
       "country": "DEU"

@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1460234460,
+        1449235939
+      ],
+      "genres": [
+        "マンガ／グラフィックノベル",
+        "ブック",
+        "マンガ"
+      ],
+      "price": 0,
+      "releaseDate": "2021-12-10T08:00:00Z",
+      "genreIds": [
+        "9026",
+        "38",
+        "10016"
+      ],
+      "trackId": 1598833422,
+      "trackName": "願いを叶えてもらおうと悪魔を召喚したけど、可愛かったので結婚しました～悪魔の新妻～ 3",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "悪魔のヘルヴィと新婚ホヤホヤのテオ・アスペルは、彼女との熱いキスに興奮しっぱなし。<br />\n朝食の用意をしていても手に怪我をしてしまい…。<br />\n草食系な男子と肉食系な悪魔の関係が益々エスカレート!<br />\n早くも待望の第3巻!!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%91%E3%82%8B-shiryu/1460234460?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/08/f8/18/08f818a2-fc51-1086-1240-edceca6f56e6/JAMTVAP0000000000799.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/08/f8/18/08f818a2-fc51-1086-1240-edceca6f56e6/JAMTVAP0000000000799.jpg/100x100bb.jpg",
+      "trackCensoredName": "願いを叶えてもらおうと悪魔を召喚したけど、可愛かったので結婚しました～悪魔の新妻～ 3",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%A1%98%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%81%A6%E3%82%82%E3%82%89%E3%81%8A%E3%81%86%E3%81%A8%E6%82%AA%E9%AD%94%E3%82%92%E5%8F%AC%E5%96%9A%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9-%E5%8F%AF%E6%84%9B%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%82%AA%E9%AD%94%E3%81%AE%E6%96%B0%E5%A6%BB-3/id1598833422?uo=4",
+      "formattedPrice": "無料",
+      "artistId": 1460234460,
+      "artistName": "となりける & shiryu",
+      "averageUserRating": 4.5,
+      "userRatingCount": 92,
+      "country": "JPN"
+    }
+  ]
+}

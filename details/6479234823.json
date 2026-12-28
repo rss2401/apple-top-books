@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        437507291
+      ],
+      "artistId": 437507291,
+      "artistName": "Ty Hutchinson",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Horror"
+      ],
+      "price": 0,
+      "releaseDate": "2025-03-11T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10048"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>She chased her dream. It tried to kill her.</b>\n\nFor Akiko Ono, being accepted into the apprentice program at Kyoto’s most prestigious sushi restaurant was supposed to be life-changing—a chance to honor her father’s legacy.\n\n<b>But from the moment she enters the six-week program, something feels off.</b>\n\n• Her fellow apprentices are disturbingly secretive.\n• No one will answer her questions.\n• Contact with the outside world is forbidden.\n• Personal belongings are confiscated.\n\n<b>Then the accidents begin, each more dangerous than the last.</b>\n\nWith each passing day, Akiko begins to wonder if they’re intentional. If so, could she be next?\n\nThe opportunity of a lifetime is quickly turning into a waking nightmare. If Akiko doesn’t uncover the truth about the program, she’ll lose more than her dream—she’ll lose her life.\n\nFrom USA Today bestselling author Ty Hutchinson comes a thriller where the hard part isn’t mastering sushi. It’s getting out alive.\n\n<i>The Little Sushi Chef</i> is book one in the Knives &amp; Flames thriller series. <b>Are you ready to step into the world’s most brutal kitchen?</b>",
+      "formattedPrice": "Free",
+      "trackCensoredName": "The Little Sushi Chef",
+      "artistViewUrl": "https://books.apple.com/gb/artist/ty-hutchinson/437507291?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-little-sushi-chef/id6479234823?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/a4/af/e4/a4afe49c-dc4d-1208-e296-e56e44704349/The-Little-Sushi-Chef-Apple.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/a4/af/e4/a4afe49c-dc4d-1208-e296-e56e44704349/The-Little-Sushi-Chef-Apple.jpg/100x100bb.jpg",
+      "trackId": 6479234823,
+      "trackName": "The Little Sushi Chef",
+      "country": "GBR"
+    }
+  ]
+}

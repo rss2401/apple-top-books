@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        204671323
+      ],
+      "artistId": 204671323,
+      "artistName": "John Carson",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Police Procedural",
+        "Fiction & Literature"
+      ],
+      "price": 0,
+      "releaseDate": "2025-11-11T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "9031"
+      ],
+      "trackId": 6748527052,
+      "trackName": "Broken Bones",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Discover the BRAND NEW gripping Scottish crime series, from the author of the bestselling DCI James Craig series, John Carson. An absolute must-read for fans of JD Kirk, L.J. Ross and Andrew Raymond! 🔍👀🩸<br /><br />'A twisty, tartan-clad cracker laced with dark humour.' Bestselling crime author Ross Greenwood<br /><br />Some bodies just won't stay buried...<br /><br />After putting a stop to one of Edinburgh’s most notorious serial killers 3 years ago, DCI Liam Brodie is known as a man who can handle - and solve - the hardest of cases. But when he’s assigned to Fife’s Major Investigations Team, he soon realises that he’s walking into a minefield. The previous DCI is missing, presumed dead, and the case he’s been called in to lead becomes dangerously close to home.<br /><br />When a child’s bones are unearthed beneath the floorboards of an old house in Fife - the same house where his girlfriend, psychologist Ruth Campbell, grew up as a foster daughter - Brodie uncovers a tangled web of lies and jealousy. Ruth’s foster mother, now gripped by dementia, holds fragments of the truth but in a community haunted by its history, Brodie must navigate betrayal and buried guilt to bring a decades-old secret to light.<br /><br />But at what cost to those he loves most? ⚠️<br /><br />Don't miss this explosive start to a brand new series from Scottish crime writer John Carson! 💥<br /><br />Praise John Carson...<br /><br />'Broken Bones is a cracking start to a brand new series. Flawed characters, twists and turns galore and a brutal mystery that had me guessing until the end.' Bestselling crime author Wes Markin<br /><br />'Always a five star for John Carson. His books just keep getting better and better.' ⭐⭐⭐⭐⭐ Reader Review<br /><br />'Another great book from this highly recommended author. Hard to put down any of his books they keep you gripped from the beginning to the end.' ⭐⭐⭐⭐⭐ Reader Review<br /><br />'OUTSTANDING!' ⭐⭐⭐⭐⭐ Reader Review<br /><br />'A brilliant new series from one of my favourite authors!' ⭐⭐⭐⭐⭐ Reader Review<br /><br />'Lots of humour and normality as well as intrigue and right at the end, the final, and most stunning twist.' ⭐⭐⭐⭐⭐ Reader Review",
+      "trackCensoredName": "Broken Bones",
+      "artistViewUrl": "https://books.apple.com/us/artist/john-carson/204671323?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/broken-bones/id6748527052?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/57/a8/61/57a8614b-54c4-2ca8-a436-189599fee7ef/9781805573654.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/57/a8/61/57a8614b-54c4-2ca8-a436-189599fee7ef/9781805573654.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 11,
+      "country": "USA"
+    }
+  ]
+}

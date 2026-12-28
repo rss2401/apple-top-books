@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        580584869
+      ],
+      "trackCensoredName": "Le Crépuscule du temps",
+      "artistViewUrl": "https://books.apple.com/fr/artist/romain-benassaya/580584869?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-cr%C3%A9puscule-du-temps/id6834464114?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/5e/1d/ad5e1dcd-1111-e421-3155-ada546f4813a/9782375793701-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/5e/1d/ad5e1dcd-1111-e421-3155-ada546f4813a/9782375793701-001-x.jpeg/100x100bb.jpg",
+      "price": 13.99,
+      "genres": [
+        "Science-fiction",
+        "Livres",
+        "SF et fantasy",
+        "Fantasy",
+        "Épopées fantasy"
+      ],
+      "artistId": 580584869,
+      "artistName": "Romain Benassaya",
+      "genreIds": [
+        "10063",
+        "38",
+        "9020",
+        "10044",
+        "11002"
+      ],
+      "trackName": "Le Crépuscule du temps",
+      "trackId": 6834464114,
+      "releaseDate": "2026-11-04T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Année 2128. Tandis que la civilisation sur Terre sombre dans la guerre et le chaos, une expédition scientifique se retrouve isolée sur Pluton, sans espoir de retour. Ses membres tentent de comprendre comment le vaisseau qui devait les secourir a pu disparaître, sans trouver d’explication satisfaisante. Aaron, un ancien militaire reconverti dans la sécurité des expéditions spatiales, s’efforce de maintenir un semblant d’ordre au sein de la station de recherche alors que beaucoup sombrent dans le désespoir, voire la folie. Nousha, une exobiologiste, fait alors une étrange découverte&#xa0; : un espace au sein duquel le cours du temps est altéré. Une seconde à l’intérieur durerait plusieurs siècles à l’extérieur. Et bientôt, elle acquiert la conviction que quelque chose sur Pluton a repéré les humains, et décidé de ne pas les laisser partir.<br />Au cœur du froid et de la solitude, le nouveau roman de Romain Benassaya oscille entre folie et réalité hallucinée, dans l’univers vertigineux de Pyramides.",
+      "formattedPrice": "13,99 €",
+      "country": "FRA"
+    }
+  ]
+}

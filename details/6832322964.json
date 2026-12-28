@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "6,99 €",
+      "artistIds": [
+        1144529086
+      ],
+      "trackCensoredName": "Gebrochen",
+      "artistViewUrl": "https://books.apple.com/de/artist/evelyn-miller/1144529086?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/gebrochen/id6832322964?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c6/a9/f2/c6a9f24d-7fde-6de3-bf39-da40b8869534/6610001521219.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c6/a9/f2/c6a9f24d-7fde-6de3-bf39-da40b8869534/6610001521219.jpg/100x100bb.jpg",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "New Adult-Liebesromane"
+      ],
+      "artistId": 1144529086,
+      "artistName": "Evelyn Miller",
+      "releaseDate": "2024-10-03T07:00:00Z",
+      "trackId": 6832322964,
+      "trackName": "Gebrochen",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Sie wollte Rache. Sich zu verlieben war nicht der Plan.<br /><br />Als Cheerleaderin Lily ihren Freund, den Quarterback, mit ihrer besten Freundin erwischt, zerbricht ihr scheinbar perfektes Leben über Nacht. Gedemütigt und mit gebrochenem Herzen fasst sie einen waghalsigen Entschluss: eine Bucket List für den Sommer, mit all den wilden, verbotenen Dingen, die ihr kontrollsüchtiger Ex ihr nie erlaubt hat. Auf Wassertürme klettern. Mitternächtliche Abenteuer erleben. Und die ultimative Waffe für ihre Rache: Mason Cooper, Star-Quarterback der rivalisierenden Schule und der Erzfeind ihres Ex.<br /><br />Mason bedeutet Ärger – mit einem unwiderstehlichen Lächeln. Doch er trauert auch um einen Verlust, über den niemand spricht, und Lily ist die Erste, die ihm das Gefühl gibt, wieder atmen zu können. Was als heiße Ablenkung beginnt, wird schnell zu viel mehr: heimliche gemeinsame Morgenstunden, ein gefährliches Knistern und Geständnisse, die beide verletzlich machen.<br /><br />Doch das letzte Schuljahr rückt unaufhaltsam näher. Ihre Schulen sind Rivalen. Ihre Freunde sind Feinde. Und die Geheimnisse, die Lily hütet, könnten alles zerstören.<br /><br />Zwei gebrochene Menschen. Eine Verbindung, die es nicht geben darf. Werden sie am Ende des Sommers um das kämpfen, was sie gefunden haben – oder wird die Welt, vor der sie sich verstecken, sie vorher auseinanderreißen?",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "11040"
+      ],
+      "price": 6.99,
+      "averageUserRating": 5,
+      "userRatingCount": 8,
+      "country": "DEU"
+    }
+  ]
+}

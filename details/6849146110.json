@@ -1,0 +1,81 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        6819084225
+      ],
+      "artistId": 6819084225,
+      "artistName": "Gemma Vance",
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense",
+        "Contemporary Romance",
+        "Fiction & Literature",
+        "New Adult Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061",
+        "10057",
+        "9031",
+        "11040"
+      ],
+      "trackId": 6849146110,
+      "trackName": "Ryker",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "I was ten minutes from saying \"I do\" when I heard the truth through the wall.<br /><br />So I climbed out the chapel window in eleven pounds of silk and ran.<br /><br />Straight onto the back of a gorgeous stranger's motorcycle.<br /><br />Ryker Calloway is all storm-gray eyes, hard edges and quiet command. The president of a Wyoming motorcycle club doesn't pick up strays. He doesn't take in runaway brides with a dangerous secret hidden in their dress.<br /><br />But he looks at me like I'm worth fighting for. Nobody ever has.<br /><br />In his small town, I'm learning who I am when no one's arranging my life. In his arms, I'm learning what it means to burn.<br /><br />The man I left at the altar wants back what I stole. And he'll do anything to get it.<br /><br />How far will Ryker go to keep me?<br /><br />And how far will I run to protect him?<br /><br />Steamy instalove. Runaway bride. Protective alpha biker. Age gap. Small-town Wyoming. Forced proximity. Guaranteed HEA.",
+      "trackCensoredName": "Ryker",
+      "artistViewUrl": "https://books.apple.com/us/artist/gemma-vance/6819084225?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/ryker/id6849146110?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/bc/30/f9bc30f1-b46c-20cc-8909-0d50b2887df3/0004561537.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/bc/30/f9bc30f1-b46c-20cc-8909-0d50b2887df3/0004561537.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 26,
+      "country": "USA"
+    },
+    {
+      "artistIds": [
+        6819084225
+      ],
+      "artistId": 6819084225,
+      "artistName": "Gemma Vance",
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense",
+        "Contemporary Romance",
+        "Fiction & Literature",
+        "New Adult Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061",
+        "10057",
+        "9031",
+        "11040"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "I was ten minutes from saying \"I do\" when I heard the truth through the wall.<br /><br />So I climbed out the chapel window in eleven pounds of silk and ran.<br /><br />Straight onto the back of a gorgeous stranger's motorcycle.<br /><br />Ryker Calloway is all storm-gray eyes, hard edges and quiet command. The president of a Wyoming motorcycle club doesn't pick up strays. He doesn't take in runaway brides with a dangerous secret hidden in their dress.<br /><br />But he looks at me like I'm worth fighting for. Nobody ever has.<br /><br />In his small town, I'm learning who I am when no one's arranging my life. In his arms, I'm learning what it means to burn.<br /><br />The man I left at the altar wants back what I stole. And he'll do anything to get it.<br /><br />How far will Ryker go to keep me?<br /><br />And how far will I run to protect him?<br /><br />Steamy instalove. Runaway bride. Protective alpha biker. Age gap. Small-town Wyoming. Forced proximity. Guaranteed HEA.",
+      "formattedPrice": "Free",
+      "trackCensoredName": "Ryker",
+      "artistViewUrl": "https://books.apple.com/gb/artist/gemma-vance/6819084225?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/ryker/id6849146110?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/bc/30/f9bc30f1-b46c-20cc-8909-0d50b2887df3/0004561537.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/bc/30/f9bc30f1-b46c-20cc-8909-0d50b2887df3/0004561537.jpg/100x100bb.jpg",
+      "trackId": 6849146110,
+      "trackName": "Ryker",
+      "country": "GBR"
+    }
+  ]
+}

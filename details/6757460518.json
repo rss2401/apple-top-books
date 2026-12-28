@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        499954451,
+        1130785258
+      ],
+      "artistId": 499954451,
+      "artistName": "Ryan Holiday & Stephen Hanselman",
+      "genres": [
+        "Management & Leadership",
+        "Books",
+        "Business & Personal Finance",
+        "Nonfiction",
+        "Philosophy",
+        "Health, Mind & Body",
+        "Self-Improvement"
+      ],
+      "releaseDate": "2016-10-18T07:00:00Z",
+      "trackId": 6757460518,
+      "trackName": "The Daily Stoic 10th Anniversary Edition",
+      "genreIds": [
+        "10014",
+        "38",
+        "9009",
+        "9002",
+        "10091",
+        "9025",
+        "10119"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>#1 <i>WALL STREET JOURNAL </i>BESTSELLER • The beloved classic daily devotional of Stoic meditations—now fully updated and expanded, featuring more than sixty new translations and two bonus chapters—with more than three million copies sold!<br /><br />“A generous gift of guidance on modern living culled from a canon of wisdom hatched long ago.”—Maria Popova, editor of <i>The Marginalian<br /></i></b><br />Why have history's greatest minds—from George Washington to Frederick the Great to Ralph Waldo Emerson, along with today's top performers from Super Bowl-winning football coaches to CEOs and celebrities—embraced the wisdom of the ancient Stoics? Because they realize that the most valuable wisdom is timeless and that philosophy is for living a better life, not a classroom exercise.<br /><br /><i>The Daily Stoic</i> offers 366 days of Stoic insights and exercises, featuring all-new translations from the Emperor Marcus Aurelius, the playwright Seneca, or slave-turned-philosopher Epictetus, as well as lesser-known luminaries like Zeno, Cleanthes, Chrysippus, Antipater, Panaetius, Arius Didymus, and Musonius Rufus. Every day of the year you'll find one of their pithy, powerful quotations, as well as historical anecdotes, provocative commentary, a helpful glossary of Greek terms, and an expanded list for further reading.<br /><br />By following these teachings over the course of a year (and, indeed, for years to come) you'll find the serenity, self-knowledge, and resilience you need to live well.",
+      "trackViewUrl": "https://books.apple.com/us/book/the-daily-stoic-10th-anniversary-edition/id6757460518?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/97/82/df978240-7a69-fc03-a685-42395d5913a4/9798217182466.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/97/82/df978240-7a69-fc03-a685-42395d5913a4/9798217182466.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "The Daily Stoic 10th Anniversary Edition",
+      "artistViewUrl": "https://books.apple.com/us/artist/ryan-holiday-stephen-hanselman/499954451?uo=4",
+      "price": 2.99,
+      "country": "USA"
+    }
+  ]
+}

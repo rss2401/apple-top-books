@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1468315503,
+        1822198260
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "price": 0,
+      "releaseDate": "2025-07-02T07:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6747652830,
+      "trackName": "色褪せ令嬢は似合わない婚約を破棄したい。【電子単行本版】 / 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「私は今ここで、貴方との婚約を破棄するわ!」くすんだ灰色の髪に瞳。陰で色褪せ令嬢と呼ばれているエミーリア。幼い頃に決まった、目も合わせてくれない王子・リーンハルトとの不釣り合いな婚約破棄するべく、今日も奮闘中!でも、王子は私の事が嫌いなはずなのに、中々了承してくれないし…話そうとすると逃げられる…!!どうしてなの?!明日こそはあなたの秘密を探り出してやるんだから!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/makiya-%E6%A9%98%E3%83%8F%E3%83%AB%E3%82%B7/1468315503?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6d/a2/83/6da283b6-e491-52de-c213-c19b66cc3e4e/29257_128803428_001_001_artwork_20250623114352.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6d/a2/83/6da283b6-e491-52de-c213-c19b66cc3e4e/29257_128803428_001_001_artwork_20250623114352.jpg/100x100bb.jpg",
+      "trackCensoredName": "色褪せ令嬢は似合わない婚約を破棄したい。【電子単行本版】 / 1",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%89%B2%E8%A4%AA%E3%81%9B%E4%BB%A4%E5%AC%A2%E3%81%AF%E4%BC%BC%E5%90%88%E3%82%8F%E3%81%AA%E3%81%84%E5%A9%9A%E7%B4%84%E3%82%92%E7%A0%B4%E6%A3%84%E3%81%97%E3%81%9F%E3%81%84-%E9%9B%BB%E5%AD%90%E5%8D%98%E8%A1%8C%E6%9C%AC%E7%89%88-1/id6747652830?uo=4",
+      "formattedPrice": "無料",
+      "artistId": 1468315503,
+      "artistName": "Makiya & 橘ハルシ",
+      "country": "JPN"
+    }
+  ]
+}

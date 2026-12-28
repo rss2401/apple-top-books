@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "12,99 €",
+      "artistIds": [
+        1635094026
+      ],
+      "trackCensoredName": "Vine of Hearts",
+      "artistViewUrl": "https://books.apple.com/de/artist/julie-soto/1635094026?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/vine-of-hearts/id6756917730?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/22/81/23228121-5bb8-8a93-2459-cfeb02c3ed93/9783641342852.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/22/81/23228121-5bb8-8a93-2459-cfeb02c3ed93/9783641342852.jpg/100x100bb.jpg",
+      "genres": [
+        "Liebesromane",
+        "Bücher",
+        "Paranormale Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "artistId": 1635094026,
+      "artistName": "Julie Soto",
+      "releaseDate": "2026-12-23T08:00:00Z",
+      "trackId": 6756917730,
+      "trackName": "Vine of Hearts",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Jetzt vorbestellen: die mitreißende Fortsetzung des Fan-Fiction-Hypes und Nr. 1-Sunday-Times-Bestsellers ROSE IN CHAINS.</b><br /><br /><b>Magisch, düster, unwiderstehlich: Taucht ein in die betörende Welt von EVERMORE. Endlich geht die leidenschaftliche Enemies-to-Lovers-Romantasy weiter!</b><br />Nach dem Sturz Evermores hat Briony Rosewood, in deren Adern das goldene königliche Blut fließen soll, Schutz bei der mächtigen Familie Hearst gefunden. Um dem neuen, dunklen Regime vorzutäuschen, Briony sei eine Gefangene, geht sie den Herzbund mit Toven Hearst ein: heimlicher Schwarm ihrer Schulzeit, einstiger Todfeind – und nun vorsichtiger Verbündeter. Doch jeder Schritt des jungen Paares wird überwacht. Grausamer noch, als für ihre Feinde zu lächeln und vorzugeben, einen von ihnen zu lieben, ist die Tatsache, dass Brionys verräterisches Herz insgeheim immer noch für Toven schlägt. Während Briony jede Chance nutzt, um den Widerstand zu unterstützen, hüten die Hearsts ihre eigenen Geheimnisse. Und keines ist brisanter als Tovens düstere Gabe, die Briony über den magischen Bund in ihrem Herzen spürt … <br /><br /><b>\"Lest dieses Buch. Ich liebe es!\" </b>Hannah Grace, Nr 1-SPIEGEL-Bestsellerautorin von \"Icebreaker\" über \"Rose in Chains\"<br /><br /><b>\"Diese betörende Romantasy ist für immer in meinem Kopf eingezogen.\" </b>Ali Hazelwood<br /><br /><b>\"Atemberaubend, unvergesslich und von fesselnder Intensität.\" </b>Rebecca Ross, SPIEGEL-Bestsellerautorin von \"Divine Rivals\"<br /><br /><b>\"Eine herrlich düster-zarte Slow-Burn-Romance.\" </b>Brigitte Knightley<br /><br />Enthaltene Tropes: Enemies to Lovers, Broken Hero/Heroine, Dark Romance, Morally grey",
+      "genreIds": [
+        "9003",
+        "38",
+        "10058",
+        "10057"
+      ],
+      "price": 12.99,
+      "country": "DEU"
+    }
+  ]
+}

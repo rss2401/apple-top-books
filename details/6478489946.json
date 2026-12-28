@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        535710902
+      ],
+      "trackCensoredName": "Cézembre",
+      "artistViewUrl": "https://books.apple.com/fr/artist/h%C3%A9l%C3%A8ne-gestern/535710902?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/c%C3%A9zembre/id6478489946?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e6/58/92/e6589257-4792-9159-f7ba-4922fab20832/9782246836131-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e6/58/92/e6589257-4792-9159-f7ba-4922fab20832/9782246836131-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 535710902,
+      "artistName": "Hélène Gestern",
+      "price": 10.99,
+      "releaseDate": "2024-03-27T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Après son divorce et la mort de son père, Yann de Kérambrun décide de quitter son poste de professeur d’histoire à Paris pour retourner à Saint-Malo, où il a passé les étés de son enfance. Épuisé, il n’a plus qu’un désir&#xa0; : retrouver la mer et la contempler depuis la maison dont il a hérité, le long de la plage, face à l’île de Cézembre.<br />&#xa0; <br />Mais très vite, Yann observe avec intérêt les impressionnantes archives de sa famille dans l’ancien bureau d’Octave, son arrière-grand-père. Irrésistiblement attiré par ces carnets, véritables journaux de bord, il se plonge dans leur lecture. Octave, qui rêvait de dompter la mer en concevant de nouveaux bateaux à moteurs, a fondé au début du XXe siècle une illustre compagnie maritime, Kérambrun &amp; Fils. L’entreprise a contribué à la fortune de la ville et son fondateur en est devenu un des principaux notables. Pourtant, derrière l’image brillante de grand capitaine d’industrie s’esquisse rapidement un autre visage&#xa0; : le patron génial, visionnaire était un père et un époux inquiet, un homme qui a traversé des drames et dont les doutes et les blessures semblent faire écho à celles de son arrière-petit-fils. Pourquoi&#xa0; ? Quelles douleurs, quels secrets taisent les carnets d’Octave&#xa0; ?<br />&#xa0; <br />En plongeant dans la vie de son aïeul, son arrière-petit-fils va tenter de comprendre les failles qui lézardent la légende familiale. Ce faisant, il découvrira l’histoire tourmentée de Cézembre, une île microscopique mais à la position stratégique face à la ville. En éclairant le passé, en apprivoisant les éléments maritimes, le solitaire Yann de Kérambrun parviendra à adoucir le présent et, peut-être, à vivre à nouveau les sentiments qu’il fuyait.<br />&#xa0; <br />Au fil de pages magnifiques qui sont autant de tableaux de cette côte bretonne à la beauté aussi envoûtante qu’inquiétante, l’époustouflante saga d’une famille malouine&#xa0; dont la mer a fait la fortune et le malheur.",
+      "formattedPrice": "10,99 €",
+      "trackId": 6478489946,
+      "trackName": "Cézembre",
+      "averageUserRating": 4.5,
+      "userRatingCount": 15,
+      "country": "FRA"
+    }
+  ]
+}

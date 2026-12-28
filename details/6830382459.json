@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "trackId": 6830382459,
+      "trackName": "A Very Bossy Christmas",
+      "artistId": 1590316090,
+      "artistName": "Alexis Winter",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057",
+        "11231"
+      ],
+      "genres": [
+        "Romance",
+        "Books",
+        "Contemporary Romance",
+        "Holiday Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2026-11-03T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<i>\"Sweetheart, I know exactly how to handle you.\"&#xa0;</i><br /><br /><b>Those eight little words whispered in my ear by my boss were my undoing.&#xa0;</b><br /><br /><b>And what we did after he said them, most definitely landed me on Santa's naughty list.</b><br /><br /><b>Let me back up…</b><br /><br />If there's one man who can suck all the joy out of Christmas—it's my boss, Damon Wells.<br /><br />I should have known when fifteen minutes into our first interview, he told me that nothing about me stood out from the fifty other applicants.&#xa0;<br /><br />Yet somehow, I'm sitting shotgun in his fancy sports car on the way to my family's house for the week.<br /><br />You'd think he'd show a little mercy this holiday season after my day from hell.<br /><br />Car towed? Check.<br /><br />Spilled coffee on my white blouse? Check.<br /><br />Soaked in Chicago slush by a cab? Triple Check.<br /><br />Instead, he threatens to fire me.<br /><br />So now I'm stuck spending the holidays with my <i>boss</i> by my side…Until two minutes into meeting my family, Damon introduces himself as my boyfriend and my minor panic turns into a full fledged five-alarm holiday meltdown.<br /><br />He wasn't supposed to pretend to be <i>anything.</i>&#xa0;<br /><br />He absolutely wasn't supposed to stick his tongue down my throat when he promoted himself to fiancé in front of my entire family.<br /><br />And I sure as hell wasn't supposed to enjoy it.<br /><br />Suddenly, our fake little fairytale is starting to feel too real when Damon slides my grandmother's diamond ring on my finger.<br /><br />The same ring I thought my ex was going to give me last year when he dumped me.<br /><br />The same ex who shows up to my family's holiday party.<br /><br /><b>All I want for Christmas this year?</b><br /><br /><b>To forget just how good my boss is in the bedroom before my heart starts to get other ideas.</b>",
+      "trackViewUrl": "https://books.apple.com/us/book/a-very-bossy-christmas/id6830382459?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1f/cb/f3/1fcbf333-e10e-8876-06f5-3c924b9d4d21/0004492891.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1f/cb/f3/1fcbf333-e10e-8876-06f5-3c924b9d4d21/0004492891.jpg/100x100bb.jpg",
+      "trackCensoredName": "A Very Bossy Christmas",
+      "artistViewUrl": "https://books.apple.com/us/artist/alexis-winter/1590316090?uo=4",
+      "artistIds": [
+        1590316090
+      ],
+      "country": "USA"
+    }
+  ]
+}

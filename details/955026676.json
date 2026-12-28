@@ -42,28 +42,28 @@
       "artistIds": [
         14236141
       ],
-      "formattedPrice": "Gratis",
       "artistId": 14236141,
+      "artistName": "Johann Wolfgang von Goethe",
       "genres": [
         "Theater",
         "Bücher",
         "Kultur und Unterhaltung"
       ],
-      "artistName": "Johann Wolfgang von Goethe",
       "price": 0,
+      "trackId": 955026676,
+      "trackName": "Faust",
       "releaseDate": "1832-12-31T08:00:00Z",
       "genreIds": [
         "10036",
         "38",
         "9007"
       ],
-      "trackId": 955026676,
-      "trackName": "Faust",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Dichterfürst, Universalgenie, Mythos – Johann Wolfgang von Goethe hält seit über 200 Jahren unangefochten den Spitzenplatz unter den deutschen Literaten. Der „Faust“, sein wohl großartigstes dramatisches Werk, gehört zum Besten, was die Weltliteratur zu bieten hat. Die Tragödie des gealterten und vom Leben enttäuschten Dr. Faustus, der in einem Pakt mit dem Teufel die eigene Seele gegen Lebensgenüsse, Glück und Jugend tauscht, beruht auf einer alten Sage. Bereits mit 21 Jahren begann Goethe sich mit diesem Stoff zu beschäftigen, der ihn sein ganzes Leben lang begleitete. Dabei variiert der Dichter in den hochpoetischen und dennoch klaren Versen meisterhaft Tonfall, Rhythmus und Klang je nach Figur und Gemütslage. Und nun zur Gretchenfrage: Hast du den „Faust“ schon gelesen?",
+      "formattedPrice": "Gratis",
       "averageUserRating": 3.5,
-      "userRatingCount": 196,
+      "userRatingCount": 197,
       "country": "DEU"
     }
   ]

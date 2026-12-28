@@ -1,0 +1,50 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        386629206
+      ],
+      "artistId": 386629206,
+      "artistName": "Rick Mofina",
+      "genres": [
+        "Mysteries & Thrillers",
+        "Books",
+        "Police Procedural",
+        "Nonfiction",
+        "Social Science",
+        "Society",
+        "Women Sleuths",
+        "Fiction & Literature",
+        "Family Fiction & Literature"
+      ],
+      "releaseDate": "2023-04-11T07:00:00Z",
+      "trackId": 6442832362,
+      "trackName": "Everything She Feared",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "9002",
+        "10120",
+        "11076",
+        "10055",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "\"Rick Mofina has penned&#xa0;a creepy, heart-pounding page-turner….&#xa0;A gripping, chilling thriller from beginning to end.\"<br /> —Heather Gudenkauf, New York Times bestselling author of The Overnight Guest<br /><br />Every mother worries about their child. But&#xa0;Sara&#xa0;Harmon&#xa0;fears hers…<br /><br />When a teen falls while taking a selfie at the edge of a cliff, the last thing she sees before plummeting to her death is Katie Harmon, the nine-year-old girl she was babysitting, looking down at her.<br /><br />Investigators gather at the scene, and Katie’s mother, Sara, rushes to comfort her daughter. Yet there’s a small, secret ping of alarm in Sara’s heart that she cannot share—though rookie detective Kim Pierce senses it.<br /><br />For years, others have tried to unravel this secret. From true-crime podcasters to a haunted journalist searching for a killer who vanished after being released from prison several years ago. And now, with detectives tightening the focus of their investigation, Sara is consumed by her darkest fear—that the babysitter’s death was not an accident.",
+      "trackViewUrl": "https://books.apple.com/us/book/everything-she-feared/id6442832362?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/68/3b/16/683b1653-a9e7-f6ea-0b83-678961d25600/9780369732682.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/68/3b/16/683b1653-a9e7-f6ea-0b83-678961d25600/9780369732682.jpg/100x100bb.jpg",
+      "formattedPrice": "$14.99",
+      "trackCensoredName": "Everything She Feared",
+      "artistViewUrl": "https://books.apple.com/us/artist/rick-mofina/386629206?uo=4",
+      "price": 14.99,
+      "averageUserRating": 4,
+      "userRatingCount": 28,
+      "country": "USA"
+    }
+  ]
+}

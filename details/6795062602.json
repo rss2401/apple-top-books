@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        519092381
+      ],
+      "trackCensoredName": "L'Insensé",
+      "artistViewUrl": "https://books.apple.com/fr/artist/manu-larcenet/519092381?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/linsens%C3%A9/id6795062602?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bb/e3/01/bbe301e7-4206-77cb-e72b-625cc699c83d/9782205217711.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bb/e3/01/bbe301e7-4206-77cb-e72b-625cc699c83d/9782205217711.jpg/100x100bb.jpg",
+      "genres": [
+        "BD et mangas",
+        "Livres"
+      ],
+      "artistId": 519092381,
+      "artistName": "Manu Larcenet",
+      "price": 16.99,
+      "releaseDate": "2026-10-02T07:00:00Z",
+      "genreIds": [
+        "9026",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Un vieil homme solitaire écrit à ses enfants qu’il a abandonnés il y a longtemps pour tenter de leur expliquer : sa vie, son rapport au dessin et à la nature, son isolement, sa maladie et ses regrets. Avec une sincérité absolue et totalement désarmante, l’auteur réussit le tour de force de parler de choses simples mais essentielles, liées à notre propre existence. Un album qui ne s’oublie pas.",
+      "formattedPrice": "16,99 €",
+      "trackId": 6795062602,
+      "trackName": "L'Insensé",
+      "country": "FRA"
+    }
+  ]
+}

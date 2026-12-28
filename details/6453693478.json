@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        496980209
+      ],
+      "trackCensoredName": "Ce qu'il faut de haine",
+      "artistViewUrl": "https://books.apple.com/fr/artist/jacques-saussey/496980209?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/ce-quil-faut-de-haine/id6453693478?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/98/28/e1/9828e10e-2ea4-f70c-39a3-4f82a53fe8b9/9782265156869.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/98/28/e1/9828e10e-2ea4-f70c-39a3-4f82a53fe8b9/9782265156869.jpg/100x100bb.jpg",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "artistId": 496980209,
+      "artistName": "Jacques Saussey",
+      "price": 9.99,
+      "releaseDate": "2023-10-12T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "La mort ne frappe pas toujours au hasard...<br /><br />Ce matin-là, comme tous les dimanches, Alice Pernelle s'éclipse de la maison de ses parents pour aller courir avec son chien. Mais en arrivant au bord de la Cure, cette rivière qui traverse son village natal, un tableau macabre lui coupe les jambes et lui soulève l'estomac. Un corps écartelé et grouillant de vers gît sur la rive.<br />Alors que les enquêteurs en charge de l'affaire font de glaçantes découvertes et se confrontent à des témoignages décrivant la victime comme une femme impitoyable, les habitants de Pierre-Perthuis, petit hameau du Morvan, sont ébranlés. Les visages se ferment. Les confidences se tarissent. Hantée par les images de ce cadavre, Alice a pourtant besoin de réponses pour renouer avec l'insouciance de sa vie d'étudiante. Au risque d'attirer l'attention de l'assassin sur elle...",
+      "formattedPrice": "9,99 €",
+      "trackId": 6453693478,
+      "trackName": "Ce qu'il faut de haine",
+      "averageUserRating": 4,
+      "userRatingCount": 57,
+      "country": "FRA"
+    }
+  ]
+}

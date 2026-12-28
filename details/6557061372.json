@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        2695938
+      ],
+      "trackCensoredName": "A Case of Life and Limb",
+      "artistViewUrl": "https://books.apple.com/gb/artist/sally-smith/2695938?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/a-case-of-life-and-limb/id6557061372?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5e/e8/69/5ee8695b-79ce-0cd4-89d8-df6b3723d56f/1046051049.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5e/e8/69/5ee8695b-79ce-0cd4-89d8-df6b3723d56f/1046051049.jpg/100x100bb.jpg",
+      "artistId": 2695938,
+      "artistName": "Sally Smith",
+      "genres": [
+        "Historical Mysteries",
+        "Books",
+        "Crime & Thrillers",
+        "Fiction & Literature",
+        "LGBTQIA+ Fiction"
+      ],
+      "genreIds": [
+        "10051",
+        "38",
+        "9032",
+        "9031",
+        "10045"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "A macabre Christmas gift leads to murder and mayhem in the Inner Temple. Barrister-turned-sleuth Gabriel Ward will need to work quickly to wrap this case up...<br/>\n<br/>\n&#39;A masterful voice in the mystery world&#39; S. J. Bennett<br/>\n<br/>\nChristmas Eve, 1901. Gabriel Ward KC is hard at work on a thorny libel case involving London&#39;s most famous music hall star and its most notorious tabloid newspaper. All is calm. All is bright. Until the mummified hand arrives in the post...<br/>\n<br/>\nWhile the hand&#39;s recipient, Temple Treasurer Sir William Waring, is rightfully shaken, Gabriel is filled with curiosity. Who would want to send such a thing? And why? But as more parcels arrive - one with fatal consequences - Gabriel realises that it is not Sir William who is the target, but the Temple itself.<br/>\n<br/>\nSomeone is holding a grudge that has led to at least one death. It is up to Gabriel, and Constable Wright of the City of London Police, to find out who before the body count gets any higher. The game&#39;s afoot…<br/>\n<br/>\nSnowy Edwardian London awaits in the perfect mystery read for the holidays, for fans of Janice Hallett, Tom Hindle and Agatha Christie.<br/>\n<br/>\n<br/>\n&#39;Witty and cunningly plotted&#39; Sunday Times<br/>\n<br/>\n&#39;One of the most attractive figures to appear in crime fiction recently&#39; Literary Review",
+      "releaseDate": "2025-07-17T07:00:00Z",
+      "trackId": 6557061372,
+      "trackName": "A Case of Life and Limb",
+      "price": 0.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 33,
+      "country": "GBR"
+    }
+  ]
+}

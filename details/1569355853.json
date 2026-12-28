@@ -44,16 +44,17 @@
       "artistIds": [
         1468904010
       ],
-      "formattedPrice": "Gratis",
       "artistId": 1468904010,
+      "artistName": "Sophie Gonzales",
       "genres": [
         "Liebesromane für Jugendliche",
         "Bücher",
         "Jugend",
         "Belletristik für Jugendliche"
       ],
-      "artistName": "Sophie Gonzales",
       "price": 0,
+      "trackId": 1569355853,
+      "trackName": "Mein fast perfekter Sommer",
       "releaseDate": "2021-07-12T07:00:00Z",
       "genreIds": [
         "11194",
@@ -61,13 +62,12 @@
         "11165",
         "11177"
       ],
-      "trackId": 1569355853,
-      "trackName": "Mein fast perfekter Sommer",
       "kind": "ebook",
       "currency": "EUR",
       "description": "<b>Das eine Mal, als mir die potenzielle Liebe meines Lebens am Wasserspender auflauerte</b><br /><br />Der 17-jährige Ollie Di Fiore verbringt die Sommerferien mit seinen Eltern in North Carolina, um seiner kranken Tante unter die Arme zu greifen. Doch schon sein erster Einsatz als Babysitter für seinen kleinen Cousin und seine Cousine droht in einer Katastrophe zu enden. Rettung naht in Form von Will Tavares – gutaussehend, charmant und ein wahres Wunder im Umgang mit kleinen Kindern. Ollie ist sofort hin und weg … Aber geht es Will genauso?",
+      "formattedPrice": "Gratis",
       "averageUserRating": 4,
-      "userRatingCount": 212,
+      "userRatingCount": 213,
       "country": "DEU"
     }
   ]

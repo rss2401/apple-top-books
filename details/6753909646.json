@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "The Midmorning Murders",
+      "artistViewUrl": "https://books.apple.com/gb/artist/julian-clary/257968940?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-midmorning-murders/id6753909646?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/46/b6/73/46b67300-8d71-2d95-dd47-862801c60b35/9781398717381.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/46/b6/73/46b67300-8d71-2d95-dd47-862801c60b35/9781398717381.jpg/100x100bb.jpg",
+      "artistIds": [
+        257968940
+      ],
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Non-Fiction",
+        "True Crime",
+        "Women Sleuths",
+        "Fiction & Literature",
+        "Arts & Entertainment",
+        "TV",
+        "Cosy Mysteries"
+      ],
+      "artistId": 257968940,
+      "artistName": "Julian Clary",
+      "trackId": 6753909646,
+      "trackName": "The Midmorning Murders",
+      "releaseDate": "2026-10-08T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9002",
+        "10149",
+        "10055",
+        "9031",
+        "9007",
+        "11025",
+        "11259"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "'Utterly hilarious and thrillingly disgusting' <b>Miriam Margoyles</b><br /><br />'Perfectly ridiculous and very funny' <b>Dawn French</b><br /><br /><b>An unsolved case. A plot to win the ratings. But will it end in murder? </b><br /><br />Jayne enjoys her new job as a researcher on popular daytime TV programme <i>Morning All!</i>, but the usual fare of cookery and fashion items are a bit bland and ratings are plummeting.<br /><br />So when Jayne comes up with the idea for a segments investigating cold case murders - where the viewers can help to solve the mystery - the show knows they've hit the jackpot. <br /><br />The trouble is, these cutthroat execs will do <i>anything</i> to keep the newly boosted ratings. And when a fresh case is needed, and fast, it might just turn to murder...<br /><br /><b>Discover this autumn's most entertaining, devious and fabulous mystery from author, actor and comedian Julian Clary.</b>",
+      "formattedPrice": "£0.99",
+      "price": 0.99,
+      "country": "GBR"
+    }
+  ]
+}

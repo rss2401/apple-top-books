@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "trackId": 6446373815,
+      "trackName": "The Wishing Well",
+      "artistId": 1446137896,
+      "artistName": "Vivian Porter",
+      "genreIds": [
+        "9003",
+        "38",
+        "11040"
+      ],
+      "genres": [
+        "Romance",
+        "Books",
+        "New Adult Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2023-03-16T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<i><b>Enter the world of Holly Well Springs… where the Christmas spirit lives on.</b></i><br /><br />I swore I would never celebrate Christmas again.<br /><br />Not after the night it took everything from me.<br /><br />Since losing my parents in a tragedy I still can't fully face, the season that once meant warmth and wonder has felt like something sharp and unbearable. So when I accidentally land in Holly Well Springs—a town where twinkle lights glow year-round and strangers greet you like family—I tell myself it's temporary.<br /><br />I won't unpack.<br />I won't belong.<br />I won't stay.<br /><br />Then I meet Brodie.<br /><br />He's steady in a way that unsettles me. Kind in a way that feels dangerous. And far too perceptive when it comes to the grief I've buried beneath polite smiles. He pulls me into greenhouse mornings and quiet conversations, into a community that believes broken hearts aren't meant to stay broken.<br /><br />And then there's the wishing well.<br /><br />The one tourists toss coins into without thinking.<br />&#xa0;And the one no one talks about.<br /><br />The one that seems to whisper to the places in me I've tried to silence.<br /><br />As long-buried memories rise and Christmas magic lingers in the Montana air, I'm forced to choose: keep running from the pain that shaped me… or risk opening my heart to second chances, to love, and to a town that refuses to let me disappear.<br /><br />Because sometimes healing doesn't happen all at once.<br /><br /><b>Sometimes it begins the moment you dare to wish.</b>",
+      "trackViewUrl": "https://books.apple.com/us/book/the-wishing-well/id6446373815?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/0e/5d/da/0e5dda26-59fd-bc63-dd04-10dead56cd21/0001032229.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/0e/5d/da/0e5dda26-59fd-bc63-dd04-10dead56cd21/0001032229.jpg/100x100bb.jpg",
+      "trackCensoredName": "The Wishing Well",
+      "artistViewUrl": "https://books.apple.com/us/artist/vivian-porter/1446137896?uo=4",
+      "artistIds": [
+        1446137896
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 688,
+      "country": "USA"
+    }
+  ]
+}

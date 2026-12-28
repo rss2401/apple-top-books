@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1857859409
+      ],
+      "artistId": 1857859409,
+      "artistName": "Kevin C. Morris",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Mysteries & Thrillers"
+      ],
+      "releaseDate": "2026-09-01T07:00:00Z",
+      "trackId": 6755986252,
+      "trackName": "Untamed Coast",
+      "genreIds": [
+        "9031",
+        "38",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>A late-night mayday call drives a grieving man to embark on an unexpected journey along the wild Alaskan coast, unraveling a decades-old mystery of stolen gold, missing women, and murder in this atmospheric and propulsive debut novel, perfect for fans of William Kent Krueger and Peter Heller.</b><br /><br />After the loss of his wife, Marconi Franco is content drifting alone on his boat through the isolated waters of Southeast Alaska with no real destination in mind. But when a mysterious distress signal cuts through the static on his radio one sleepless night, Marco feels an overwhelming pull to help the woman whose plea he heard—a pull he can't explain or ignore.<br /><br />His search for the missing woman draws him to Radioville, an abandoned 1930s communication outpost now decaying on an uninhabited island off the coast of Alaska. There, Marco begins uncovering fragments of a story long forgotten: a Depression-era theft, a shattered marriage, and a disturbing pattern of disappearances. As he sifts through the past, his own grief starts to mirror the tragedies that echo across decades, and his search draws the attention of someone determined to keep the truth buried.<br /><br />Told across three evocative timelines—a radio operator in 1938 collecting more than just telegrams, a young woman in the 1980s fighting to survive her abusive husband, and Marco in the present day searching for a voice in the static—<i>Untamed Coast</i> is a story of fierce determination, missed signals, loneliness and connection, and the unseen ripples that reverberate across generations, standing the test of time and the tides.",
+      "trackViewUrl": "https://books.apple.com/us/book/untamed-coast/id6755986252?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/05/ee/2605ee38-58ff-0ec8-1150-6885c8122566/9798217298556.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/05/ee/2605ee38-58ff-0ec8-1150-6885c8122566/9798217298556.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "Untamed Coast",
+      "artistViewUrl": "https://books.apple.com/us/artist/kevin-c-morris/1857859409?uo=4",
+      "price": 1.99,
+      "averageUserRating": 4,
+      "userRatingCount": 19,
+      "country": "USA"
+    }
+  ]
+}

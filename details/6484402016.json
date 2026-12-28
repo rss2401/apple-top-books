@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        535997106,
+        535997129
+      ],
+      "trackCensoredName": "Tode, die wir sterben",
+      "artistViewUrl": "https://books.apple.com/de/artist/roman-voosen-kerstin-signe-danielsson/535997106?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/tode-die-wir-sterben/id6484402016?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/1a/44/ff1a4461-0836-33b7-b30d-ec2d23afb6c3/1044830493.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/1a/44/ff1a4461-0836-33b7-b30d-ec2d23afb6c3/1044830493.jpg/100x100bb.jpg",
+      "genres": [
+        "Weibliche Spürnasen",
+        "Bücher",
+        "Krimis und Thriller",
+        "Polizeiromane"
+      ],
+      "artistId": 535997106,
+      "artistName": "Roman Voosen & Kerstin Signe Danielsson",
+      "releaseDate": "2024-07-01T07:00:00Z",
+      "trackId": 6484402016,
+      "trackName": "Tode, die wir sterben",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der Mord an einem dreizehnjährigen Jungen in Malmö sorgt landesweit </b><b>für Schlagzeilen und setzt die Polizei maximal unter Druck. Ein neues Ermittlerduo soll </b><b>den Mord aufklären – und weitere verhindern …</b><br /><br />Bei einem Drive-by-Shooting im Brennpunktviertel Hermodsdal wird ein Teenager erschossen. Polizeiführung und Presse legen sich schnell fest: ein weiterer tragischer Tiefpunkt in den landesweit eskalierenden Drogenbandenkriegen. Der undankbare Fall wird an den frischverwitweten Kommissar Jon Nordh und die strafversetzte nordschwedische Ermittlerin Svea Karhuu delegiert.<br /><br />Schnell geraten die beiden zwischen die Fronten der brutal geführten Revierkämpfe um schnelles Geld, Macht, Ehre – und Vergeltung. Als der beste Freund des toten Jungen untertaucht, sieht es nach einem Verrat aus. Doch nach einem weiteren Mord überschlagen sich die Ereignisse und das ungleiche Ermittlerpaar muss innerhalb kürzester Zeit zu einem echten Team zusammenwachsen. Nordh und Karhuu kämpfen dabei nicht nur gegen einen unerbittlichen Gegner, sondern auch mit der Bürde der jeweils eigenen Vergangenheit.",
+      "genreIds": [
+        "10055",
+        "38",
+        "9032",
+        "10052"
+      ],
+      "price": 4.99,
+      "averageUserRating": 4,
+      "userRatingCount": 158,
+      "country": "DEU"
+    }
+  ]
+}

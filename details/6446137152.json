@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        1391159027
+      ],
+      "artistId": 1391159027,
+      "artistName": "Malik",
+      "genres": [
+        "Islam",
+        "Livres",
+        "Religion et spiritualité"
+      ],
+      "price": 0,
+      "genreIds": [
+        "10109",
+        "38",
+        "9018"
+      ],
+      "releaseDate": "2023-03-08T08:00:00Z",
+      "trackName": "Notre prophète Adam",
+      "trackId": 6446137152,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Allah créa les cieux et la Terre, les montagnes et les océans, la végétation et les animaux, puis Il créa Adam, notre premier prophète et messager.",
+      "trackCensoredName": "Notre prophète Adam",
+      "artistViewUrl": "https://books.apple.com/fr/artist/malik/1391159027?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/notre-prophe-te-adam/id6446137152?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/13/d3/92/13d39222-90ac-dfe0-4acd-34f90a97d04d/cover.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/13/d3/92/13d39222-90ac-dfe0-4acd-34f90a97d04d/cover.png/100x100bb.jpg",
+      "averageUserRating": 5,
+      "userRatingCount": 180,
+      "country": "FRA"
+    }
+  ]
+}

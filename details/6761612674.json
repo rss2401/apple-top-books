@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "13,99 €",
+      "artistIds": [
+        1670556696
+      ],
+      "artistId": 1670556696,
+      "artistName": "Leia Hart",
+      "genres": [
+        "New Adult-Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "price": 13.99,
+      "genreIds": [
+        "11040",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "releaseDate": "2026-12-23T08:00:00Z",
+      "trackId": 6761612674,
+      "trackName": "Coral Beach - Catch Me in the Storm",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Sie träumen vom Meer und der perfekten Welle. Der zweite Band der süchtig machenden New-Adult-Romance an den Traumstränden Australiens.</b><br /><br />Für ihren Traumjob als Surffotografin ist Stevie ans andere Ende der Welt nach Australien gezogen. Im charmanten Küstenstädtchen Coral Beach mit seinen wunderschönen Stränden hat sie ein Zuhause gefunden – und in Surfstar Kai Hunter die große Liebe. Doch eine Lüge hat ihre Beziehung zerstört. Um sich von ihrem Kummer abzulenken, stürzt Stevie sich in die Arbeit: Der wichtigste Surfwettkampf des Jahres steht bevor, und sie soll die spektakulärsten Momente einfangen. Doch bei dem Event steht plötzlich Kai wieder vor ihr. Nach einem tragischen Unfall tritt er zum ersten Mal wieder an, will sich seinen Dämonen stellen. Und während zwischen ihnen die Gefühle aufbrechen, setzt ein Mann aus Stevies Vergangenheit alles daran, Kai zu sabotieren …<br /><br />Enthaltene Tropes: Haters to Lovers, Found Family, Slow Burn, Sports Romance<br />Spice-Level: 2 von 5",
+      "trackCensoredName": "Coral Beach - Catch Me in the Storm",
+      "artistViewUrl": "https://books.apple.com/de/artist/leia-hart/1670556696?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/coral-beach-catch-me-in-the-storm/id6761612674?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/a3/c3/81a3c325-a5d4-858d-c8fc-d5771379ca49/9783641334789.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/a3/c3/81a3c325-a5d4-858d-c8fc-d5771379ca49/9783641334789.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        304011616
+      ],
+      "formattedPrice": "£1.99",
+      "artistId": 304011616,
+      "artistName": "Kathryn Stockett",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature"
+      ],
+      "price": 1.99,
+      "trackId": 6748104998,
+      "trackName": "The Calamity Club",
+      "releaseDate": "2026-05-05T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>'Smart, funny, and driven by unforgettable characters ... a must-read' Bonnie Garmus, author of <i>Peck and Peck </i>and </b><i><b>Lessons in Chemistry</b></i><br /><br />'<b>A rip-roaring adventure of found family, complex sisterhood and tested moral compasses' <i>Sunday Times</i></b><br /><br /><b>'Pure hell-raising entertainment' <i>New York Times</i></b><br /><br /><b><i>'</i>The biggest publishing event of the year' <i>Mirror</i></b><br /><br /><b>'Exquisite storytelling ... a joyful, heartbreaking, heartwarming read. I loved it so much' Jennie Godfrey, author of <i>The List of Suspicious Things</i></b><br /><br />“You give a girl a taste of fresh air and then you take it away—she’ll grow fierce and wild to get it back.”<br /><br />Oxford, Mississippi, 1933.<br /><br />Eleven-year-old <b>Meg Lefleur</b> has learned the hard way to rely on no one.<br /><br />Ever since her beloved mother failed to come home last Christmas Eve, she’s been one of the 'unadoptable' girls at the town’s orphanage, where she fights each day to keep her wits sharp and her spirit unbowed.<br /><br />When she meets <b>Birdie</b>, a young woman who has come to Oxford determined to remind her socialite sister of the impoverished family she left behind, for the first time in a long while it seems someone else might care about Meg’s future.<br /><br />But as the Depression tightens its grip, Birdie begins to suspect her sister’s charmed life may be founded on a tapestry of lies. Then, Birdie encounters Charlie, a woman haunted by loss who has been pushed to the brink with nothing left to lose.<br /><br />Drawn together by circumstance, they find unexpected kinship among a disreputable, determined band of women.<br /><br />But in a town steeped in hypocrisy, even the smallest act of defiance can have dangerous consequences …<br /><br /><b>Bold, heartwarming, and riotously funny, <i>The Calamity Club </i>is an unforgettable story of resilience and friendship, and a sisterhood of underestimated women who risk everything to take back control of their fates.</b><br /><br /><b>'As witty, bold, and transportive as it is heartbreaking and compassionate' Shelley Read, author of <i>Go as a River</i></b><br /><br />'<b>A gorgeous novel with a lot of heart</b>' <b><i>Prima</i></b><br /><br /><b>'It’s such a joy to immerse yourself in this world and with these characters</b> ... <b>a really special book that’s been well worth the wait' <i>Good Housekeeping</i></b><br /><br /><b>'So immersive, exciting, and downright fabulous, you never want it to end' </b><i><b>Oprah Daily</b></i><br /><b>_</b><br /><br /><b>PRAISE FOR THE HELP</b><br /><br /><b>'Daring, vitally important and very courageous, I loved and admired <i>The Help. </i>Fantastic' MARIAN KEYES</b><br /><br /><b>'Outstanding, immensely funny, very compelling, brilliant' <i>Daily Telegraph</i></b><br /><br /><b><i>'</i>A laugh-out-loud, vociferously angry must-read' Marie Claire</b><br /><br /><b>'Touching, disgraceful, funny. Highly recommended' <i>Daily Mail </i></b>",
+      "trackCensoredName": "The Calamity Club",
+      "artistViewUrl": "https://books.apple.com/gb/artist/kathryn-stockett/304011616?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-calamity-club/id6748104998?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b5/89/02/b5890271-3ff2-5200-b67e-fc7cb2b767c7/9781405985000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b5/89/02/b5890271-3ff2-5200-b67e-fc7cb2b767c7/9781405985000.jpg/100x100bb.jpg",
+      "averageUserRating": 5,
+      "userRatingCount": 60,
+      "country": "GBR"
+    }
+  ]
+}

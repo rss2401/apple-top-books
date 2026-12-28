@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        3259012
+      ],
+      "formattedPrice": "£0.99",
+      "artistId": 3259012,
+      "artistName": "Audrey Niffenegger",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Romance",
+        "Sci-Fi & Fantasy",
+        "Science Fiction",
+        "Paranormal Romance"
+      ],
+      "price": 0.99,
+      "trackId": 6758423233,
+      "trackName": "Life Out of Order",
+      "releaseDate": "2026-10-13T07:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "9003",
+        "9020",
+        "10063",
+        "10058"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>She can travel through time. But she can’t escape the future.</b><br /><br /><b>'Graceful... Satisfying... It takes on the biggest issues of our times without a flinch' BONNIE GARMUS</b><br /><b>'Funny endearing, and heartbreaking all at once' <i>SPECTATOR</i></b><br /><br />Alba DeTamble is a time traveler, slipping unpredictably through decades like her father before her. But the hardest thing she carries isn’t the burden of futures she can’t understand, or pasts she cannot change – it’s a secret: she is in love with two different people.<br /><br />Each of them offers a different life. Zach lives in the present and can’t follow her when she disappears. Oliver can travel through time, just like she can.<br /><br />As Alba careens from time to time, moving from the riot-torn Chicago streets of her present to the eerie, timeless Yellow House, and into the digital corridors of the Museum of Lost Souls and a flooded future London, she must face a question she can no longer avoid: how is it possible to love, and live a meaningful life, in an increasingly troubled, fractured world?<br /><br /><b>Intimate and expansive, <i>Life Out of Order</i> is a kaleidoscopic story of love, resilience and hope when time is running out.</b><br /><br /><b>'A marvel I won't stop thinking about' CLAIRE DAVERLEY</b><br /><br /><b>'A page-turner' <i>i</i></b><br /><br /><b>'I absolutely roared through it' <i>NEW SCIENTIST</i></b><br /><br /><b>READERS LOVE <i>LIFE OUT OF ORDER</i>:</b><br /><br /><b>⭐ ⭐ ⭐ ⭐ ⭐ 'If you’ve ever wished you could read <i>The Time Traveler’s Wife</i> again for the first time, you’re going to love this sequel'</b><br /><br /><b>⭐ ⭐ ⭐ ⭐ ⭐ 'I started crying within the first few pages'</b><br /><br /><b>⭐ ⭐ ⭐ ⭐ ⭐ 'Will stay with me for a long time'</b><br /><br /><b>⭐ ⭐ ⭐ ⭐ ⭐ 'I cannot recommend this book enough'</b>",
+      "trackCensoredName": "Life Out of Order",
+      "artistViewUrl": "https://books.apple.com/gb/artist/audrey-niffenegger/3259012?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/life-out-of-order/id6758423233?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d2/47/48/d2474821-222d-1274-7ba1-5ade070e0e52/9781529994292.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d2/47/48/d2474821-222d-1274-7ba1-5ade070e0e52/9781529994292.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

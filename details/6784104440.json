@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1109941323,
+        1604515788,
+        1682405248
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "price": 0,
+      "releaseDate": "2026-06-29T07:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6784104440,
+      "trackName": "不遇の令嬢は稀代の光魔法使いに見初められ花開く～咲き誇る純愛の花～ 1【電子限定おまけ付き】",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "魔法学校でも有名な落ちこぼれシルヴィアは、<br/>\n幼い頃から仲の良い婚約者のランダルに支えられ、<br/>\n心無い言葉にも負けずに学生生活を送っていた。<br/>\n<br/>\nしかし、信頼を寄せていた彼の浮気現場を目撃してしまい、<br/>\n一気に絶望の淵に立たされてしまう。<br/>\n<br/>\n満天の星空の下、<br/>\n彼女の人生を変える出会いが訪れる--<br/>\n<br/>\nWEBコミック誌「コミックライドアイビーvol.34～vol.46、vol.38～vol.40」同単話版1話～6話までを収録しています。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%B4%BA%E5%AD%90%E3%82%86%E3%81%8D%E3%82%81-%E7%91%AA%E3%80%85%E5%AD%90-%E3%81%BD%E3%81%A3%E3%81%A8%E3%81%86/1109941323?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/69/5f/f4/695ff4db-0250-19dc-78fa-b61b95fac624/20427_131166817_001_001_artwork_20260625115243.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/69/5f/f4/695ff4db-0250-19dc-78fa-b61b95fac624/20427_131166817_001_001_artwork_20260625115243.jpg/100x100bb.jpg",
+      "trackCensoredName": "不遇の令嬢は稀代の光魔法使いに見初められ花開く～咲き誇る純愛の花～ 1【電子限定おまけ付き】",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E4%B8%8D%E9%81%87%E3%81%AE%E4%BB%A4%E5%AC%A2%E3%81%AF%E7%A8%80%E4%BB%A3%E3%81%AE%E5%85%89%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AB%E8%A6%8B%E5%88%9D%E3%82%81%E3%82%89%E3%82%8C%E8%8A%B1%E9%96%8B%E3%81%8F-%E5%92%B2%E3%81%8D%E8%AA%87%E3%82%8B%E7%B4%94%E6%84%9B%E3%81%AE%E8%8A%B1-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6784104440?uo=4",
+      "formattedPrice": "無料",
+      "artistId": 1109941323,
+      "artistName": "紺子ゆきめ, 瑪々子 & ぽっとう",
+      "country": "JPN"
+    }
+  ]
+}

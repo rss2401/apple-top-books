@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1895351685
+      ],
+      "trackCensoredName": "Light Hope - Shade Off Tome 2",
+      "artistViewUrl": "https://books.apple.com/fr/artist/elina-june/1895351685?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/light-hope-shade-off-tome-2/id6818486232?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/62/53/24/625324f8-4877-dff0-1491-5a79a4e6ee87/9782017904083-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/62/53/24/625324f8-4877-dff0-1491-5a79a4e6ee87/9782017904083-001-x.jpeg/100x100bb.jpg",
+      "price": 5.99,
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 1895351685,
+      "artistName": "Elina June",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "trackName": "Light Hope - Shade Off Tome 2",
+      "trackId": 6818486232,
+      "releaseDate": "2026-12-23T08:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "« Ne jamais s’attacher. Ne jamais oublier. Détruire. »<br /><br />Sept mois que Layla a choisi la vengeance et qu’elle a tout perdu. Sept mois qu’elle a découvert la vérité. Sept mois qu’Ase a disparu.<br />Aujourd’hui, Layla tente de noyer sa culpabilité dans l’alcool et le silence. Chaque jour qui passe, elle s’accroche à un amour impossible et dévastateur et semble incapable de surmonter sa peine. Malgré tout, ses amis refusent de la laisser sombrer et l’embarquent à Monaco pour l’aider à changer d’air et à prendre un nouveau départ.<br /><br />Pourtant, pour avancer, il faut parfois affronter les fantômes que l’on fuit. Surtout quand le passé s’incarne dans un regard aussi douloureux qu’envoûtant. Lorsque Layla et Ase se retrouvent enfin, la haine est toujours là, vibrante autant qu’incendiaire, ravivant les cendres de leur désir. Parce qu’on n’oublie jamais celui qui a emporté une partie de son âme. Encore moins s’il est le seul capable de la sauver.",
+      "formattedPrice": "5,99 €",
+      "country": "FRA"
+    }
+  ]
+}

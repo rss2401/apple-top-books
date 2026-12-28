@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1739505571,
+        1650713832,
+        1814767964
+      ],
+      "price": 0,
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 1739505571,
+      "artistName": "美琴アヤ, タカば & 四葉凪",
+      "releaseDate": "2025-07-22T07:00:00Z",
+      "trackName": "クソゲー悪役令嬢～滅亡エンドしかない世界に転生したけど、しぶとく生き残ってやりますわ!～ 第3話【単話版】",
+      "trackId": 6748668313,
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "素敵な淑女を目指すため <br/>\nダンスの指導を受けるリリアーナ <br/>\nそこで衝撃的な話を耳にして―― <br/>\n<br/>\n※価格は販売サイトによって多少差異が出る場合があります。 <br/>\n※コミックライドアイビーvol.29収録の内容です。",
+      "trackCensoredName": "クソゲー悪役令嬢～滅亡エンドしかない世界に転生したけど、しぶとく生き残ってやりますわ!～ 第3話【単話版】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%BE%8E%E7%90%B4%E3%82%A2%E3%83%A4-%E3%82%BF%E3%82%AB%E3%81%B0-%E5%9B%9B%E8%91%89%E5%87%AA/1739505571?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%AF%E3%82%BD%E3%82%B2%E3%83%BC%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2-%E6%BB%85%E4%BA%A1%E3%82%A8%E3%83%B3%E3%83%89%E3%81%97%E3%81%8B%E3%81%AA%E3%81%84%E4%B8%96%E7%95%8C%E3%81%AB%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9-%E3%81%97%E3%81%B6%E3%81%A8%E3%81%8F%E7%94%9F%E3%81%8D%E6%AE%8B%E3%81%A3%E3%81%A6%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99%E3%82%8F-%E7%AC%AC3%E8%A9%B1-%E5%8D%98%E8%A9%B1%E7%89%88/id6748668313?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/c8/c7/9ac8c710-cd7f-3a74-d760-cd5c2d8ccf33/20427_129105226_001_001_artwork_20250716123635.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/c8/c7/9ac8c710-cd7f-3a74-d760-cd5c2d8ccf33/20427_129105226_001_001_artwork_20250716123635.jpg/100x100bb.jpg",
+      "formattedPrice": "無料",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

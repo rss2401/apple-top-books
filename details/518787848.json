@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "6,99 €",
+      "artistIds": [
+        41828779
+      ],
+      "artistId": 41828779,
+      "artistName": "Ken Follett",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 6.99,
+      "genreIds": [
+        "10047",
+        "38",
+        "9031"
+      ],
+      "releaseDate": "2012-09-18T07:00:00Z",
+      "trackId": 518787848,
+      "trackName": "Winter der Welt",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "KRIEG UND FRIEDEN IM 20. JAHRHUNDERT - Die große Familiensaga von Ken Follett, Autor der Bestseller DIE SÄULEN DER ERDE und DIE TORE DER WELT.<br/>\n1933. Seit dem Ersten Weltkrieg ist eine neue Generation herangewachsen. Nun spitzt sich die Lage in Europa erneut gefährlich zu. In dieser dramatischen Zeit versuchen drei junge Menschen heldenhaft ihr Schicksal zu meistern.<br/>\n- Der Engländer Lloyd Williams wird Zeuge der Machtergreifung Hitlers und der Nationalsozialisten. Er entschließt sich, gegen den Faschismus zu kämpfen, und meldet sich freiwillig als Soldat im Spanischen Bürgerkrieg.<br/>\n- Die deutsche Adelige Carla von Ulrich ist entsetzt über das Unrecht, das im Namen des Volkes geschieht. Sie geht in den Widerstand und bringt damit sich und ihre Familie in höchste Gefahr.<br/>\n- Die lebenshungrige Amerikanerin Daisy hingegen träumt nur vom sozialen Aufstieg. Sie heiratet einen englischen Lord - aber ihr Mann steht auf Seiten der Faschisten ...<br/>\nVon Berlin bis Moskau, von London bis Washington, D.C. spannt sich der weite Bogen der Geschichte. Der in sich abgeschlossene Roman erzählt die miteinander verbundenen Schicksale von Menschen in Deutschland, Russland, England und den USA, während über ihren Köpfen drohend der Zweite Weltkrieg heraufzieht. Es ist eine Zeit des Umbruchs, eine Zeit der Finsternis. Aber auch der Hoffnung, die selbst das tiefste Dunkel erhellt.<br/>\nAls in sich abgeschlossener historischer Roman ist WINTER DER WELT der dramatische Höhepunkt von Ken Folletts Jahrhundert-Trilogie, die mit STURZ DER TITANEN begann und mit KINDER DER FREIHEIT ihren Abschluss findet.<br/>\nPlatz 1 der SPIEGEL-Bestsellerliste. &#34;Für mich ist der Maßstab des Erfolgs, Millionen von Lesern zu verzaubern.&#34; Ken Follett.",
+      "trackCensoredName": "Winter der Welt",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett/41828779?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/winter-der-welt/id518787848?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a7/c2/c2/a7c2c244-3d2d-5bda-f6c4-cee4b7a9caed/9783838709079.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a7/c2/c2/a7c2c244-3d2d-5bda-f6c4-cee4b7a9caed/9783838709079.jpg/100x100bb.jpg",
+      "averageUserRating": 3.5,
+      "userRatingCount": 353,
+      "country": "DEU"
+    }
+  ]
+}

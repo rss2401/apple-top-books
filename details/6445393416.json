@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        373129254
+      ],
+      "trackCensoredName": "La décision",
+      "artistViewUrl": "https://books.apple.com/fr/artist/karine-tuil/373129254?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-d%C3%A9cision/id6445393416?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/db/88/a5/db88a5d1-e4da-f266-dedd-4532eaa0ddf7/9782073002525.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/db/88/a5/db88a5d1-e4da-f266-dedd-4532eaa0ddf7/9782073002525.jpg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 373129254,
+      "artistName": "Karine Tuil",
+      "price": 8.99,
+      "releaseDate": "2023-02-02T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Mai 2016. Dans une aile ultrasécurisée du Palais de justice, la juge Alma Revel doit se prononcer sur le sort d’un jeune homme suspecté d’avoir rejoint l’État islamique en Syrie. À ce dilemme professionnel s’en ajoute un autre, plus intime&#xa0;: mariée depuis plus de vingt ans à un écrivain à succès sur le déclin, Alma entretient une liaison avec l’avocat qui représente le mis en examen. Entre raison et déraison, ses choix risquent de bouleverser sa vie et celle du pays… \nAvec ce nouveau roman, Karine Tuil nous entraîne dans le quotidien de juges d’instruction antiterroristes, au cœur de l’âme humaine, dont les replis les plus sombres n’empêchent ni l’espoir ni la beauté.",
+      "formattedPrice": "8,99 €",
+      "trackId": 6445393416,
+      "trackName": "La décision",
+      "averageUserRating": 4.5,
+      "userRatingCount": 67,
+      "country": "FRA"
+    }
+  ]
+}

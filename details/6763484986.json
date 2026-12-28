@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1332996653,
+        1846255631
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "price": 0,
+      "releaseDate": "2026-04-28T07:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6763484986,
+      "trackName": "媚薬を盛った犯人になった結果、初恋の人に迫られています。 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "王女ミリアーナの侍女として王宮に勤めるフローラは、<br/>\n王太子の側近ライナスに片想いをしていた。<br/>\n<br/>\nそんなある日、王女がライナスに媚薬を盛る事件が起こる。<br/>\n王太子に呼び出されたフローラは、<br/>\nその罪を被るよう命じられてしまい――?<br/>\n<br/>\n<br/>\nWEBコミック誌「コミックライドアイビーvol.33～vol.36」<br/>\n同単話版1話～5話までを収録しています。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8B%BA%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B-%E3%82%80%E3%82%89%E3%81%95%E3%81%8D%E8%91%A1%E8%90%84/1332996653?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/77/84/d5/7784d5eb-6bd9-e407-81f3-31aba550c90d/20427_130836168_001_001_artwork_20260424115907.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/77/84/d5/7784d5eb-6bd9-e407-81f3-31aba550c90d/20427_130836168_001_001_artwork_20260424115907.jpg/100x100bb.jpg",
+      "trackCensoredName": "媚薬を盛った犯人になった結果、初恋の人に迫られています。 1",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%AA%9A%E8%96%AC%E3%82%92%E7%9B%9B%E3%81%A3%E3%81%9F%E7%8A%AF%E4%BA%BA%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%B5%90%E6%9E%9C-%E5%88%9D%E6%81%8B%E3%81%AE%E4%BA%BA%E3%81%AB%E8%BF%AB%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-1/id6763484986?uo=4",
+      "formattedPrice": "無料",
+      "artistId": 1332996653,
+      "artistName": "苺谷しげる & むらさき葡萄",
+      "country": "JPN"
+    }
+  ]
+}

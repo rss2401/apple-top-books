@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1173367197,
+        1565488854,
+        1802533364
+      ],
+      "artistId": 1173367197,
+      "artistName": "ぼーかん, レオナールD & ye_jji",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "releaseDate": "2026-12-24T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "侯爵家の美人姉妹・ヴィオラとプリムラから同時に告白を受けたレスト。二人の想いに応え「相応しい男」になるため、レストはさらなる高みを目指して過酷な魔道修行へ身を投じる。険しいエラーズ山へ向かった彼は、そこで出会った謎の少女・ユーリとともに巨大怪鳥との激闘へ巻き込まれていき!? そしてついに未来を切り開く「王立学園」の入学試験へ挑む。恋とバトルが加速する第2巻!",
+      "trackCensoredName": "無限の魔術師 2 魔力無しで平民の子と迫害された俺。実は無限の魔力持ち。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%BC%E3%83%BC%E3%81%8B%E3%82%93-%E3%83%AC%E3%82%AA%E3%83%8A%E3%83%BC%E3%83%ABd-ye-jji/1173367197?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E7%84%A1%E9%99%90%E3%81%AE%E9%AD%94%E8%A1%93%E5%B8%AB-2-%E9%AD%94%E5%8A%9B%E7%84%A1%E3%81%97%E3%81%A7%E5%B9%B3%E6%B0%91%E3%81%AE%E5%AD%90%E3%81%A8%E8%BF%AB%E5%AE%B3%E3%81%95%E3%82%8C%E3%81%9F%E4%BF%BA-%E5%AE%9F%E3%81%AF%E7%84%A1%E9%99%90%E3%81%AE%E9%AD%94%E5%8A%9B%E6%8C%81%E3%81%A1/id6843853308?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/87/23/fd/8723fd5a-4689-0556-d9a7-04e4b20f67fc/04952606A27319000000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/87/23/fd/8723fd5a-4689-0556-d9a7-04e4b20f67fc/04952606A27319000000.jpg/100x100bb.jpg",
+      "formattedPrice": "¥1,000",
+      "price": 1000,
+      "trackName": "無限の魔術師 2 魔力無しで平民の子と迫害された俺。実は無限の魔力持ち。",
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "trackId": 6843853308,
+      "averageUserRating": 4.5,
+      "userRatingCount": 9,
+      "country": "JPN"
+    }
+  ]
+}

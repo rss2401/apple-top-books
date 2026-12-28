@@ -44,16 +44,17 @@
       "artistIds": [
         1440733148
       ],
-      "formattedPrice": "Gratis",
       "artistId": 1440733148,
+      "artistName": "Lena Kiefer",
       "genres": [
         "New Adult-Liebesromane",
         "Bücher",
         "Liebesromane",
         "Zeitgenössische Liebesromane"
       ],
-      "artistName": "Lena Kiefer",
       "price": 0,
+      "trackId": 6736967718,
+      "trackName": "Westwell - Valerie & Adam",
       "releaseDate": "2024-10-16T07:00:00Z",
       "genreIds": [
         "11040",
@@ -61,11 +62,10 @@
         "9003",
         "10057"
       ],
-      "trackId": 6736967718,
-      "trackName": "Westwell - Valerie & Adam",
       "kind": "ebook",
       "currency": "EUR",
       "description": "SIE STARBEN, WEIL SIE SICH LIEBTEN ...<br /><br />Der Beginn von Valerie Westons und Adam Coldwells tragischer Liebesgeschichte.<br /><br />Eine kostenlose Kurzgeschichte von der Platz-1-SPIEGEL-Bestseller-Autorin Lena Kiefer für alle Leser:innen, die noch einmal in die Welt von WESTWELL eintauchen und mehr über Valerie und Adam erfahren möchten.",
+      "formattedPrice": "Gratis",
       "averageUserRating": 4.5,
       "userRatingCount": 942,
       "country": "DEU"

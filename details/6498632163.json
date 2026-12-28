@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1242746354
+      ],
+      "trackCensoredName": "Coup de maître",
+      "artistViewUrl": "https://books.apple.com/fr/artist/daniel-silva/1242746354?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/coup-de-ma%C3%AEtre/id6498632163?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d8/72/7e/d8727ed0-befd-3e7d-9380-b8a456f75c6d/9791033917823-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d8/72/7e/d8727ed0-befd-3e7d-9380-b8a456f75c6d/9791033917823-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Policier et suspense",
+        "Livres",
+        "Romans et littérature"
+      ],
+      "artistId": 1242746354,
+      "artistName": "Daniel Silva",
+      "price": 3.99,
+      "releaseDate": "2024-06-12T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Sur la piste d’un chef-d’œuvre disparu et d’une conspiration<br /><br />Une découverte surprenante a été faite dans le coffre-fort d’un milliardaire sud-africain assassiné : un cadre vide et un châssis correspondant aux dimensions du <i>Concert</i> de Vermeer. La toile de maître, volée dans un musée de Boston en 1990, s’est donc de nouveau volatilisée. Gabriel Allon, restaurateur d’art et espion légendaire, est chargé de la retrouver.<br /><br />Avec l’aide d’Ingrid, une voleuse professionnelle danoise, Gabriel est bientôt sur les traces du Collectionneur, un magnat du pétrole en lien avec le pouvoir russe.<br /><br />La peinture se révèle la clé de voûte d’une conspiration qui pourrait plonger le monde dans un conflit aux proportions apocalyptiques. Pour déjouer le complot, Gabriel va devoir élaborer son propre coup – avec des millions de vies en jeu.<br /><br />Traduit de l’anglais (États-Unis) par Thibaud Eliroff<br /><br />À propos de l'auteur<br /><br />Classé n° 1 sur les listes de best-sellers du New York Times, Daniel Silva est l’auteur de 25 romans. Sa série « Gabriel Allon », mettant en scène un espion restaurateur d’art, lui vaut la reconnaissance internationale.<br /><br /><b>« Un véritable page-turner avec un suspense intense ! » Marie Albert, lectrice Babelio</b><br /><br />« Entre l'Europe, le Moyen-Orient, l'Amérique, la Russie et l'Afrique du Sud, Daniel Silva signe ici une enquête exceptionnelle où il mêle l’Histoire au contexte politique et sécuritaire actuel. Une histoire entraînante, des personnages qui sèment le doute et les fausses pistes, une ambiance de fin du monde, font de ce nouveau roman une excellente lecture entraînante et immersive. » LabibliothèquedeMarjorie, lectrice Babelio",
+      "formattedPrice": "3,99 €",
+      "trackId": 6498632163,
+      "trackName": "Coup de maître",
+      "averageUserRating": 4,
+      "userRatingCount": 62,
+      "country": "FRA"
+    }
+  ]
+}

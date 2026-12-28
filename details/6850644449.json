@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1003698216
+      ],
+      "price": 760,
+      "genres": [
+        "スポーツ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "青年"
+      ],
+      "artistId": 1003698216,
+      "artistName": "小林有吾",
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "trackName": "アオアシ ブラザーフット(4)",
+      "trackId": 6850644449,
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "地方のJユースを舞台にした再起の物語<br /><br />主人公は、愛媛で暮らすアシトの一つ上の兄・瞬。<br />過去の挫折からサッカーと距離を置いていたが、<br />練習参加の案内が来たことがきっかけでAC愛媛ユースに中途入団することに。<br />そこから1か月足らずで見事 公式戦のベンチ入りを果たす瞬。<br />鳥取戦、後半15分で0-2と劣勢に立たされる愛媛ユースだったが、<br />剣崎監督はそこで瞬を投入、流れが変わり!?",
+      "trackCensoredName": "アオアシ ブラザーフット(4)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%B0%8F%E6%9E%97%E6%9C%89%E5%90%BE/1003698216?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%83%95%E3%83%83%E3%83%88-4/id6850644449?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/8d/36/208d36ec-62a8-dde5-9fa9-e1f86fcedc5e/BT000099711800400401900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/8d/36/208d36ec-62a8-dde5-9fa9-e1f86fcedc5e/BT000099711800400401900203.jpg/100x100bb.jpg",
+      "formattedPrice": "¥760",
+      "genreIds": [
+        "50000087",
+        "38",
+        "9026",
+        "10016",
+        "11338"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

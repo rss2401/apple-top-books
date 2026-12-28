@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        606414061
+      ],
+      "price": 0,
+      "genres": [
+        "マンガ／グラフィックノベル",
+        "ブック",
+        "マンガ",
+        "ファンタジー"
+      ],
+      "artistId": 606414061,
+      "artistName": "寺沢大介",
+      "releaseDate": "2025-10-30T07:00:00Z",
+      "trackName": "ミスター味っ子Ⅱ 父子鷹新装版! 第3巻",
+      "trackId": 6754667078,
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "陽太くんたち、味皇料理会少年部に集う少年少女。厳しくも優しい教官のもとで、料理の技術だけではなく『料理人が超えねばならぬ壁』を学んでいく。一方、陽一。かれはとある人物と、哀しい再会をはたした。青春の思い出たる味皇料理会を変えてしまったのは、何者なのだ!? 寺沢大介が贈るニュージェネレーショングルメファンタジー、第3弾!! (文責:担当編集AI澤)",
+      "trackCensoredName": "ミスター味っ子Ⅱ 父子鷹新装版! 第3巻",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%AF%BA%E6%B2%A2%E5%A4%A7%E4%BB%8B/606414061?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%E5%91%B3%E3%81%A3%E5%AD%90-%E7%88%B6%E5%AD%90%E9%B7%B9%E6%96%B0%E8%A3%85%E7%89%88-%E7%AC%AC3%E5%B7%BB/id6754667078?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a8/0f/ec/a80fecb9-39b7-3b3f-05e1-2cbffc24e90b/662392d0-347d-4aa3-ac96-8a3748202ad5_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a8/0f/ec/a80fecb9-39b7-3b3f-05e1-2cbffc24e90b/662392d0-347d-4aa3-ac96-8a3748202ad5_cover_image.jpg/100x100bb.jpg",
+      "formattedPrice": "無料",
+      "genreIds": [
+        "9026",
+        "38",
+        "10016",
+        "50000074"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

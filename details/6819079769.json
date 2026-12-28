@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistViewUrl": "https://books.apple.com/de/artist/jolanda-garcia/6813988353?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/kleine-eule-auf-dem-baum/id6819079769?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/17/d9/0f/17d90f18-a846-17bf-fffa-72b2781986ec/9257fb0e-ca50-4cb1-929a-e1cbc26e6ee3_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/17/d9/0f/17d90f18-a846-17bf-fffa-72b2781986ec/9257fb0e-ca50-4cb1-929a-e1cbc26e6ee3_cover_image.jpg/100x100bb.jpg",
+      "trackCensoredName": "Kleine Eule auf dem Baum",
+      "artistId": 6813988353,
+      "artistName": "Jolanda Garcia",
+      "genres": [
+        "Tiergeschichten für Kinder",
+        "Bücher",
+        "Kinder",
+        "Belletristik für Kinder",
+        "Lesen lernen für Kinder",
+        "Erstlesebücher für Kinder"
+      ],
+      "price": 0,
+      "releaseDate": "2026-10-04T07:00:00Z",
+      "genreIds": [
+        "11114",
+        "38",
+        "11086",
+        "11112",
+        "11152",
+        "11154"
+      ],
+      "artistIds": [
+        6813988353
+      ],
+      "trackId": 6819079769,
+      "trackName": "Kleine Eule auf dem Baum",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Wer ist nachts im Wald noch wach?\nDie kleine Eule sitzt hoch oben auf ihrem Baum und lauscht in die Dunkelheit. Nach und nach entdeckt sie einen Dachs, einen Waschbären, eine Fledermaus, einen Fuchs und eine kleine Kröte.\nMit fröhlichen Reimen, wiederkehrenden „Huhuuu“-Rufen und vielen kleinen Entdeckungen lädt Kleine Eule auf dem Baum Kinder dazu ein, die Tiere der Nacht kennenzulernen und gemeinsam mit der kleinen Eule zu schauen, zu hören und mitzusprechen.\nEine liebevolle Vorlesegeschichte für kleine Tierfreunde – perfekt für gemütliche gemeinsame Lesemomente vor dem Schlafengehen.\nEin kostenloses Bilderbuch aus Tugis kleiner Wald-Bibliothek von TUGI Books.",
+      "formattedPrice": "Gratis",
+      "country": "DEU"
+    }
+  ]
+}

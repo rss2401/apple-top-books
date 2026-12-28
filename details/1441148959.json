@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        700970128
+      ],
+      "artistId": 700970128,
+      "artistName": "Chris Carter",
+      "genres": [
+        "Polizeiromane",
+        "Bücher",
+        "Krimis und Thriller"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "10052",
+        "38",
+        "9032"
+      ],
+      "releaseDate": "2019-07-26T07:00:00Z",
+      "trackId": 1441148959,
+      "trackName": "Jagd auf die Bestie",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Nr. 1 SPIEGEL-Bestseller vom Psychothriller-Meister Chris Carter: kaltblütig, rachsüchtig und schlafraubend!</b><br /><br />Chris Carter hat jahrelang als Kriminalpsychologe für die Polizei in Los Angeles gearbeitet, das macht seine Bücher so einzigartig.<br /><br /><b>Der grausamste Killer, den das FBI je gejagt hat, ist zurück!</b><br /><br />Lebenslang in Sicherheitsverwahrung. Doch er ist entkommen. Sein Name: Lucien Folter. Robert Hunter wird nicht ruhen, bis er ihn wieder gefasst hat.<br /><br />Robert Hunter weiß, wie Mörder denken. Der Profiler des LAPD jagt die grausamsten Killer. Der schlimmste von allen war Lucien Folter – hochintelligent und gewaltverliebt.<br /><br />Als Lucien aus der Sicherheitsverwahrung ausbricht, folgt Hunter seiner blutigen Spur. Und der Killer lockt den Widersacher mit einem perfiden Spiel in seine Nähe: Wer ist der Klügere? Wer wird gewinnen?<br /><br />»Chris Carter ist ein Meister des Thrillers und hat mich mit seinem neuen Buch wieder einmal restlos begeistert! Der Blick in die Abgründe der menschlichen Seele wird in diesem Band wieder hervorragend gezeigt.« vonmainbergsbuechertipps.wordpress.com<br /><br />*** Dieses Buch lässt Ihnen das Blut in den Adern gefrieren! Fans von blutigen Thrillern werden absolut auf ihre Kosten kommen. ***",
+      "trackCensoredName": "Jagd auf die Bestie",
+      "artistViewUrl": "https://books.apple.com/de/artist/chris-carter/700970128?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/jagd-auf-die-bestie/id1441148959?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/9e/34/95/9e349570-8fa3-2e57-8f2b-72d7c72f55b7/9783843720571.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/9e/34/95/9e349570-8fa3-2e57-8f2b-72d7c72f55b7/9783843720571.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 379,
+      "country": "DEU"
+    }
+  ]
+}

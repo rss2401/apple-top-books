@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        15576551
+      ],
+      "trackCensoredName": "Ein Sommer in Niendorf",
+      "artistViewUrl": "https://books.apple.com/de/artist/heinz-strunk/15576551?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/ein-sommer-in-niendorf/id1595525733?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f1/21/43/f121430e-c82e-a55e-6c09-3acaef4e0e08/1035382710.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f1/21/43/f121430e-c82e-a55e-6c09-3acaef4e0e08/1035382710.jpg/100x100bb.jpg",
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Literarische Belletristik"
+      ],
+      "artistId": 15576551,
+      "artistName": "Heinz Strunk",
+      "releaseDate": "2022-06-14T07:00:00Z",
+      "trackId": 1595525733,
+      "trackName": "Ein Sommer in Niendorf",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>\"Mir stand beim Lesen oft der Mund offen, und jetzt, wo ich fertig bin, steht er mir immer noch offen. Das ist wie ein Mythos der Alten Griechen, in die Moderne gebeamt (und nach Niendorf).\" Ulrich Matthes</b><br /><br />Das neue Buch von Heinz Strunk erzählt eine Art norddeutsches «Tod in Venedig», nur sind die Verlockungen weniger feiner Art als seinerzeit beim Kollegen aus Lübeck. Ein bürgerlicher Held, ein Jurist und Schriftsteller namens Roth, begibt sich für eine längere Auszeit nach Niendorf: Er will ein wichtiges Buch schreiben, eine Abrechnung mit seiner Familie. Am mit Bedacht gewählten Ort – im kleinbürgerlichen Ostseebad wird er seinesgleichen nicht so leicht über den Weg laufen – gerät er aber bald in die Fänge eines trotz seiner penetranten Banalität dämonischen Geists: ein Strandkorbverleiher, der Mann ist außerdem Besitzer des örtlichen Spirituosengeschäfts. Aus Befremden und Belästigtsein wird nach und nach Zufallsgemeinschaft und irgendwann Notwendigkeit. Als Dritte stößt die Freundin des Schnapshändlers hinzu, in jeder Hinsicht eine Nicht-Traumfrau – eigentlich. Und am Ende dieser Sommergeschichte ist Roth seiner alten Welt komplett abhandengekommen, ist er ein ganz anderer …<br /><br />Seine Romane «Es ist immer so schön mit dir» und «Ein Sommer in Niendorf» waren für den Deutschen Buchpreis nominiert.",
+      "genreIds": [
+        "9031",
+        "38",
+        "10049"
+      ],
+      "price": 4.99,
+      "averageUserRating": 3.5,
+      "userRatingCount": 131,
+      "country": "DEU"
+    }
+  ]
+}

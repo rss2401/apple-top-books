@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6771612888
+      ],
+      "artistId": 6771612888,
+      "artistName": "D. C. Balavage",
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2026-07-05T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "He married me for revenge. Now I am the one weakness he cannot afford.<br /><br />My father traded me to save himself.<br /><br />Now I belong to Niccolò Sarti, the ruthless heir to a criminal dynasty and the man who believes my family destroyed his.<br /><br />Our marriage is not a union. It is a punishment.<br /><br />Inside the fortified Sarti estate, every locked door reminds me that I am a prisoner. Every watchful eye is waiting for me to betray him. Niccolò expects obedience from the disposable daughter he claimed as payment for a blood debt.<br /><br />He has mistaken silence for surrender.<br /><br />I have spent my entire life hiding what I see, what I know, and how much I understand. While Niccolò monitors my every move, I study his household, its secrets, and the fractures threatening to tear his empire apart.<br /><br />The closer I get to the truth, the more dangerous our marriage becomes.<br /><br />Niccolò is cold, controlling, and merciless, but the monster who took my freedom is becoming the only man willing to protect my life. Hatred turns into temptation. Forced proximity becomes a consuming obsession. And every touch threatens to make me forget that I was never supposed to want my husband.<br /><br />I was given to Niccolò as a sacrifice.<br /><br />But if I survive his gilded cage, I will not remain his captive.<br /><br />I will become the woman standing beside him when both our families burn.<br />&#xa0;",
+      "formattedPrice": "Free",
+      "trackCensoredName": "The Captive Bride",
+      "artistViewUrl": "https://books.apple.com/gb/artist/d-c-balavage/6771612888?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-captive-bride/id6788068595?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/45/33/474533e1-ec5b-d7af-5e1a-84b1528d3e4a/0004332472.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/45/33/474533e1-ec5b-d7af-5e1a-84b1528d3e4a/0004332472.jpg/100x100bb.jpg",
+      "trackId": 6788068595,
+      "trackName": "The Captive Bride",
+      "country": "GBR"
+    }
+  ]
+}

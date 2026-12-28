@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "trackId": 6848256330,
+      "trackName": "Arctic Heart: A Spicy Hockey Romance",
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-10T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "SADIE<br /><br />I was a Broadway dancer for about five minutes, until my knee gave out and the show went on without me.<br /><br />Now I run the fun at a retirement home in Chicago, and I'm very good at it. I cover for everybody. I fix everything. I never ask for anything for myself.<br /><br />Then eleven of my residents pool their savings at a charity auction and buy a professional hockey player. The lowest bid of the night. The internet still hasn't stopped laughing.<br /><br />They bought a goalie. I'm the one holding the paddle.<br /><br />Three dates, filmed for the whole city to watch. A single dad with a five-year-old who decides, the first time she sees me, that I'm hers. And a job as his live-in nanny that I take for the money and nothing else.<br /><br />I've spent my whole life being the backup. I have never once been anybody's first choice.<br /><br />I'm not about to start hoping now, under the roof of a man who has already been left once in front of the entire country.<br /><br />ROWAN<br /><br />My ex-wife wrote a number-one song about how I wasn't enough. Now strangers sing it at me at gas stations.<br /><br />I'm a goalie. I stop things for a living. I don't talk to the press, I don't date, and I don't let anybody near my daughter who might walk out the door.<br /><br />Then a pack of old ladies buys me at a charity auction, my kid gets lost in a crowd, and the woman who carries her back to me on her shoulders is the one who held their paddle.<br /><br />My daughter picked her in one night. It took me a little longer.<br /><br />She sings my kid to sleep. She dances barefoot in my kitchen. She has a bad knee, a laugh I feel in my chest, and a face that can't hide a single thing, and now she sleeps across the hall from me.<br /><br />I've spent my whole life standing in front of things. She's the first thing I've ever wanted to reach for.<br /><br />This is the third book in The Chicago Windchill Series. Reading order:<br /><br />Arctic Fever.<br /><br />Arctic Secret.<br /><br />Arctic Heart.<br /><br />Arctic Bliss.<br /><br />Arctic Storm.<br /><br />Arctic Vow.",
+      "trackViewUrl": "https://books.apple.com/us/book/arctic-heart-a-spicy-hockey-romance/id6848256330?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a5/53/cb/a553cb43-2dc2-462c-74d7-4a8980f2ab6b/6610001707156.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a5/53/cb/a553cb43-2dc2-462c-74d7-4a8980f2ab6b/6610001707156.jpg/100x100bb.jpg",
+      "trackCensoredName": "Arctic Heart: A Spicy Hockey Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/alice-fox/6800474551?uo=4",
+      "artistIds": [
+        6800474551
+      ],
+      "country": "USA"
+    }
+  ]
+}

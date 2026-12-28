@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6838398441
+      ],
+      "formattedPrice": "Free",
+      "artistId": 6838398441,
+      "artistName": "Romy Esterhall",
+      "genres": [
+        "Western Romance",
+        "Books",
+        "Romance"
+      ],
+      "price": 0,
+      "trackId": 6844499777,
+      "trackName": "Stack the Hay, Hold the Twins: A Sweet Montana Cowboy Romance",
+      "releaseDate": "2026-12-08T08:00:00Z",
+      "genreIds": [
+        "10062",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "At six on a Monday in late July, a man stood on a cattle guard with a baby on each arm, and my whole hay crew sat parked behind me. I told him, for the record, that I don't do babies. I did five. That's the record.\n\nI raised my five younger brothers and sisters. This is my last summer of stacking hay in Montana, and on the tenth I leave for the ocean.\n\nBut my crew is one driver short, and the driver is Jens Holmgren. His late brother's twins are ten months old, and they have cried every night since March. That first night I walked up on his porch and had them both asleep in twenty minutes.\n\nSo we wrote a deal on the back of a feed sack. I settle Axel and Bonnie at noon and at bedtime. He drives for my crew. I am not his nanny, I take no pay, nobody calls me at three in the morning, and it ends when the last stack is topped on Labor Day.\n\nThen the twins' aunt in Boise sent a picture of the room she has painted for them. She wants his answer by Labor Day weekend.\n\nAnd Bonnie, who has not laughed since March, laughed at me. And Jens Holmgren looks at me like I am a dry week in a wet summer.\n\nBook 1 of Bluebunch Babies; it stands alone, with no cliffhanger. A sweet, closed-door Montana cowboy romance with a cowboy and twins, an instant family and a guaranteed HEA.\n\nCreated with the help of AI.",
+      "trackCensoredName": "Stack the Hay, Hold the Twins: A Sweet Montana Cowboy Romance",
+      "artistViewUrl": "https://books.apple.com/gb/artist/romy-esterhall/6838398441?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/stack-the-hay-hold-the-twins-a-sweet-montana-cowboy-romance/id6844499777?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/24/12/a7/2412a7af-3f06-36ef-82c6-297cbde213ee/25135f81-8fcb-4884-ac55-d0a60691bba6_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/24/12/a7/2412a7af-3f06-36ef-82c6-297cbde213ee/25135f81-8fcb-4884-ac55-d0a60691bba6_cover_image.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

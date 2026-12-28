@@ -40,26 +40,26 @@
       "artistIds": [
         1713939670
       ],
-      "formattedPrice": "Gratis",
       "artistId": 1713939670,
+      "artistName": "René Laffite",
       "genres": [
         "Krimis und Thriller",
         "Bücher"
       ],
-      "artistName": "René Laffite",
       "price": 0,
+      "trackId": 6743468530,
+      "trackName": "Mamies kleinster Coup",
       "releaseDate": "2025-03-17T07:00:00Z",
       "genreIds": [
         "9032",
         "38"
       ],
-      "trackId": 6743468530,
-      "trackName": "Mamies kleinster Coup",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Eine Kurzgeschichte aus »Die mysteriöse Tote vom Montmartre«.<br /><br />Das E-Book Mamies kleinster Coup wird angeboten von GMEINER-Verlag und wurde mit folgenden Begriffen kategorisiert:<br />\nKurzgeschichte,Kriminalroman,Krimi,Frankreich,Ile-de-France,Paris,Commissaire Morel,Weinfestival,Montmartre,Champagne,Urlaubskrimi,Kolumbien,Dschungel,Christian Schleifer,Musée de Montmartre,Night-Run",
+      "formattedPrice": "Gratis",
       "averageUserRating": 4,
-      "userRatingCount": 254,
+      "userRatingCount": 257,
       "country": "DEU"
     }
   ]

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        710440025
+      ],
+      "artistId": 710440025,
+      "artistName": "西 修",
+      "genres": [
+        "学園",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "genreIds": [
+        "11051",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6851954535,
+      "trackName": "魔入りました!入間くん 52",
+      "releaseDate": "2027-01-07T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "大反響入間【強制送還】編、開幕! 入間を救うため動き出すアスモデウス&amp;クララ。さまざまな悪魔たちが入間を中心に蠢きだす――!",
+      "trackCensoredName": "魔入りました!入間くん 52",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%A5%BF-%E4%BF%AE/710440025?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%AD%94%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E5%85%A5%E9%96%93%E3%81%8F%E3%82%93-52/id6851954535?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/40/ba/d7/40bad7c1-866a-de41-2064-3cab154113e3/27313_132436958_001_001_artwork_20261225131355.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/40/ba/d7/40bad7c1-866a-de41-2064-3cab154113e3/27313_132436958_001_001_artwork_20261225131355.jpg/100x100bb.jpg",
+      "country": "JPN"
+    }
+  ]
+}

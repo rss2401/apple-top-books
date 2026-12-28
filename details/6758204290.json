@@ -1,0 +1,35 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "14,99 €",
+      "artistIds": [
+        362648180,
+        478044225
+      ],
+      "artistId": 362648180,
+      "artistName": "Jørn Lier Horst & Jan-Erik Fjell",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 14.99,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "releaseDate": "2026-12-23T08:00:00Z",
+      "trackId": 6758204290,
+      "trackName": "Spürst du die Angst?",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ist ein gefährlicher Frauenmörder noch auf freiem Fuß? Der zweite Fall für True-Crime-Podcaster Markus Heger!</b><br /><br />Krimi-Podcaster Markus Heger wird von seinem Vater Frank, der noch immer im Gefängnis sitzt, um Hilfe gebeten. Dessen Zellengenosse Terje Wekre, verurteilt wegen des Mordes an seiner Frau Emma, beteuert nach wie vor seine Unschuld. Markus' Nachforschungen bringen den Fall mit dem Verschwinden der Schwedin Maja Gunnström in Verbindung. Alle Spuren führen zurück ins Jahr 1999 zu einem Sommer am Geirangerfjord und einer Kette tragischer Ereignisse, deren Ursprung weit tiefer in der Vergangenheit liegt, als irgendjemand ahnt ... <br /><b>\"Einzeln sind sie schon großartig, aber zusammen sind sie Norwegens bestes Krimi-Duo und ein Geschenk für alle spannungsbegeisterten Leser*innen.\" </b><i><b>Randaberg24</b></i><br /><br /><b>Lesen Sie auch \"Hörst du den Schrei?\", den hoch spannenden ersten Fall für True-Crime-Podcaster Markus Heger!</b>",
+      "trackCensoredName": "Spürst du die Angst?",
+      "artistViewUrl": "https://books.apple.com/de/artist/j%C3%B8rn-lier-horst-jan-erik-fjell/362648180?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/sp%C3%BCrst-du-die-angst/id6758204290?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/6f/11/f66f1162-548d-6bbd-6e27-ba73b46efde1/9783641331184.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/6f/11/f66f1162-548d-6bbd-6e27-ba73b46efde1/9783641331184.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

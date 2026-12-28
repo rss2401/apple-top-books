@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        79595314
+      ],
+      "artistId": 79595314,
+      "artistName": "J.K. Rowling",
+      "genres": [
+        "Action & Adventure Fiction for Kids",
+        "Books",
+        "Kids",
+        "Fiction for Kids",
+        "Fiction & Literature",
+        "Young Adult",
+        "Fiction for Young Adults",
+        "Action & Adventure Fiction for Young Adults",
+        "Sci-Fi & Fantasy",
+        "Fantasy",
+        "Family & Relationships in Kids Fiction",
+        "Fantasy for Young Adults",
+        "Fantasy for Kids"
+      ],
+      "releaseDate": "2015-11-20T08:00:00Z",
+      "trackId": 1037196655,
+      "trackName": "Harry Potter and the Chamber of Secrets (Enhanced Edition)",
+      "genreIds": [
+        "11113",
+        "38",
+        "11086",
+        "11112",
+        "9031",
+        "11165",
+        "11177",
+        "11178",
+        "9020",
+        "10044",
+        "11118",
+        "11185",
+        "11119"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "\"'There is a plot, Harry Potter. A plot to make most terrible things happen at Hogwarts School of Witchcraft and Wizardry this year.'\" <br /><br />Harry Potter's summer has included the worst birthday ever, doomy warnings from a house-elf called Dobby, and rescue from the Dursleys by his friend Ron Weasley in a magical flying car! Back at Hogwarts School of Witchcraft and Wizardry for his second year, Harry hears strange whispers echo through empty corridors - and then the attacks start. Students are found as though turned to stone... Dobby's sinister predictions seem to be coming true.<br /><br /><i>Having become classics of our time, the Harry Potter eBooks never fail to bring comfort and escapism. With their message of hope, belonging and the enduring power of truth and love, the story of the Boy Who Lived continues to delight generations of new readers.</i>",
+      "trackViewUrl": "https://books.apple.com/us/book/harry-potter-and-the-chamber-of-secrets-enhanced-edition/id1037196655?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/01/29/340129c9-3eac-28d4-c2e9-a78a7181b9f0/9781781105856.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/01/29/340129c9-3eac-28d4-c2e9-a78a7181b9f0/9781781105856.jpg/100x100bb.jpg",
+      "formattedPrice": "$12.99",
+      "trackCensoredName": "Harry Potter and the Chamber of Secrets (Enhanced Edition)",
+      "artistViewUrl": "https://books.apple.com/us/artist/j-k-rowling/79595314?uo=4",
+      "price": 12.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 6799,
+      "country": "USA"
+    }
+  ]
+}

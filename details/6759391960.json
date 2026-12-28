@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        89696985,
+        1712069061
+      ],
+      "artistId": 89696985,
+      "artistName": "Rachel Reid & Martha Sonnenburg",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Sport und Freizeit",
+        "Wintersport",
+        "LGBTQIA+ Liebesromane"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9035",
+        "10135",
+        "11043"
+      ],
+      "releaseDate": "2025-02-20T08:00:00Z",
+      "trackId": 6759391960,
+      "trackName": "Time to Shine – Landon & Casey",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Rachel Reid, die New-York-Times-Bestsellerautorin von Heated Rivalry, erzählt eine gefühlvolle Gay Romance über Gegensätze, Nähe und die Frage, wo – und bei wem – man wirklich zu Hause ist.</b><br /><br />Für Landon Stackhouse ist es aufregend und beängstigend zugleich, als er zum neuen Ersatztorwart des Calgary Hockey Teams ernannt wird. Landon ist von Natur aus ein ruhiger Einzelgänger und weiß, dass er nicht gerade freundlich auf andere wirkt. Doch Calgarys junger Superstar, Casey Hicks, scheint das egal zu sein.<br /><br />Casey behandelt Landon wie einen alten Freund, auch wenn sie in der Vergangenheit nur kurz miteinander zu tun hatten. Er ist wahnsinnig charmant und auf eine Weise entspannt, mit der Landon absolut nichts anfangen kann. Die beiden könnten nicht unterschiedlicher sein, aber Landon braucht eine Unterkunft, die besser als ein Hotelzimmer ist, und Casey hat gerade ein riesiges Haus gekauft – und möchte nicht allein wohnen. Und je mehr Zeit die beiden als Mitbewohner miteinander verbringen, desto intensiver wird ihre Bindung – und bald ist das, was zwischen ihnen ist mehr als reine Freundschaft. Doch dann nähert sich das Ende von Landons Zeit in Calgary und er soll bald zurück nach Hause. Doch was, wenn sein Zuhause hier ist, bei Casey?<br /><br /><b>Du bekommst nicht genug von Heated Rivalry und den Game Changers? Dann verpasse nicht diese queere Sport Romance von Rachel Reid, die jedes Herz zum Schmelzen bringt.</b><br /><br /><b>Erste Leser:innenstimmen<br /></b><i>„Landon und Casey haben mich zum Lachen, Mitfiebern und Träumen gebracht – ein wunderschöner Liebesroman!“</i><br /><i>„Die Entwicklung der Charaktere in dieser Gay Sports Romance war nachvollziehbar und fesselnd.“</i><br /><i>„Eine wunderbare Balance zwischen sportlichem Drama und einer zutiefst romantischen Erzählung. Ich konnte es nicht aus der Hand legen!“</i><br /><i>„Ein köstlicher Mix aus Mitbewohner-Dynamik und Sportromanze – das perfekte Buch für Fans von Slow Burn!“</i>",
+      "trackCensoredName": "Time to Shine – Landon & Casey",
+      "artistViewUrl": "https://books.apple.com/de/artist/rachel-reid-martha-sonnenburg/89696985?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/time-to-shine-landon-casey/id6759391960?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/3c/66/c23c6616-4440-0b54-1b7f-d0b6bcc06e35/9783989984967.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/3c/66/c23c6616-4440-0b54-1b7f-d0b6bcc06e35/9783989984967.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 22,
+      "country": "DEU"
+    }
+  ]
+}

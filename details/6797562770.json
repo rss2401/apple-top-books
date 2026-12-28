@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "18,99 €",
+      "artistIds": [
+        651972418
+      ],
+      "artistId": 651972418,
+      "artistName": "Tanja Kokoska",
+      "genres": [
+        "Literarische Belletristik",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 18.99,
+      "genreIds": [
+        "10049",
+        "38",
+        "9031"
+      ],
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "trackId": 6797562770,
+      "trackName": "Was haben Sie für einen Wunsch?",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Über das Glück, die magischen Momente in unserem Alltag zu entdecken</b><br /><br />Der neue <b>berührende</b> Roman der Bestseller-Autorin von&#xa0;›Guten Morgen, schönes Wetter heute‹, der uns wieder an das <b>Gute</b> im Menschen glauben lässt<br /><br />Juli Mahlo scheint ein bisschen wie aus der Zeit gefallen zu sein. Sie lebt allein in einer Wohnung voll <b>alter vertrauter Dinge</b> und verbringt ihre Zeit am liebsten in ihrem <b>Blumenladen</b>. Sie fürchtet das <b>Schweigen</b> nicht, das sie umgibt. So still sie selbst ist, so groß ist ihr Talent, mit einem Strauß Blumen andere <b>zum Sprechen zu bringen</b>. Wie Martha Zeising, die eine <b>tief sitzende Angst</b> nicht überwindet:<br /><br />Vor der Tür lag nichts als eine Fußmatte, auf der »Willkommen« stand. Aus der Wohnung kam kein Laut. <br /><br />Juli klingelte. Sie hörte schlurfende Schritte, die Tür öffnete sich gerade so weit, wie es die Kette erlaubte, und in dem Spalt erschien ein Gesicht. <br /><br />»Guten Tag«, sagte Juli, »ich habe etwas besonders Schönes für Sie dabei.« <br /><br />Sie holte den Strauß schwungvoll hinter ihrem Rücken hervor. Frau Zeising zögerte. Doch dann öffnete sie. Sie trug einen beigen Rock, einen beigen Pullover und beige Pantoffeln aus Lammfell. Ihr weißes Haar fiel lose auf die Schultern. Juli wickelte den Strauß aus dem Seidenpapier. <br /><br />»Blumen«, sagte Frau Zeising. <br /><br />»Amaryllis. Rote und weiße.« <br /><br />»Hübsch sind die.« Ein kleines Lächeln huschte über Frau Zeisings Gesicht.<br /><br /><b>Eine Geschichte über kleine Geschenke, die großes Glück bedeuten</b><br /><br />So auch für Hans Habakuk, den eine <b>Schuld</b> aus Kindertagen nicht loslässt. Doch ihrem eigenen <b>Glück</b> steht Juli im Weg: Auch in ihrem Leben liegt etwas im <b>Verborgenen</b>, dem sie ausweicht. Bis eines Tages der schöne Herr Lensky vor ihr steht und sie sich endlich der <b>Vergangenheit</b> stellen muss.<br /><br />Die Presse über ›Guten Morgen, schönes Wetter heute‹:<br /><br />»Es ist berührend, wie Tanja Kokoska es&#xa0;versteht, von Menschen zu erzählen.«&#xa0;<b>NDR Kultur</b><br /><br />»Scharf beobachtet, mit wunderbaren&#xa0;Figuren, die einem ans Herz wachsen.«<b>&#xa0;Freundin</b><br /><br />»Dieses Buch macht uns einfach glücklich.«<b>&#xa0;WDR</b><br /><br />Das Buch ist bereits unter dem Titel&#xa0;<b>»Juli verteilt das Glück und findet die Liebe«</b> erschienen.",
+      "trackCensoredName": "Was haben Sie für einen Wunsch?",
+      "artistViewUrl": "https://books.apple.com/de/artist/tanja-kokoska/651972418?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/was-haben-sie-f%C3%BCr-einen-wunsch/id6797562770?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/f2/36/0bf236f9-c767-4b2a-db76-36db1649c6ec/1067797827.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/f2/36/0bf236f9-c767-4b2a-db76-36db1649c6ec/1067797827.jpg/100x100bb.jpg",
+      "country": "DEU"
+    }
+  ]
+}

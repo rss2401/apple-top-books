@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Peculiar Star̴s",
+      "artistViewUrl": "https://books.apple.com/us/artist/r%D0%B5b-e%D1%81%D1%81a-y%D0%B0rr%CE%BF%EA%9C%B1/6850824797?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/peculiar-star-s/id6843866453?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e3/96/02/e3960236-baaa-a5d9-48a8-cbd8f828c9ad/6c301596-166d-4a7d-9fea-f5f2fca76c4a_cover_image.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e3/96/02/e3960236-baaa-a5d9-48a8-cbd8f828c9ad/6c301596-166d-4a7d-9fea-f5f2fca76c4a_cover_image.png/100x100bb.jpg",
+      "artistIds": [
+        6850824797
+      ],
+      "artistId": 6850824797,
+      "artistName": "Rеb̴eссa Yаrrοꜱ",
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy"
+      ],
+      "price": 7.99,
+      "releaseDate": "2026-12-06T08:00:00Z",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020"
+      ],
+      "trackName": "Peculiar Star̴s",
+      "trackId": 6843866453,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "She was engaged to the safe choice. Then she got stranded with his cousin—and never wanted to be rescued.\r\n\r\nAfter a sudden cyclone turns a routine sailing trip into eighteen months on a deserted island, Callista fights to resist the quiet, magnetic pull of Dominic, a guarded ex-army medic. When rescue finally arrives, the world expects her to step back into her old life—under a blinding media storm that threatens to tear their newfound love apart. Breathless, heart-wrenching, and impossible to put down.",
+      "formattedPrice": "$7.99",
+      "country": "USA"
+    }
+  ]
+}

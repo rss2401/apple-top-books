@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1750864112
+      ],
+      "trackCensoredName": "The South Girl - Tome 1",
+      "artistViewUrl": "https://books.apple.com/fr/artist/aya-estrela/1750864112?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/the-south-girl-tome-1/id6504091148?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/56/19/8d/56198da8-c81e-9b5a-cb29-a9e4e485d731/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/56/19/8d/56198da8-c81e-9b5a-cb29-a9e4e485d731/cover.jpg/100x100bb.jpg",
+      "price": 5.99,
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance",
+        "Romance contemporaine"
+      ],
+      "artistId": 1750864112,
+      "artistName": "Aya Estrela",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "trackName": "The South Girl - Tome 1",
+      "trackId": 6504091148,
+      "releaseDate": "2024-09-05T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Quand la princesse des quartiers sud de Chicago débarque dans l’université la plus prestigieuse du pays pour débusquer l’ignoble violeur qui terrorise les étudiantes, ça provoque forcément des étincelles...</b> <br /><br />Elvira Petrova, dix-neuf ans, tombe des nues quand l’avocate de la très renommée King’s University lui fait une proposition des plus inattendues contre un « petit » service. Le deal est risqué, mais bien trop tentant pour qu’elle puisse le refuser. Et voilà qu’en échange de la remise en liberté d’Amon, son frère, elle doit accepter de traquer le responsable des horribles agressions perpétrées sur le campus.<br /><br />Telle une apprentie détective, elle va se lancer à corps perdu dans cette enquête, entraînant ses voisins et membres de l’équipe de hockey dans son sillage. Et plus particulièrement leur capitaine qu’elle déteste, Abel Ryder.<br /><br />Mais le temps presse, et Elvira va devoir faire des choix face à ses terribles découvertes. D’autant plus que l’étau se resserre autour de la jeune femme lorsque le coupable inverse les rôles et la contacte, faisant d’elle sa nouvelle proie.<br /><br /> <i>Tic-tac, tic-tac...</i> <br /><br />« Que la partie commence, Détective Petrova. »",
+      "formattedPrice": "5,99 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 318,
+      "country": "FRA"
+    }
+  ]
+}

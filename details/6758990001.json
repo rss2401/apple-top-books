@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        250404008
+      ],
+      "trackCensoredName": "Soufi, mon amour",
+      "artistViewUrl": "https://books.apple.com/fr/artist/elif-shafak/250404008?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/soufi-mon-amour/id6758990001?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2e/6d/c8/2e6dc852-2f19-8d6a-8339-20078db0ad30/9782290409855.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2e/6d/c8/2e6dc852-2f19-8d6a-8339-20078db0ad30/9782290409855.jpg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres",
+        "Fiction historique"
+      ],
+      "artistId": 250404008,
+      "artistName": "Elif Shafak",
+      "price": 9.49,
+      "releaseDate": "2026-03-04T08:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "10047"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "À l’approche de la quarantaine, Ella Rubinstein, qui semble être une femme comblée, se demande pourtant si elle n’est pas passée à côté de sa vie. Pour se remettre en selle, elle décide de reprendre un emploi et se voit engagée comme lectrice dans une agence littéraire. En guise de première tâche, elle doit rédiger un rapport sur le manuscrit d’un certain Aziz Z. Zahara, qui retrace la rencontre inoubliable, au XIIIᵉ siècle, entre le poète Rûmi et le plus illustre derviche de son temps, Shams de Tabriz. Ce roman bouleverse Ella, qui y découvre le soufisme, des destins hors normes et l’exaltation de l’amour absolu. \nÀ travers ce somptueux récit, Elif Shafak a touché le cœur et éveillé l’âme de millions de lecteurs.\n\n\" Entre l'Angleterre de 2008 et la Turquie du XIIIe siècle, ces deux histoires vont se téléscoper, offrant un magnifique récit d'amour, rempli d'humanité, de secondes chances et de renaissance.\" Librairie Au temps lire",
+      "formattedPrice": "9,49 €",
+      "trackId": 6758990001,
+      "trackName": "Soufi, mon amour",
+      "country": "FRA"
+    }
+  ]
+}

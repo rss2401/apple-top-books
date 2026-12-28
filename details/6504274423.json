@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        252160639
+      ],
+      "trackCensoredName": "Le Secret des Deverill",
+      "artistViewUrl": "https://books.apple.com/fr/artist/santa-montefiore/252160639?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-secret-des-deverill/id6504274423?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/0d/e6/c00de647-72de-bda2-266d-40568edd7126/9782386431470.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/0d/e6/c00de647-72de-bda2-266d-40568edd7126/9782386431470.jpg/100x100bb.jpg",
+      "genres": [
+        "Romance historique",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 252160639,
+      "artistName": "Santa Montefiore",
+      "price": 9.49,
+      "releaseDate": "2024-07-05T07:00:00Z",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>L'AUTRICE QUI A CONQUIS 8 MILLIONS DE LECTEURS !</b><br /><br /><b>DEUX AMIES QUE TOUT OPPOSE<br />UNE NATION PRÈS DE SE DÉCHIRER<br />UN CHÂTEAU AU CŒUR DE TOUTES LES PASSIONS</b><br /><br />Irlande, 1900. L’année marque le début d’un nouveau siècle et la naissance de deux jeunes femmes bien différentes : Kitty Deverill, une noble anglo-irlandaise intrépide aux flamboyants cheveux roux, et Bridie Doyle, la timide fille de la cuisinière qui aspire à une vie meilleure. Mais elles ont grandi ensemble au château de Deverill et une profonde amitié les lie.<br />Bientôt, leur vie paisible dans ce bastion de la suprématie britannique est menacée par la lutte du pays pour son indépendance et par l’amour qu’elles partagent pour le rebelle Jack O’Leary. Déchirées par la trahison et un terrible secret, les deux amies semblent à présent irréconciliables. Une seule chose peut les réunir : leur inébranlable attachement pour le château de Deverill et tous les souvenirs qu’il renferme…<br /><br /><b>LE PREMIER TOME DE L’ÉBLOUISSANTE<br />SAGA IRLANDAISE QUI COMBLERA LES LECTEURS<br />DE LUCINDA RILEY ET KATE MORTON</b><br /><br /><b>« Personne n’égale le talent de Santa Montefiore pour le romanesque. »<br />JOJO MOYES</b><br /><br />Née en Angleterre en 1970, Santa Montefiore a grandi dans le Hampshire. Elle a écrit plus de vingt-cinq romans, été traduite dans plus de vingt langues et a vendu plus de six millions d’exemplaires dans le monde. Elle vit à Londres avec son mari, l’historien Simon Sebag Montefiore, et leurs deux enfants.",
+      "formattedPrice": "9,49 €",
+      "trackId": 6504274423,
+      "trackName": "Le Secret des Deverill",
+      "averageUserRating": 4.5,
+      "userRatingCount": 16,
+      "country": "FRA"
+    }
+  ]
+}

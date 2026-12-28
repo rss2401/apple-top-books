@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1460234460,
+        1449235939
+      ],
+      "price": 0,
+      "genres": [
+        "少年",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "artistId": 1460234460,
+      "artistName": "となりける & shiryu",
+      "releaseDate": "2020-12-11T08:00:00Z",
+      "trackName": "願いを叶えてもらおうと悪魔を召喚したけど、可愛かったので結婚しました~悪魔の新妻~ 1",
+      "trackId": 1543354779,
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "傭兵ギルドに属するテオ・アスペルは、弱すぎるゆえに、色々なパーティに入ったり追い出されたりを繰り返していた。<br />\n強くなろうと思い、なんでも願いを叶えてくれるという悪魔を召喚することにするが……。草食系な男子と肉食系な悪魔が、幸せに暮らしていくちょっとエッチな(?)物語――。",
+      "trackCensoredName": "願いを叶えてもらおうと悪魔を召喚したけど、可愛かったので結婚しました~悪魔の新妻~ 1",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%91%E3%82%8B-shiryu/1460234460?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%A1%98%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%81%A6%E3%82%82%E3%82%89%E3%81%8A%E3%81%86%E3%81%A8%E6%82%AA%E9%AD%94%E3%82%92%E5%8F%AC%E5%96%9A%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9-%E5%8F%AF%E6%84%9B%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%82%AA%E9%AD%94%E3%81%AE%E6%96%B0%E5%A6%BB-1/id1543354779?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/b0/78/cf/b078cf14-eb5b-a729-883c-a6f45a096e75/JAMTVAP0000000000665.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/b0/78/cf/b078cf14-eb5b-a729-883c-a6f45a096e75/JAMTVAP0000000000665.jpg/100x100bb.jpg",
+      "formattedPrice": "無料",
+      "genreIds": [
+        "11337",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 300,
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "trackId": 6820157121,
+      "trackName": "The Lone Dragon Knight",
+      "artistId": 1072940343,
+      "artistName": "D.C. Clemens",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020"
+      ],
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy"
+      ],
+      "price": 0,
+      "releaseDate": "2016-05-30T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "His memories only go as far back to his days slaying starved beasts and mad men in a dark pit, but soon after he’s sold to a criminal syndicate, Mercer gains a chance to avenge the life he lost. Along with a vampire and a princess, helping the young rogue take advantage of the opportunity is an enchanted longsword he finds deep within a mountain, whose power links to that of an ancient dragon. If Mercer hopes to achieve retribution against his formidable foes, the corrupted boy must become the kind of warrior not seen in centuries—a dragon knight.",
+      "trackViewUrl": "https://books.apple.com/us/book/the-lone-dragon-knight/id6820157121?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/51/8e/22/518e22b2-d6cb-ccb8-5681-aae5c7c7cbcc/3e343982-2820-4fec-a5f5-106bcda525bf_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/51/8e/22/518e22b2-d6cb-ccb8-5681-aae5c7c7cbcc/3e343982-2820-4fec-a5f5-106bcda525bf_cover_image.jpg/100x100bb.jpg",
+      "trackCensoredName": "The Lone Dragon Knight",
+      "artistViewUrl": "https://books.apple.com/us/artist/d-c-clemens/1072940343?uo=4",
+      "artistIds": [
+        1072940343
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 5,
+      "country": "USA"
+    }
+  ]
+}

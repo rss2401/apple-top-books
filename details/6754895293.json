@@ -5,6 +5,7 @@
       "artistIds": [
         463811278
       ],
+      "formattedPrice": "£0.99",
       "artistId": 463811278,
       "artistName": "Ben Reeves",
       "genres": [
@@ -13,8 +14,8 @@
         "Fiction & Literature"
       ],
       "price": 0.99,
-      "trackName": "Everything was Beautiful and Nothing Hurt",
       "trackId": 6754895293,
+      "trackName": "Everything was Beautiful and Nothing Hurt",
       "releaseDate": "2026-07-02T07:00:00Z",
       "genreIds": [
         "10049",
@@ -29,9 +30,8 @@
       "trackViewUrl": "https://books.apple.com/gb/book/everything-was-beautiful-and-nothing-hurt/id6754895293?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9a/c9/9d/9ac99df8-ab34-577a-84b0-face2bce32a6/1062748387.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9a/c9/9d/9ac99df8-ab34-577a-84b0-face2bce32a6/1062748387.jpg/100x100bb.jpg",
-      "formattedPrice": "£0.99",
       "averageUserRating": 4,
-      "userRatingCount": 49,
+      "userRatingCount": 57,
       "country": "GBR"
     }
   ]

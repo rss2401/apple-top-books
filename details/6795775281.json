@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6793044560
+      ],
+      "artistId": 6793044560,
+      "artistName": "Moose Toys",
+      "genres": [
+        "Family & Relationships",
+        "Books",
+        "Non-Fiction"
+      ],
+      "price": 0,
+      "releaseDate": "2026-07-28T07:00:00Z",
+      "genreIds": [
+        "10038",
+        "38",
+        "9002"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Noa was in a funk. Rainy days made her feel too small, too glum and always very HARRUMPHY! After Noa plants four special seeds in the garden, the Luvibubs wondrously grow out of the soil! Playing in the garden together with her new friends, one little girl finds out that even a rainy day can be full of joy.",
+      "formattedPrice": "Free",
+      "trackCensoredName": "Grown with Luv! - English Edition",
+      "artistViewUrl": "https://books.apple.com/gb/artist/moose-toys/6793044560?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/grown-with-luv-english-edition/id6795775281?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c8/89/ee/c889ee1a-65cc-ad52-f2c5-c5d88e8594b1/15ae7840-fee4-4d04-b7e0-d07e8fb99c13_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c8/89/ee/c889ee1a-65cc-ad52-f2c5-c5d88e8594b1/15ae7840-fee4-4d04-b7e0-d07e8fb99c13_cover_image.jpg/100x100bb.jpg",
+      "trackId": 6795775281,
+      "trackName": "Grown with Luv! - English Edition",
+      "averageUserRating": 5,
+      "userRatingCount": 5,
+      "country": "GBR"
+    }
+  ]
+}

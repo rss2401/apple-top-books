@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1303820981
+      ],
+      "trackCensoredName": "Cuero Assasino (Tome 2) une dark romance dans l’univers de la mafia par l’autrice de la série phénomène Kiara",
+      "artistViewUrl": "https://books.apple.com/fr/artist/hazel-d%C3%ADaz/1303820981?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/cuero-assasino-tome-2-une-dark-romance-dans-lunivers/id6758207692?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/ec/d6/18ecd6d1-f25e-12c3-319e-f3bb1b6605a1/9782488201810.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/ec/d6/18ecd6d1-f25e-12c3-319e-f3bb1b6605a1/9782488201810.jpg/100x100bb.jpg",
+      "price": 9.99,
+      "genres": [
+        "Romance",
+        "Livres",
+        "SF et fantasy",
+        "Fantasy"
+      ],
+      "artistId": 1303820981,
+      "artistName": "Hazel Díaz",
+      "genreIds": [
+        "9003",
+        "38",
+        "9020",
+        "10044"
+      ],
+      "trackName": "Cuero Assasino (Tome 2) une dark romance dans l’univers de la mafia par l’autrice de la série phénomène Kiara",
+      "trackId": 6758207692,
+      "releaseDate": "2026-04-29T07:00:00Z",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ayhan est passée de sans domicile fixe dans les rues de Scampia à femme du futur dirigeant de la mafia italienne. Une proximité forcée qui a créé des liens tendus avec son mari, Aslan.\nEn passant les portes des belles villas du clan, elle a trouvé une famille, mais elle sent que chacun dissimule une part sombre et secrète. À peine commence-t-elle à prendre ses marques dans ce milieu qu’elle se retrouve embarquée au Japon avec Aslan. Elle apprend alors qu’il est également l’héritier d’un clan de yakuzas. \nDans l’empire du Soleil-Levant, Aslan va devoir faire un choix concernant Ayhan, alors que ses sentiments s’imposent de plus en plus à lui.\nDe son côté, Ayhan doute de son attachement pour Aslan, mais surtout, elle est à présent bien trop impliquée pour ne pas exiger d’en savoir plus sur son mari…",
+      "formattedPrice": "9,99 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 46,
+      "country": "FRA"
+    }
+  ]
+}

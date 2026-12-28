@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        663337800
+      ],
+      "artistId": 663337800,
+      "artistName": "Fredrik Backman",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature"
+      ],
+      "releaseDate": "2017-04-25T07:00:00Z",
+      "trackId": 1144143671,
+      "trackName": "Beartown",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Now an HBO Original Series</b><br /><br /> <b>“You’ll love this engrossing novel.” —<i>People</i></b><br /><br /> <b>Named a Best Book of the Year by <i>LibraryReads</i>, <i>BookBrowse</i>, and <i>Goodreads</i></b><br /><br /> <b>From the #1 <i>New York Times</i> bestselling author of <i>Anxious People,</i> a dazzling and profound novel about a small town with a big dream—and the price required to make it come true.</b><br /><br />By the lake in Beartown is an old ice rink, and in that ice rink Kevin, Amat, Benji, and the rest of the town’s junior ice hockey team are about to compete in the national semi-finals—and they actually have a shot at winning. All the hopes and dreams of this place now rest on the shoulders of a handful of teenage boys. <br /><br />Under that heavy burden, the match becomes the catalyst for a violent act that will leave a young girl traumatized and a town in turmoil. Accusations are made and, like ripples on a pond, they travel through all of Beartown. <br /><br />This is a story about a town and a game, but even more about loyalty, commitment, and the responsibilities of friendship; the people we disappoint even though we love them; and the decisions we make every day that come to define us. In this story of a small forest town, Fredrik Backman has found the entire world.",
+      "trackViewUrl": "https://books.apple.com/us/book/beartown/id1144143671?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6c/cc/03/6ccc038e-bc2c-d3ff-79bb-8037ec6096e0/9781501160783.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6c/cc/03/6ccc038e-bc2c-d3ff-79bb-8037ec6096e0/9781501160783.jpg/100x100bb.jpg",
+      "formattedPrice": "$14.99",
+      "trackCensoredName": "Beartown",
+      "artistViewUrl": "https://books.apple.com/us/artist/fredrik-backman/663337800?uo=4",
+      "price": 14.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 2419,
+      "country": "USA"
+    }
+  ]
+}

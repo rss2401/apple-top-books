@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        605549392
+      ],
+      "price": 880,
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 605549392,
+      "artistName": "たーし",
+      "releaseDate": "2026-12-25T08:00:00Z",
+      "trackName": "ドンケツ第2章(19)",
+      "trackId": 6830978100,
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "関東心会を後ろ盾にした月暈組との抗争は落着し、月輪組は北九州の地盤を再び固める。 一方、北九州を諦められない心会と重岡は、暗殺集団を使い村松を狙う──。 絡み合う思惑をぶちのめす、大ヒット任侠コミック第2部!",
+      "trackCensoredName": "ドンケツ第2章(19)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%9F%E3%83%BC%E3%81%97/605549392?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%83%89%E3%83%B3%E3%82%B1%E3%83%84%E7%AC%AC2%E7%AB%A0-19/id6830978100?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e5/2e/91/e52e91c6-12f7-e107-9d8e-a64e5d44c727/20036_132014104_001_001_artwork_20261222134321.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e5/2e/91/e52e91c6-12f7-e107-9d8e-a64e5d44c727/20036_132014104_001_001_artwork_20261222134321.jpg/100x100bb.jpg",
+      "formattedPrice": "¥880",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "country": "JPN"
+    }
+  ]
+}

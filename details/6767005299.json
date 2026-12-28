@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "6,99 €",
+      "artistIds": [
+        1896344669
+      ],
+      "trackCensoredName": "CLAUDE-CODE FÜR ANFÄNGER EINFACH GEMACHT",
+      "artistViewUrl": "https://books.apple.com/de/artist/connor-hartwell/1896344669?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/claude-code-f%C3%BCr-anf%C3%A4nger-einfach-gemacht/id6767005299?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/58/9f/d6/589fd6cf-cca0-8635-aeb3-ce1841720ed4/80f19af4-85b4-4ce6-8834-d9f50df34b21_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/58/9f/d6/589fd6cf-cca0-8635-aeb3-ce1841720ed4/80f19af4-85b4-4ce6-8834-d9f50df34b21_cover_image.jpg/100x100bb.jpg",
+      "artistId": 1896344669,
+      "artistName": "Connor Hartwell",
+      "genres": [
+        "Internet",
+        "Bücher",
+        "Computer und Internet",
+        "Business und Finanzen",
+        "Kleinbetriebe und Firmengründung"
+      ],
+      "price": 6.99,
+      "genreIds": [
+        "10020",
+        "38",
+        "9027",
+        "9009",
+        "10007"
+      ],
+      "trackId": 6767005299,
+      "trackName": "CLAUDE-CODE FÜR ANFÄNGER EINFACH GEMACHT",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Schauen Sie zu, wie andere mit KI aufbauen, während Sie noch mit ihr chatten?\nIm Jahr 2026 passiert etwas Stilles. Während Millionen von Menschen KI bitten, ihre E-Mails umzuschreiben oder Artikel zusammenzufassen, nutzt eine kleine, aber schnell wachsende Gruppe sie, um echte Apps zu entwickeln, digitale Produkte zu launchen, ihren gesamten Arbeitstag zu automatisieren und Einnahmen zu generieren — ohne eine einzige Zeile Code zu schreiben.\nDiese Menschen sind nicht klüger als Sie. Sie sind nicht technisch versierter als Sie. Sie haben einfach das richtige Werkzeug und die richtige Anleitung gefunden.\nDieses Buch ist diese Anleitung.\nClaude Code für absolute Anfänger, einfach gemacht ist die zugänglichste, praktischste und vollständigste Einführung in Claude Code, Claude Cowork und Claude im Chrome, die heute verfügbar ist. In klarer Sprache geschrieben. Für echte Menschen konzipiert. Darauf ausgelegt, Sie auf kürzestem Weg vom Neugierigen zum Könner zu machen.\nKeine Programmierkenntnisse. Keine technische Erfahrung. Kein Vorwissen erforderlich. Bringen Sie einfach Ihre Ideen und Ihren Ehrgeiz mit. Claude Code kümmert sich um den Rest.\nDas werden Sie auf der letzten Seite können:\n✅ Claude Code installieren und konfigurieren — auf jedem Computer, Windows, Mac oder Linux — in unter 10 Minuten ohne Verwirrung\n✅ Das gesamte Claude-Ökosystem verstehen — CLI, Cowork und Chrome — und wie die drei Säulen zusammenarbeiten, um Ihnen einen entscheidenden Vorteil zu verschaffen\n✅ Ihre erste App mit Vibe Coding entwickeln, indem Sie auf Deutsch beschreiben, was Sie wollen, und zusehen, wie sie vor Ihnen Gestalt annimmt\n✅ Die CLAUDE.md-Datei schreiben — die am meisten unterschätzte Geheimwaffe in Claude Code, die jede Session, die Sie durchführen, grundlegend verbessert\n✅ Vier Business-Tools entwickeln, die wiederkehrende Aufgaben dauerhaft aus Ihrer Woche eliminieren — einen Rechnungsgenerator, einen E-Mail-Assistenten, einen Content-Planer und einen Recherche-Assistenten\n✅ KI-Skills und Agenten erstellen, die eigenständig für Sie arbeiten — recherchieren, verfassen, organisieren und fertige Ergebnisse liefern, während Sie sich auf das Wesentliche konzentrieren\n✅ Multi-Agenten-Systeme orchestrieren, die ganze komplexe Projekte übernehmen, indem sie die Arbeit intelligent auf spezialisierte KI-Mitarbeiter aufteilen\n✅ Eine Live-Website an einem Nachmittag launchen, ein digitales Produkt erstellen und verkaufen und eine vollständige Online-Business-Grundlage aufbauen — Schritt für Schritt, von Anfang bis Ende\n✅ Alles absichern mit der praktischen monatlichen Sicherheitscheckliste, die Ihre Projekte, API-Schlüssel und Daten schützt\n✅ Der Zeit voraus bleiben mit einem klaren Verständnis davon, wohin KI sich entwickelt, und einem konkreten 30-Tage-Aktionsplan für die nächsten Schritte\nDies ist kein Buch darüber, was KI theoretisch eines Tages für Sie tun könnte. Jedes Kapitel endet mit etwas, das Sie noch heute aufbauen, automatisieren oder deployen können. Echte Projekte. Echte Ergebnisse.\nWenn Sie jemals gedacht haben \"Ich wünschte, ich könnte das bauen\", aber gestoppt haben, weil Sie glaubten, technische Kenntnisse zu benötigen, die Sie nicht haben — dieses Buch ist Ihre Antwort. Diese Barriere existiert hier nicht.\nDie Ära des einfachen \"Chattens\" mit KI ist vorbei. Die Macher haben bereits angefangen. Die einzige Frage ist, ob Sie darüber lesen oder selbst einer von ihnen werden.\nHolen Sie sich jetzt Ihr Exemplar und fangen Sie noch heute an zu bauen.",
+      "releaseDate": "2026-05-06T07:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

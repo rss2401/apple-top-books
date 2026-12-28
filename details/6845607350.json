@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "artistIds": [
@@ -33,6 +33,41 @@
       "trackCensoredName": "Sleeping with the Boss: A Billionaire Boss Romance",
       "trackViewUrl": "https://books.apple.com/gb/book/sleeping-with-the-boss-a-billionaire-boss-romance/id6845607350?uo=4",
       "country": "GBR"
+    },
+    {
+      "trackCensoredName": "Sleeping with the Boss: A Billionaire Boss Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/daisy-bloom/1758423300?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/sleeping-with-the-boss-a-billionaire-boss-romance/id6845607350?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/75/61/c8/7561c879-1d46-f7ff-6e0b-f9c051e4e83d/6610001657406.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/75/61/c8/7561c879-1d46-f7ff-6e0b-f9c051e4e83d/6610001657406.jpg/100x100bb.jpg",
+      "artistIds": [
+        1758423300
+      ],
+      "artistId": 1758423300,
+      "artistName": "Daisy Bloom",
+      "genres": [
+        "Romance",
+        "Books",
+        "Contemporary Romance",
+        "Romantic Comedies"
+      ],
+      "price": 3.99,
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057",
+        "11042"
+      ],
+      "trackName": "Sleeping with the Boss: A Billionaire Boss Romance",
+      "trackId": 6845607350,
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "IRIS<br /><br />I work the night shift at a Chicago law firm, typing up what the partners scribble while the rest of the city sleeps.<br /><br />Nobody sees me. That's the point.<br /><br />Then, at three in the morning, the most feared partner in the building walks down the back stairs, hears me reading the filthiest line of my secret novel out loud, and sits down in the chair next to mine.<br /><br />And falls asleep.<br /><br />Now he wants to pay me to do it again. Every night. In his enormous bed, typing while he sleeps beside me, under a contract that says nothing else will ever happen between us.<br /><br />I need the money. I can survive the contract. I'm not sure I can survive him.<br /><br />DORIAN<br /><br />I haven't slept through a night in seventeen years.<br /><br />I don't need anyone. I've built a career, a fortune and a reputation on not needing anyone.<br /><br />Then I heard her voice in the dark, and I slept like a dead man.<br /><br />So I did what I do. I drafted terms. Clauses. A price. I'm very good at contracts.<br /><br />I'm not good at wanting one woman so badly I can't close my eyes beside her.<br /><br />Ten years ago I swore I'd never fall for anybody. I bet a fortune on it.<br /><br />I'm about to lose.",
+      "formattedPrice": "$3.99",
+      "averageUserRating": 4.5,
+      "userRatingCount": 8,
+      "country": "USA"
     }
   ]
 }

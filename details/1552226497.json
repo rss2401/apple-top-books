@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        511027567
+      ],
+      "artistId": 511027567,
+      "artistName": "Jay Kristoff",
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Epic Fantasy",
+        "Paranormal Fantasy"
+      ],
+      "releaseDate": "2021-09-14T07:00:00Z",
+      "trackId": 1552226497,
+      "trackName": "Empire of the Vampire",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11002",
+        "11004"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>THE INSTANT </b><i><b>NEW YORK TIMES,</b></i> <b><i>USA TODAY,</i> AND<i> WALL STREET JOURNAL</i></b><b> BESTSELLER</b><br /><br /><b>From </b><i><b>New York Times</b></i><b> bestselling author Jay Kristoff comes </b><i><b>Empire of the Vampire</b></i><b>, the first illustrated volume of an astonishing new dark fantasy saga.</b><br /><br /><i>From holy cup comes holy light;<br />The faithful hand sets world aright.<br />And in the Seven Martyrs’ sight,<br />Mere man shall end this endless night.</i><br /><br />It has been twenty-seven long years since the last sunrise. For nearly three decades, vampires have waged war against humanity; building their eternal empire even as they tear down our own. Now, only a few tiny sparks of light endure in a sea of darkness.<br /><br />Gabriel de León is a silversaint: a member of a holy brotherhood dedicated to defending realm and church from the creatures of the night. But even the Silver Order could not stem the tide once daylight failed us, and now, only Gabriel remains.<br /><br />Imprisoned by the very monsters he vowed to destroy, the last silversaint is forced to tell his story. A story of legendary battles and forbidden love, of faith lost and friendships won, of the Wars of the Blood and the Forever King and the quest for humanity’s last remaining hope: <br /><br />The Holy Grail.",
+      "trackViewUrl": "https://books.apple.com/us/book/empire-of-the-vampire/id1552226497?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/84/7d/35/847d3589-f836-dc67-d6bb-81d8712f1d8e/9781250245298.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/84/7d/35/847d3589-f836-dc67-d6bb-81d8712f1d8e/9781250245298.jpg/100x100bb.jpg",
+      "formattedPrice": "$12.99",
+      "trackCensoredName": "Empire of the Vampire",
+      "artistViewUrl": "https://books.apple.com/us/artist/jay-kristoff/511027567?uo=4",
+      "price": 12.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 513,
+      "country": "USA"
+    }
+  ]
+}

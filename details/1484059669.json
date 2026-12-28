@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "2,99 €",
+      "artistIds": [
+        531312532
+      ],
+      "artistId": 531312532,
+      "artistName": "Carène Ponte",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "price": 2.99,
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "releaseDate": "2019-11-07T08:00:00Z",
+      "trackName": "Vous faites quoi pour Noël ?",
+      "trackId": 1484059669,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Une comédie légère à 2000 mètres d'altitude, un style enjoué, de l'humour à revendre et un Noël pas du tout comme les autres.<br /><br />Plongez Pauline dans une fête de Noël très arrosée au bureau.<br />Pimentez d'un dérapage torride dans le parking de son immeuble avec Hervé, l'assistant du DRH.<br />Ajoutez un enregistrement de vidéosurveillance.<br />Et vous comprendrez que Pauline peut dire adieu à ses vacances pépères, genre siestes en pyjama licorne.<br />L'urgence : se rapprocher de celui qui détient la vidéo si compromettante pour sa réputation, le séduisant gardien de son immeuble !<br />Celui-ci lui propose un marché. En tout bien tout honneur.<br />Pauline n'a d'autre choix que d'accepter, mais sait-elle vraiment ce qui l'attend ?",
+      "trackCensoredName": "Vous faites quoi pour Noël ?",
+      "artistViewUrl": "https://books.apple.com/fr/artist/car%C3%A8ne-ponte/531312532?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/vous-faites-quoi-pour-no%C3%ABl/id1484059669?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d1/9d/e3/d19de35b-d0b1-6598-e228-20c37564f01c/9782749942124.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d1/9d/e3/d19de35b-d0b1-6598-e228-20c37564f01c/9782749942124.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 96,
+      "country": "FRA"
+    }
+  ]
+}

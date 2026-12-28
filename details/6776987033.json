@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1538750322
+      ],
+      "formattedPrice": "Free",
+      "artistId": 1538750322,
+      "artistName": "Alex James Eccleston",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Science Fiction",
+        "Adventure Sci‑Fi",
+        "Fantasy",
+        "Romance",
+        "Paranormal Romance"
+      ],
+      "price": 0,
+      "trackId": 6776987033,
+      "trackName": "Nineteen Minutes To Midnight",
+      "releaseDate": "2026-05-27T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38",
+        "9020",
+        "10064",
+        "11006",
+        "10044",
+        "9003",
+        "10058"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>FROM #1 BESTSELLING AUTHOR ALEX JAMES ECCLESTON</b><br /><br /><b>--</b><br /><br /><i><b>⭐️⭐️⭐️⭐️⭐️ \"One of the best time travel stories I've read. The author has made this incredible story entirely his own!\" – Stewart Bint</b></i><br /><br /><i><b>⭐️⭐️⭐️⭐️⭐️ \"Time travel at its finest\" – Reader review</b></i><br /><br /><i><b>⭐️⭐️⭐️⭐️⭐️ \"The author does a fantastic job building the suspense, making the time-travel mechanics feel fresh and the stakes feel incredibly high.\" – Reader review</b></i><br /><br /><i><b>⭐️⭐️⭐️⭐️⭐️ \"Cleverly written and fast paced with great characters and lots of twists and turns.\" – Reader review</b></i><br /><br /><i><b>--</b></i><br />&#xa0;<br /><br /><b>In 1904, famous poet Lady Arabella Wentworth vanished without a trace.</b><br /><br />Her body was discovered a year later, but the mystery of <b>her murder was never solved</b>.<br /><br /><b>Over a century later</b>, sixteen-year-old Jerome Adewale moves into a centuries-old house on the edge of the quiet English village of Mooreview. Struggling to adjust to his new life, the last thing he expects to find in the attic is a mysterious grandfather clock that only appears at exactly nineteen minutes to midnight.<br /><br /><b>It isn't just an antique. It's a doorway to the past.</b><br /><br />Stepping through the clock into 1904, Jerome finds himself face-to-face with Arabella herself – the very girl whose impending murder he's studying for his history project. But Arabella isn't just running out of time; she's already hunted by a terrifying entity she calls \"The Shadow Man\".<br /><br />Joined by his friends Samantha and Olly, Jerome is pulled headfirst into a dangerous mystery spanning centuries. Together, they must uncover hidden histories, outsmart forces determined to alter the past, and discover that time is far more fragile – and far more alive – than they ever imagined.<br /><br />Jerome knows how Arabella's story ends in the history books. But changing the past could have catastrophic consequences... and one wrong move could destroy time itself.<br /><br /><b>Is Jerome willing to risk it all?</b><br /><br /><b>--</b><br /><br /><i><b>\"Doctor Who meets The Haunting of Bly Manor in this epic, time-twisting sci-fi mystery!\"</b></i>",
+      "trackCensoredName": "Nineteen Minutes To Midnight",
+      "artistViewUrl": "https://books.apple.com/gb/artist/alex-james-eccleston/1538750322?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/nineteen-minutes-to-midnight/id6776987033?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cc/7e/00/cc7e0027-da18-f425-7444-b973fedbf0ba/0004281029.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cc/7e/00/cc7e0027-da18-f425-7444-b973fedbf0ba/0004281029.jpg/100x100bb.jpg",
+      "averageUserRating": 5,
+      "userRatingCount": 5,
+      "country": "GBR"
+    }
+  ]
+}

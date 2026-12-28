@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "4,99 €",
+      "artistIds": [
+        1773522985
+      ],
+      "trackCensoredName": "The Tradwife's Secret",
+      "artistViewUrl": "https://books.apple.com/de/artist/liane-child/1773522985?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-tradwifes-secret/id6761612139?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/c6/e8/88c6e8db-760f-96bd-a7d6-38e7da13099d/9783641342968.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/88/c6/e8/88c6e8db-760f-96bd-a7d6-38e7da13099d/9783641342968.jpg/100x100bb.jpg",
+      "artistId": 1773522985,
+      "artistName": "Liane Child",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "trackId": 6761612139,
+      "trackName": "The Tradwife's Secret",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ihr Leben ist eine perfekte Lüge.</b><br /><br />Madison March ist eine liebevolle Mutter, eine hingebungsvolle Ehefrau, eine gefeierte Social-Media-Ikone. Millionen bewundern ihre hausgemachten Brote, den üppigen Garten und die malerischen Sonnenuntergänge auf der Veranda. Die junge Cally kommt als Hauslehrerin zu ihr auf die Ranch und glaubt, den Jackpot gezogen zu haben. Doch schnell entdeckt Cally Risse in der makellosen Fassade. Gleichzeitig erhält Madison beunruhigende Nachrichten. Wer weiß von den Geheimnissen, die längst begraben sein sollten? Während Cally der Wahrheit immer näher kommt, droht Madisons sorgfältig aufgebautes Leben auseinanderzubrechen. Und Madison ist entschlossen, es um jeden Preis zu schützen.<br />\"Packend und messerscharf – das ist Twisted Tradwife Lit in seiner süchtig machendsten Form.\" <i>Heat</i>",
+      "releaseDate": "2026-12-26T08:00:00Z",
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        6842058809,
+        6842059975
+      ],
+      "artistId": 6842058809,
+      "artistName": "Simone Strong & Allison Lovely",
+      "genres": [
+        "Romance",
+        "Books",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057"
+      ],
+      "trackId": 6842059772,
+      "trackName": "The Billionaire's Uninvited Wife",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>He sat her at the back table. Now he needs her vote.</b><br /><br />At the hundred-year gala for Hale Hotels, every white rose in the ballroom belongs to Adelaide Hale. Her billionaire husband doesn't know that. He knows where she's sitting, though. And he lets it happen.<br /><br />Sebastian puts her by the kitchen doors. Another woman takes her chair at the head table and her place in the company portrait. In his big speech, he thanks everyone but his wife.<br /><br />So Addie slips off her ring, sets it on her place card, and walks out through the kitchen. She doesn't leave a note.<br /><br />Sebastian thinks she'll come home. She doesn't. She goes back to her little flower shop in Brooklyn and asks for a divorce.<br /><br />Then she learns what her late grandmother left her. Long ago, Gran saved Hale Hotels. Now Gran's piece of the company breaks a tie on the board, and that vote decides Sebastian's future and the fate of the old hotel where they got married.<br /><br />Everyone assumes she'll vote the way her husband wants. Even him.<br /><br />This time, Sebastian can't buy his way back. No diamonds. No trips. If he wants his wife, he has to change. Then he has to prove it in public, in the same room where he broke her heart.<br />&#xa0;",
+      "trackCensoredName": "The Billionaire's Uninvited Wife",
+      "artistViewUrl": "https://books.apple.com/us/artist/simone-strong-allison-lovely/6842058809?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-billionaires-uninvited-wife/id6842059772?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f4/3f/4a/f43f4ac8-ab73-cf7a-848b-27176820af32/0004533633.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f4/3f/4a/f43f4ac8-ab73-cf7a-848b-27176820af32/0004533633.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 12,
+      "country": "USA"
+    },
+    {
+      "trackCensoredName": "The Billionaire's Uninvited Wife",
+      "artistViewUrl": "https://books.apple.com/gb/artist/simone-strong-allison-lovely/6842058809?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-billionaires-uninvited-wife/id6842059772?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f4/3f/4a/f43f4ac8-ab73-cf7a-848b-27176820af32/0004533633.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f4/3f/4a/f43f4ac8-ab73-cf7a-848b-27176820af32/0004533633.jpg/100x100bb.jpg",
+      "artistIds": [
+        6842058809,
+        6842059975
+      ],
+      "formattedPrice": "Free",
+      "genres": [
+        "Romance",
+        "Books",
+        "Contemporary Romance"
+      ],
+      "artistId": 6842058809,
+      "artistName": "Simone Strong & Allison Lovely",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>He sat her at the back table. Now he needs her vote.</b><br /><br />At the hundred-year gala for Hale Hotels, every white rose in the ballroom belongs to Adelaide Hale. Her billionaire husband doesn't know that. He knows where she's sitting, though. And he lets it happen.<br /><br />Sebastian puts her by the kitchen doors. Another woman takes her chair at the head table and her place in the company portrait. In his big speech, he thanks everyone but his wife.<br /><br />So Addie slips off her ring, sets it on her place card, and walks out through the kitchen. She doesn't leave a note.<br /><br />Sebastian thinks she'll come home. She doesn't. She goes back to her little flower shop in Brooklyn and asks for a divorce.<br /><br />Then she learns what her late grandmother left her. Long ago, Gran saved Hale Hotels. Now Gran's piece of the company breaks a tie on the board, and that vote decides Sebastian's future and the fate of the old hotel where they got married.<br /><br />Everyone assumes she'll vote the way her husband wants. Even him.<br /><br />This time, Sebastian can't buy his way back. No diamonds. No trips. If he wants his wife, he has to change. Then he has to prove it in public, in the same room where he broke her heart.<br />&#xa0;",
+      "trackId": 6842059772,
+      "trackName": "The Billionaire's Uninvited Wife",
+      "price": 0,
+      "averageUserRating": 4.5,
+      "userRatingCount": 8,
+      "country": "GBR"
+    }
+  ]
+}

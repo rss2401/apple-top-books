@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6800474551
+      ],
+      "formattedPrice": "Free",
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense"
+      ],
+      "price": 0,
+      "trackId": 6848255042,
+      "trackName": "The Boss's Secret: A Billionaire Boss Romance",
+      "releaseDate": "2026-12-11T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "DALIA<br /><br />I don't drink. I don't gamble. And I never fall for charming men.<br /><br />Then I went home to Las Vegas for one weekend, ran into the past I spent eight years outrunning, and broke every rule I have in a single night.<br /><br />I woke up in a bathtub in last night's dress, with a wedding ring I don't remember and a husband I met two days ago.<br /><br />On Monday I start my new job. I've been hired to go through his company line by line and decide whether his hotels live or die.<br /><br />My new husband is the man I was hired to take apart.<br /><br />We agree to quietly undo it. Then his grandmother finds out, and she has terms. Ninety days. One roof. A real marriage, or a scandal that ends us both.<br /><br />Ninety days of his kitchen at midnight, his terrible jokes and the ring he can't get off his finger. Ninety days of finding out the playboy in every headline isn't the man he lets the world see.<br /><br />I've never bet on anything in my life. I'm about to bet everything on him.<br /><br />LEANDER<br /><br />Everybody loves me for about one night. That's the job.<br /><br />I'm the fun twin. The headline. The one who keeps the room laughing so nobody looks too closely at what I'm actually doing.<br /><br />Then a woman in a gray suit stood up at my keynote in Las Vegas and took my numbers apart in front of the whole room. She didn't laugh at a single one of my jokes.<br /><br />By Sunday morning she was my wife.<br /><br />By Monday she was sitting in my family's boardroom, hired to decide whether my company survives the year.<br /><br />She wants an annulment. My grandmother wants ninety days. I want her to look at me one more time the way she did that night.<br /><br />She's ruthless. She's brilliant. She's living in my penthouse and auditing my life one spreadsheet at a time.<br /><br />And sooner or later she's going to find the one thing I've never shown anyone.<br /><br />This is the first book in The Hargreave Heartbreaker Series. Reading order:<br /><br />The Boss's Secret.<br /><br />The Boss's Gamble.<br /><br />The Boss's Promise.",
+      "trackCensoredName": "The Boss's Secret: A Billionaire Boss Romance",
+      "artistViewUrl": "https://books.apple.com/gb/artist/alice-fox/6800474551?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-bosss-secret-a-billionaire-boss-romance/id6848255042?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/8a/64/f98a642f-2787-8014-68ac-0fce014fceca/6610001707125.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/8a/64/f98a642f-2787-8014-68ac-0fce014fceca/6610001707125.jpg/100x100bb.jpg",
+      "country": "GBR"
+    }
+  ]
+}

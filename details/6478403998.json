@@ -1,0 +1,50 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Gratuit",
+      "artistIds": [
+        1613342699
+      ],
+      "artistId": 1613342699,
+      "artistName": "Sonia Goerger",
+      "genres": [
+        "Questions sociales et fiction pour enfants",
+        "Livres",
+        "Enfants",
+        "Fiction pour enfants",
+        "Famille et relations pour enfants",
+        "Animaux pour enfants",
+        "Essais et sciences humaines",
+        "Sciences sociales",
+        "Animaux pour enfants"
+      ],
+      "price": 0,
+      "genreIds": [
+        "11129",
+        "38",
+        "11086",
+        "11112",
+        "11118",
+        "11087",
+        "9002",
+        "10120",
+        "11114"
+      ],
+      "releaseDate": "2024-02-22T08:00:00Z",
+      "trackName": "Charlotte, la petite marmotte",
+      "trackId": 6478403998,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Le soir, lorsque tout le terrier s’endort paisiblement, \"Charlotte, la petite marmotte\", est tout excitée. Les douces berceuses de Maman Marmotte n’y font rien et les journées qui suivent sont rudes. <br /><br />La famille Marmotte arrivera-t-elle à canaliser l’énergie débordante de Charlotte et à retrouver un sommeil réparateur&#xa0;?<br /><br />À PROPOS DE L'AUTRICE<br /><br />Secrétaire médicale, <b>Sonia Goerger</b> accueille et rencontre, depuis plusieurs années, de nombreux patients de génétique. Ce contact lui a donné envie de créer la collection de livres pour enfants « Les Enfants de la Génétique ».<br />Les livres de la collection abordent les difficultés que les patients peuvent être amenés à vivre au quotidien avec des mots simples et des personnages attachants. Pour leur donner vie, <b>Sonia Goerger</b> a notamment collaboré avec Christine Juif, psychologue clinicienne, qui accompagne les patients porteurs de maladies génétiques, et leur famille, au cours de la démarche diagnostique.",
+      "trackCensoredName": "Charlotte, la petite marmotte",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sonia-goerger/1613342699?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/charlotte-la-petite-marmotte/id6478403998?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/58/d0/36/58d03653-5331-e58a-05bf-33cf1f0cb8b2/9782384271627.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/58/d0/36/58d03653-5331-e58a-05bf-33cf1f0cb8b2/9782384271627.jpg/100x100bb.jpg",
+      "averageUserRating": 4,
+      "userRatingCount": 40,
+      "country": "FRA"
+    }
+  ]
+}

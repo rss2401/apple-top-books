@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        40775522
+      ],
+      "artistId": 40775522,
+      "artistName": "Nancy Thayer",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 1.99,
+      "trackId": 6458880071,
+      "trackName": "The Summer We Started Over",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "releaseDate": "2024-04-23T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Two sisters reconnect and pursue their dreams on the beautiful island of Nantucket, overcoming life’s challenges and finding new love, in this heartwarming and hopeful novel by <i>New York Times </i>bestselling author Nancy Thayer.</b><br /><br />Eddie Grant is happy with her life and her work as a personal assistant to Dinah Lavender, one of the most famous and renowned romance authors in the business. But being a spectator to notoriety and glamour isn’t as fulfilling as she once thought. Thankfully, Eddie has the perfect excuse for a vacation: Her hardworking younger sister, Barrett, is opening her gift shop on Memorial Day weekend, and could use all the help she can get.&#xa0;<br /><br /> But going home to the beautiful island of Nantucket means facing the family’s difficult past. Shortly after the death of Eddie and Barrett’s brother, their mother left them and their father made the spontaneous decision to buy a small farm. Eddie stayed there for only a year before her family’s grief threatened to consume her as well, and had been living in Manhattan ever since. Now that she is back, Eddie must face all she left behind: her father’s increased eccentricities, which has led to a house bursting at the seams with books; her sister’s resentment over Eddie’s escape; and a past love connection, one that is still undeniable and complicated, all these years later. But the Grant sisters are nothing if not resilient and capable, opening a used bookstore in their father’s abandoned barn to manage his hoarding, and navigating the discovery of a long-buried family secret that will change all of them forever.&#xa0;<br /><br /> In <i>The Summer We Started Over, </i>beloved storyteller Nancy Thayer transports readers with a moving story about family, courage, and the resiliency of young women.",
+      "trackCensoredName": "The Summer We Started Over",
+      "artistViewUrl": "https://books.apple.com/us/artist/nancy-thayer/40775522?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-summer-we-started-over/id6458880071?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/94/85/90/948590a5-c9d5-8959-6f76-339ec660b552/9780593724033.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/94/85/90/948590a5-c9d5-8959-6f76-339ec660b552/9780593724033.d.jpg/100x100bb.jpg",
+      "formattedPrice": "$1.99",
+      "averageUserRating": 4.5,
+      "userRatingCount": 398,
+      "country": "USA"
+    }
+  ]
+}

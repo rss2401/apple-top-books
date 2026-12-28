@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2079141
+      ],
+      "formattedPrice": "£0.99",
+      "artistId": 2079141,
+      "artistName": "Harlan Coben",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature"
+      ],
+      "price": 0.99,
+      "trackId": 1471269559,
+      "trackName": "The Boy from the Woods",
+      "releaseDate": "2020-03-19T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The edge-of-your-seat crime thriller from the<i> Sunday Times </i>bestselling author of <i>Fool Me Once</i>, <i>Nobody’s Fool,</i> and <i>Tell No One</i>.</b><br /><br /><b>‘My favourite thriller writer ever’ Reese Witherspoon</b><br /><b>‘Insanely readable and gripping’ <i>Sunday Mirror</i></b><br />__________<br /><br /><b>Thirty years ago, a child was found in the New Jersey backwoods.</b><br /><br />He had been living a feral existence, with no memory of how he got there or even who he is. Everyone just calls him Wilde.<br /><br />Now a former soldier and security expert, he lives off the grid, shunned by the community - until they need him.<br /><br />A child has gone missing. With her family suspecting she's just playing a disappearing game, nobody seems concerned except for criminal attorney Hester Crimstein. She contacts Wilde, asking him to use his unique skills to find the girl.<br /><br />But even he can find no trace of her. One day passes, then a second, then a third.<br /><br />On the fourth, a human finger shows up in the mail.<br /><br />And now Wilde knows this is no game. It's a race against time to save the girl's life - and expose the town's dark trove of secrets...<br /><br />__________<br /><br /><b>Praise for Harlan Coben:</b><br /><br />'The absolute master' <b>RICHARD OSMAN</b><br /><br />'A helter-skelter of a read!' <b>LISA JEWELL</b><br /><br />'One of the all-time greats' <b>GILLIAN FLYNN</b><br /><br />'One of my favourites' <b>JOHN GRISHAM</b><br /><br />'At the top of his game' <b>PETER JAMES</b><br /><br />'Never lets you down' <b>LEE CHILD</b><br /><br />'Coben is a phenomenon' <b>THE TIMES</b><br /><br /><b>Readers love <i>The Boy From the Woods</i>: </b><br /><br />'This story had me <b>guessing from page to page'</b> 5-star reader review <br /><br />'Harlan <b>Coben is the best</b>. Read his books!' 5-star reader review <br /><br />'<b>Highly entertaining</b>, <b>compelling</b>, intriguing' 5-star reader review <br /><br />'Coben is a <b>master storyteller</b>' 5-star reader review",
+      "trackCensoredName": "The Boy from the Woods",
+      "artistViewUrl": "https://books.apple.com/gb/artist/harlan-coben/2079141?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-boy-from-the-woods/id1471269559?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/91/47/f39147ea-4461-391a-1ce6-8d2448421c3f/9781473567221.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/91/47/f39147ea-4461-391a-1ce6-8d2448421c3f/9781473567221.jpg/100x100bb.jpg",
+      "averageUserRating": 4.5,
+      "userRatingCount": 388,
+      "country": "GBR"
+    }
+  ]
+}

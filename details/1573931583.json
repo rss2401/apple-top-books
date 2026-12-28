@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "artistIds": [
@@ -33,6 +33,41 @@
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/f0/34/7bf03448-39d4-496e-7471-89dfb21abbcd/cover.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/f0/34/7bf03448-39d4-496e-7471-89dfb21abbcd/cover.jpg/100x100bb.jpg",
       "country": "DEU"
+    },
+    {
+      "artistIds": [
+        2038186
+      ],
+      "artistId": 2038186,
+      "artistName": "Jane Austen",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Classics"
+      ],
+      "price": 0,
+      "releaseDate": "2021-06-25T07:00:00Z",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "10042"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "An Apple Books Classic edition.<br /><br />Jane Austen’s novels are known for providing a witty and satirical glimpse into the interior lives of Victorian-era women. <i>Mansfield Park</i>, one of her later novels, is no exception. At 10 years old, Fanny Price is sent away by her impoverished parents to live with her wealthy aunt and uncle, Lady Bertram and Sir Thomas. On their estate at Mansfield Park, Fanny grows into a reflective, moral young woman, despite her cousins constantly mistreating her and reminding her of her lowly station. When the sophisticated Mary and Henry Crawford arrive at Mansfield Park, romantic entanglements, broken engagements, and adulterous affairs ensue. Amidst all this chaos, Austen hooks readers who can’t wait to find out: Will everyone get what they deserve?<br /><br />Jane Austen’s novels—in which mishaps and mixed signals result in awkward situations and precarious connections—influence so many of the romantic comedies that are written nowadays. In <i>Mansfield Park</i>, Austen keeps us entertained while also exploring the theme of nature vs. nurture…and celebrating the rewards of a kind, virtuous life.",
+      "formattedPrice": "Free",
+      "trackCensoredName": "Mansfield Park",
+      "artistViewUrl": "https://books.apple.com/gb/artist/jane-austen/2038186?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/mansfield-park/id1573931583?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/f0/34/7bf03448-39d4-496e-7471-89dfb21abbcd/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/f0/34/7bf03448-39d4-496e-7471-89dfb21abbcd/cover.jpg/100x100bb.jpg",
+      "trackId": 1573931583,
+      "trackName": "Mansfield Park",
+      "averageUserRating": 4,
+      "userRatingCount": 12,
+      "country": "GBR"
     }
   ]
 }

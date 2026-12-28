@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1460234460,
+        1449235939
+      ],
+      "genres": [
+        "少年",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 0,
+      "releaseDate": "2021-06-11T07:00:00Z",
+      "genreIds": [
+        "11337",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "trackId": 1571070623,
+      "trackName": "願いを叶えてもらおうと悪魔を召喚したけど、可愛かったので結婚しました〜悪魔の新妻〜 2",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "一目惚れした悪魔のヘルヴィと結婚したテオ・アスペルは、騒動が続き、疲れてしまう。<br />\nそんなテオの為にマッサージの提案をするヘルヴィだが、テオの無防備な体に触れると、感情のコントロールができなくなってしまい……!?<br />\n草食系な男子と肉食系な悪魔の関係が益々ヒートアップした待望の第2巻!!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%91%E3%82%8B-shiryu/1460234460?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/25/3c/4a/253c4a30-e6e0-d076-5bbb-5d9aee093274/JAMTVAP0000000000743.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/25/3c/4a/253c4a30-e6e0-d076-5bbb-5d9aee093274/JAMTVAP0000000000743.jpg/100x100bb.jpg",
+      "trackCensoredName": "願いを叶えてもらおうと悪魔を召喚したけど、可愛かったので結婚しました〜悪魔の新妻〜 2",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%A1%98%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%81%A6%E3%82%82%E3%82%89%E3%81%8A%E3%81%86%E3%81%A8%E6%82%AA%E9%AD%94%E3%82%92%E5%8F%AC%E5%96%9A%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9-%E5%8F%AF%E6%84%9B%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%82%AA%E9%AD%94%E3%81%AE%E6%96%B0%E5%A6%BB-2/id1571070623?uo=4",
+      "formattedPrice": "無料",
+      "artistId": 1460234460,
+      "artistName": "となりける & shiryu",
+      "averageUserRating": 4,
+      "userRatingCount": 145,
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        570248218
+      ],
+      "artistId": 570248218,
+      "artistName": "John Toland",
+      "genres": [
+        "History",
+        "Books",
+        "Asian History",
+        "Military History"
+      ],
+      "releaseDate": "1970-10-12T07:00:00Z",
+      "trackId": 936548139,
+      "trackName": "The Rising Sun",
+      "genreIds": [
+        "9015",
+        "38",
+        "10073",
+        "10078"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>“[<i>The Rising Sun</i>] is quite possibly the most readable, yet informative account of the Pacific war.”—<i>Chicago Sun-Times</i></b><br /><br />This Pulitzer Prize–winning history of World War II chronicles the dramatic rise  and fall of the Japanese empire, from the invasion of Manchuria and China to the  atomic bombing of Hiroshima and Nagasaki. Told from the Japanese perspective, <i>The  Rising Sun</i> is, in the author’s words, “a factual saga of people caught up in the  flood of the most overwhelming war of mankind, told as it happened—muddled, ennobling,  disgraceful, frustrating, full of paradox.”<br /><br /> In weaving together the historical facts  and human drama leading up to and culminating in the war in the Pacific, Toland crafts  a riveting and unbiased narrative history. In his Foreword, Toland says that if we  are to draw any conclusion from <i>The Rising Sun</i>, it is “that there are no simple lessons  in history, that it is human nature that repeats itself, not history.”<br /><br /><b>“Unbelievably rich . . . readable and exciting . . .The best parts of [Toland’s] book are not the battle scenes but the intimate&#xa0;view he gives of the highest reaches of Tokyo politics.”—<i>Newsweek</i></b>",
+      "trackViewUrl": "https://books.apple.com/us/book/the-rising-sun/id936548139?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/90/fb/87/90fb8762-ebea-3380-7096-93625e1ef075/9780804180955.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/90/fb/87/90fb8762-ebea-3380-7096-93625e1ef075/9780804180955.jpg/100x100bb.jpg",
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "The Rising Sun",
+      "artistViewUrl": "https://books.apple.com/us/artist/john-toland/570248218?uo=4",
+      "price": 2.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 105,
+      "country": "USA"
+    }
+  ]
+}
