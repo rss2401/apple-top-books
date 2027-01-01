@@ -1,0 +1,52 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        346325308
+      ],
+      "trackCensoredName": "Rivers of London",
+      "artistViewUrl": "https://books.apple.com/gb/artist/ben-aaronovitch/346325308?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/rivers-of-london/id415842931?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/4a/17/82/4a178232-599e-d66f-b589-a06401bea0ea/9780575097599.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/4a/17/82/4a178232-599e-d66f-b589-a06401bea0ea/9780575097599.jpg/100x100bb.jpg",
+      "artistId": 346325308,
+      "artistName": "Ben Aaronovitch",
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Urban Fantasy",
+        "Fiction & Literature",
+        "Contemporary",
+        "Crime & Thrillers",
+        "Police Procedural",
+        "Ghost Stories",
+        "Action & Adventure"
+      ],
+      "price": 0.99,
+      "trackId": 415842931,
+      "trackName": "Rivers of London",
+      "releaseDate": "2011-01-10T08:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Book 1 in the Rivers of London series, from <i>Sunday Times</i> Number One bestselling author Ben Aaronovitch.</b><br /><br /><i>My name is Peter Grant, and I used to be a probationary constable in that mighty army for justice known to all right-thinking people as the Metropolitan Police Service, and to everyone else as the Filth.</i><br /><br /><i> My story really begins when I tried to take a witness statement from a man who was already dead...</i><br /><br />Probationary Constable Peter Grant dreams of being a detective in London's Metropolitan Police. After taking a statement from an eyewitness who happens to be a ghost, Peter comes to the attention of Detective Chief Inspector Thomas Nightingale, who investigates crimes involving magic and other manifestations of the uncanny.<br /><br />Suddenly, as a wave of brutal and bizarre murders engulfs the city, Peter is plunged into a world where gods and goddesses mingle with mortals and a long-dead evil is making a comeback on a rising tide of magic.<br /><br /><b>Praise for the Rivers of London novels:</b><br /><br />'Ben Aaronovitch has created a wonderful world full of mystery, magic and fantastic characters. I love being there more than the real London'<br /><b>NICK FROST</b><br /><br />'As brilliant and funny as ever'<br /><b><i>THE SUN</i></b><br /><br />'Charming, witty, exciting'<br /><b><i>THE INDEPENDENT</i></b><br /><br />'An incredibly fast-moving magical joyride for grown-ups'<br /><b><i>THE TIMES</i></b><br /><br /><b>Discover why this incredible series has sold over two million copies around the world. If you're a fan of Terry Pratchett or Douglas Adams - don't panic - you will love Ben Aaronovitch's imaginative, irreverent and all-round irresistible novels.</b>",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11275",
+        "9031",
+        "11001",
+        "9032",
+        "10052",
+        "10046",
+        "10039"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 1175,
+      "country": "GBR"
+    }
+  ]
+}

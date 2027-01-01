@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1721333564
+      ],
+      "formattedPrice": "9,99 €",
+      "artistId": 1721333564,
+      "artistName": "Joyce Kitten",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "price": 9.99,
+      "releaseDate": "2024-01-10T08:00:00Z",
+      "trackName": "Borderline - Tome 01",
+      "trackId": 6474303614,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ce livre est une dark romance destinée à un public averti</b><br /><br />L’université John Hopkins devait être l’aboutissement de mes longues années d’études de médecine. Cette fac prestigieuse m’ouvrait enfin ses portes. Les étoiles s’alignaient, les fantômes de mon passé s'effaçaient, le futur s’éclaircissait.<br /><br />Jusqu’à ma rencontre avec Ezrah Milton. Jusqu’à ce que nos regards se croisent pour se promettre mille et une souffrances. J’ai deviné dans ses pupilles démoniaques quel sort il me réservait. En quelques secondes, il m’a élue comme prochaine victime de sa perversion.<br /><br />J’ai discerné le prédateur tapi derrière l’homme, mais lui, a-t-il remarqué le loup déguisé en agneau ?<br /><br />Oh non, Ezrah, il n’y a aucune proie ici, aucun maillon faible.<br /><br />Il est dit que l’on attire ceux à qui nous ressemblons.<br /><br />Laisse-moi te prouver à quel point cet adage est vrai.",
+      "trackCensoredName": "Borderline - Tome 01",
+      "trackViewUrl": "https://books.apple.com/fr/book/borderline-tome-01/id6474303614?uo=4",
+      "artistViewUrl": "https://books.apple.com/fr/artist/joyce-kitten/1721333564?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bf/df/a0/bfdfa03c-a625-a271-a048-c19d15bcc802/9782755675382-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bf/df/a0/bfdfa03c-a625-a271-a048-c19d15bcc802/9782755675382-001-x.jpeg/100x100bb.jpg",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 292,
+      "country": "FRA"
+    }
+  ]
+}

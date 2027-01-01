@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        370307100
+      ],
+      "trackCensoredName": "Ein Mord im November - Ein Fall für DI Wilkins",
+      "artistViewUrl": "https://books.apple.com/de/artist/simon-mason/370307100?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/ein-mord-im-november-ein-fall-f%C3%BCr-di-wilkins/id6737689039?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/69/18/0b6918b4-eaa7-68e8-b48c-84b55ed948bb/9783641320614.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/69/18/0b6918b4-eaa7-68e8-b48c-84b55ed948bb/9783641320614.jpg/100x100bb.jpg",
+      "artistId": 370307100,
+      "artistName": "Simon Mason",
+      "genres": [
+        "Polizeiromane",
+        "Bücher",
+        "Krimis und Thriller",
+        "Hard-boiled-Krimis"
+      ],
+      "price": 4.99,
+      "genreIds": [
+        "10052",
+        "38",
+        "9032",
+        "10050"
+      ],
+      "releaseDate": "2025-05-01T07:00:00Z",
+      "trackId": 6737689039,
+      "trackName": "Ein Mord im November - Ein Fall für DI Wilkins",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der große SPIEGEL-Bestseller: die düstere Welt der Oxford University, eine Tote und zwei Ermittler wie Feuer und Wasser ...</b><br /><br />DI Ryan Wilkins kennt die Universität Oxford nur aus der Ferne. Aufgewachsen in einem Trailerpark ist ihm diese elitäre Welt so fremd wie suspekt. Nun führt ihn der grausame Mord an einer jungen Frau ausgerechnet in die ehrwürdigen Hallen eines der Colleges – und an die Seite seines Namensvetters, des smarten DI Ray Wilkins, Spross einer wohlhabenden nigerianisch-britischen Familie und Oxford-Absolvent. Das ungleiche Team muss herausfinden, wer die Unbekannte ermordet hat, deren Leiche im Arbeitszimmer von Sir James Osborne, dem Prorektor von Barnabas Hall, gefunden wurde. Die Ermittlungen erfordern Takt und Fingerspitzengefühl, beides nicht gerade Ryans Stärken. Dafür ist er ein brillanter Beobachter. Gemeinsam mit Ray stößt er auf Verbindungen zwischen der Toten und einer alten Schuld, die bald weitere Opfer fordert ...<br />\"Simon Mason feiert mit seinem einzigartigen Ermittlerpaar einen Triumph!\" <b>The Sun</b><br /><br /><b>Als bester Spannungsroman des Jahres für den Gold Dagger nominiert.</b>",
+      "formattedPrice": "4,99 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 29,
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackViewUrl": "https://books.apple.com/de/book/moby-dick/id6738040961?uo=4",
+      "artistIds": [
+        2036749
+      ],
+      "trackCensoredName": "Moby Dick",
+      "artistId": 2036749,
+      "artistName": "Herman Melville",
+      "releaseDate": "2024-11-11T08:00:00Z",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Moby-Dick</b> by Herman Melville is an epic tale of obsession, revenge, and the relentless pursuit of a nearly mythical creature. The story is narrated by Ishmael, a sailor who joins the whaling ship <i>Pequod</i> under the command of the enigmatic and vengeful Captain Ahab. Ahab is fixated on hunting down Moby Dick, a massive white whale that previously destroyed Ahab’s former ship and left him with a grievous injury.<br />\nThroughout their journey, the crew encounters various perils of the sea, philosophical discussions, and vivid descriptions of the whaling industry. Ahab’s monomaniacal quest for vengeance against the whale drives the plot, ultimately leading the <i>Pequod</i> and its crew toward a tragic end. The novel delves deeply into themes of obsession, fate, nature's power, and humanity's place in the universe.<br />\n<b>Moby-Dick</b> is celebrated for its symbolic depth, complex characters, and explorations of existential and moral questions. Though initially met with mixed reviews, it has become a cornerstone of American literature, renowned for its ambition and richly layered prose.",
+      "artistViewUrl": "https://books.apple.com/de/artist/herman-melville/2036749?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/01/63/ac01630d-b88a-df62-eeaf-ca2db5630b8b/Moby_Dick.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/01/63/ac01630d-b88a-df62-eeaf-ca2db5630b8b/Moby_Dick.jpg/100x100bb.jpg",
+      "formattedPrice": "Gratis",
+      "trackName": "Moby Dick",
+      "trackId": 6738040961,
+      "genres": [
+        "Klassiker",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 0,
+      "country": "DEU"
+    }
+  ]
+}

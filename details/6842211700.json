@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1450077941
+      ],
+      "formattedPrice": "12,99 €",
+      "trackCensoredName": "Magie à Manhattan - L'intégrale",
+      "artistViewUrl": "https://books.apple.com/fr/artist/allie-therin/1450077941?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/magie-%C3%A0-manhattan-lint%C3%A9grale/id6842211700?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/49/58/1f/49581f76-d8ca-b955-1a31-24071fd1f59d/9791038155732.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/49/58/1f/49581f76-d8ca-b955-1a31-24071fd1f59d/9791038155732.jpg/100x100bb.jpg",
+      "genres": [
+        "Romance paranormale",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 1450077941,
+      "artistName": "Allie Therin",
+      "price": 12.99,
+      "genreIds": [
+        "10058",
+        "38",
+        "9003"
+      ],
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "trackId": 6842211700,
+      "trackName": "Magie à Manhattan - L'intégrale",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Les intégrales des éditions Bookmark reviennent, découvrez la série Magie à Manhattan, de Allie Therin, avec cette intégrale complète.</b><br /><b>Soit 3 tomes à dévorer.</b><br /><br /><b>Pour sauver Manhattan, ils devront d’abord se sauver l’un l’autre...</b><br />New York, 1925. Arthur Kenzie consacre sa vie à protéger le monde des reliques surnaturelles susceptibles de le détruire. Lorsqu’une amulette capable de contrôler les marées est expédiée à New York, il doit l’intercepter avant qu’elle ne puisse être employée à des fins dévastatrices. Cette fois, pour réussir, il a besoin d’un psychomètre puissant... mais le seul disponible a renoncé à ses pouvoirs.<br /><br />Le don de Rory Brodigan est redoutable. C’est la raison pour laquelle il s’est muré dans la solitude et utilise sa magie pour déceler les contrefaçons d’antiquités. Mais maintenant que la ville est en danger, il ne peut se résoudre à ne pas aider. Côtoyer Arthur est imprudent, mais l’attirance grandissante qu’il ressent le pousse à surmonter ses peurs. Alors qu’Arthur l’incite à sortir de son isolement, un lien magique et émotionnel se tisse entre eux, un lien si fort qu’il devient indestructible...<br /><br /><b>Même quand Arthur se sacrifie pour le protéger et le force à risquer le tout pour le tout pour sauver l’homme qu’il aime.</b>",
+      "country": "FRA"
+    }
+  ]
+}

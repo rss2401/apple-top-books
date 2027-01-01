@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "阿Q正伝",
+      "formattedPrice": "無料",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%98%BFq%E6%AD%A3%E4%BC%9D/id566874335?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/b9/b9/6d/b9b96df3-314e-1a79-791d-b6f986f77fb5/coverArt.0a85fc.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/b9/b9/6d/b9b96df3-314e-1a79-791d-b6f986f77fb5/coverArt.0a85fc.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E9%AD%AF%E8%BF%85-%E4%BA%95%E4%B8%8A%E7%B4%85%E6%A2%85/275305925?uo=4",
+      "artistIds": [
+        275305925,
+        566850576
+      ],
+      "artistId": 275305925,
+      "artistName": "魯迅 & 井上紅梅",
+      "genres": [
+        "名作",
+        "ブック",
+        "小説／文学"
+      ],
+      "price": 0,
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
+      "trackId": 566874335,
+      "trackName": "阿Q正伝",
+      "releaseDate": "1936-11-19T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "中国の文学者・思想家である魯迅の長編小説。自尊心が高く無知蒙昧な愚民として典型化された主人公を通して、当時の中国社会の病理を鋭く告発した作品として評価された。『阿Q正伝』は底本の「「魯迅全集」改造社」では「中国文学」としてまとめられている。本書で登場するのは、「第一章 序」「第二章 優勝記略」「第三章 続優勝記略」「第四章 恋愛の悲劇」「第五章 生計問題」「第六章 中興から末路へ」「第七章 革命」「第八章 革命を許さず」「第九章 大団円」などが抄録されている。",
+      "averageUserRating": 3.5,
+      "userRatingCount": 64,
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "The Steps",
+      "artistViewUrl": "https://books.apple.com/us/artist/sylvester-stallone/1239210724?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-steps/id6741356976?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e6/82/c2/e682c289-b97e-781d-e98c-13a89715e64c/9780063443884.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e6/82/c2/e682c289-b97e-781d-e98c-13a89715e64c/9780063443884.jpg/100x100bb.jpg",
+      "artistIds": [
+        1239210724
+      ],
+      "artistId": 1239210724,
+      "artistName": "Sylvester Stallone",
+      "genres": [
+        "Biographies & Memoirs",
+        "Books",
+        "Arts & Entertainment",
+        "Health, Mind & Body",
+        "Self-Improvement",
+        "Psychology",
+        "Arts & Entertainment",
+        "Theater",
+        "Film",
+        "History",
+        "History of the Americas",
+        "Business & Personal Finance",
+        "Careers",
+        "Performing Arts",
+        "Reference",
+        "Writing Reference",
+        "U.S. History"
+      ],
+      "price": 1.99,
+      "trackId": 6741356976,
+      "trackName": "The Steps",
+      "genreIds": [
+        "9008",
+        "38",
+        "11027",
+        "9025",
+        "10119",
+        "10094",
+        "9007",
+        "10036",
+        "11021",
+        "9015",
+        "10071",
+        "9009",
+        "10010",
+        "10089",
+        "9033",
+        "10104",
+        "10079"
+      ],
+      "releaseDate": "2026-09-29T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>INSTANT #1 <i>NEW YORK TIMES</i> BESTSELLER<br />INSTANT <i>USA TODAY</i> BESTSELLER</b><br /><br /><b>A gritty, inspiring, heart-wrenching memoir by the Academy Award-winning legend and icon Sylvester Stallone, about his unlikely path to stardom and the creation of the greatest underdog story ever told. </b><br /><br />In the fifty years since Sylvester Stallone ran up the steps of the Philadelphia Art Museum, he and those steps have become symbols of resilience and determination, and have inspired millions from all over the world to pursue their dreams. In <i>The Steps</i>, Stallone recounts how he pursued his own dreams. A culmination of decades of reflection, Stallone shares where he came from—a difficult birth, an even more difficult childhood, years of struggle in school being misunderstood—and he explains how the real story of a successful life is built by facing, embracing, and ultimately overcoming our challenges. It’s found in the distances we are willing to go and the steps we must take to get from where we are to where we want to go.<br /><br />In a narrative framed between his arrival in New York City in 1969 and the triumph of <i>Rocky </i>at the 1977 Academy Awards, Stallone weaves a vivid and propulsive portrait of struggle, subsistence, and ultimately success. He writes of his early days and later years, too, and the persistence, creativity, and resilience that led not only to the creation of <i>Rocky</i> but to a career filled with remarkably iconic roles. <i>The Steps</i> is a testament to Stallone’s extraordinary life and a profound meditation on the importance of vision and willpower and hard work.",
+      "averageUserRating": 4.5,
+      "userRatingCount": 204,
+      "country": "USA"
+    }
+  ]
+}

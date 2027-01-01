@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1459902131
+      ],
+      "formattedPrice": "12,99 €",
+      "trackCensoredName": "Les opposés s’attirent… ou pas - L'intégrale",
+      "artistViewUrl": "https://books.apple.com/fr/artist/lily-morton/1459902131?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-oppos%C3%A9s-sattirent-ou-pas-lint%C3%A9grale/id6842211442?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7e/ff/a0/7effa037-10df-7b9a-d52a-456cb685f8b7/9791038155725.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7e/ff/a0/7effa037-10df-7b9a-d52a-456cb685f8b7/9791038155725.jpg/100x100bb.jpg",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 1459902131,
+      "artistName": "Lily Morton",
+      "price": 12.99,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "trackId": 6842211442,
+      "trackName": "Les opposés s’attirent… ou pas - L'intégrale",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Les intégrales des éditions Bookmark reviennent, découvrez la série Les opposés s'attirent... ou pas, de Lily Morton.</b><br /><b>Soit 3 tomes à découvrir.</b><br /><br /><b>Que se passe-t-il quand le provisoire devient définitif ?</b><br />Oz Gallagher n'est pas doué pour les relations. Sans emploi après une nouvelle aventure désastreuse et désireux de chasser son ennui, il décide de quitter Londres pour un travail provisoire dans la région sauvage des Cornouailles. Il est persuadé que gérer une immense propriété à la campagne sera plus facile que de naviguer dans les décombres de ses relations passées. Six mois là-bas apaiseront un peu sa soif d'aventure, lui permettant de revenir ensuite à Londres libre comme l'air, comme au jour de son départ.<br /><br />Cependant, lorsqu'il arrive là-bas, il découvre une maison sur le point de s'effondrer et un homme totalement différent de tous ceux qu'il a déjà rencontrés. Issu d’une très ancienne famille de comtes, Silas est l'incarnation vivante du devoir et du sacrifice. Deux choses qu'Oz n'a jamais désirées. Il est également chaleureux et drôle et il attire Oz comme un aimant. Oz compte sur leur grande différence d’origine pour éviter de tomber amoureux de Silas.<br /><br /><b>Mais que fera-t-il lorsqu'il réalisera que ces différences mêmes font partie de ce qui les attire l'un à l'autre ? Tomber amoureux suffira-t-il pour qu'il arrête enfin de bouger et se rende compte qu'il est enfin chez lui ?</b>",
+      "country": "FRA"
+    }
+  ]
+}

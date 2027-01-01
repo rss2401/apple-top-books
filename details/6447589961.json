@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        534494101
+      ],
+      "formattedPrice": "12,99 €",
+      "artistId": 534494101,
+      "artistName": "Anne Mette Hancock",
+      "trackName": "Teufelsinsel",
+      "trackId": 6447589961,
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b><b>Als ihr Podcast live geht, hört ein Mörder zu.<br /></b></b>Journalistin Heloise Kaldan interviewt ihren guten Freund Kommissar Erik Schäfer zum größten Fall seiner Karriere: die Jagd auf Dänemarks berüchtigten Serienkiller, den Maler Hans Verni, der die Leichen seiner Mordopfer kunstvoll drapierte. Am selben Abend erhält Heloise eine verstörende Sprachnachricht, die den Mord an einer jungen Frau verkündet. Der Modus Operandi weist auf Hans Verni, aber der sitzt seit Jahren im Gefängnis. Kommissar Schäfer übernimmt die Ermittlungen, doch wem verschweigt er dabei etwas? Da bekommt Heloise eine weitere Nachricht – der Absender ist ihr längst ganz nah.<br /><br /><b><b>Stark wie nie: Die sensationelle Crime-Reihe aus Dänemark</b></b><br /><br /><b><b>Der vierte Fall für die Investigativ-Journalistin und den Kommissar – noch persönlicher, härter und raffinierter.</b></b><br /><br /><b><b>»Die beste Crime-Serie, die ich dieses Jahr gelesen habe.« Harlan Coben</b><br /></b>",
+      "trackCensoredName": "Teufelsinsel",
+      "artistViewUrl": "https://books.apple.com/de/artist/anne-mette-hancock/534494101?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/teufelsinsel/id6447589961?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9f/33/20/9f332059-b3d5-9f75-8e2a-dcc3787a7d42/1039952021.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9f/33/20/9f332059-b3d5-9f75-8e2a-dcc3787a7d42/1039952021.jpg/100x100bb.jpg",
+      "price": 12.99,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

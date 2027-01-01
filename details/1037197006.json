@@ -2,10 +2,10 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "£5.99",
       "artistIds": [
         79595314
       ],
-      "price": 5.99,
       "artistId": 79595314,
       "artistName": "J.K. Rowling",
       "genres": [
@@ -24,9 +24,7 @@
         "Fantasy for Kids",
         "Fantasy for Young Adults"
       ],
-      "releaseDate": "2015-11-20T08:00:00Z",
-      "trackId": 1037197006,
-      "trackName": "Harry Potter and the Chamber of Secrets (Enhanced Edition)",
+      "price": 5.99,
       "genreIds": [
         "11113",
         "38",
@@ -43,17 +41,19 @@
         "11119",
         "11185"
       ],
+      "trackId": 1037197006,
+      "trackName": "Harry Potter and the Chamber of Secrets (Enhanced Edition)",
       "kind": "ebook",
       "currency": "GBP",
       "description": "<i>\"'There is a plot, Harry Potter. A plot to make most terrible things happen at Hogwarts School of Witchcraft and Wizardry this year.'\" </i><br /><br />Harry Potter's summer has included the worst birthday ever, doomy warnings from a house-elf called Dobby, and rescue from the Dursleys by his friend Ron Weasley in a magical flying car! Back at Hogwarts School of Witchcraft and Wizardry for his second year, Harry hears strange whispers echo through empty corridors - and then the attacks start. Students are found as though turned to stone... Dobby's sinister predictions seem to be coming true.<br /><br /><i>Having become classics of our time, the Harry Potter eBooks never fail to bring comfort and escapism. With their message of hope, belonging and the enduring power of truth and love, the story of the Boy Who Lived continues to delight generations of new readers.</i>",
-      "formattedPrice": "£5.99",
       "trackCensoredName": "Harry Potter and the Chamber of Secrets (Enhanced Edition)",
       "artistViewUrl": "https://books.apple.com/gb/artist/j-k-rowling/79595314?uo=4",
       "trackViewUrl": "https://books.apple.com/gb/book/harry-potter-and-the-chamber-of-secrets-enhanced-edition/id1037197006?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e3/0d/d2/e30dd298-d2bd-1395-89a2-939ed6732795/9781781105788.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e3/0d/d2/e30dd298-d2bd-1395-89a2-939ed6732795/9781781105788.jpg/100x100bb.jpg",
+      "releaseDate": "2015-11-20T08:00:00Z",
       "averageUserRating": 4.5,
-      "userRatingCount": 1339,
+      "userRatingCount": 1341,
       "country": "GBR"
     }
   ]

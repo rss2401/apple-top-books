@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2023824
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 2023824,
+      "artistName": "Arthur Conan Doyle",
+      "trackName": "The Sign of the Four",
+      "trackId": 395537209,
+      "releaseDate": "1930-01-01T08:00:00Z",
+      "genreIds": [
+        "10051",
+        "38",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "An Apple Books Classic edition.<br /><br />The methods of deduction that made Sherlock Holmes literature’s most beloved detective are at the heart of this exquisitely plotted mystery.<br /><br />A short time after the suspicious disappearance of her father, Mary Morstan began receiving strange gifts. Each year, someone sends her a priceless pearl in the mail with no name attached. This year, the pearl has arrived with a note inviting her to finally meet the unknown sender—and Holmes and Watson plan to attend the rendezvous.<br /><br />Before long, the pair uncover a chain of events involving betrayal, revenge, and secrets originating far away in British-controlled India. In a fascinating whodunit shaded by the expansion of the British Empire, Dr. Watson’s descriptions of Holmes’ brilliant mind in action are every bit as irresistible as the mystery itself.",
+      "trackCensoredName": "The Sign of the Four",
+      "artistViewUrl": "https://books.apple.com/de/artist/arthur-conan-doyle/2023824?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/the-sign-of-the-four/id395537209?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/db/7a/28/db7a283e-2c58-5fb1-a23a-9f82c92f5f2f/etext2097.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/db/7a/28/db7a283e-2c58-5fb1-a23a-9f82c92f5f2f/etext2097.png/100x100bb.jpg",
+      "price": 0,
+      "genres": [
+        "Historische Krimis",
+        "Bücher",
+        "Krimis und Thriller"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 58,
+      "country": "DEU"
+    }
+  ]
+}

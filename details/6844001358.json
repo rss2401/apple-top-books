@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        6844001385
+      ],
+      "price": 0,
+      "genres": [
+        "Historical Romance",
+        "Books",
+        "Romance"
+      ],
+      "artistId": 6844001385,
+      "artistName": "Cecily Valehurst",
+      "releaseDate": "2026-12-07T08:00:00Z",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Eliza Fenwick wants to save her school, not marry a duke. But when Gideon Harcourt offers her an unexpected marriage of convenience, she agrees on one condition: she must remain free to shape her own future.<br /><br />As their practical arrangement becomes a passionate romance, both must discover what it truly means to love without possession.<br /><br />A sensual Regency romance filled with tenderness, slow-burning desire, and a satisfying happily ever after.",
+      "trackCensoredName": "A Duke on Her Own Terms",
+      "artistViewUrl": "https://books.apple.com/us/artist/cecily-valehurst/6844001385?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/a-duke-on-her-own-terms/id6844001358?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9e/ef/42/9eef4222-d40b-bb92-275a-4bd2e728e82b/0004542401.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9e/ef/42/9eef4222-d40b-bb92-275a-4bd2e728e82b/0004542401.jpg/100x100bb.jpg",
+      "trackName": "A Duke on Her Own Terms",
+      "trackId": 6844001358,
+      "country": "USA"
+    }
+  ]
+}

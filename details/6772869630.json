@@ -2,16 +2,15 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "無料",
       "artistIds": [
         688275694,
         587344837
       ],
-      "trackCensoredName": "エルフ先生と呼ばないで! 1【電子限定おまけ付き】",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%A3%AE%E3%81%BF%E3%81%95%E3%81%8D-%E6%A6%8A%E4%B8%80%E9%83%8E/688275694?uo=4",
       "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%A8%E3%83%AB%E3%83%95%E5%85%88%E7%94%9F%E3%81%A8%E5%91%BC%E3%81%B0%E3%81%AA%E3%81%84%E3%81%A7-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6772869630?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/fa/00/8bfa00ca-a974-f722-df68-82f63a2612ea/20427_130960137_001_001_artwork_20260525113419.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/fa/00/8bfa00ca-a974-f722-df68-82f63a2612ea/20427_130960137_001_001_artwork_20260525113419.jpg/100x100bb.jpg",
+      "trackCensoredName": "エルフ先生と呼ばないで! 1【電子限定おまけ付き】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%A3%AE%E3%81%BF%E3%81%95%E3%81%8D-%E6%A6%8A%E4%B8%80%E9%83%8E/688275694?uo=4",
       "artistId": 688275694,
       "artistName": "森みさき & 榊一郎",
       "genres": [
@@ -23,6 +22,8 @@
       ],
       "price": 0,
       "releaseDate": "2026-05-28T07:00:00Z",
+      "trackId": 6772869630,
+      "trackName": "エルフ先生と呼ばないで! 1【電子限定おまけ付き】",
       "genreIds": [
         "50000074",
         "38",
@@ -30,11 +31,10 @@
         "10016",
         "10015"
       ],
-      "trackId": 6772869630,
-      "trackName": "エルフ先生と呼ばないで! 1【電子限定おまけ付き】",
       "kind": "ebook",
       "currency": "JPY",
       "description": "『新登美高校の残念美形』こと森之宮一樹は『エルフ愛』が過ぎるあまりに<br/>\nただの変態として周囲に認知されていた。<br/>\nそんな彼が在籍するクラスにある日、<br/>\nどう見てもエルフにしか見えない女の子・エディットが<br/>\n担任の先生として赴任してきて、クラスは阿鼻叫喚の地獄絵図になる<br/>\n<br/>\n――かと思いきや、<br/>\n「私はエルフじゃありません!ルッキズムはダメです!断固拒否!」とエディットが訴え、<br/>\n一樹は一樹で、「先生はエルフじゃない!むしろ冒涜的な存在だ!」と罵倒し、<br/>\nクラス一同の困惑をよそになぜか二人は意気投合する。<br/>\n<br/>\nしかし、意見が合致したかと思ったのも束の間、エルフ狂信者の一樹が<br/>\n『安心してください!俺が貴方を立派なエルフに育ててせます!』<br/>\nと本人の意思を無視した宣言をし出して……。<br/>\n<br/>\n差別、偏見、先入観。人が嫌がることは悪として、全て調和に溶け込ませようとする昨今。<br/>\nだからこそ、どんなに否定されてもめ彼は叫ぶ。<br/>\n<br/>\n<br/>\n仲間外れを恐れるな。アナタらしさを否定するな。<br/>\nエルフの耳のように尖った人生を送ればいい。<br/>\nアナタが自分を愛せないのなら、代わりに俺が貴方の全てを愛すから――!!<br/>\n<br/>\n<br/>\nエルフ狂信者が無意識エルフを導く、少し回り道で不器用な、自己肯定と運命の愛の物語――。",
+      "formattedPrice": "無料",
       "country": "JPN"
     }
   ]

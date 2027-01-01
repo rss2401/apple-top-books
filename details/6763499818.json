@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        967678756
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 967678756,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "artistName": "Valentina Morelli",
+      "genreIds": [
+        "11259",
+        "38",
+        "9032",
+        "9031",
+        "10041",
+        "10055"
+      ],
+      "trackId": 6763499818,
+      "trackName": "Kloster, Mord und Dolce Vita - Heiße Quellen, kalter Mord",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Isabellas und Matteos Ausflug in die neuen Thermalquellen endet tödlich: Ein Mann wird leblos in einem Becken aufgefunden. War es ein Unfall - oder steckt mehr dahinter? Schnell zeigt sich, dass das Opfer in dunkle Geschäfte verstrickt war. Matteo und Isabella ermitteln und entdecken ein tödliches Geheimnis, das mit Wellness und Entspannung so gar nichts zu tun hat ...<br /><br />Über die Serie:<br /><br />Benvenuto a Santa Caterina! In dem malerischen Toskana-Dorf lebt, arbeitet und betet Schwester Isabella. Die neugierige Nonne hat es sich zum Lebensziel gemacht, den Menschen zu helfen. Und wie ginge das besser als mit dem Aufklären von Verbrechen?<br /><br />Der junge Carabiniere Matteo ist froh über ihre Hilfe - meistens. Denn eines weiß der einzige Polizist von Santa Caterina: Schwester Isabella hat ihren eigenen Kopf!<br /><br />Mit Witz, Charme und dem Blick fürs Menschliche ermitteln Isabella und Matteo in der Toskana. Klar, dass dabei auch die italienische Lebenskunst nicht zu kurz kommen darf!<br /><br />Kloster, Mord und Dolce Vita - eine Krimi-Serie wie ein Urlaub in der Toskana!<br /><br />eBooks von beTHRILLED - mörderisch gute Unterhaltung!",
+      "trackCensoredName": "Kloster, Mord und Dolce Vita - Heiße Quellen, kalter Mord",
+      "artistViewUrl": "https://books.apple.com/de/artist/valentina-morelli/967678756?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/kloster-mord-und-dolce-vita-hei%C3%9Fe-quellen-kalter-mord/id6763499818?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9c/d6/54/9cd65497-6f11-3b79-2447-46e9d009bac2/9783751792318.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9c/d6/54/9cd65497-6f11-3b79-2447-46e9d009bac2/9783751792318.jpg/100x100bb.jpg",
+      "genres": [
+        "Cosy Crime",
+        "Bücher",
+        "Krimis und Thriller",
+        "Belletristik und Literatur",
+        "Religiöse Belletristik",
+        "Weibliche Spürnasen"
+      ],
+      "price": 4.99,
+      "country": "DEU"
+    }
+  ]
+}

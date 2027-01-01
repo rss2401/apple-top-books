@@ -2,34 +2,34 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "6,99 €",
+      "artistViewUrl": "https://books.apple.com/de/artist/harry-whittaker/1382622193?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/69/9c/56699c07-287d-b31c-2323-564ce889dfba/9783641349936.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/69/9c/56699c07-287d-b31c-2323-564ce889dfba/9783641349936.jpg/100x100bb.jpg",
+      "trackCensoredName": "Orlandos Vermächtnis",
+      "trackViewUrl": "https://books.apple.com/de/book/orlandos-verm%C3%A4chtnis/id6762261564?uo=4",
       "artistIds": [
         1382622193
       ],
-      "trackCensoredName": "Orlandos Vermächtnis",
-      "artistViewUrl": "https://books.apple.com/de/artist/harry-whittaker/1382622193?uo=4",
-      "trackViewUrl": "https://books.apple.com/de/book/orlandos-verm%C3%A4chtnis/id6762261564?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/69/9c/56699c07-287d-b31c-2323-564ce889dfba/9783641349936.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/69/9c/56699c07-287d-b31c-2323-564ce889dfba/9783641349936.jpg/100x100bb.jpg",
       "genres": [
         "Belletristik und Literatur",
         "Bücher"
       ],
       "artistId": 1382622193,
       "artistName": "Harry Whittaker",
-      "releaseDate": "2026-12-01T08:00:00Z",
-      "trackId": 6762261564,
       "trackName": "Orlandos Vermächtnis",
+      "trackId": 6762261564,
       "kind": "ebook",
       "currency": "EUR",
       "description": "<b>Eine abenteuerliche Suche nach der Wahrheit und eine Liebeserklärung an die Magie von Büchern</b><br /><br />Orlando Forbes und Star d'Aplièse sind alte Freunde und führen gemeinsam eine Buchhandlung in Kent. An einem verschneiten Winterabend taucht ein mysteriöser Unbekannter auf und bittet sie, eines der raren Exemplare der Erstauflage von Charles Dickens \"Weihnachtsgeschichte\" ausfindig zu machen. Wenig später entdeckt Orlando ein Päckchen im Briefkasten – es enthält das Buch eines vergessenen Autors, einen alten Brief, der an ein Pfarrhaus adressiert ist, und einen Schlüssel. Orlando und Star sind wie elektrisiert und reisen in das malerische Harrow im Westen Londons, wo sie dem Besitzer des Pfarrhauses begegnen. Und stoßen dort zu ihrer Verblüffung auf die Spur von Eliza Wetherill, einer geheimnisvollen jungen Schriftstellerin aus den 1840er Jahren. Die beiden begeben sich auf die Suche nach der Wahrheit über Eliza – eine Suche, die unversehens zum Spiegel von Orlandos eigener Geschichte wird …",
+      "formattedPrice": "21,99 €",
       "genreIds": [
         "9031",
         "38"
       ],
-      "price": 6.99,
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "price": 21.99,
       "averageUserRating": 5,
-      "userRatingCount": 28,
+      "userRatingCount": 33,
       "country": "DEU"
     }
   ]

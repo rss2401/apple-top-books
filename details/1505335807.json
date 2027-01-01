@@ -1,0 +1,75 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        308752102
+      ],
+      "price": 0,
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance",
+        "Romantic Suspense"
+      ],
+      "artistId": 308752102,
+      "artistName": "Morgan James",
+      "releaseDate": "2019-10-10T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<i><b>Don't miss Blake and Victoria's story, a steamy opposites attract romantic suspense from USA Today bestselling author Morgan James.&#xa0;</b></i><br /><br />Ten years ago, Victoria escaped a nightmare.<br /><br />Abducted by a sadistic killer and forced to watch her best friend die, she survived by doing the impossible—outsmarting the man hunting her. She disappeared without a trace, buried her past beneath a new identity, and spent the last decade believing distance could keep her safe.<br /><br />She was wrong.<br /><br />A late-night phone call shatters the life she's worked so hard to build. He's found her. And when another young woman is murdered, Victoria realizes the killer she escaped has never stopped hunting her.<br /><br />With nowhere left to turn, she finds herself relying on bodyguard Blake Lawson—the one man she never expected to trust with her life... or her heart. As the hunt for a killer grows more desperate, the line between protection and something far more personal begins to blur.&#xa0;<br /><br />But every step toward the truth puts Victoria in greater danger. Because this killer doesn't just want revenge...<br /><br />This time, he won't let Victoria escape alive.<br /><br /><i>*The Devil You Know&#xa0;is the second standalone in the Quentin Security Series. There are no cliffhangers, no cheating, and each book ends with a happily-ever-after!</i><br /><br />#1&#xa0;Twisted Devil – Jason and Chloe<br />#2&#xa0;The Devil You Know – Blake and Victoria<br />#3&#xa0;Devil in the Details – Xander and Lydia<br />#4&#xa0;Devil in Disguise – Gavin and Kate<br />#5&#xa0;Heart of a Devil – Vince and Jana<br />#6&#xa0;Tempting the Devil – Clay and Abby<br />#7&#xa0;Devilish Intent – Con and Grace",
+      "trackCensoredName": "The Devil You Know",
+      "artistViewUrl": "https://books.apple.com/us/artist/morgan-james/308752102?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-devil-you-know/id1505335807?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/ec/65/60ec65f9-4822-ed93-b183-1162b5cad02d/0000541720.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/ec/65/60ec65f9-4822-ed93-b183-1162b5cad02d/0000541720.jpg/100x100bb.jpg",
+      "trackName": "The Devil You Know",
+      "trackId": 1505335807,
+      "averageUserRating": 4,
+      "userRatingCount": 312,
+      "country": "USA"
+    },
+    {
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/ec/65/60ec65f9-4822-ed93-b183-1162b5cad02d/0000541720.jpg/100x100bb.jpg",
+      "artistIds": [
+        308752102
+      ],
+      "artistId": 308752102,
+      "artistName": "Morgan James",
+      "price": 0,
+      "releaseDate": "2019-10-10T07:00:00Z",
+      "trackId": 1505335807,
+      "trackName": "The Devil You Know",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<i><b>Don't miss Blake and Victoria's story, a steamy opposites attract romantic suspense from USA Today bestselling author Morgan James.&#xa0;</b></i><br /><br />Ten years ago, Victoria escaped a nightmare.<br /><br />Abducted by a sadistic killer and forced to watch her best friend die, she survived by doing the impossible—outsmarting the man hunting her. She disappeared without a trace, buried her past beneath a new identity, and spent the last decade believing distance could keep her safe.<br /><br />She was wrong.<br /><br />A late-night phone call shatters the life she's worked so hard to build. He's found her. And when another young woman is murdered, Victoria realizes the killer she escaped has never stopped hunting her.<br /><br />With nowhere left to turn, she finds herself relying on bodyguard Blake Lawson—the one man she never expected to trust with her life... or her heart. As the hunt for a killer grows more desperate, the line between protection and something far more personal begins to blur.&#xa0;<br /><br />But every step toward the truth puts Victoria in greater danger. Because this killer doesn't just want revenge...<br /><br />This time, he won't let Victoria escape alive.<br /><br /><i>*The Devil You Know&#xa0;is the second standalone in the Quentin Security Series. There are no cliffhangers, no cheating, and each book ends with a happily-ever-after!</i><br /><br />#1&#xa0;Twisted Devil – Jason and Chloe<br />#2&#xa0;The Devil You Know – Blake and Victoria<br />#3&#xa0;Devil in the Details – Xander and Lydia<br />#4&#xa0;Devil in Disguise – Gavin and Kate<br />#5&#xa0;Heart of a Devil – Vince and Jana<br />#6&#xa0;Tempting the Devil – Clay and Abby<br />#7&#xa0;Devilish Intent – Con and Grace",
+      "trackCensoredName": "The Devil You Know",
+      "artistViewUrl": "https://books.apple.com/gb/artist/morgan-james/308752102?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-devil-you-know/id1505335807?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/ec/65/60ec65f9-4822-ed93-b183-1162b5cad02d/0000541720.jpg/60x60bb.jpg",
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance",
+        "Romantic Suspense"
+      ],
+      "formattedPrice": "Free",
+      "averageUserRating": 4,
+      "userRatingCount": 56,
+      "country": "GBR"
+    }
+  ]
+}

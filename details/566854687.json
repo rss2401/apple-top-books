@@ -38,14 +38,14 @@
       "artistIds": [
         121333054
       ],
-      "artistId": 121333054,
-      "artistName": "夏目漱石",
+      "price": 0,
       "genres": [
         "名作",
         "ブック",
         "小説／文学"
       ],
-      "price": 0,
+      "trackId": 566854687,
+      "trackName": "吾輩は猫である",
       "genreIds": [
         "10042",
         "38",
@@ -60,8 +60,8 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E5%90%BE%E8%BC%A9%E3%81%AF%E7%8C%AB%E3%81%A7%E3%81%82%E3%82%8B/id566854687?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/3f/e3/13/3fe3135b-6749-c785-3bf6-f853160d08be/0000000000789.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/3f/e3/13/3fe3135b-6749-c785-3bf6-f853160d08be/0000000000789.jpg/100x100bb.jpg",
-      "trackName": "吾輩は猫である",
-      "trackId": 566854687,
+      "artistId": 121333054,
+      "artistName": "夏目漱石",
       "averageUserRating": 3.5,
       "userRatingCount": 1250,
       "country": "JPN"

@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        273477616
+      ],
+      "artistId": 273477616,
+      "artistName": "Brandon Sanderson",
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Epic Fantasy",
+        "Historical Fantasy"
+      ],
+      "price": 0.99,
+      "formattedPrice": "£0.99",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11002",
+        "11003"
+      ],
+      "trackId": 375136180,
+      "trackName": "Mistborn",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b> THE INTERNATIONAL PHENOMENON BEHIND THE COSMERE </b><br /><br /> ****<br /><br /><b> What if the Dark Lord won?</b><br /><br /> A thousand years ago evil came to the land and has ruled with an iron hand ever since. The sun shines fitfully under clouds of ash that float down endlessly from the constant eruption of volcanoes. A dark lord rules through the aristocratic families and ordinary folk are condemned to lives in servitude, sold as goods, labouring in the ash fields.<br /><br /> But now a troublemaker has arrived and there is rumour of revolt. A revolt that depends on a criminal no-one can trust and a young girl who must master Allomancy - the magic that lies in all metals.<br /><br /> ****<br /><br /> <b>FANTASY DOESN'T GET BETTER THAN SANDERSON:</b><br /><br /> 'Highly recommend to anyone hungry for a good read'<br /> <b>ROBIN HOBB</b><br /><br /> 'Epic in every sense'<br /> <b><i>GUARDIAN</i></b><br /><br /> 'Sanderson is the most immersive fantasy writer I've ever encountered'<br /> <b>BEN AARONOVITCH</b><br /><br /> 'All the explosive action any adventure fan could want'<br /> <b><i>LOCUS</i></b>",
+      "artistViewUrl": "https://books.apple.com/gb/artist/brandon-sanderson/273477616?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1b/25/e6/1b25e66b-97bf-10e5-fe17-ff4199d792fb/9780575097742.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1b/25/e6/1b25e66b-97bf-10e5-fe17-ff4199d792fb/9780575097742.jpg/100x100bb.jpg",
+      "trackCensoredName": "Mistborn",
+      "trackViewUrl": "https://books.apple.com/gb/book/mistborn/id375136180?uo=4",
+      "releaseDate": "2010-03-30T07:00:00Z",
+      "averageUserRating": 4.5,
+      "userRatingCount": 550,
+      "country": "GBR"
+    }
+  ]
+}

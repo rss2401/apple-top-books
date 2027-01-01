@@ -2,12 +2,10 @@
   "resultCount": 2,
   "results": [
     {
-      "formattedPrice": "Free",
       "artistIds": [
         1590316090
       ],
-      "artistId": 1590316090,
-      "artistName": "Alexis Winter",
+      "formattedPrice": "Free",
       "genres": [
         "Contemporary Romance",
         "Books",
@@ -16,8 +14,6 @@
         "Romantic Suspense",
         "Military Romance"
       ],
-      "price": 0,
-      "releaseDate": "2025-07-28T07:00:00Z",
       "genreIds": [
         "10057",
         "38",
@@ -26,8 +22,9 @@
         "10061",
         "11233"
       ],
-      "trackId": 6749279775,
-      "trackName": "The Protector",
+      "artistName": "Alexis Winter",
+      "artistId": 1590316090,
+      "releaseDate": "2025-07-28T07:00:00Z",
       "kind": "ebook",
       "currency": "USD",
       "description": "<b>I've been to hell and back during my time in the Special Forces.</b><br /><br /><b>But only one woman has brought me to my knees, and I was just hired to protect her.</b><br /><br />Billionaire heiress Blaire Hanson.<br /><br />A bottle blonde, walking pilates ad with perfect skin, a designer wardrobe and a fierce desire to prove herself.&#xa0;<br /><br />Not to mention, my little sister's best friend.<br /><br />She and I got off on the wrong foot the first time we met, and the day after…we both woke up on the wrong side of the bed—her bed.<br /><br />But now that she's my client, those days are behind us. No matter how much my body aches to remember her.&#xa0;<br /><br />I thought babysitting the princess was going to be the hardest part of this job, until her father is taken hostage leaving her to take control of the company and my security firm to negotiate with the kidnappers.<br /><br />There's one problem—in order to gain control of the board and the finances, she has to be married.&#xa0;<br /><br />With time running out and her father's life and legacy on the line I step up—to the altar.<br /><br />But the moment I start to see hope in her eyes, I'm reminded that in this game, falling in love with your client can end in a deadly tragedy.<br /><br />Something I learned the hard way.<br /><br />At the end of the day only one thing is going to keep her alive—reminding myself that she is just a job.&#xa0;<br /><br />Not happily ever after.<br /><br /><b>She might have control over my body, but she'll never have my heart.</b>",
@@ -36,20 +33,14 @@
       "trackViewUrl": "https://books.apple.com/us/book/the-protector/id6749279775?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/29/c5/c229c56c-cd84-fc50-664c-cfd1ab470696/0001071959.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/29/c5/c229c56c-cd84-fc50-664c-cfd1ab470696/0001071959.jpg/100x100bb.jpg",
+      "price": 0,
+      "trackName": "The Protector",
+      "trackId": 6749279775,
       "averageUserRating": 4,
-      "userRatingCount": 39,
+      "userRatingCount": 72,
       "country": "USA"
     },
     {
-      "trackCensoredName": "The Protector",
-      "artistViewUrl": "https://books.apple.com/gb/artist/alexis-winter/1590316090?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/the-protector/id6749279775?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/29/c5/c229c56c-cd84-fc50-664c-cfd1ab470696/0001071959.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/29/c5/c229c56c-cd84-fc50-664c-cfd1ab470696/0001071959.jpg/100x100bb.jpg",
-      "artistIds": [
-        1590316090
-      ],
-      "formattedPrice": "Free",
       "genres": [
         "Contemporary Romance",
         "Books",
@@ -60,6 +51,8 @@
       ],
       "artistId": 1590316090,
       "artistName": "Alexis Winter",
+      "trackId": 6749279775,
+      "trackName": "The Protector",
       "releaseDate": "2025-07-28T07:00:00Z",
       "genreIds": [
         "10057",
@@ -72,9 +65,18 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "<b>I've been to hell and back during my time in the Special Forces.</b><br /><br /><b>But only one woman has brought me to my knees, and I was just hired to protect her.</b><br /><br />Billionaire heiress Blaire Hanson.<br /><br />A bottle blonde, walking pilates ad with perfect skin, a designer wardrobe and a fierce desire to prove herself.&#xa0;<br /><br />Not to mention, my little sister's best friend.<br /><br />She and I got off on the wrong foot the first time we met, and the day after…we both woke up on the wrong side of the bed—her bed.<br /><br />But now that she's my client, those days are behind us. No matter how much my body aches to remember her.&#xa0;<br /><br />I thought babysitting the princess was going to be the hardest part of this job, until her father is taken hostage leaving her to take control of the company and my security firm to negotiate with the kidnappers.<br /><br />There's one problem—in order to gain control of the board and the finances, she has to be married.&#xa0;<br /><br />With time running out and her father's life and legacy on the line I step up—to the altar.<br /><br />But the moment I start to see hope in her eyes, I'm reminded that in this game, falling in love with your client can end in a deadly tragedy.<br /><br />Something I learned the hard way.<br /><br />At the end of the day only one thing is going to keep her alive—reminding myself that she is just a job.&#xa0;<br /><br />Not happily ever after.<br /><br /><b>She might have control over my body, but she'll never have my heart.</b>",
-      "trackId": 6749279775,
-      "trackName": "The Protector",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/29/c5/c229c56c-cd84-fc50-664c-cfd1ab470696/0001071959.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/29/c5/c229c56c-cd84-fc50-664c-cfd1ab470696/0001071959.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/gb/artist/alexis-winter/1590316090?uo=4",
+      "trackCensoredName": "The Protector",
+      "formattedPrice": "Free",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-protector/id6749279775?uo=4",
       "price": 0,
+      "artistIds": [
+        1590316090
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 8,
       "country": "GBR"
     }
   ]

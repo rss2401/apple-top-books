@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        6822860906
+      ],
+      "genres": [
+        "ヒューマンドラマ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "ミステリー",
+        "学園",
+        "青年"
+      ],
+      "artistId": 6822860906,
+      "artistName": "山川杏",
+      "price": 0,
+      "releaseDate": "2026-11-27T08:00:00Z",
+      "genreIds": [
+        "11052",
+        "38",
+        "9026",
+        "10016",
+        "50000081",
+        "11051",
+        "11338"
+      ],
+      "trackId": 6822869066,
+      "trackName": "復讐マネージャー 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "中学時代、能力だけでなくフェアプレーでも野球部にて注目を集めていた佐野翔真は、高校に進学してから先輩の谷本壮介から過酷ないじめを受けていた。壮介はアメリカ行きも囁かれる今や高校野球界で最も注目を受ける選手だが、その裏の顔は、女性をモノ扱いし自分より目立つ可能性のある人間は徹底的に叩き潰すという、異常者だった。そんな中、「スポーツは聖域」だとうっとり微笑む白井環が転校してきて、野球部のマネージャーとなる。壮介が翔真に「取り返しのつかない悲劇」をもたらしたその日、瞳に狂気を宿した環は壮介らを「聖域」から退場させるため動き出す――。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%B1%B1%E5%B7%9D%E6%9D%8F/6822860906?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%BE%A9%E8%AE%90%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC-1/id6822869066?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dc/29/88/dc2988aa-5631-845b-2d2a-7f5c11b0d491/BT000247781900100101900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dc/29/88/dc2988aa-5631-845b-2d2a-7f5c11b0d491/BT000247781900100101900209.jpg/100x100bb.jpg",
+      "trackCensoredName": "復讐マネージャー 1",
+      "country": "JPN"
+    }
+  ]
+}

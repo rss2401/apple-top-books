@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        301302055
+      ],
+      "price": 0,
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance"
+      ],
+      "artistId": 301302055,
+      "artistName": "Lisa Renee Jones",
+      "releaseDate": "2017-10-17T07:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "DIRTY, RICH ONE NIGHT STAND.\nThat's all it was supposed to be. Her. Him. Pleasure. And then a fast goodbye. He's a stranger. And yet, he's not. She knows him even though he doesn't know her.\n\nHe's the powerful attorney, now world-renowned after coming off the trial of a century which was publicized across the country. And I'm one of the reporters that sat in his courtroom.\n\nI watched him, studied him, got to know him from afar which isn't hard since I know his exact brand of confidence, arrogance, and wealth.\n\nI know his type. I've dated his type. Which is why when I happen to come face to face with him, when sparks fly and heat simmers between us, I know what happens if I say \"yes\" to Reese Summer.\n\nI know he'll taste like sin and sex, even before he kisses me.\n\nI know he'll feel like pleasure and passion, even before he touches me.\n\nI know he'll demand more than I wants to give, and yet, because I dare to give myself to him, the result will be deliciously hot.\n\nI know that I will not leave his bed without being utterly, completely sated.\n\nAnd I know that I will leave the next morning anyway.\n\nAnd so, I do.\n\nAnd so, he follows.\n\nAnd as the chase begins my question becomes: Is Reese Summer THE one or is he really just a dirty, arrogant lie that should have stayed a one night stand?",
+      "trackCensoredName": "Dirty Rich One Night Stand",
+      "artistViewUrl": "https://books.apple.com/us/artist/lisa-renee-jones/301302055?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/dirty-rich-one-night-stand/id1372923333?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6a/2f/34/6a2f34bd-3d0a-7e67-aee9-7ea9bbe69fb1/29b8d0f4-5122-4edb-8eb5-60450daa8888_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6a/2f/34/6a2f34bd-3d0a-7e67-aee9-7ea9bbe69fb1/29b8d0f4-5122-4edb-8eb5-60450daa8888_cover_image.jpg/100x100bb.jpg",
+      "trackName": "Dirty Rich One Night Stand",
+      "trackId": 1372923333,
+      "averageUserRating": 4.5,
+      "userRatingCount": 2210,
+      "country": "USA"
+    },
+    {
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6a/2f/34/6a2f34bd-3d0a-7e67-aee9-7ea9bbe69fb1/29b8d0f4-5122-4edb-8eb5-60450daa8888_cover_image.jpg/100x100bb.jpg",
+      "artistIds": [
+        301302055
+      ],
+      "artistId": 301302055,
+      "artistName": "Lisa Renee Jones",
+      "price": 0,
+      "releaseDate": "2017-10-17T07:00:00Z",
+      "trackId": 1372923333,
+      "trackName": "Dirty Rich One Night Stand",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "DIRTY, RICH ONE NIGHT STAND.\nThat's all it was supposed to be. Her. Him. Pleasure. And then a fast goodbye. He's a stranger. And yet, he's not. She knows him even though he doesn't know her.\n\nHe's the powerful attorney, now world-renowned after coming off the trial of a century which was publicized across the country. And I'm one of the reporters that sat in his courtroom.\n\nI watched him, studied him, got to know him from afar which isn't hard since I know his exact brand of confidence, arrogance, and wealth.\n\nI know his type. I've dated his type. Which is why when I happen to come face to face with him, when sparks fly and heat simmers between us, I know what happens if I say \"yes\" to Reese Summer.\n\nI know he'll taste like sin and sex, even before he kisses me.\n\nI know he'll feel like pleasure and passion, even before he touches me.\n\nI know he'll demand more than I wants to give, and yet, because I dare to give myself to him, the result will be deliciously hot.\n\nI know that I will not leave his bed without being utterly, completely sated.\n\nAnd I know that I will leave the next morning anyway.\n\nAnd so, I do.\n\nAnd so, he follows.\n\nAnd as the chase begins my question becomes: Is Reese Summer THE one or is he really just a dirty, arrogant lie that should have stayed a one night stand?",
+      "trackCensoredName": "Dirty Rich One Night Stand",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lisa-renee-jones/301302055?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/dirty-rich-one-night-stand/id1372923333?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6a/2f/34/6a2f34bd-3d0a-7e67-aee9-7ea9bbe69fb1/29b8d0f4-5122-4edb-8eb5-60450daa8888_cover_image.jpg/60x60bb.jpg",
+      "genres": [
+        "Contemporary Romance",
+        "Books",
+        "Romance"
+      ],
+      "formattedPrice": "Free",
+      "averageUserRating": 4.5,
+      "userRatingCount": 452,
+      "country": "GBR"
+    }
+  ]
+}

@@ -2,12 +2,18 @@
   "resultCount": 1,
   "results": [
     {
+      "trackCensoredName": "ミリモス・サーガ-末弟王子の転生戦記 (14)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E4%B8%AD%E6%96%87%E5%AD%97-%E5%A5%A5%E8%8B%B1%E6%A8%B9-%E5%B2%A9%E5%B4%8E%E7%BE%8E%E5%A5%88%E5%AD%90/1012808631?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%83%9F%E3%83%AA%E3%83%A2%E3%82%B9-%E3%82%B5%E3%83%BC%E3%82%AC-%E6%9C%AB%E5%BC%9F%E7%8E%8B%E5%AD%90%E3%81%AE%E8%BB%A2%E7%94%9F%E6%88%A6%E8%A8%98-14/id6837177093?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/91/0f/24910f9d-812d-33c1-98ca-905a7cb09cfb/BT000093836001401401900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/91/0f/24910f9d-812d-33c1-98ca-905a7cb09cfb/BT000093836001401401900209.jpg/100x100bb.jpg",
       "artistIds": [
         1012808631,
         698805497,
         680468675
       ],
-      "price": 850,
+      "artistId": 1012808631,
+      "artistName": "中文字, 奥英樹 & 岩崎美奈子",
       "genres": [
         "ファンタジー",
         "ブック",
@@ -17,20 +23,10 @@
         "少年",
         "アクション"
       ],
-      "artistId": 1012808631,
-      "artistName": "中文字, 奥英樹 & 岩崎美奈子",
+      "price": 850,
       "releaseDate": "2026-12-27T08:00:00Z",
       "trackName": "ミリモス・サーガ-末弟王子の転生戦記 (14)",
       "trackId": 6837177093,
-      "kind": "ebook",
-      "currency": "JPY",
-      "description": "「魔導帝国は騎士国との戦争を始めます」<br />フンセロイアの知らせがノネッテ国に風雲急を告げる。<br /><br />突然の知らせに戸惑い、その真意をつかめずにいたミリモス。<br />仲間たちに助けを求めるものの、なかなか答えを見つけられない日々が続いていた。<br />そんな中、意外な人物からもたらされたヒントをきっかけに、戦争の裏に隠された魔導帝国の企みに気づく!<br /><br />色欲におぼれ篭絡されたサルカジモ、フンセロイアとは別の執政官の存在、<br />全てがひとつの線に繋がった時、ミリモスはノネッテ本国に駆け出していたーー。<br />大人気! 異世界転生戦記、待望の14巻!!",
-      "trackCensoredName": "ミリモス・サーガ-末弟王子の転生戦記 (14)",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E4%B8%AD%E6%96%87%E5%AD%97-%E5%A5%A5%E8%8B%B1%E6%A8%B9-%E5%B2%A9%E5%B4%8E%E7%BE%8E%E5%A5%88%E5%AD%90/1012808631?uo=4",
-      "trackViewUrl": "https://books.apple.com/jp/book/%E3%83%9F%E3%83%AA%E3%83%A2%E3%82%B9-%E3%82%B5%E3%83%BC%E3%82%AC-%E6%9C%AB%E5%BC%9F%E7%8E%8B%E5%AD%90%E3%81%AE%E8%BB%A2%E7%94%9F%E6%88%A6%E8%A8%98-14/id6837177093?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/91/0f/24910f9d-812d-33c1-98ca-905a7cb09cfb/BT000093836001401401900209.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/91/0f/24910f9d-812d-33c1-98ca-905a7cb09cfb/BT000093836001401401900209.jpg/100x100bb.jpg",
-      "formattedPrice": "¥850",
       "genreIds": [
         "50000074",
         "38",
@@ -40,6 +36,12 @@
         "11337",
         "50000071"
       ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「魔導帝国は騎士国との戦争を始めます」<br />フンセロイアの知らせがノネッテ国に風雲急を告げる。<br /><br />突然の知らせに戸惑い、その真意をつかめずにいたミリモス。<br />仲間たちに助けを求めるものの、なかなか答えを見つけられない日々が続いていた。<br />そんな中、意外な人物からもたらされたヒントをきっかけに、戦争の裏に隠された魔導帝国の企みに気づく!<br /><br />色欲におぼれ篭絡されたサルカジモ、フンセロイアとは別の執政官の存在、<br />全てがひとつの線に繋がった時、ミリモスはノネッテ本国に駆け出していたーー。<br />大人気! 異世界転生戦記、待望の14巻!!",
+      "formattedPrice": "¥850",
+      "averageUserRating": 4.5,
+      "userRatingCount": 16,
       "country": "JPN"
     }
   ]

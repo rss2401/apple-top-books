@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        81480593
+      ],
+      "formattedPrice": "Gratuit",
+      "trackCensoredName": "Les 21 raccourcis clavier indispensables",
+      "artistViewUrl": "https://books.apple.com/fr/artist/michel-martin/81480593?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-21-raccourcis-clavier-indispensables/id6839270972?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f0/8d/ee/f08dee61-7462-ca39-fa57-56f43511d748/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f0/8d/ee/f08dee61-7462-ca39-fa57-56f43511d748/cover.jpg/100x100bb.jpg",
+      "artistId": 81480593,
+      "artistName": "Michel Martin",
+      "genres": [
+        "Logiciels",
+        "Livres",
+        "Informatique et Internet",
+        "Systèmes d’exploitation"
+      ],
+      "price": 0,
+      "releaseDate": "2026-11-25T08:00:00Z",
+      "genreIds": [
+        "10024",
+        "38",
+        "9027",
+        "10022"
+      ],
+      "trackId": 6839270972,
+      "trackName": "Les 21 raccourcis clavier indispensables",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "21 raccourcis. Zéro souris. Beaucoup de temps gagné.<br /><br />Vous connaissez déjà <i>Contrôle + C</i> et <i>Contrôle + V</i> ? Bravo, vous en connaissez déjà 2 sur 21.<br /><br />Dans ce manuel, vous allez apprendre les 19 autres, ceux qui changent vraiment la vie :<br /><br />- La bonne utilisation des touches bascules <i>Windows, Alt</i> et <i>Majuscule</i><br />- <b>Copier, coller, couper, annuler</b> en 1 seconde<br />- <b>Tout sélectionner, tout enregistrer, tout fermer</b> sans chercher<br />- <i>Aller sur le Web, changer de fenêtre, verrouiller votre ordinateur</i> en 2 touches<br /><br /><i>Pas</i> de théorie. Vous essayez, ça marche tout de suite.<br /><br />À la fin du livre, vous ne chercherez plus. Vous taperez.<br /><br /><i>Spécial débutants - Édition 2026 - Entièrement gratuite</i>",
+      "country": "FRA"
+    }
+  ]
+}

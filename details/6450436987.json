@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$2.99",
+      "artistIds": [
+        450550335
+      ],
+      "price": 2.99,
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "artistId": 450550335,
+      "artistName": "Percival Everett",
+      "releaseDate": "2024-03-19T07:00:00Z",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>PULITZER PRIZE WINNER • #1<i> NEW YORK TIMES</i> BESTSELLER • NATIONAL BOOK AWARD WINNER • A brilliant, action-packed reimagining of <i>Adventures of Huckleberry Finn</i>, both harrowing and darkly humorous, told from the enslaved Jim's point of view • In development as a feature film to be produced by Steven Spielberg <br /><br />KIRKUS PRIZE WINNER • NATIONAL BOOK CRITICS CIRCLE AWARD FINALIST • SHORTLISTED FOR THE BOOKER PRIZE • A Best Book of the Year: <i>The New York Times Book Review, LA Times, The New Yorker, The Atlantic, The Economist, TIME, </i>and more.<br /><br />\"Genius\"<i>—The Atlantic • </i>\"A masterpiece that will help redefine one of the classics of American literature, while also being a major achievement on its own.\"<i>—Chicago Tribune •</i> \"A provocative, enlightening literary work of art.\"<i>—The Boston Globe • </i>\"Everett’s most thrilling novel, but also his most soulful.\"<i>—The New York Times</i></b><br /><br />When Jim overhears that he is about to be sold to a man in New Orleans, separated from his wife and daughter forever, he runs away until he can formulate a plan. Meanwhile, Huck has faked his own death to escape his violent father. As all readers of American literature know, thus begins the dangerous and transcendent journey by raft down the Mississippi River toward the elusive and unreliable promise of the Free States and beyond. <br /><br />Brimming with the electrifying humor and lacerating observations that have made Everett a literary icon, this brilliant and tender novel radically illuminates Jim’s agency, intelligence, and compassion as never before. <i>James</i> is destined to be a major publishing event and a cornerstone of twenty-first century American literature.",
+      "trackCensoredName": "James (Pulitzer Prize Winner)",
+      "artistViewUrl": "https://books.apple.com/us/artist/percival-everett/450550335?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/james-pulitzer-prize-winner/id6450436987?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2c/76/c5/2c76c561-5a48-e42e-189b-e73b211b82f2/9780385550376.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2c/76/c5/2c76c561-5a48-e42e-189b-e73b211b82f2/9780385550376.d.jpg/100x100bb.jpg",
+      "trackName": "James (Pulitzer Prize Winner)",
+      "trackId": 6450436987,
+      "averageUserRating": 4.5,
+      "userRatingCount": 4291,
+      "country": "USA"
+    }
+  ]
+}

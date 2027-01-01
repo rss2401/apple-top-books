@@ -15,9 +15,8 @@
         "Historical Fiction"
       ],
       "price": 0.99,
-      "trackId": 6755410818,
       "trackName": "May We Feed the King",
-      "releaseDate": "2026-01-29T08:00:00Z",
+      "trackId": 6755410818,
       "genreIds": [
         "10049",
         "38",
@@ -32,8 +31,9 @@
       "trackViewUrl": "https://books.apple.com/gb/book/may-we-feed-the-king/id6755410818?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6a/75/10/6a7510d6-eceb-afcc-088f-25c26bf35e27/9781803513881.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6a/75/10/6a7510d6-eceb-afcc-088f-25c26bf35e27/9781803513881.jpg/100x100bb.jpg",
+      "releaseDate": "2026-01-29T08:00:00Z",
       "averageUserRating": 3.5,
-      "userRatingCount": 31,
+      "userRatingCount": 43,
       "country": "GBR"
     }
   ]

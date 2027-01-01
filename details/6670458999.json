@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "We Don't Talk About Carol",
+      "artistViewUrl": "https://books.apple.com/us/artist/kristen-l-berry/1766417081?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/we-dont-talk-about-carol/id6670458999?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/eb/c1/85ebc16f-8855-3a9e-7819-d164e4882087/9780593974445.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/eb/c1/85ebc16f-8855-3a9e-7819-d164e4882087/9780593974445.d.jpg/100x100bb.jpg",
+      "artistIds": [
+        1766417081
+      ],
+      "artistId": 1766417081,
+      "artistName": "Kristen L. Berry",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Black Literature",
+        "Mysteries & Thrillers"
+      ],
+      "price": 1.99,
+      "trackId": 6670458999,
+      "trackName": "We Don't Talk About Carol",
+      "genreIds": [
+        "9031",
+        "38",
+        "10040",
+        "9032"
+      ],
+      "releaseDate": "2025-06-03T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>NATIONAL BESTSELLER • A dedicated journalist unearths a generations-old family secret—and a connection to a string of missing girls that hits way too close to home—in this “nail-biting debut” (<i>Booklist</i>).<br /><br />“A well-written, emotionally wrenching tale.”—Associated Press</b><br /><br /><b>A <i>PUBLISHERS WEEKLY </i>BEST BOOK OF THE YEAR</b><br /><br />In the wake of her grandmother's passing, Sydney Singleton finds a hidden photograph of a little girl who looks more like Sydney than her own sister or mother. She soon discovers the mystery girl in the photograph is her aunt, Carol, who was one of six North Carolina Black girls to go missing in the 1960s. For the last several decades, not a soul has talked about Carol or what really happened to her. But now, with her grandmother gone and Sydney looking to start a family of her own, she is determined to unravel the truth behind her long-lost aunt’s disappearance, and the sinister silence that surrounds her.<br /><br />Unfortunately, this is familiar territory for Sydney: Years earlier, while she worked the crime beat as a journalist, her obsession with the case of another missing girl led to a psychotic break. And now, in the suffocating grip of fertility treatments and a marriage that's beginning to crumble, Sydney’s relentless pursuit for answers might just lead her down the same path of self-destruction. As she delves deeper into Carol's fate, her own troubled past reemerges, clawing its way to the surface with a vengeance. The web of secrets and lies entangling her family leaves Sydney questioning everything—her fixation on the missing girls, her future as a mom, and her trust in those she knows and loves.<br /><br />Delving into family, community, secrets, and motherhood, <i>We Don’t Talk About Carol</i> is a gripping and deeply emotional story about overcoming the rot at the roots of our family trees—and what we’ll do for those we love.",
+      "averageUserRating": 4.5,
+      "userRatingCount": 84,
+      "country": "USA"
+    }
+  ]
+}

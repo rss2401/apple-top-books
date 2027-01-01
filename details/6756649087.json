@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1036942240
+      ],
+      "artistId": 1036942240,
+      "artistName": "Christie Barlow",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Family Fiction & Literature",
+        "Romance",
+        "Holiday Romance",
+        "Romantic Comedies"
+      ],
+      "price": 2.99,
+      "formattedPrice": "£2.99",
+      "genreIds": [
+        "9031",
+        "38",
+        "11050",
+        "9003",
+        "11231",
+        "11042"
+      ],
+      "trackId": 6756649087,
+      "trackName": "Secrets at Teacup Cottage",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "The truth is in the tea leaves… <br /><br />Mabel Grey is no stranger to secrets. She has never told her daughter Nora who her father is. Nor has she betrayed any of those who visit the delightful Teacup Cottage – her beloved ceramic shop on Puffin Island where the windows are crooked, the kettle is always on, and visitors can’t help but share their confessions over a second cup of tea.<br /><br />Nora has always respected her mother’s privacy, but when the search to understand her past unveils shocking connections, she realises it’s time to demand a truth or two of her own. Because some secrets were made to be spilled…<br /><br />Readers have fallen in love with Secrets at Teacup Cottage:<br /><br />'The most wholesome, heartwarming, enchanting read … would highly recommend' ★★★★★<br /><br />'This whole series is my happy place and feels like coming home to a big warm hug' ★★★★★<br /><br />'As amazing as I expected it to be' ★★★★★<br /><br />'Christie's best book to date … this is THE series to read' ★★★★★<br /><br />'Filled with …the kind of warmth that makes you wish Teacup Cottage were a real place you could visit! ★★★★★<br /><br />'Christie Barlow never fails to capture the characters and bring them to life' ★★★★★<br /><br />'Christie draws you in and you never want to leave!'★★★★★<br /><br />'Absolutely gorgeous! Love the setting, love the characters … Highly recommended!' ★★★★★<br /><br />'They say books find you when you need them and I definitely needed this!' ★★★★★<br /><br />'Christie Barlow you've done it again … Brilliant!'★★★★★<br /><br />'Puffin Island has a community we all wish to be a part of. Can't wait for the next visit'★★★★★<br /><br />Reviews<br /><br />'Full of warmth, fun and feel-good factor' #1 Sunday Times Bestseller Katie Fforde<br /><br />About the author<br /><br />Christie Barlow is the number one international bestselling author of twenty-four romantic comedies including the iconic Love Heart Lane Series, A Postcard from Puffin Island and The Story Shop. She lives in a ramshackle cottage in a quaint village in the heart of Staffordshire with her two dogs. Christie loves to hear from her readers and you can get in touch via Twitter, Facebook and Instagram.<br /><br />Twitter – @ChristieJBarlow<br /><br />Facebook – Christie Barlow Author<br /><br />Instagram – christie_barlow",
+      "artistViewUrl": "https://books.apple.com/gb/artist/christie-barlow/1036942240?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/6c/a8/866ca828-f2fb-fb43-b3d4-d0a5d906c13b/9780008708122.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/6c/a8/866ca828-f2fb-fb43-b3d4-d0a5d906c13b/9780008708122.jpg/100x100bb.jpg",
+      "trackCensoredName": "Secrets at Teacup Cottage",
+      "trackViewUrl": "https://books.apple.com/gb/book/secrets-at-teacup-cottage/id6756649087?uo=4",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "country": "GBR"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1529285595
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1529285595,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "artistName": "Nadine Wilmschen",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "11040"
+      ],
+      "trackId": 6842029479,
+      "trackName": "Head Over Skates – Für immer vielleicht",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>#friends-to-lovers #sports-romance #golden-retriever-boyfriend</b><br /><br />Reed Hamilton ist so einiges: der attraktive Eishockey-Star seiner Universität, ein Frauenschwarm mit einer endlosen Reihe von One-Night-Stands – und Poppys bester Freund. Ein »Schreib mir, wenn du zuhause bist«-Freund, der sie mit einem Truck abholt, wenn sie mal wieder coole Möbel am Straßenrand findet und immer ihre Lieblingssnacks in der Küche hat. Doch Poppys größtes Geheimnis kennt er nicht: Sie hat schon lang ihr Herz an ihn verloren … Umso geschockter ist sie, als Reed wieder auf seinen Highschool-Schwarm Hailey trifft und plötzlich seine Playboy-Phase hinter sich lassen will. Ausgerechnet Poppy soll ihm dabei helfen. Kann sie ihre Gefühle ignorieren für Reeds Glück? Oder wird er ihr endgültig das Herz brechen?<br /><br /><b>So heiß, es bringt das Eis zum Schmelzen – Fans von »Off Campus« und »Heated Rivalry« werden begeistert sein! Dieses Buch erschien erstmals unter dem Titel »Paper Hearts«.</b>",
+      "trackCensoredName": "Head Over Skates – Für immer vielleicht",
+      "artistViewUrl": "https://books.apple.com/de/artist/nadine-wilmschen/1529285595?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/head-over-skates-f%C3%BCr-immer-vielleicht/id6842029479?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d3/54/7f/d3547f7c-31ce-d64b-c45a-749849708751/1069941795.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d3/54/7f/d3547f7c-31ce-d64b-c45a-749849708751/1069941795.jpg/100x100bb.jpg",
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "New Adult-Liebesromane"
+      ],
+      "price": 4.99,
+      "country": "DEU"
+    }
+  ]
+}

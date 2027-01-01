@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackViewUrl": "https://books.apple.com/de/book/dunkle-tide-und-kalter-k%C3%BCstenmord-ostfrieslandkrimi/id6851807179?uo=4",
+      "artistIds": [
+        6780923019
+      ],
+      "trackCensoredName": "Dunkle Tide und kalter Küstenmord: Ostfrieslandkrimi",
+      "artistId": 6780923019,
+      "artistName": "Jörn Slieter",
+      "releaseDate": "2026-12-24T08:00:00Z",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein tödlicher Pakt hinter dem Deich. Ein eisiger Nebel über der Leybucht. Und eine Wahrheit, die mit der Sturmflut ans Licht drängt.\n\n\n\nAn der rauen ostfriesischen Küste prallen Welten aufeinander: Der Düsseldorfer Investor Henrik von Berg will in der Westermarsch das gigantische Luxusresort Leybucht-Sanctuary errichten – und verspricht dem hochverschuldeten Gulfhof-Patriarchen Hinnerk Tammen damit die Rettung seines Lebenswerks.\n\n\n\nDoch der Wattführer Hauke Dirks warnt vor dem Bauprojekt auf instabilem Torfboden, das die Sicherheit der gesamten Deichlinie gefährdet. Als Hauke den Investor öffentlich zur Rede stellt, eskaliert der Streit – mitten hinein in die verbotene Liebe zwischen Hauke und Hinnerks Tochter Maren, die zwischen familiärer Pflicht und ihrem eigenen Herzen zerrieben wird.\n\n\n\nWenig später treibt Hinnerk Tammen im dichten Morgennebel tot in der eiskalten Schleusenkammer des Sperrwerks Leyhörn. Alle Beweise am Tatort deuten auf Hauke als Mörder hin. Während Maren verzweifelt um die Freiheit des Mannes kämpft, den sie liebt, übernimmt Hauptkommissar Eerke Hinrichs von der Kripo Aurich die Ermittlungen. Schnell wittert der erfahrene Küstenfahnder hinter den scheinbar eindeutigen Indizien ein eiskalt kalkuliertes Komplott. Doch draußen auf der Nordsee braut sich bereits eine schwere Herbststurmflut zusammen – und dem Täter ist jedes Mittel recht, um sein Geheimnis zu wahren.",
+      "artistViewUrl": "https://books.apple.com/de/artist/j%C3%B6rn-slieter/6780923019?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/01/bf/9801bf54-1c9b-a09e-0b47-a2186feb892e/9783757254698.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/01/bf/9801bf54-1c9b-a09e-0b47-a2186feb892e/9783757254698.jpg/100x100bb.jpg",
+      "formattedPrice": "Gratis",
+      "trackName": "Dunkle Tide und kalter Küstenmord: Ostfrieslandkrimi",
+      "trackId": 6851807179,
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "price": 0,
+      "country": "DEU"
+    }
+  ]
+}

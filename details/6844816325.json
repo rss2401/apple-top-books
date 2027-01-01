@@ -2,38 +2,40 @@
   "resultCount": 1,
   "results": [
     {
-      "trackCensoredName": "願ってもない追放後からのスローライフ? ～引退したはずが成り行きで美少女ギャルの師匠になったらなぜかめちゃくちゃ懐かれた～ 4",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%83%A4%E3%83%9F%E3%83%BC%E3%82%B4-%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%82%B9%E3%83%97%E3%83%BC%E3%83%B3-%E3%81%AA%E3%81%9F%E3%83%BC%E3%81%97%E3%82%83/1192713168?uo=4",
-      "trackViewUrl": "https://books.apple.com/jp/book/%E9%A1%98%E3%81%A3%E3%81%A6%E3%82%82%E3%81%AA%E3%81%84%E8%BF%BD%E6%94%BE%E5%BE%8C%E3%81%8B%E3%82%89%E3%81%AE%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95-%E5%BC%95%E9%80%80%E3%81%97%E3%81%9F%E3%81%AF%E3%81%9A%E3%81%8C%E6%88%90%E3%82%8A%E8%A1%8C%E3%81%8D%E3%81%A7%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%AE%E5%B8%AB%E5%8C%A0%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E3%81%AA%E3%81%9C%E3%81%8B%E3%82%81%E3%81%A1%E3%82%83%E3%81%8F%E3%81%A1%E3%82%83%E6%87%90%E3%81%8B%E3%82%8C%E3%81%9F/id6844816325?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/93/67/3f936749-5691-fd3f-85d2-3083b8d9e8f8/04972368A27320800000.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/93/67/3f936749-5691-fd3f-85d2-3083b8d9e8f8/04972368A27320800000.jpg/100x100bb.jpg",
-      "artistIds": [
-        1192713168,
-        1761152661,
-        1115555493
-      ],
-      "formattedPrice": "¥1,000",
+      "price": 1000,
+      "artistName": "ヤミーゴ, シュガースプーン。 & なたーしゃ",
       "genres": [
         "ファンタジー",
         "ブック",
         "マンガ／グラフィックノベル",
         "マンガ"
       ],
-      "artistId": 1192713168,
-      "artistName": "ヤミーゴ, シュガースプーン。 & なたーしゃ",
-      "price": 1000,
-      "trackId": 6844816325,
-      "trackName": "願ってもない追放後からのスローライフ? ～引退したはずが成り行きで美少女ギャルの師匠になったらなぜかめちゃくちゃ懐かれた～ 4",
+      "releaseDate": "2026-12-28T08:00:00Z",
       "genreIds": [
         "50000074",
         "38",
         "9026",
         "10016"
       ],
-      "releaseDate": "2026-12-28T08:00:00Z",
       "kind": "ebook",
       "currency": "JPY",
       "description": "元最強冒険者・春風黎人は、弟子の美少女ギャル・柊火蓮を家に残して旅行へ赴いた。<br/>\n伊勢を満喫していた黎人だったが、目の前で女子高生が崖から落ちて──!?<br/>\nとっさに彼女を助けた黎人は彼女が抱える「事情」を聞いて、手を差し伸べることを決意する。<br/>\n<br/>\n名古屋を舞台に、「二人目の弟子」との冒険が始まった──。",
+      "trackCensoredName": "願ってもない追放後からのスローライフ? ～引退したはずが成り行きで美少女ギャルの師匠になったらなぜかめちゃくちゃ懐かれた～ 4",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%83%A4%E3%83%9F%E3%83%BC%E3%82%B4-%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%82%B9%E3%83%97%E3%83%BC%E3%83%B3-%E3%81%AA%E3%81%9F%E3%83%BC%E3%81%97%E3%82%83/1192713168?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%A1%98%E3%81%A3%E3%81%A6%E3%82%82%E3%81%AA%E3%81%84%E8%BF%BD%E6%94%BE%E5%BE%8C%E3%81%8B%E3%82%89%E3%81%AE%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95-%E5%BC%95%E9%80%80%E3%81%97%E3%81%9F%E3%81%AF%E3%81%9A%E3%81%8C%E6%88%90%E3%82%8A%E8%A1%8C%E3%81%8D%E3%81%A7%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%AE%E5%B8%AB%E5%8C%A0%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E3%81%AA%E3%81%9C%E3%81%8B%E3%82%81%E3%81%A1%E3%82%83%E3%81%8F%E3%81%A1%E3%82%83%E6%87%90%E3%81%8B%E3%82%8C%E3%81%9F/id6844816325?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/93/67/3f936749-5691-fd3f-85d2-3083b8d9e8f8/04972368A27320800000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/93/67/3f936749-5691-fd3f-85d2-3083b8d9e8f8/04972368A27320800000.jpg/100x100bb.jpg",
+      "formattedPrice": "¥1,000",
+      "artistIds": [
+        1192713168,
+        1761152661,
+        1115555493
+      ],
+      "trackId": 6844816325,
+      "trackName": "願ってもない追放後からのスローライフ? ～引退したはずが成り行きで美少女ギャルの師匠になったらなぜかめちゃくちゃ懐かれた～ 4",
+      "artistId": 1192713168,
+      "averageUserRating": 5,
+      "userRatingCount": 6,
       "country": "JPN"
     }
   ]

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1051670829
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 1051670829,
+      "artistName": "Robert Gruber",
+      "trackName": "Dampfmoser und der Mord in der Krippenausstellung: Alpenkrimi: Kommissar Dampfmoser ermittelt 39",
+      "trackId": 6853869975,
+      "releaseDate": "2026-12-29T08:00:00Z",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Eiskalte Bescherung im Königlichen Schloss: Ein erschlagener Kunsthändler, ein jahrhundertealtes Familienerbstück – und Kommissar Dampfmoser auf leisen Filzpantoffeln.\n\n\n\nKlirrende minus neun Grad im verschneiten Berchtesgadener Land: Eigentlich will Kriminalhauptkommissar Ludwig Dampfmoser im Gasthof „Zum Bierdümpfl“ nur in Ruhe seine knusprige Advents-Gänsekeule und einen dunklen Weihnachtsbock genießen. Doch mit der „staaden Zeit“ ist es schlagartig vorbei, als kurz vor der feierlichen Eröffnung der historischen Krippenausstellung im Königlichen Schloss Berchtesgaden ein Mord geschieht: Der arrogante Münchner Kunstgutachter Tassilo Zeller liegt erschlagen hinter der großen barocken Hauptvitrine – direkt neben einem schweren Bildhauer-Klüpfel.\n\n\n\nFür den übereifrigen Kriminaldirektor Schrotz und seine neu gegründete „Soko Kripperl“ steht der Täter sofort fest: der stolze alte Krippenschnitzer Xaver Höllrigl, dessen zweihundertfünfzig Jahre alte Lindenholz-Madonna der Tote erst am Vortag öffentlich als wertlosen Kitsch verhöhnt hatte. Doch Dampfmoser und sein junger Kollege Roderich Berger trauen dem allzu bequemen Verdacht nicht. Zwischen einem ruinierten Antiquitätenhändler, einer kühlen Museums-Kuratorin mit dunklem Geheimnis und frischen Zirbenholz-Spänen an einer historischen Krippe stoßen die beiden Ermittler auf ein raffiniertes Netz aus Habgier, Kunstbetrug und Erpressung.\n\n\n\nWährend Dampfmoser am Tatort notgedrungen in übergroßen grauen Museums-Filzpantoffeln zu einschläfernder Barock-Harfenmusik über das spiegelglatte Parkett schlurft, läuft ihm die Zeit davon: Kann er am Stammtisch die entscheidenden Puzzleteile zusammensetzen, bevor ein Unschuldiger hinter Gittern landet?\n\n\n\nEin winterlicher, humorvoller Alpenkrimi voller bayerischem Lokalkolorit, herzhafter Wirtshausküche und klassischer Kombinationsgabe.",
+      "trackCensoredName": "Dampfmoser und der Mord in der Krippenausstellung: Alpenkrimi: Kommissar Dampfmoser ermittelt 39",
+      "artistViewUrl": "https://books.apple.com/de/artist/robert-gruber/1051670829?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/dampfmoser-und-der-mord-in-der-krippenausstellung-alpenkrimi/id6853869975?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/23/96/b22396f9-16d8-dd37-6196-6e28b30e1df0/9783757255053.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/23/96/b22396f9-16d8-dd37-6196-6e28b30e1df0/9783757255053.jpg/100x100bb.jpg",
+      "price": 0,
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

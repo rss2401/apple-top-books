@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Try",
+      "artistViewUrl": "https://books.apple.com/fr/artist/charlie-dark/3868565?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/try/id6808265322?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/76/5d/3b/765d3bf0-2ded-2948-b54e-45746b830f16/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/76/5d/3b/765d3bf0-2ded-2948-b54e-45746b830f16/cover.jpg/100x100bb.jpg",
+      "genres": [
+        "Romance LGBTQIA+",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 3868565,
+      "artistName": "Charlie Dark",
+      "price": 5.99,
+      "releaseDate": "2026-11-30T08:00:00Z",
+      "artistIds": [
+        3868565
+      ],
+      "trackId": 6808265322,
+      "trackName": "Try",
+      "genreIds": [
+        "11043",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Corey, joueur professionnel de rugby au sein des <i>Crusaders</i>, assiste au mariage de son capitaine et meilleur ami. Durant la soirée il tombe immédiatement sous le charme du séduisant photographe engagé pour l’événement : JJ. Une seconde suffit pour que tout bascule. L’attirance est immédiate, brûlante, impossible à ignorer. Avec quelques regards échangés, la température monte irrémédiablement entre eux. Bien décidé à profiter de cette opportunité, Corey fait le premier pas.<br /><br />Pour JJ, il n’y a pas à réfléchir, juste à savourer.<br /><br />Une nuit et ils s’autorisent tout.<br /><br />Sans noms. Sans promesses. Sans lendemain.<br /><br />Pour Corey, qui cherche à préserver sa bisexualité des médias afin de protéger sa carrière et sa tranquillité, cette nuit n’est censée être qu’une parenthèse. JJ, marqué par des relations toxiques, refuse de s’attacher à un homme qu’il ne reverra probablement jamais.<br /><br /><i>Seulement</i>...<br /><br />S’oublier semble impossible.<br /><br />Le destin les réunit lorsque les <i>Crusaders</i> engagent JJ pour réaliser leur nouvelle campagne photo. Propulsés à nouveau l’un vers l’autre, ils découvrent que le désir qui les consume n’a rien perdu de son intensité. Bien au contraire. Et quand Corey découvre que JJ est le petit frère de son capitaine, leur relation devient un secret encore plus délicieux.<br /> <br />Entre le rugbyman et le photographe, le match vient seulement de commencer et il promet d’être des plus sulfureux...",
+      "formattedPrice": "5,99 €",
+      "country": "FRA"
+    }
+  ]
+}

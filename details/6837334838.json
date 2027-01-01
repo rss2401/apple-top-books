@@ -1,0 +1,73 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        6800474551
+      ],
+      "price": 0,
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "releaseDate": "2026-11-19T08:00:00Z",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "EDEN<br /><br />I came to Milwaukee with two hundred and twelve dollars and one suitcase with a broken wheel.<br /><br />The job was simple. Live in a big brick house on the lake for a year. Look after a six year old girl who checks the weather every morning because ice took her mother. Stay out of her father's way.<br /><br />On my first morning I watched him walk into the lake at dawn and keep going. I ran in after him in my pyjamas to save his life.<br /><br />He wasn't drowning. He does it every day.<br /><br />He's my brother's teammate, my boss, and eleven years older than me. He looks at me like I'm the first warm thing he's touched in years.<br /><br />CALDER<br /><br />My daughter hasn't really laughed since she was three. The new nanny made her laugh on day one.<br /><br />I'm a widower playing my last season, and I have one rule left. Nothing gets close to my little girl that might leave her.<br /><br />The nanny is twenty-five, with ink on her hands and a laugh I can hear in my sleep. Her brother would kill me. My daughter already loves her.<br /><br />If this ends badly, my child loses another mother.<br /><br />So I'll keep her in the dark, where nobody can see.<br /><br />I just don't know how to stop wanting her in the daylight.<br /><br />This is the fourth book in The Black Aces Series. Reading order:<br /><br />Cold Crush.<br /><br />Cold Kiss.<br /><br />Cold Blooded.<br /><br />Cold Comfort.<br /><br />Cold Temptation.<br /><br />Cold Fire.",
+      "trackCensoredName": "Cold Comfort: A Spicy Hockey Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/alice-fox/6800474551?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/cold-comfort-a-spicy-hockey-romance/id6837334838?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0a/49/27/0a49279f-8c3a-5a0b-860a-61dcc0166242/6610001561109.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0a/49/27/0a49279f-8c3a-5a0b-860a-61dcc0166242/6610001561109.jpg/100x100bb.jpg",
+      "trackName": "Cold Comfort: A Spicy Hockey Romance",
+      "trackId": 6837334838,
+      "averageUserRating": 5,
+      "userRatingCount": 6,
+      "country": "USA"
+    },
+    {
+      "artistIds": [
+        6800474551
+      ],
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "formattedPrice": "Free",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "trackId": 6837334838,
+      "trackName": "Cold Comfort: A Spicy Hockey Romance",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "EDEN<br /><br />I came to Milwaukee with two hundred and twelve dollars and one suitcase with a broken wheel.<br /><br />The job was simple. Live in a big brick house on the lake for a year. Look after a six year old girl who checks the weather every morning because ice took her mother. Stay out of her father's way.<br /><br />On my first morning I watched him walk into the lake at dawn and keep going. I ran in after him in my pyjamas to save his life.<br /><br />He wasn't drowning. He does it every day.<br /><br />He's my brother's teammate, my boss, and eleven years older than me. He looks at me like I'm the first warm thing he's touched in years.<br /><br />CALDER<br /><br />My daughter hasn't really laughed since she was three. The new nanny made her laugh on day one.<br /><br />I'm a widower playing my last season, and I have one rule left. Nothing gets close to my little girl that might leave her.<br /><br />The nanny is twenty-five, with ink on her hands and a laugh I can hear in my sleep. Her brother would kill me. My daughter already loves her.<br /><br />If this ends badly, my child loses another mother.<br /><br />So I'll keep her in the dark, where nobody can see.<br /><br />I just don't know how to stop wanting her in the daylight.<br /><br />This is the fourth book in The Black Aces Series. Reading order:<br /><br />Cold Crush.<br /><br />Cold Kiss.<br /><br />Cold Blooded.<br /><br />Cold Comfort.<br /><br />Cold Temptation.<br /><br />Cold Fire.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/alice-fox/6800474551?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0a/49/27/0a49279f-8c3a-5a0b-860a-61dcc0166242/6610001561109.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0a/49/27/0a49279f-8c3a-5a0b-860a-61dcc0166242/6610001561109.jpg/100x100bb.jpg",
+      "trackCensoredName": "Cold Comfort: A Spicy Hockey Romance",
+      "trackViewUrl": "https://books.apple.com/gb/book/cold-comfort-a-spicy-hockey-romance/id6837334838?uo=4",
+      "releaseDate": "2026-11-19T08:00:00Z",
+      "country": "GBR"
+    }
+  ]
+}

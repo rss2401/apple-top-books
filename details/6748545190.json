@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$0.99",
+      "artistIds": [
+        383834562
+      ],
+      "artistId": 383834562,
+      "artistName": "Justine Davis",
+      "genreIds": [
+        "11231",
+        "38",
+        "9003",
+        "10062"
+      ],
+      "releaseDate": "2025-10-14T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>She’s a no-nonsense cowgirl. He’s Hollywood charm with a second shot. But this Christmas in Texas, the heart might be the biggest wildcard.</b><br />\nFormer barrel racer&#xa0;<b>Riley Garrett</b>&#xa0;is a sixth generation Texan, and a lifelong cowgirl. She’s kicked the unfortunate blip of her failed wedding into the dust, is happy running her family’s ranch, and prospering in more ways than one. So when a smooth talking, far too handsome outsider unexpectedly arrives in Last Stand during the holidays full of starry schemes he says will help her family and ranch along with the town, Riley’s beyond skeptical.<br />\nProducer&#xa0;<b>Miles Flint</b>&#xa0;is a Hollywood success by any measure, even though his biggest hit imploded when his star quit to build a new life with his young son in small town Texas. He cut his losses and moved on until he’s given a second chance to reboot his hit show the way he originally wanted to do it. No compromises.<br />\nBut convincing a stubborn cowgirl who’s distractingly fascinating that he can be trusted is going to take all of his persuasive powers plus the magic of a Hill Country Christmas to find a hit happily ever after for both of them.",
+      "trackCensoredName": "Christmas with the Cowgirl",
+      "artistViewUrl": "https://books.apple.com/us/artist/justine-davis/383834562?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/christmas-with-the-cowgirl/id6748545190?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/82/2d/c9/822dc9d0-7ad4-2c4b-e7ce-7decf304e840/christmaswiththecowgirl-300dpi.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/82/2d/c9/822dc9d0-7ad4-2c4b-e7ce-7decf304e840/christmaswiththecowgirl-300dpi.jpg/100x100bb.jpg",
+      "price": 0.99,
+      "genres": [
+        "Holiday Romance",
+        "Books",
+        "Romance",
+        "Western Romance"
+      ],
+      "trackId": 6748545190,
+      "trackName": "Christmas with the Cowgirl",
+      "averageUserRating": 4.5,
+      "userRatingCount": 24,
+      "country": "USA"
+    }
+  ]
+}

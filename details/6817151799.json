@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        639401764
+      ],
+      "formattedPrice": "5,99 €",
+      "trackCensoredName": "Pari gagnant",
+      "artistViewUrl": "https://books.apple.com/fr/artist/vi-keeland/639401764?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/pari-gagnant/id6817151799?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/11/f8/5c/11f85c43-ef73-d558-b496-c36da1b91c63/0219387a-4029-4b9c-8fd4-b852dae50c65_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/11/f8/5c/11f85c43-ef73-d558-b496-c36da1b91c63/0219387a-4029-4b9c-8fd4-b852dae50c65_cover_image.jpg/100x100bb.jpg",
+      "artistId": 639401764,
+      "artistName": "Vi Keeland",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "price": 5.99,
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "trackId": 6817151799,
+      "trackName": "Pari gagnant",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Tout a commencé par un pari\nVi Keeland et Penelope Ward, autrices de best-sellers au classement du New York Times, reviennent avec un nouveau roman sexy.\nTout a commencé par un pari.\nQuand mon jeune fils a hérité de la moitié de l’auberge historique de son arrière-grand-père, j’ai décidé d’emménager là où j’ai grandi.\nNotez bien que j’ai parlé de la moitié de l’auberge. L’autre moitié appartient à Levi Miller, le célèbre quarterback, qui a d’autres idées concernant ce que nous devrions faire de la propriété.\nSans parler du fait que je l’ai accidentellement blessé lors de notre première rencontre, ce qui lui a valu huit points de suture.\nOn peut dire que nous sommes partis du mauvais pied.\nNous avons emménagé ensemble, le temps de trouver une solution, mais nous passons notre temps à nous disputer.\nIl veut se débarrasser de l’auberge vétuste, qui, il faut bien l’admettre, nécessite beaucoup de travaux.\nQuant à moi, je veux rendre au Palm Inn sa beauté d’origine et en faire des chambres d’hôtes.\nComme nous étions incapables de nous mettre d’accord, Levi m’a fait une proposition. Un pari qu’il était persuadé que j’allais perdre. Si je parviens à afficher complet avant qu’il soit obligé de partir à son entraînement à la fin de l’été, il abandonnera et me laissera gérer l’auberge.\nToutefois, alors que les semaines passent, nous trouvons plus que ce que nous espérions en vivant sous le même toit.\nLevi et moi nous sommes rapprochés, et rapidement, mes fantasmes nocturnes concernant l’adonis musclé deviennent réalité. Sans parler du fait qu’il est génial avec mon fils.\nNous étions débordés à bien des égards.\nParce que non seulement il est le dernier homme sur Terre dont je devrais tomber amoureuse à cause de notre marché, mais Levi est aussi le frère aîné de mon ex.\nEt maintenant, l’auberge est le dernier de mes soucis.",
+      "country": "FRA"
+    }
+  ]
+}

@@ -13,9 +13,8 @@
         "Books"
       ],
       "price": 0.99,
-      "trackId": 6749873012,
       "trackName": "Every Little Lie",
-      "releaseDate": "2026-11-12T08:00:00Z",
+      "trackId": 6749873012,
       "genreIds": [
         "9032",
         "38"
@@ -28,6 +27,9 @@
       "trackViewUrl": "https://books.apple.com/gb/book/every-little-lie/id6749873012?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2d/1c/e9/2d1ce969-bbed-3123-61db-98c584d80668/9781471418648.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2d/1c/e9/2d1ce969-bbed-3123-61db-98c584d80668/9781471418648.jpg/100x100bb.jpg",
+      "releaseDate": "2026-11-12T08:00:00Z",
+      "averageUserRating": 4,
+      "userRatingCount": 9,
       "country": "GBR"
     }
   ]

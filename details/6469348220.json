@@ -2,16 +2,9 @@
   "resultCount": 1,
   "results": [
     {
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/70/0e/f2/700ef2ae-7fe4-6318-d442-46ed8f8d256a/9781529091809.jpg/100x100bb.jpg",
       "artistIds": [
         973666383
-      ],
-      "formattedPrice": "£0.99",
-      "genres": [
-        "Historical Fiction",
-        "Books",
-        "Fiction & Literature",
-        "Horror",
-        "Religion & Spirituality"
       ],
       "artistId": 973666383,
       "artistName": "Kate Foster",
@@ -19,14 +12,6 @@
       "releaseDate": "2024-06-06T07:00:00Z",
       "trackId": 6469348220,
       "trackName": "The King's Witches",
-      "kind": "ebook",
-      "currency": "GBP",
-      "description": "<b>'Masterful . . . I literally didn't look up from the first page to the last' – Janice Hallett, bestselling author of <i>The Appeal</i></b><br /><br /><b>Discover this fiercely propulsive historical novel that gives voices to the women at the heart of Scotland’s sixteenth-century witch trials, from the Women’s Prize-longlisted author of <i>The Maiden</i>. </b><br /><br /><b>Edinburgh, 1589.</b> Princess Anna of Denmark is to wed King James VI of Scotland. First, she must pass the trial period: one year of marriage to prove herself worthy. Under the watchful eye of her loyal lady-in-waiting, Kirsten, Anna resolves to be the perfect royal bride. Until she meets Lord Henry . . .<br /><br />Meanwhile, young housemaid Jura has recently fled to the capital, seeking protection and anonymity. But her newfound safety is soon threatened when she is caught up in the witchcraft mania that has gripped the country - and its new queen.<br /><br /><b>'A beautifully written tale of love and duty, fear and courage' – Jenny Ashcroft, bestselling author of <i>The Echoes of Love</i></b><br /><br /><b>'A gripping, poignant novel that gives voices to those so often unheard in historical accounts' – Elizabeth Lee, author of <i>Cunning Women</i></b><br /><br /><i>*The Maiden </i>was longlisted for the Women's Prize for Fiction on 05/03/2024",
-      "trackCensoredName": "The King's Witches",
-      "artistViewUrl": "https://books.apple.com/gb/artist/kate-foster/973666383?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/the-kings-witches/id6469348220?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/70/0e/f2/700ef2ae-7fe4-6318-d442-46ed8f8d256a/9781529091809.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/70/0e/f2/700ef2ae-7fe4-6318-d442-46ed8f8d256a/9781529091809.jpg/100x100bb.jpg",
       "genreIds": [
         "10047",
         "38",
@@ -34,6 +19,21 @@
         "10048",
         "9018"
       ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>'Masterful . . . I literally didn't look up from the first page to the last' – Janice Hallett, bestselling author of <i>The Appeal</i></b><br /><br /><b>Discover this fiercely propulsive historical novel that gives voices to the women at the heart of Scotland’s sixteenth-century witch trials, from the Women’s Prize-longlisted author of <i>The Maiden</i>. </b><br /><br /><b>Edinburgh, 1589.</b> Princess Anna of Denmark is to wed King James VI of Scotland. First, she must pass the trial period: one year of marriage to prove herself worthy. Under the watchful eye of her loyal lady-in-waiting, Kirsten, Anna resolves to be the perfect royal bride. Until she meets Lord Henry . . .<br /><br />Meanwhile, young housemaid Jura has recently fled to the capital, seeking protection and anonymity. But her newfound safety is soon threatened when she is caught up in the witchcraft mania that has gripped the country - and its new queen.<br /><br /><b>'A beautifully written tale of love and duty, fear and courage' – Jenny Ashcroft, bestselling author of <i>The Echoes of Love</i></b><br /><br /><b>'A gripping, poignant novel that gives voices to those so often unheard in historical accounts' – Elizabeth Lee, author of <i>Cunning Women</i></b><br /><br /><i>*The Maiden </i>was longlisted for the Women's Prize for Fiction on 05/03/2024",
+      "trackCensoredName": "The King's Witches",
+      "artistViewUrl": "https://books.apple.com/gb/artist/kate-foster/973666383?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-kings-witches/id6469348220?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/70/0e/f2/700ef2ae-7fe4-6318-d442-46ed8f8d256a/9781529091809.jpg/60x60bb.jpg",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Horror",
+        "Religion & Spirituality"
+      ],
+      "formattedPrice": "£0.99",
       "averageUserRating": 4,
       "userRatingCount": 20,
       "country": "GBR"

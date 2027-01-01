@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        373597250
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "Le voile de la passion",
+      "artistViewUrl": "https://books.apple.com/fr/artist/lynne-graham/373597250?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-voile-de-la-passion/id6839597291?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/ab/76/0bab7665-91fa-661d-6067-f7af4b5ae5ea/9782280538466-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/ab/76/0bab7665-91fa-661d-6067-f7af4b5ae5ea/9782280538466-001-x.jpeg/100x100bb.jpg",
+      "artistId": 373597250,
+      "artistName": "Lynne Graham",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "price": 3.99,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "trackId": 6839597291,
+      "trackName": "Le voile de la passion",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Mariage arrangé</b><br /><br /><b><i>Un mariage sous contrat, une union de convenance : ils avaient tout prévu... sauf de tomber amoureux !</i></b><br /><br />Alors qu'il attend sa promise devant l'autel, Tore Renzetti sait combien son mariage de convenance est une farce. Il est là pour remplir son devoir familial, sans qu'il soit question de sentiments. Pourtant, quand sa fiancée remonte l'allée, un long voile dissimulant son visage, il sent poindre une anomalie. Et en effet, à peine les noces sont-elles conclues que la vérité éclate : la femme qu'il a épousée n'est pas celle qu'il avait demandée en mariage, mais sa jumelle...",
+      "country": "FRA"
+    }
+  ]
+}

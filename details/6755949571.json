@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1320541473,
+        327308174
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 1320541473,
+      "artistName": "Jörg von Garrel & Simone Thomas",
+      "trackName": "Künstliche Intelligenz im produzierenden Mittelstand",
+      "trackId": 6755949571,
+      "releaseDate": "2025-11-14T08:00:00Z",
+      "genreIds": [
+        "9009",
+        "38",
+        "9027",
+        "10017",
+        "10014"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Die Arbeitswelt erlebt eine Zeit des bedeutenden Wandels. Besonders die Diskussionen zur Zukunft der Arbeit, verstärkt durch technologische Fortschritte, rücken immer stärker in den Mittelpunkt. Der Fokus liegt dabei auf den Potenzialen und Auswirkungen der Künstlichen Intelligenz (KI), die insbesondere neuartige Entwicklungsmöglichkeiten im Kontext von (Service-)Geschäftsmodellen für den deutschen produzierenden Mittelstand eröffnet.<br /><br />Das Open Access-Buch dient als Wegweiser, um innovative, KI-basierte (Service-)Geschäftsmodelle zu entwickeln und zeigt praxisnahe Anregungen und Lösungsansätze, die speziell auf die Bedürfnisse des deutschen Mittelstands zugeschnitten sind. Es bildet damit eine Brücke zwischen theoretischer Forschung und praktischer Anwendung, um Unternehmen zu ermöglichen, die gesamte Bandbreite der KI-Nutzung auszuschöpfen und so einen nachhaltigen Wettbewerbsvorteil zu erzielen. Zahlreiche reale Erfahrungsberichte zeigen, wie mittelständische Unternehmen KI erfolgreich implementiert haben, welche Herausforderungen dabei aufgetreten sind und wie diese überwunden werden konnten. Jede Fallstudie wird dabei ausführlich diskutiert, um den Lesern praktische Einblicke und anwendbare Erkenntnisse zu bieten.<br /><br />Die Herausgeber<br />Prof. Dr. Jörg von Garrel hat eine Professur für Prozess- und Produktinnovationen mit dem Schwerpunkt Quantitative Sozialforschung an der Hochschule Darmstadt inne. Er promovierte als wissenschaftlicher Mitarbeiter des Fraunhofer IFF an der Otto-von-Guericke-Universität Magdeburg und war in unterschiedlichen Funktionen in Wissenschaft und Wirtschaft tätig.<br /><br />Simone Thomas ist wissenschaftliche Mitarbeiterin an der Hochschule Darmstadt. Sie studierte berufsbegleitend „Prävention und Gesundheitspsychologie B.A.“ sowie „Digital Management und Transformation M.A.“. Zuvor und parallel war sie in mittelständischen Unternehmen mit verschiedenen Leitungsfunktionen betraut.&#xa0;",
+      "trackCensoredName": "Künstliche Intelligenz im produzierenden Mittelstand",
+      "artistViewUrl": "https://books.apple.com/de/artist/j%C3%B6rg-von-garrel-simone-thomas/1320541473?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/k%C3%BCnstliche-intelligenz-im-produzierenden-mittelstand/id6755949571?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ae/fa/b1/aefab159-2856-148c-44be-de5eab41f376/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ae/fa/b1/aefab159-2856-148c-44be-de5eab41f376/cover.jpg/100x100bb.jpg",
+      "price": 0,
+      "genres": [
+        "Business und Finanzen",
+        "Bücher",
+        "Computer und Internet",
+        "Computer",
+        "Management und Mitarbeiterführung"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

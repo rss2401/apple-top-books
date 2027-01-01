@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1874739672
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 1874739672,
+      "artistName": "Ruby St. Clair",
+      "trackName": "Wicked Vows: Dark Mafia Romance (Deutsche Ausgabe)",
+      "trackId": 6761403913,
+      "releaseDate": "2026-03-30T07:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>VALENTINA</b><br /><br /><b>Mir wurde ein Mann versprochen, den ich mir nicht ausgesucht hatte. Eine Zukunft, die ich nicht wollte. Ein Leben, das nicht meins war.</b><br /><br />&#xa0;<br /><br /><b>Dann traf ich ihn.</b><br /><br />Mikhail Sokolov, gefährlich, unantastbar und für mich völlig falsch.<br /><br />Eine Nacht sollte eigentlich nichts bedeuten. Ein Fehler. Ein Geheimnis.<br /><br />&#xa0;<br /><br />Aber in unserer Welt bleiben Geheimnisse nicht verborgen. Sie lösen Kriege aus.<br /><br />&#xa0;<br /><br />Jetzt bin ich gefangen zwischen dem Mann, dem meine Zukunft gehört … und dem Mann, der sich weigert, mich gehen zu lassen.<br /><br />&#xa0;<br /><br /><b>Und das Schlimmste?</b><br /><br /><b>Ich möchte nicht, dass er es tut.</b><br /><br /><b>Michail</b><br /><br /><b>Ich glaube nicht an Liebe. Nur an Macht. Kontrolle. Überleben.</b><br /><br />&#xa0;<br /><br />Dann trat sie in mein Leben und ruinierte alles.<br /><br />Valentina Silvestri, tabu, meinem Feind versprochen und unmöglich zu ignorieren.<br /><br />Sie sollte nur vorübergehend sein. Sie wurde alles.<br /><br />&#xa0;<br /><br />Sie zu nehmen bedeutet Krieg. Sie zu verlieren ist keine Option.<br /><br />&#xa0;<br /><br />Denn sobald etwas mir gehört…<br /><br /><b>Ich lasse es nicht los.</b><br /><br /><i><b>Dies ist Buch 1 der Shadows &amp; Desire-Reihe. Lesereihenfolge:</b></i><br /><br /><i><b>Böse Gelübde</b></i><br /><br /><i><b>Böse Lügen.</b></i>",
+      "trackCensoredName": "Wicked Vows: Dark Mafia Romance (Deutsche Ausgabe)",
+      "artistViewUrl": "https://books.apple.com/de/artist/ruby-st-clair/1874739672?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/wicked-vows-dark-mafia-romance-deutsche-ausgabe/id6761403913?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b7/4b/18/b74b18d5-ecb3-2856-6cb2-d63bd1d929da/0004192712.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b7/4b/18/b74b18d5-ecb3-2856-6cb2-d63bd1d929da/0004192712.jpg/100x100bb.jpg",
+      "price": 0,
+      "genres": [
+        "Romantische Thriller",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "averageUserRating": 3,
+      "userRatingCount": 5,
+      "country": "DEU"
+    }
+  ]
+}

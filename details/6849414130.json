@@ -1,18 +1,13 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
+      "artistIds": [
+        6800474551
+      ],
       "formattedPrice": "Free",
-      "trackId": 6849414130,
-      "trackName": "Arctic Fever: A Spicy Hockey Romance",
       "artistId": 6800474551,
       "artistName": "Alice Fox",
-      "genreIds": [
-        "11042",
-        "38",
-        "9003",
-        "10057"
-      ],
       "genres": [
         "Romantic Comedies",
         "Books",
@@ -20,19 +15,59 @@
         "Contemporary Romance"
       ],
       "price": 0,
-      "releaseDate": "2026-12-10T08:00:00Z",
-      "kind": "ebook",
-      "currency": "USD",
-      "description": "CLEO<br /><br />I'm the most famous liar in America. I lost my career standing at a podium for a powerful man, and the internet still won't let me forget it.<br /><br />So when a hockey team in Chicago offers me one last chance, I take it. The job is simple. Make the worst-behaved team in the league lovable. The plan is simpler. Sell their most notorious bachelors at a charity auction, and film every date.<br /><br />Then I raise my hand at exactly the wrong moment, and the gavel comes down.<br /><br />I've just accidentally bought the captain.<br /><br />Now the whole city thinks we're in love, my boss wants us to keep pretending until Halloween, and the man I'm supposed to make everyone adore hasn't given a camera one true word in twelve years.<br /><br />He gave me one rule. I broke it before I even knew his name.<br /><br />HAYES<br /><br />I don't do interviews. I don't do cameras. I definitely don't do charity auctions.<br /><br />Then a woman in four-inch heels walks onto my ice, asks me to let strangers bid on me, and doesn't blink when I tell her no five times.<br /><br />She's sharp. She's relentless. She's the most dangerous thing that has ever happened to my silence. In public I give her nothing. Alone with her, I can't stop talking.<br /><br />Faking it was supposed to keep the city from telling the one story about my family I'll never tell.<br /><br />But she's carrying something. I see it every time she goes quiet.<br /><br />And I'm already in too deep to give her back.<br /><br />This is the first book in The Chicago Windchill Series. Reading order:<br /><br />Arctic Fever.<br /><br />Arctic Secret.<br /><br />Arctic Heart.<br /><br />Arctic Bliss.<br /><br />Arctic Storm.<br /><br />Arctic Vow.",
+      "trackCensoredName": "Arctic Fever: A Spicy Hockey Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/alice-fox/6800474551?uo=4",
       "trackViewUrl": "https://books.apple.com/us/book/arctic-fever-a-spicy-hockey-romance/id6849414130?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/f9/37/75f937dc-8359-3d33-7bb4-76dfe18ad3d4/6610001751982.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/f9/37/75f937dc-8359-3d33-7bb4-76dfe18ad3d4/6610001751982.jpg/100x100bb.jpg",
-      "trackCensoredName": "Arctic Fever: A Spicy Hockey Romance",
-      "artistViewUrl": "https://books.apple.com/us/artist/alice-fox/6800474551?uo=4",
+      "releaseDate": "2026-12-10T08:00:00Z",
+      "trackId": 6849414130,
+      "trackName": "Arctic Fever: A Spicy Hockey Romance",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "CLEO<br /><br />I'm the most famous liar in America. I lost my career standing at a podium for a powerful man, and the internet still won't let me forget it.<br /><br />So when a hockey team in Chicago offers me one last chance, I take it. The job is simple. Make the worst-behaved team in the league lovable. The plan is simpler. Sell their most notorious bachelors at a charity auction, and film every date.<br /><br />Then I raise my hand at exactly the wrong moment, and the gavel comes down.<br /><br />I've just accidentally bought the captain.<br /><br />Now the whole city thinks we're in love, my boss wants us to keep pretending until Halloween, and the man I'm supposed to make everyone adore hasn't given a camera one true word in twelve years.<br /><br />He gave me one rule. I broke it before I even knew his name.<br /><br />HAYES<br /><br />I don't do interviews. I don't do cameras. I definitely don't do charity auctions.<br /><br />Then a woman in four-inch heels walks onto my ice, asks me to let strangers bid on me, and doesn't blink when I tell her no five times.<br /><br />She's sharp. She's relentless. She's the most dangerous thing that has ever happened to my silence. In public I give her nothing. Alone with her, I can't stop talking.<br /><br />Faking it was supposed to keep the city from telling the one story about my family I'll never tell.<br /><br />But she's carrying something. I see it every time she goes quiet.<br /><br />And I'm already in too deep to give her back.<br /><br />This is the first book in The Chicago Windchill Series. Reading order:<br /><br />Arctic Fever.<br /><br />Arctic Secret.<br /><br />Arctic Heart.<br /><br />Arctic Bliss.<br /><br />Arctic Storm.<br /><br />Arctic Vow.",
+      "averageUserRating": 4.5,
+      "userRatingCount": 10,
+      "country": "USA"
+    },
+    {
       "artistIds": [
         6800474551
       ],
-      "country": "USA"
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "genres": [
+        "Romantic Comedies",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 0,
+      "formattedPrice": "Free",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "trackId": 6849414130,
+      "trackName": "Arctic Fever: A Spicy Hockey Romance",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "CLEO<br /><br />I'm the most famous liar in America. I lost my career standing at a podium for a powerful man, and the internet still won't let me forget it.<br /><br />So when a hockey team in Chicago offers me one last chance, I take it. The job is simple. Make the worst-behaved team in the league lovable. The plan is simpler. Sell their most notorious bachelors at a charity auction, and film every date.<br /><br />Then I raise my hand at exactly the wrong moment, and the gavel comes down.<br /><br />I've just accidentally bought the captain.<br /><br />Now the whole city thinks we're in love, my boss wants us to keep pretending until Halloween, and the man I'm supposed to make everyone adore hasn't given a camera one true word in twelve years.<br /><br />He gave me one rule. I broke it before I even knew his name.<br /><br />HAYES<br /><br />I don't do interviews. I don't do cameras. I definitely don't do charity auctions.<br /><br />Then a woman in four-inch heels walks onto my ice, asks me to let strangers bid on me, and doesn't blink when I tell her no five times.<br /><br />She's sharp. She's relentless. She's the most dangerous thing that has ever happened to my silence. In public I give her nothing. Alone with her, I can't stop talking.<br /><br />Faking it was supposed to keep the city from telling the one story about my family I'll never tell.<br /><br />But she's carrying something. I see it every time she goes quiet.<br /><br />And I'm already in too deep to give her back.<br /><br />This is the first book in The Chicago Windchill Series. Reading order:<br /><br />Arctic Fever.<br /><br />Arctic Secret.<br /><br />Arctic Heart.<br /><br />Arctic Bliss.<br /><br />Arctic Storm.<br /><br />Arctic Vow.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/alice-fox/6800474551?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/f9/37/75f937dc-8359-3d33-7bb4-76dfe18ad3d4/6610001751982.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/f9/37/75f937dc-8359-3d33-7bb4-76dfe18ad3d4/6610001751982.jpg/100x100bb.jpg",
+      "trackCensoredName": "Arctic Fever: A Spicy Hockey Romance",
+      "trackViewUrl": "https://books.apple.com/gb/book/arctic-fever-a-spicy-hockey-romance/id6849414130?uo=4",
+      "releaseDate": "2026-12-10T08:00:00Z",
+      "country": "GBR"
     }
   ]
 }

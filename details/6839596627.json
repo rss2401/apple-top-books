@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        403477602
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "Mariée à un milliardaire",
+      "artistViewUrl": "https://books.apple.com/fr/artist/michelle-douglas/403477602?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/mari%C3%A9e-%C3%A0-un-milliardaire/id6839596627?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/1a/97/3d1a979e-b778-61cf-4b75-77b80e17d847/9782280538503-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/1a/97/3d1a979e-b778-61cf-4b75-77b80e17d847/9782280538503-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "artistId": 403477602,
+      "artistName": "Michelle Douglas",
+      "price": 3.99,
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "trackId": 6839596627,
+      "trackName": "Mariée à un milliardaire",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Seule à Las Vegas, Ruby se console d'une déception professionnelle au bar de l'hôtel. Puis dans sa chambre, en compagnie du sublime Luis... Seulement voilà, quand elle se réveille <i>mariée</i> à son amant, elle sait qu'elle a perdu la tête ! Pourtant, au lieu de demander l'annulation de ces noces insensées, Ruby et Luis décident de prolonger leur union jusqu'à Noël. Ce mariage pourrait bien convaincre les employeurs de Ruby de lui faire confiance, et dissuader les parents de Luis de jouer les cupidons... Un problème persiste, toutefois : Ruby saura-t-elle jouer la comédie sans tomber amoureuse ?",
+      "country": "FRA"
+    }
+  ]
+}

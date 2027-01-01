@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1027695922,
+        668537791
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1027695922,
+      "artistName": "Jo Spain & Anke Angela Grube",
+      "trackName": "Das Tal der toten Mädchen",
+      "trackId": 6761169213,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10052"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein beschauliches irisches Dorf - und eine grausige Mordserie. <br /><br />In einem idyllischen Tal im irischen Wicklow werden die Leichen fünf junger Frauen gefunden. Sie alle verschwanden innerhalb der letzten Jahre spurlos. Inspector Tom Reynolds steht vor dem bislang größten Rätsel seiner Karriere. Während er und sein Team versuchen, eine Verbindung zwischen den Opfern herzustellen, wird ein weiteres Mädchen als vermisst gemeldet. Alles deutet darauf hin, dass auch sie dem Serienmörder in die Hände fiel. Die Hoffnung, sie lebend zu finden, schwindet mit jeder Stunde ... <br /><br />Der Roman erschien im Original unter dem Titel <i>Sleeping Beauties</i><i></i>. <br /><br />»Eine clever konstruierte Geschichte und ein gekonnt geführter Spannungsbogen zeichnen diesen intelligenten Krimi aus.« GUARDIAN<b></b> <br /><br />Inspector Tom Reynolds ermittelt weiter. Die packende Irland-Krimi-Reihe von Jo Spain - Spannung pur! <br /><br />Band 1: <i>Tu Buße und stirb</i><br />Band 2: <i>Fürchte, was du begehrst</i><br />Band 3: <i>Das Tal der toten Mädchen</i><br /><br />eBooks von beTHRILLED - mörderisch gute Unterhaltung.",
+      "trackCensoredName": "Das Tal der toten Mädchen",
+      "artistViewUrl": "https://books.apple.com/de/artist/jo-spain-anke-angela-grube/1027695922?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-tal-der-toten-m%C3%A4dchen/id6761169213?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/ee/a6/1eeea633-030e-9689-2399-0bb2c50b1968/9783819801112.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/ee/a6/1eeea633-030e-9689-2399-0bb2c50b1968/9783819801112.jpg/100x100bb.jpg",
+      "price": 4.99,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Polizeiromane"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

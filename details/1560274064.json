@@ -40,23 +40,16 @@
       "userRatingCount": 83
     },
     {
+      "formattedPrice": "Gratuit",
       "artistIds": [
         322704266
       ],
-      "artistId": 322704266,
       "artistName": "Daniel Williamson",
-      "genres": [
-        "Non‑fiction pour enfants",
-        "Livres",
-        "Enfants",
-        "Professionnel et technique",
-        "Éducation",
-        "Arts et disciplines linguistiques"
-      ],
+      "artistId": 322704266,
       "price": 0,
-      "releaseDate": "2021-03-29T07:00:00Z",
       "trackId": 1560274064,
       "trackName": "Regarde-moi j'apprends l'anglais",
+      "releaseDate": "2021-03-29T07:00:00Z",
       "genreIds": [
         "11133",
         "38",
@@ -73,7 +66,14 @@
       "trackViewUrl": "https://books.apple.com/fr/book/regarde-moi-japprends-langlais/id1560274064?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/cc/8c/d0/cc8cd049-44a7-ba9a-66b3-10a1d24443a6/0000688659.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/cc/8c/d0/cc8cd049-44a7-ba9a-66b3-10a1d24443a6/0000688659.jpg/100x100bb.jpg",
-      "formattedPrice": "Gratuit",
+      "genres": [
+        "Non‑fiction pour enfants",
+        "Livres",
+        "Enfants",
+        "Professionnel et technique",
+        "Éducation",
+        "Arts et disciplines linguistiques"
+      ],
       "averageUserRating": 4,
       "userRatingCount": 98,
       "country": "FRA"

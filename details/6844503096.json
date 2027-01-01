@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        6838398441
+      ],
+      "artistId": 6838398441,
+      "artistName": "Romy Esterhall",
+      "genres": [
+        "Historical Romance",
+        "Books",
+        "Romance"
+      ],
+      "price": 0,
+      "formattedPrice": "Free",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003"
+      ],
+      "trackId": 6844503096,
+      "trackName": "A Countess by Arithmetic",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "She found the theft in ten minutes. Now she has until Lady Day to prove it.\r\n\r\nBath, October 1817. Thomasina Fairbrother keeps the accounts of her father's button works, and Bath calls her the button girl. When the new Earl of Cheverell brings his steward's accounts to Laura Place, she reads them in ten minutes and puts her finger on the line that does not add.\r\n\r\nHugo Pembury came home from Vienna to an earldom of mortgages. His steward of thirty years has served notice on four farms, a widow's among them, to take effect at Lady Day. The whole county trusts the man. Nobody will turn off such a steward on a stranger's figures.\r\n\r\nThen a duke refuses to dance with Thomasina before the whole of the Upper Rooms. The earl, who never dances in Bath, crosses the room and asks her for the next set. The next day he makes her an offer in plain terms: marry him and keep the books of Cheverell. Her fortune will be settled on her own use, and he will not touch it.\r\n\r\nThomasina understands a bargain. By November she is a countess, with an earl's library, one desk, and until the twenty-fifth of March. At midnight the steward's lantern stops outside the library door.\r\n\r\nWhat she has never learned to count is a husband who walks out of the room rather than hear her fortune read aloud.\r\n\r\nA sweet, closed-door Regency marriage of convenience romance: a heroine who wins with her own figures, a hero who sees her worth, separate bedchambers, a slow burn, and a happy ending. A Countess by Arithmetic is book 1 of The Heiresses of Bath. It stands alone, with no cliffhanger.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/romy-esterhall/6838398441?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b1/9c/03/b19c031a-1687-a33a-bd34-d40eb2bd354f/d3e14b4c-c943-4e96-a4a8-0be2bec647f5_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b1/9c/03/b19c031a-1687-a33a-bd34-d40eb2bd354f/d3e14b4c-c943-4e96-a4a8-0be2bec647f5_cover_image.jpg/100x100bb.jpg",
+      "trackCensoredName": "A Countess by Arithmetic",
+      "trackViewUrl": "https://books.apple.com/gb/book/a-countess-by-arithmetic/id6844503096?uo=4",
+      "releaseDate": "2026-12-08T11:05:18Z",
+      "country": "GBR"
+    }
+  ]
+}

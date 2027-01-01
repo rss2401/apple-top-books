@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1000855500,
+        438873833
+      ],
+      "formattedPrice": "2,99 €",
+      "trackCensoredName": "Même jour même heure",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sophie-cousens-nathalie-guillaume/1000855500?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/m%C3%AAme-jour-m%C3%AAme-heure/id6476973769?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/df/12/cb/df12cb4e-47d0-cea3-01d0-306d0c011282/9782381225777-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/df/12/cb/df12cb4e-47d0-cea3-01d0-306d0c011282/9782381225777-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "artistId": 1000855500,
+      "artistName": "Sophie Cousens & Nathalie Guillaume",
+      "price": 2.99,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "releaseDate": "2022-11-02T07:00:00Z",
+      "trackId": 6476973769,
+      "trackName": "Même jour même heure",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "- C'est mon jour préféré. Une occasion de tout recommencer&#xa0;à zéro, vous ne trouvez pas ?<br />- C'est drôle, c'est le jour que j'aime le moins, dit Minnie.&#xa0;Je le déteste.<br />- Vous ne pouvez pas le détester, c'est mon anniversaire.<br />Minnie se tourna vers lui.<br />- C'est mon anniversaire aussi, dit-elle.<br /><br />Minnie Cooper est sûre de deux choses : que son anniversaire le Jour de l'An est maudit, et que c'est entièrement la faute de<br />Quinn Hamilton, un homme qu'elle n'a jamais rencontré.<br />Leurs mères leur ont donné naissance dans le même hôpital juste après minuit le Jour de l'An, mais Quinn a reçu la somme récompensant le premier bébé né à Londres en 1990... ainsi que le prénom initialement destiné à Minnie.<br />Lorsque Minnie rencontre Quinn le jour de leurs trente ans respectifs, elle n'y voit qu'une preuve de plus que la bonne fortune l'a favorisé.<br />Le charmant chef d'entreprise semble tout avoir... tandis que Minnie est sur le point de perdre sa société et son appartement. Mais si Quinn et Minnie viennent de deux mondes très différents, pourquoi ne cessent-ils de se croiser ? Et comment se fait-il que chaque rencontre les laisse sur leur faim ?<br />&#xa0;<br /><br />« Même jour même heure vous fera rire, pleurer et lire tard dans la nuit : c'est la lecture d'évasion dont tout le monde a besoin en ce moment. »&#xa0;Holly Martin<br /><br />« Pétillant et inspirant. »&#xa0;Mhairi McFarlane, autrice de Parce que c'était nous<br /><br />« Une belle histoire d'amour, même si pavée de pas mal d'embûches en cours de route. On se laisse gentiment porter pour ce roman plein de fantaisie. » AuFeminin.com",
+      "country": "FRA"
+    }
+  ]
+}

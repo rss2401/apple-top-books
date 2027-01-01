@@ -2,16 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "trackCensoredName": "少年院ウシジマくん(9)",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3-%E5%B1%B1%E5%B4%8E%E7%AB%A5%E3%80%85/605546583?uo=4",
-      "trackViewUrl": "https://books.apple.com/jp/book/%E5%B0%91%E5%B9%B4%E9%99%A2%E3%82%A6%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%8F%E3%82%93-9/id6851660973?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/3a/62/4e3a6208-8fc9-ad5c-976c-f78a8897d7fd/BT000136783900900901900203.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/3a/62/4e3a6208-8fc9-ad5c-976c-f78a8897d7fd/BT000136783900900901900203.jpg/100x100bb.jpg",
-      "artistIds": [
-        605546583,
-        633945531
-      ],
-      "formattedPrice": "¥760",
+      "price": 760,
+      "artistName": "真鍋昌平 & 山崎童々",
       "genres": [
         "ヒューマンドラマ",
         "ブック",
@@ -19,11 +11,7 @@
         "マンガ",
         "少年"
       ],
-      "artistId": 605546583,
-      "artistName": "真鍋昌平 & 山崎童々",
-      "price": 760,
-      "trackId": 6851660973,
-      "trackName": "少年院ウシジマくん(9)",
+      "releaseDate": "2026-12-28T08:00:00Z",
       "genreIds": [
         "11052",
         "38",
@@ -31,10 +19,22 @@
         "10016",
         "11337"
       ],
-      "releaseDate": "2026-12-28T08:00:00Z",
       "kind": "ebook",
       "currency": "JPY",
       "description": "少年院の塀の中で、蠢く陰謀ーーー<br /><br />ウシジマの少年院に着任した法務教官、卯野田と嘉瀬。更生に与する存在である二人には、それぞれもう一つの裏の顔が。",
+      "trackCensoredName": "少年院ウシジマくん(9)",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3-%E5%B1%B1%E5%B4%8E%E7%AB%A5%E3%80%85/605546583?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%B0%91%E5%B9%B4%E9%99%A2%E3%82%A6%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%8F%E3%82%93-9/id6851660973?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/3a/62/4e3a6208-8fc9-ad5c-976c-f78a8897d7fd/BT000136783900900901900203.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/3a/62/4e3a6208-8fc9-ad5c-976c-f78a8897d7fd/BT000136783900900901900203.jpg/100x100bb.jpg",
+      "formattedPrice": "¥760",
+      "artistIds": [
+        605546583,
+        633945531
+      ],
+      "trackId": 6851660973,
+      "trackName": "少年院ウシジマくん(9)",
+      "artistId": 605546583,
       "country": "JPN"
     }
   ]

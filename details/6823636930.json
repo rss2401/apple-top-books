@@ -2,25 +2,16 @@
   "resultCount": 1,
   "results": [
     {
-      "trackCensoredName": "Between the Years",
-      "artistViewUrl": "https://books.apple.com/gb/artist/anna-walden/1051563716?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/between-the-years/id6823636930?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c7/78/67/c7786734-c758-254e-c31b-02b40cf61e79/9781398569645.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c7/78/67/c7786734-c758-254e-c31b-02b40cf61e79/9781398569645.jpg/100x100bb.jpg",
       "artistIds": [
         1051563716
       ],
-      "genres": [
-        "Romance",
-        "Books",
-        "Contemporary Romance",
-        "Fiction & Literature"
-      ],
       "artistId": 1051563716,
       "artistName": "Anna Walden",
+      "price": 0.99,
+      "releaseDate": "2026-11-19T08:00:00Z",
       "trackId": 6823636930,
       "trackName": "Between the Years",
-      "releaseDate": "2026-11-19T08:00:00Z",
       "genreIds": [
         "9003",
         "38",
@@ -30,8 +21,17 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "Set in the magical days between Christmas and New Year, <i>Between the Years</i> is about missed chances, the lives we settle for, and the person from your past who never quite became your future.<br /><br />A fleeting kiss at midnight on New Year’s Eve 1999 could have been the start of something incredible. But instead, Grace and Max spend the next twenty years circling each other, briefly brought together each Christmas before the world pulls them apart again. Grace is building a life that looks perfect on paper; Max is caught between responsibility and the courage to want more.<br /><br />Funny, tender and bittersweet, this is a love story for anyone who’s ever wondered what life might have been like if only the timing had been a little different…<br /><br /><b>\"I loved following Grace and Max through the years and the constant tension of will-they-won't-they alongside humour and sweet moments. Thoroughly enjoyed and made me more excited for cosy winter nights.\" READER REVIEW</b>",
+      "trackCensoredName": "Between the Years",
+      "artistViewUrl": "https://books.apple.com/gb/artist/anna-walden/1051563716?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/between-the-years/id6823636930?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c7/78/67/c7786734-c758-254e-c31b-02b40cf61e79/9781398569645.jpg/60x60bb.jpg",
+      "genres": [
+        "Romance",
+        "Books",
+        "Contemporary Romance",
+        "Fiction & Literature"
+      ],
       "formattedPrice": "£0.99",
-      "price": 0.99,
       "country": "GBR"
     }
   ]

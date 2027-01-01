@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        118437203
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "La tentation d'un patron",
+      "artistViewUrl": "https://books.apple.com/fr/artist/cathy-williams/118437203?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-tentation-dun-patron/id6839596494?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/8c/39/c08c3959-4201-f6e3-5110-3651135278f5/9782280538473-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/8c/39/c08c3959-4201-f6e3-5110-3651135278f5/9782280538473-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "artistId": 118437203,
+      "artistName": "Cathy Williams",
+      "price": 3.99,
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "trackId": 6839596494,
+      "trackName": "La tentation d'un patron",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Coup de foudre au bureau</b><br /><br /><b><i>Le coup de foudre peut frapper partout... même au bureau&#xa0;!</i></b><br /><br />Compétente, efficace... ennuyeuse. Erin le sait, pour son patron elle est l'assistante idéale. Celle dont il a besoin chaque jour mais qu'il oublie sitôt qu'il a quitté le bureau, pour se réfugier dans les bras de sublimes créatures. Hélas, alors qu'Erin devrait être ravie de la relation professionnelle qu'elle entretient avec Raffaele Rossi, elle rêve de lui en secret. C'est pourquoi elle hésite à accepter de partir en voyage d'affaires aux Caraïbes avec lui. Dans ce cadre enchanteur et romantique, parviendra-t-elle à étouffer les sentiments qu'elle éprouve pour Raffaele, à son corps défendant ?",
+      "country": "FRA"
+    }
+  ]
+}

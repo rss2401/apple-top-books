@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        1874739672
+      ],
+      "price": 0,
+      "genres": [
+        "Paranormal Romance",
+        "Books",
+        "Romance",
+        "Romantic Suspense"
+      ],
+      "artistId": 1874739672,
+      "artistName": "Ruby St. Clair",
+      "releaseDate": "2026-12-23T08:00:00Z",
+      "genreIds": [
+        "10058",
+        "38",
+        "9003",
+        "10061"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>VIOLET</b><br /><br />Vampires run Las Vegas. I found that out on a Friday night, across a desk from the one who owned my brother's life.<br /><br />My brother signed a debt in his own blood. Now he's dying of a thirst that no water can touch, and he's got days.<br /><br />So I made a trade. Forty nights in a dead casino, bringing its broken lights back to life with a torch and my own two hands. And every night, one mouthful of me.<br /><br /><b>Just one. He never takes more. I can feel what it costs him to stop.</b><br /><br />He ties knots like a man with nowhere to be. He won't lie to me. He just looks me in the eye and says, \"I'm not telling you that.\"<br /><br />I don't owe anybody anything. It's the only rule I've got. So I counted every one of those nights, right from the start.<br /><br /><b>Somewhere around twenty, I started counting them the wrong way.</b><br /><br /><b>RAFAEL</b><br /><br />I've been dead for nearly two hundred years, and in all that time I've never drunk my fill. I did it once, on my first night. I buried what was left.<br /><br />Since then I take one mouthful, and I stop. I leave an inch in every glass. I want nothing that I couldn't stand to lose.<br /><br />Then she walked into my lobby with no sleep and her chin out, and she looked up at my broken lights as if somebody ought to be ashamed of himself.<br /><br /><b>I bought her brother's debt to get her here. I can't tell her why. If I do, everyone in this city dies.</b><br /><br />She burns her fingers. She swears at my ceiling. Every night she holds out her wrist to me, and I take my one swallow, and I put my hands behind my back.<br /><br />There's a man who wants my hotel. He's worked out that the quickest road to it goes through her.<br /><br /><b>He may have the building. If he touches her, I'll stop counting.</b><br /><br /><i>This is the first book in The Sin City Vampires Series. Reading order:</i><br /><br /><i>Bleed for Me.</i><br /><br /><i>Burn for Me.</i><br /><br /><i>Die for Me.</i>",
+      "trackCensoredName": "Bleed for Me: Dark Vampire Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/ruby-st-clair/1874739672?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/bleed-for-me-dark-vampire-romance/id6851520966?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/82/d3/da82d3d6-5bb8-5c65-0622-e5f337c583ba/0004570979.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/82/d3/da82d3d6-5bb8-5c65-0622-e5f337c583ba/0004570979.jpg/100x100bb.jpg",
+      "trackName": "Bleed for Me: Dark Vampire Romance",
+      "trackId": 6851520966,
+      "country": "USA"
+    }
+  ]
+}

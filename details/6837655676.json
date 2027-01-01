@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2129358
+      ],
+      "formattedPrice": "Gratuit",
+      "trackCensoredName": "Siddhartha",
+      "artistViewUrl": "https://books.apple.com/fr/artist/hermann-hesse/2129358?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/siddhartha/id6837655676?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8a/aa/4c/8aaa4c2f-5eb6-4c65-5771-c9078be783cc/Siddhartha.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8a/aa/4c/8aaa4c2f-5eb6-4c65-5771-c9078be783cc/Siddhartha.jpg/100x100bb.jpg",
+      "artistId": 2129358,
+      "artistName": "Hermann Hesse",
+      "genres": [
+        "Classiques",
+        "Livres",
+        "Romans et littérature"
+      ],
+      "price": 0,
+      "releaseDate": "2026-11-25T08:00:00Z",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
+      "trackId": 6837655676,
+      "trackName": "Siddhartha",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "A lyrical and spiritual voyage of a young Indian man seeking spiritual enlightenment and inner peace.",
+      "country": "FRA"
+    }
+  ]
+}

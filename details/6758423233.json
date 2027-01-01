@@ -18,9 +18,8 @@
         "Paranormal Romance"
       ],
       "price": 0.99,
-      "trackId": 6758423233,
       "trackName": "Life Out of Order",
-      "releaseDate": "2026-10-13T07:00:00Z",
+      "trackId": 6758423233,
       "genreIds": [
         "10049",
         "38",
@@ -38,6 +37,9 @@
       "trackViewUrl": "https://books.apple.com/gb/book/life-out-of-order/id6758423233?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d2/47/48/d2474821-222d-1274-7ba1-5ade070e0e52/9781529994292.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d2/47/48/d2474821-222d-1274-7ba1-5ade070e0e52/9781529994292.jpg/100x100bb.jpg",
+      "releaseDate": "2026-10-13T07:00:00Z",
+      "averageUserRating": 5,
+      "userRatingCount": 5,
       "country": "GBR"
     }
   ]

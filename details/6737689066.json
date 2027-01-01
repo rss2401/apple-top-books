@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2079169
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 2079169,
+      "releaseDate": "2025-05-28T07:00:00Z",
+      "artistName": "Tess Gerritsen",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "10055"
+      ],
+      "trackId": 6737689066,
+      "trackName": "Die Sommergäste",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein heißer Sommer. Ein schrecklicher Leichenfund. Ein finsteres Geheimnis aus der Vergangenheit, das ans Licht kommt ...</b><br /><br />Jahr für Jahr kommen die Sommergäste nach Purity und beziehen die imposanten Ferienhäuser am Maiden Pond – misstrauisch beäugt von den Anwohnern, die den reichen Großstädtern nicht über den Weg trauen. Als eines Tages ein Mädchen aus einer der Urlauberfamilien verschwindet und kurz darauf menschliche Überreste aus dem See geborgen werden, spitzen sich die Ereignisse in der Kleinstadt zu. Die Polizei ermittelt erfolglos – bis Maggie Bird und der \"Martini-Club\" ihre Expertise zur Verfügung stellen. Der Club mag zwar aus Spionen im Ruhestand bestehen – doch das Ermitteln verlernt man nie …<br /><b>Für noch mehr nervenzerreißende Spannung lesen Sie auch \"Spy Coast - Die Spionin\" oder die packenden Thriller um Detective Jane Rizzolo &amp; Gerichtsmedizinerin Maura Isles von Tess Gerritsen!</b>",
+      "trackCensoredName": "Die Sommergäste",
+      "artistViewUrl": "https://books.apple.com/de/artist/tess-gerritsen/2079169?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-sommerg%C3%A4ste/id6737689066?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/58/c1/a0/58c1a004-230e-c108-6ddd-21889c48ca7e/9783641315962.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/58/c1/a0/58c1a004-230e-c108-6ddd-21889c48ca7e/9783641315962.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Polizeiromane",
+        "Weibliche Spürnasen"
+      ],
+      "price": 4.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 48,
+      "country": "DEU"
+    }
+  ]
+}

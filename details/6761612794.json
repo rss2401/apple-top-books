@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        452112363
+      ],
+      "formattedPrice": "5,99 €",
+      "artistId": 452112363,
+      "releaseDate": "2026-07-29T07:00:00Z",
+      "artistName": "Max Bentow",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "trackId": 6761612794,
+      "trackName": "Puppenherz",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>\"Und wenn mein finsteres Herz mir Rache befiehlt, so muss ich folgen ...\"</b><br /><br />Als Nils Trojan und seine Kollegin Carlotta Weiss an einen Tatort gerufen werden, stockt ihnen der Atem. Eine Frau wurde brutal getötet, und der Mörder hat eine makabre Signatur hinterlassen – eine kleine Puppe, gefertigt aus einem menschlichen Knochen. Wie die forensische Analyse ans Licht bringt, stammt er von einem Opfer, das zehn Jahre zuvor ums Leben gekommen war, der Fall wurde nie aufgeklärt. Aber wo ist die Verbindung zu dem Cold Case? Als sich weitere Morde nach diesem verstörenden Muster ereignen, wächst der Druck auf Carlotta Weiss und Nils Trojan, endlich ein Ergebnis zu liefern. Schließlich stoßen sie auf eine mysteriöse Spur, die sie in das Turmzimmer einer alten Villa führt. Und hier enthüllt sich eine Wahrheit, die alles übersteigt, was sich Carlotta und Nils jemals hätten vorstellen können ...",
+      "trackCensoredName": "Puppenherz",
+      "artistViewUrl": "https://books.apple.com/de/artist/max-bentow/452112363?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/puppenherz/id6761612794?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/3d/a2/833da2bd-75c3-7ab5-2c0d-ecfe5dceb858/9783641335014.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/3d/a2/833da2bd-75c3-7ab5-2c0d-ecfe5dceb858/9783641335014.jpg/100x100bb.jpg",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 5.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 25,
+      "country": "DEU"
+    }
+  ]
+}

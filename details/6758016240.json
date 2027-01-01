@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1448159313
+      ],
+      "formattedPrice": "1,99 €",
+      "trackCensoredName": "Dive with me",
+      "artistViewUrl": "https://books.apple.com/fr/artist/mila-marelli/1448159313?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/dive-with-me/id6758016240?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/0b/2f/6b0b2fea-9342-9c41-df77-80889b973322/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/0b/2f/6b0b2fea-9342-9c41-df77-80889b973322/cover.jpg/100x100bb.jpg",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance",
+        "Romance jeunes adultes"
+      ],
+      "artistId": 1448159313,
+      "artistName": "Mila Marelli",
+      "price": 1.99,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "11040"
+      ],
+      "releaseDate": "2026-02-18T08:00:00Z",
+      "trackId": 6758016240,
+      "trackName": "Dive with me",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Un boss, papa célibataire, fermé à l’idée de l’amour.<br /><br />Une stagiaire déterminée à faire ses preuves.<br /><br />Une rencontre... explosive !<br /> <br />Nouvelle à San Diego, April réalise enfin son rêve : décrocher un stage dans une grande agence de pub. Entre projets créatifs, découvertes et plongées en mer, tout semble parfait... jusqu’à ce qu’elle tombe sur Neal, l’un de ses patrons.<br /><br />Charismatique, exigeant, et surtout totalement fermé à l’amour, Neal est le genre d’homme qu’il vaut mieux admirer de loin.<br /><br />Mais quand April découvre qu’il mène une double vie en tant que combattant de MMA, sa curiosité s’enflamme... tout comme leur alchimie.<br /> <br />Et dans les affaires comme en amour, April va vite apprendre qu’il est parfois impossible de garder la tête froide.",
+      "averageUserRating": 4,
+      "userRatingCount": 34,
+      "country": "FRA"
+    }
+  ]
+}

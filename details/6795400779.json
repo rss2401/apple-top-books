@@ -2,10 +2,17 @@
   "resultCount": 1,
   "results": [
     {
+      "trackCensoredName": "ひねくれ公爵は呪われ乙女に口説かれる 1【電子限定おまけ付き】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%99%BE%E3%80%85%E5%9C%B0%E3%81%B1%E3%82%80-%E8%97%8D%E4%B8%8A%E3%82%A4%E3%82%AA%E3%82%BF/1853759226?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%81%B2%E3%81%AD%E3%81%8F%E3%82%8C%E5%85%AC%E7%88%B5%E3%81%AF%E5%91%AA%E3%82%8F%E3%82%8C%E4%B9%99%E5%A5%B3%E3%81%AB%E5%8F%A3%E8%AA%AC%E3%81%8B%E3%82%8C%E3%82%8B-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6795400779?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/85/99/df859945-5356-86c7-8ad5-2ad579b0cec4/20427_131382827_001_001_artwork_20260728130911.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/85/99/df859945-5356-86c7-8ad5-2ad579b0cec4/20427_131382827_001_001_artwork_20260728130911.jpg/100x100bb.jpg",
       "artistIds": [
         1853759226,
         1489676932
       ],
+      "artistId": 1853759226,
+      "artistName": "百々地ぱむ & 藍上イオタ",
       "genres": [
         "ファンタジー",
         "ブック",
@@ -15,6 +22,8 @@
       ],
       "price": 0,
       "releaseDate": "2026-07-31T07:00:00Z",
+      "trackName": "ひねくれ公爵は呪われ乙女に口説かれる 1【電子限定おまけ付き】",
+      "trackId": 6795400779,
       "genreIds": [
         "50000074",
         "38",
@@ -22,19 +31,12 @@
         "10016",
         "10015"
       ],
-      "trackId": 6795400779,
-      "trackName": "ひねくれ公爵は呪われ乙女に口説かれる 1【電子限定おまけ付き】",
       "kind": "ebook",
       "currency": "JPY",
       "description": "クポル王国四大公爵家の一つ、<br/>\nビルロ公爵家の令嬢エクレールは魔法学校で優秀な成績を収め、<br/>\n魔法騎士として頭角を現していた。<br/>\nある日、王女の「婚約者選定の儀」で魔導具の暴発が起き、<br/>\n護衛で参加していたエクレールは王女を庇い謎の魔法陣に取り込まれてしまう。<br/>\n候補者として会場にいたタモン公爵家当主・ミストラルが助けに入るも、<br/>\nエクレールの身体が小さくなっていて――!?<br/>\n<br/>\nWEBコミック誌「コミックライドアイビーvol.34～vol.38」<br/>\n同単話版1話～5話までを収録しています。",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%99%BE%E3%80%85%E5%9C%B0%E3%81%B1%E3%82%80-%E8%97%8D%E4%B8%8A%E3%82%A4%E3%82%AA%E3%82%BF/1853759226?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/85/99/df859945-5356-86c7-8ad5-2ad579b0cec4/20427_131382827_001_001_artwork_20260728130911.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/85/99/df859945-5356-86c7-8ad5-2ad579b0cec4/20427_131382827_001_001_artwork_20260728130911.jpg/100x100bb.jpg",
-      "trackCensoredName": "ひねくれ公爵は呪われ乙女に口説かれる 1【電子限定おまけ付き】",
-      "trackViewUrl": "https://books.apple.com/jp/book/%E3%81%B2%E3%81%AD%E3%81%8F%E3%82%8C%E5%85%AC%E7%88%B5%E3%81%AF%E5%91%AA%E3%82%8F%E3%82%8C%E4%B9%99%E5%A5%B3%E3%81%AB%E5%8F%A3%E8%AA%AC%E3%81%8B%E3%82%8C%E3%82%8B-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6795400779?uo=4",
       "formattedPrice": "無料",
-      "artistId": 1853759226,
-      "artistName": "百々地ぱむ & 藍上イオタ",
+      "averageUserRating": 4.5,
+      "userRatingCount": 5,
       "country": "JPN"
     }
   ]

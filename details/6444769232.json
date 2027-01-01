@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        2718686
+      ],
+      "price": 0,
+      "genres": [
+        "Fiction & Literature",
+        "Books"
+      ],
+      "artistId": 2718686,
+      "artistName": "Leo Tolstoy",
+      "releaseDate": "2020-07-28T07:00:00Z",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Against the backdrop of the Napoleonic Wars, five aristocratic families in Russia are transformed by the vagaries of life, by war, and by the intersection of their lives with each other. Hundreds of characters populate <i>War and Peace</i>, many of them historical persons, including Napoleon and Tsar Alexander I, and all of them come to life under Tolstoy’s deft hand.<br /><br /><i>War and Peace</i> is generally considered to be Tolstoy’s masterpiece, a pinnacle of Russian literature, and one of history’s great novels. Tolstoy himself refused to call it that, saying it was “not a novel, even less is it a poem, and still less a historical chronicle.” It contains elements of history, narrative, and philosophy, the latter increasing in quantity as the book moves towards its climax. Whatever it is called, it is a triumph whose breadth and depth is perhaps unmatched in literature.<br /><br />This Standard Ebooks edition restores the Russian given names that were anglicized by the Maudes in their translation, the use of Russian patronymics and diminutives that they eliminated, and Tolstoy’s original four-book structure.",
+      "trackCensoredName": "War and Peace",
+      "artistViewUrl": "https://books.apple.com/us/artist/leo-tolstoy/2718686?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/war-and-peace/id6444769232?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/c1/be/15/c1be1509-206a-db11-f5ca-683638c8bfdc/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/c1/be/15/c1be1509-206a-db11-f5ca-683638c8bfdc/cover.jpg/100x100bb.jpg",
+      "trackName": "War and Peace",
+      "trackId": 6444769232,
+      "averageUserRating": 4.5,
+      "userRatingCount": 106,
+      "country": "USA"
+    }
+  ]
+}

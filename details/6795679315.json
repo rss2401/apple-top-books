@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1774073394
+      ],
+      "trackCensoredName": "Jetzt geht's los!",
+      "artistViewUrl": "https://books.apple.com/de/artist/mimi-lawrence/1774073394?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/jetzt-gehts-los/id6795679315?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/7f/e5/3d7fe516-c6f8-cc9e-676f-7a25678d1ff8/1067435147.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/7f/e5/3d7fe516-c6f8-cc9e-676f-7a25678d1ff8/1067435147.jpg/100x100bb.jpg",
+      "artistId": 1774073394,
+      "artistName": "Mimi Lawrence",
+      "genres": [
+        "Gesundheit und Fitness",
+        "Bücher",
+        "Gesundheit, Körper und Geist"
+      ],
+      "price": 16.99,
+      "genreIds": [
+        "10069",
+        "38",
+        "9025"
+      ],
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "trackId": 6795679315,
+      "trackName": "Jetzt geht's los!",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Kennst du das Gefühl, dass du ab 40 alles gibst, eisern diszipliniert bist, um Bauchfett zu verlieren und abzunehmen – aber dein Körper hat da andere Pläne?</b> Egal, was du machst, der Bauch bleibt, der Frust wächst und die ganzen gut gemeinten Tipps aus den sozialen Netzwerken bringen rein gar nichts.<br /><br />Damit ist jetzt Schluss! <b>Keine weiteren Diäten, Bauch-Workouts oder fragwürdigen Nahrungsergänzungsmittel</b>. Denn oft kommen diese Tipps von Frauen, die selbst noch nicht in den Wechseljahren sind – und genau das ist das Problem: <b>Ab 40 funktioniert unser Körper anders als noch mit Mitte 30 – und wer das nicht weiß, kämpft gegen die eigene Biologie, statt mit ihr zu arbeiten.</b><br /><br />Die bekannte doppelte Platz-1-Bestsellerautorin und <b>Fitness- und Gesundheitsexpertin Mimi Lawrence</b>, die mit ihren Inhalten rund 1,3 Millionen Menschen in den sozialen Medien erreicht, <b>räumt in diesem Buch ehrlich und fundiert mit den Mythen auf.</b> Sie zeigt dir, warum Diäten genau das Gegenteil von dem bewirken, was du willst, und <b>warum Muskeln deine wichtigsten Verbündeten im Kampf gegen das ungeliebte Bauchfett sind</b> – deine eigenen Stoffwechselorgane.<br /><br />Mit einer Prise Humor, fundiertem Wissen und alltagstauglichen Impulsen liefert dieses Buch wirksame, leicht umsetzbare Veränderungen, die wirklich in dein Leben passen. Keine weiteren Verbote, keine komplizierten Regeln – denn genau daran scheitern die meisten Frauen im normalen Alltag.<br /><br /><b>Mimi Lawrence hat es geschafft. Jetzt bist du dran.</b>",
+      "formattedPrice": "16,99 €",
+      "country": "DEU"
+    }
+  ]
+}

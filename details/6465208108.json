@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        648368655
+      ],
+      "formattedPrice": "7,99 €",
+      "trackCensoredName": "J'irai voler ton coeur à Noël",
+      "artistViewUrl": "https://books.apple.com/fr/artist/emily-blaine/648368655?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/jirai-voler-ton-coeur-%C3%A0-no%C3%ABl/id6465208108?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/29/53/a9/2953a91d-ac67-2413-a28b-a6b407a898ab/9782280501880-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/29/53/a9/2953a91d-ac67-2413-a28b-a6b407a898ab/9782280501880-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance",
+        "Romans et littérature",
+        "Fiction et littérature"
+      ],
+      "artistId": 648368655,
+      "artistName": "Emily Blaine",
+      "price": 7.99,
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9031",
+        "10049"
+      ],
+      "releaseDate": "2023-10-18T07:00:00Z",
+      "trackId": 6465208108,
+      "trackName": "J'irai voler ton coeur à Noël",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "J-25 pour trouver l'amour avant Noël !<br /><br />Les couleurs préférées de Margaux&#xa0; ? Le rouge, le vert et le blanc. Son activité fétiche&#xa0; ? Suspendre des guirlandes lumineuses partout dans son appartement. Quant à la saison qu’elle attend avec le plus d’excitation ? L’hiver, évidemment&#xa0; ! Depuis qu’elle a appris que le mariage de sa sœur chérie était prévu pour le lendemain de Noël, Margaux est aux anges. Notamment car elle a été missionnée pour organiser la cérémonie au côté d’Adam, le témoin canon de son futur beau-frère. Seul petit hic : ce dernier ne semble pas du tout intéressé par ses tentatives de rapprochement. Si Margaux veut attirer l’attention d’Adam et rester concentrée sur sa tâche en même temps, elle va devoir appeler Logan en renfort. Son meilleur ami de toujours –&#xa0; et hockeyeur préféré&#xa0; – est un charmeur-né en plus d’une tête brûlée. Avec son physique de sportif et son humour acéré, il fait fondre le cœur de toutes les filles qu’il croise. Il n’aura aucun mal à conseiller Margaux sur la façon la plus efficace de séduire Adam. À moins que, cette fois, il n’ait pas particulièrement envie de l’aider…<br /><br />A propos de l'autrice&#xa0; Traduite dans six pays dont le Royaume-Uni, l’Allemagne ou encore l’Espagne,&#xa0; Emily Blaine&#xa0; s’est imposée comme l’ambassadrice de la romance moderne à la française avec plus de 700 000&#xa0; exemplaires vendus. Émouvantes, drôles et ancrées dans la vraie vie, ses romances abordent avec justesse et finesse les grandes thématiques d’aujourd’hui.<br />&#xa0;",
+      "averageUserRating": 4,
+      "userRatingCount": 52,
+      "country": "FRA"
+    }
+  ]
+}

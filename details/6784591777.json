@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1312828562
+      ],
+      "formattedPrice": "6,99 €",
+      "artistId": 1312828562,
+      "releaseDate": "2026-06-29T07:00:00Z",
+      "artistName": "Hansjörg Kopp",
+      "genreIds": [
+        "9018",
+        "38"
+      ],
+      "trackId": 6784591777,
+      "trackName": "Termine mit Gott 2027",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Mehr als 50 aktive Mitarbeiter aus dem CVJM und aus unterschiedlichen Kirchen und christlichen Werken machen die Termine zum unentbehrlichen Begleiter für die tägliche Zeit mit Gott. Die Auslegungen bringen den Text auf den Punkt und geben einen Impuls für den Alltag mit.<br/>\n<br/>\nErgänzt werden sie durch einführende Texte zu den behandelten biblischen Büchern, durch die Wochen- und Monatssprüche sowie Gebete und Segenstexte.<br/>\nSeit Jahren sind die Termine mit Gott eine der beliebtesten und erfolgreichsten Bibellesen auf dem deutschen Markt.",
+      "trackCensoredName": "Termine mit Gott 2027",
+      "artistViewUrl": "https://books.apple.com/de/artist/hansj%C3%B6rg-kopp/1312828562?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/termine-mit-gott-2027/id6784591777?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/23/29/852329b0-bdc4-b8ca-76bd-17fa250a4597/1064656547.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/23/29/852329b0-bdc4-b8ca-76bd-17fa250a4597/1064656547.jpg/100x100bb.jpg",
+      "genres": [
+        "Religion und Spiritualität",
+        "Bücher"
+      ],
+      "price": 6.99,
+      "country": "DEU"
+    }
+  ]
+}

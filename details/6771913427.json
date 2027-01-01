@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$4.99",
+      "trackCensoredName": "The Ghost and Déjà Vu",
+      "artistViewUrl": "https://books.apple.com/us/artist/bobbi-holmes/452257291?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-ghost-and-d%C3%A9j%C3%A0-vu/id6771913427?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/04/97/72/0497720c-c64a-a473-15cf-81d8b2987fe1/HD_eBook_39.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/04/97/72/0497720c-c64a-a473-15cf-81d8b2987fe1/HD_eBook_39.jpg/100x100bb.jpg",
+      "artistIds": [
+        452257291
+      ],
+      "artistId": 452257291,
+      "artistName": "Bobbi Holmes",
+      "genres": [
+        "Ghost Stories",
+        "Books",
+        "Fiction & Literature",
+        "Mysteries & Thrillers"
+      ],
+      "price": 4.99,
+      "trackId": 6771913427,
+      "trackName": "The Ghost and Déjà Vu",
+      "genreIds": [
+        "10046",
+        "38",
+        "9031",
+        "9032"
+      ],
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Danielle and the mediums of Beach Drive look forward to a quiet and uneventful spring in Frederickport. Unfortunately, the Universe has other plans, and March 2020 threatens to change the world forever.&#xa0;<br />\n&#xa0;<br />\nWalt promises his friends they will get through this together. It’s not manufactured bravado. Walt’s been on this rodeo before, and he’s determined to ride it out and survive, like he did in 1918.",
+      "country": "USA"
+    }
+  ]
+}

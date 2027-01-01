@@ -3,33 +3,33 @@
   "results": [
     {
       "artistViewUrl": "https://books.apple.com/de/artist/alice-fox/6800474551?uo=4",
-      "trackViewUrl": "https://books.apple.com/de/book/cruel-king-eine-dark-mafia-romance/id6834195339?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/97/d3/78/97d3781a-cab8-808c-cca8-3d62f1c73235/6610001535056.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/97/d3/78/97d3781a-cab8-808c-cca8-3d62f1c73235/6610001535056.jpg/100x100bb.jpg",
       "trackCensoredName": "Cruel King: Eine Dark Mafia Romance",
-      "artistId": 6800474551,
-      "artistName": "Alice Fox",
+      "trackViewUrl": "https://books.apple.com/de/book/cruel-king-eine-dark-mafia-romance/id6834195339?uo=4",
+      "artistIds": [
+        6800474551
+      ],
       "genres": [
         "Romantische Thriller",
         "Bücher",
         "Liebesromane"
       ],
-      "price": 0,
-      "releaseDate": "2026-11-11T08:00:00Z",
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "trackName": "Cruel King: Eine Dark Mafia Romance",
+      "trackId": 6834195339,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "SCARLETT<br /><br />Ich putze Hotelzimmer für elf Dollar die Stunde, und seit der Nacht, in der meine Schwester in meinen Armen gestorben ist, entschuldige ich mich dafür, dass ich überhaupt lebe.<br /><br />Dann verlangt der Mann aus der Gartensuite nach mir. Mit Namen.<br /><br />Er ist unhöflich. Er ist kalt. Er lässt mich seinen Kaffee probieren und trinkt ihn dann nicht. Er legt eine Waffe neben seinen Laptop, als wäre sie ein Kugelschreiber.<br /><br />Und als meine Mutter mich im Regen aussperrt, ist er derjenige, der sich zu mir auf die Stufe setzt.<br /><br />Er holt mich mit drei Regeln in sein Haus. Ich breche jede einzelne.<br /><br />Inzwischen weiß ich, was er ist. Ich habe gesehen, was seine Hände mit den Männern machen, die mich anfassen. Er schwört, dass er niemanden lieben kann, dass Männer wie er allein enden.<br /><br />Ich liebe ihn trotzdem. Und gerade hat jemand ein Kopfgeld auf mich ausgesetzt.<br /><br />CAESAR<br /><br />Ich regiere New York. Ich musste dafür noch nie die Stimme erheben.<br /><br />Ich halte mir keine Frauen. Ich schlafe nicht neben ihnen. Was man liebt, nehmen sie einem, also habe ich dafür gesorgt, dass ich nie etwas lieben werde.<br /><br />Dann hat mich ein Zimmermädchen um zwei Uhr nachts ins Gesicht belogen, für einen Fremden, und ich wollte wissen, was für eine Frau so etwas tut.<br /><br />Jetzt ist sie in meinem Haus. In meinem Bett. In meinem Kopf.<br /><br />Jeder Mann, der meinen Thron will, weiß genau, wo ich schwach bin.<br /><br />Ich werde diese Stadt niederbrennen, um sie zu behalten. Ich werde sie belügen. Ich werde sie fortschicken.<br /><br />Was ich nicht tun werde: sie gehen lassen.<br /><br />Dies ist der erste Band der Reihe „The Empire of Sin“. Reihenfolge:<br /><br />Cruel King.<br /><br />Brutal King.<br /><br />Lethal King.<br /><br />Sinful King.<br /><br />Savage King.<br /><br />Wicked King.",
+      "formattedPrice": "Gratis",
       "genreIds": [
         "10061",
         "38",
         "9003"
       ],
-      "artistIds": [
-        6800474551
-      ],
-      "trackId": 6834195339,
-      "trackName": "Cruel King: Eine Dark Mafia Romance",
-      "kind": "ebook",
-      "currency": "EUR",
-      "description": "SCARLETT<br /><br />Ich putze Hotelzimmer für elf Dollar die Stunde, und seit der Nacht, in der meine Schwester in meinen Armen gestorben ist, entschuldige ich mich dafür, dass ich überhaupt lebe.<br /><br />Dann verlangt der Mann aus der Gartensuite nach mir. Mit Namen.<br /><br />Er ist unhöflich. Er ist kalt. Er lässt mich seinen Kaffee probieren und trinkt ihn dann nicht. Er legt eine Waffe neben seinen Laptop, als wäre sie ein Kugelschreiber.<br /><br />Und als meine Mutter mich im Regen aussperrt, ist er derjenige, der sich zu mir auf die Stufe setzt.<br /><br />Er holt mich mit drei Regeln in sein Haus. Ich breche jede einzelne.<br /><br />Inzwischen weiß ich, was er ist. Ich habe gesehen, was seine Hände mit den Männern machen, die mich anfassen. Er schwört, dass er niemanden lieben kann, dass Männer wie er allein enden.<br /><br />Ich liebe ihn trotzdem. Und gerade hat jemand ein Kopfgeld auf mich ausgesetzt.<br /><br />CAESAR<br /><br />Ich regiere New York. Ich musste dafür noch nie die Stimme erheben.<br /><br />Ich halte mir keine Frauen. Ich schlafe nicht neben ihnen. Was man liebt, nehmen sie einem, also habe ich dafür gesorgt, dass ich nie etwas lieben werde.<br /><br />Dann hat mich ein Zimmermädchen um zwei Uhr nachts ins Gesicht belogen, für einen Fremden, und ich wollte wissen, was für eine Frau so etwas tut.<br /><br />Jetzt ist sie in meinem Haus. In meinem Bett. In meinem Kopf.<br /><br />Jeder Mann, der meinen Thron will, weiß genau, wo ich schwach bin.<br /><br />Ich werde diese Stadt niederbrennen, um sie zu behalten. Ich werde sie belügen. Ich werde sie fortschicken.<br /><br />Was ich nicht tun werde: sie gehen lassen.<br /><br />Dies ist der erste Band der Reihe „The Empire of Sin“. Reihenfolge:<br /><br />Cruel King.<br /><br />Brutal King.<br /><br />Lethal King.<br /><br />Sinful King.<br /><br />Savage King.<br /><br />Wicked King.",
-      "formattedPrice": "Gratis",
+      "releaseDate": "2026-11-11T08:00:00Z",
+      "price": 0,
       "country": "DEU"
     }
   ]

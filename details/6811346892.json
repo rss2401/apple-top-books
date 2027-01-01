@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "$0.99",
+      "trackCensoredName": "The Prince's Challenge",
+      "artistViewUrl": "https://books.apple.com/us/artist/elizabeth-lennox/561426859?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-princes-challenge/id6811346892?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2b/22/33/2b2233b9-e546-16ae-6acb-361f23e5f4b8/369a91fd-9d01-4d98-bffa-963b22a9c063_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2b/22/33/2b2233b9-e546-16ae-6acb-361f23e5f4b8/369a91fd-9d01-4d98-bffa-963b22a9c063_cover_image.jpg/100x100bb.jpg",
+      "artistIds": [
+        561426859
+      ],
+      "artistId": 561426859,
+      "artistName": "Elizabeth Lennox",
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense",
+        "Contemporary Romance"
+      ],
+      "price": 0.99,
+      "trackId": 6811346892,
+      "trackName": "The Prince's Challenge",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061",
+        "10057"
+      ],
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "She saved a king. Now a prince won’t let her go.\n\nSonya Heigher planned for adventure—not to take a bullet meant for a king. Waking up under the protection of Crown Prince Jual del Sabur, she finds herself trapped with a man who’s as arrogant as he is dangerously seductive.\n\nJual is determined to uncover the secrets Sonya doesn’t even know she’s keeping, but the more time he spends with her, the more he wants her for himself. Passion ignites, and when he offers marriage, she refuses—because she won’t marry a man who doesn’t love her.\n\nToo bad Jual has never let what’s his slip away.\n\nA scorching romance full of passion, power, and a prince who always gets what he wants!",
+      "country": "USA"
+    },
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        561426859
+      ],
+      "trackCensoredName": "The Prince's Challenge",
+      "artistViewUrl": "https://books.apple.com/gb/artist/elizabeth-lennox/561426859?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-princes-challenge/id6811346892?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2b/22/33/2b2233b9-e546-16ae-6acb-361f23e5f4b8/369a91fd-9d01-4d98-bffa-963b22a9c063_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2b/22/33/2b2233b9-e546-16ae-6acb-361f23e5f4b8/369a91fd-9d01-4d98-bffa-963b22a9c063_cover_image.jpg/100x100bb.jpg",
+      "artistId": 561426859,
+      "artistName": "Elizabeth Lennox",
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Suspense",
+        "Contemporary Romance"
+      ],
+      "price": 0.99,
+      "trackId": 6811346892,
+      "trackName": "The Prince's Challenge",
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "She saved a king. Now a prince won’t let her go.\n\nSonya Heigher planned for adventure—not to take a bullet meant for a king. Waking up under the protection of Crown Prince Jual del Sabur, she finds herself trapped with a man who’s as arrogant as he is dangerously seductive.\n\nJual is determined to uncover the secrets Sonya doesn’t even know she’s keeping, but the more time he spends with her, the more he wants her for himself. Passion ignites, and when he offers marriage, she refuses—because she won’t marry a man who doesn’t love her.\n\nToo bad Jual has never let what’s his slip away.\n\nA scorching romance full of passion, power, and a prince who always gets what he wants!",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061",
+        "10057"
+      ],
+      "country": "GBR"
+    }
+  ]
+}

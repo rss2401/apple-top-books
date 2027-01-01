@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        410731721
+      ],
+      "formattedPrice": "7,99 €",
+      "trackCensoredName": "Witch and God - Les dieux du temps - Tome 3",
+      "artistViewUrl": "https://books.apple.com/fr/artist/liv-stone/410731721?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/witch-and-god-les-dieux-du-temps-tome-3/id6819651023?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/9d/3f/839d3f78-19f1-e9ee-4669-0f95b028d383/9782017219064-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/9d/3f/839d3f78-19f1-e9ee-4669-0f95b028d383/9782017219064-001-x.jpeg/100x100bb.jpg",
+      "artistId": 410731721,
+      "artistName": "Liv Stone",
+      "genres": [
+        "Romance contemporaine",
+        "Livres",
+        "Romance"
+      ],
+      "price": 7.99,
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003"
+      ],
+      "trackId": 6819651023,
+      "trackName": "Witch and God - Les dieux du temps - Tome 3",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Le cercle de magie n'est plus : Pasiphaé est exilée aux Enfers, Panthéa a disparu sans laisser de traces. Endora se retrouve seule. Et les dieux du temps sont prêts à porter le coup de grâce.<br /><br />Sorcière colérique et rat de bibliothèque assumé, Endora noie sa culpabilité dans les pumpkin spice lattes qu'elle sert à la librairie de Springfall et dans les romances qu'elle dévore entre deux commandes. Au moins, dans les livres, la fin est toujours heureuse.<br />Mais le dieu à la peau constellée d'étoiles revient. Aiôn, l’Éternel né du Kháos, réclame son dû : Endora a manipulé le temps, désormais le sien lui appartient. Condamnée à revivre la même journée aux côtés d’un dieu énigmatique qui connaît ses romances préférées par cœur et qui s’amuse à les retourner contre elle, Endora découvre que le véritable danger n’est peut-être pas d’être prisonnière d’un cycle sans fin, mais de succomber à celui qui le contrôle.<br />Entre les boucles temporelles qu'il lui impose et les secrets qu'ils finissent par se confier, la frontière entre l'ennemi et l'amant s'efface dangereusement. Et tandis que les sentiments se mêlent aux mensonges, leur monde, lui, succombe à une menace plus terrible encore.",
+      "country": "FRA"
+    }
+  ]
+}

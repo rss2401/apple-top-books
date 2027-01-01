@@ -5,6 +5,7 @@
       "artistIds": [
         1820986739
       ],
+      "formattedPrice": "$5.99",
       "artistId": 1820986739,
       "artistName": "Beth Brower",
       "genres": [
@@ -12,6 +13,12 @@
         "Books",
         "Historical Fiction"
       ],
+      "price": 5.99,
+      "trackCensoredName": "The Unselected Journals of Emma M. Lion: Vol. 1",
+      "artistViewUrl": "https://books.apple.com/us/artist/beth-brower/1820986739?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-unselected-journals-of-emma-m-lion-vol-1/id6812948904?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/fd/1e9afd2f-5d06-3f12-c9f0-710beefc6c41/9780593513842.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/fd/1e9afd2f-5d06-3f12-c9f0-710beefc6c41/9780593513842.d.jpg/100x100bb.jpg",
       "releaseDate": "2019-11-02T07:00:00Z",
       "trackId": 6812948904,
       "trackName": "The Unselected Journals of Emma M. Lion: Vol. 1",
@@ -23,15 +30,8 @@
       "kind": "ebook",
       "currency": "USD",
       "description": "<b><i>“I’ve arrived in London without incident. There are few triumphs in my recent life, but I count this as one. My existence of the last three years has been nothing but incident.”</i></b><br /><br />The Year is 1883 and Emma M. Lion has returned to her London neighborhood of St. Crispian’s. But Emma’s plans for a charmed and studious life are sabotaged by her eccentric Cousin Archibald, her formidable Aunt Eugenia, and the slightly odd denizens of St. Crispian’s.<br /><br />Emma M. Lion offers up her Unselected Journals, however self-incriminating they may be. Armed with wit and a sideways amusement, Emma documents the curious realities of her life at Lapis Lazuli House.<br /><br />Readers have compared Beth Brower's writing to Jane Austen, Oscar Wilde, P.G. Wodehouse, and L. M. Montgomery.",
-      "trackViewUrl": "https://books.apple.com/us/book/the-unselected-journals-of-emma-m-lion-vol-1/id6812948904?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/fd/1e9afd2f-5d06-3f12-c9f0-710beefc6c41/9780593513842.d.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/fd/1e9afd2f-5d06-3f12-c9f0-710beefc6c41/9780593513842.d.jpg/100x100bb.jpg",
-      "formattedPrice": "$5.99",
-      "trackCensoredName": "The Unselected Journals of Emma M. Lion: Vol. 1",
-      "artistViewUrl": "https://books.apple.com/us/artist/beth-brower/1820986739?uo=4",
-      "price": 5.99,
       "averageUserRating": 4.5,
-      "userRatingCount": 53,
+      "userRatingCount": 61,
       "country": "USA"
     }
   ]

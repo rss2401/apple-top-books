@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        117707581
+      ],
+      "formattedPrice": "22,99 €",
+      "artistId": 117707581,
+      "releaseDate": "2026-12-08T08:00:00Z",
+      "artistName": "Eckart von Hirschhausen",
+      "genreIds": [
+        "9031",
+        "38",
+        "9029",
+        "10086"
+      ],
+      "trackId": 6797562764,
+      "trackName": "Die Seele wächst mit ihren Aufgaben",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b><b>»</b><b>Wenn einem das Wasser bis zum Hals steht – Kopf nicht hängen lassen!«</b></b><br /><br />Wo zeigen Sie hin, wenn Sie jemand fragt: »Wo sitzt deine <b>Seele</b>?«? Aufs <b>Herz</b>? Auf den <b>Bauch</b>? Oder tippen Sie sich an die Stirn? Seelen sind schwer zu fassen. Gut, dass es ›Die Seele wächst mit ihren Aufgaben‹ gibt: eine <b>Schatzkiste der Resilienz</b>, ein <b>Fitness-Studio für die mentale Gesundheit</b>, das <b>Buch der Stunde</b>, für alle, deren <b>inneres Kind</b> auch mal raus darf an die frische Luft.&#xa0;<br /><br />Es ist zum Verrücktwerden: Die Welt verändert sich so schnell, dass unsere Seele kaum hinterherkommt. Was hilft? Frische <b>Impulse</b> vom Doktor des Vertrauens. Wie benutzen wir das <b>Handy</b>, damit es uns nicht benutzt? Hat jetzt jeder <b>ADHS</b>? Sind <b>toxische Beziehungen</b> toxischer als <b>Einsamkeit</b>? Und was bitte macht der <b>Darm</b> mit unserer Stimmung?&#xa0;<br /><br />Fast 20 Jahre nach seinem millionenfachen Bestseller ›<b>Glück</b> kommt selten allein...‹ kehrt Eckart von Hirschhausen zu seinen&#xa0;<b>Wurzeln</b> zurück und verbindet <b>Humo</b>r und <b>Wissenschaft</b>, Zeitgeist und <b>Alltag </b>zu einem <b>Kaleidoskop der seelischen Gesundheit</b>. Auf seine persönliche Art macht er Schweres leicht, auch leicht verständlich, viele erfrischende <b>Perspektivwechsel inklusive</b>.<br /><br />Folgen Sie Ihrem <b>Herzen</b>, aber nehmen Sie Ihr <b>Hirn</b> mit! Wenn Ihr Glas immer halb leer ist - nehmen Sie ein anderes Glas! Und dunkle Gedanken nach Mitternacht sollte man eh nicht ernst nehmen. Es ist schon hell in Australien!&#xa0;<br /><br />Ein Buch für den Nachttisch, das Sie nachts besser schlafen lässt. Und tagsüber <b>Körper</b> und <b>Geist </b>guttut<b>. </b>Sie wollen wissen, wie man die <b>Angst </b>überwindet, etwas zu verpassen? Dann lesen Sie dieses Buch. Sonst verpassen Sie wirklich etwas!<br /><br />»Ich schenke mir dieses bunt bebilderte Buch zum 60. Geburtstag. Sie können es sich und anderen auch zu jedem anderen Anlass verschenken.« <i>Eckart von Hirschhausen</i><br /><br />Von Eckart von Hirschhausen sind bei dtv außerdem erschienen:<br /><br />›Mensch, Erde! Wir könnten es so schön haben‹: Der Bestseller zum Klimawandel<br /><br />›Der Pinguin, der fliegen lernte‹: Das perfekte Geschenkbuch für alle, die Inspiration und Herzenswärme brauchen",
+      "trackCensoredName": "Die Seele wächst mit ihren Aufgaben",
+      "artistViewUrl": "https://books.apple.com/de/artist/eckart-von-hirschhausen/117707581?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-seele-w%C3%A4chst-mit-ihren-aufgaben/id6797562764?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b3/ed/60/b3ed60a5-f070-1777-b696-3c78f8b34b5a/1067797801.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b3/ed/60/b3ed60a5-f070-1777-b696-3c78f8b34b5a/1067797801.jpg/100x100bb.jpg",
+      "genres": [
+        "Belletristik und Literatur",
+        "Bücher",
+        "Gewerbe und Technik",
+        "Medizin"
+      ],
+      "price": 22.99,
+      "country": "DEU"
+    }
+  ]
+}

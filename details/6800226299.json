@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "formattedPrice": "Free",
@@ -31,6 +31,39 @@
       "currency": "GBP",
       "description": "MILA<br /><br />I entered the lion's den with a stolen name and a heart full of vengeance.<br /><br />I had one intention, to burn Aleksandr Morozov’s empire to ash from the inside.<br /><br />Instead, I have become a prisoner in a gilded cage of his making, trapped by a man who dissects my every lie with terrifying, surgical precision.<br /><br />&#xa0;He doesn’t just demand my obedience; he demands my absolute submission, stripping away my defenses until the line between my mission and his dark obsession blurs into a dangerous game I am rapidly losing.<br /><br />Now, he has cast me into the abyss, using me as live bait to catch a traitor, testing a loyalty I never truly gave him.<br /><br />His touch is a brand that sears my skin, and his cold, green eyes see the broken truth I try so desperately to hide behind my mask. I hate him for the way he commands me, yet my body betrays me with every brutal, possessive kiss.<br /><br />I came to destroy a monster, but I fear the monster has already claimed me, and I might burn in the fire of our collision.<br /><br />ALEKSANDR<br /><br />Mila Orlova is a beautiful lie, a flawless puzzle I am utterly determined to solve. <br /><br />From the moment she walked into my office, I saw the defiance burning beneath her cool, polished facade, and I knew I had to possess it.<br /><br />She thinks she can play me, that she can hide her secrets behind a wall of perfect competence, but she forgets that I am the one who owns the board. I will peel back every layer of her deception until she is raw, exposed, and undeniably mine.<br /><br />I don’t just want her body; I want the dark truth she guards so fiercely. I have tightened the leash, isolating her in my world and forcing her into a corner where she must choose between her secrets and her survival. Throwing her to the wolves is a ruthless gamble, but I need to know if she breaks or bites when the pressure mounts.<br /><br />She belongs to me, and before this game is over, she will realize that the only safety she has left is in the cage I’ve built for her.<br /><br />This is the first book in the Vipers in Velvet Series. Reading order: Viper, Venom, Vow.",
       "country": "GBR"
+    },
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        6800474551
+      ],
+      "price": 0,
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance"
+      ],
+      "artistId": 6800474551,
+      "artistName": "Alice Fox",
+      "releaseDate": "2026-08-09T07:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "MILA<br /><br />When I was twelve, a young man with blood on his hands opened the closet where I was hiding, looked straight at me, and put a finger to his lips.<br /><br />Then he shut the door. Then came the smoke.<br /><br />I have spent every day since becoming the woman who will make him pay.<br /><br />Now I have a new name, a perfect past, and a job in his glass tower, running the charity that keeps his empire clean. All I have to do is smile, lie well, and get close enough to take everything he has.<br /><br />I came to destroy Aleksandr Morozov. I never planned on wanting him.<br /><br />But he sees too much. He watches my hands when I lie. He takes the pins out of my hair one at a time and asks the questions nobody has ever dared to ask me.<br /><br />And every time I let him touch me, I forget which one of us is the weapon.<br /><br />ALEKSANDR<br /><br />She walked into my office with a flawless résumé, a beautiful smile, and a lie in every sentence.<br /><br />I hired her on the spot.<br /><br />She wants something from me. My money. My secrets. My head. I don't care what. I want the woman underneath the polish, and I will have her, one lie at a time, until she hands me the last one herself.<br /><br />I run the most feared Bratva in New York. I own judges, senators, and half the ships in the harbor. Anything I love, I ruin, so I don't love. I keep.<br /><br />She's mine now, whatever she came here to do.<br /><br />And the next man who lays a hand on her loses it.<br /><br />This is the first book in The Vipers in Velvet Series. Reading order:<br /><br />Viper.<br /><br />Venom.<br /><br />Vow.",
+      "trackCensoredName": "Viper: Dark Mafia Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/alice-fox/6800474551?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/viper-dark-mafia-romance/id6800226299?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/86/40/8386407e-7345-ff7c-a725-bfcf187c3151/6610001319281.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/86/40/8386407e-7345-ff7c-a725-bfcf187c3151/6610001319281.jpg/100x100bb.jpg",
+      "trackName": "Viper: Dark Mafia Romance",
+      "trackId": 6800226299,
+      "averageUserRating": 4.5,
+      "userRatingCount": 13,
+      "country": "USA"
     }
   ]
 }

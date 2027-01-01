@@ -2,10 +2,10 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "Gratuit",
       "artistIds": [
         2683818
       ],
+      "formattedPrice": "Gratuit",
       "trackCensoredName": "Alice au pays des merveilles",
       "artistViewUrl": "https://books.apple.com/fr/artist/lewis-carroll/2683818?uo=4",
       "trackViewUrl": "https://books.apple.com/fr/book/alice-au-pays-des-merveilles/id6447492391?uo=4",
@@ -19,19 +19,19 @@
         "Romans et littérature"
       ],
       "price": 0,
-      "trackId": 6447492391,
-      "trackName": "Alice au pays des merveilles",
       "releaseDate": "1865-11-01T08:00:00Z",
       "genreIds": [
         "11049",
         "38",
         "9031"
       ],
+      "trackId": 6447492391,
+      "trackName": "Alice au pays des merveilles",
       "kind": "ebook",
       "currency": "EUR",
       "description": "Tombez dans le terrier avec Alice et découvrez un monde curieux et fantastique.",
       "averageUserRating": 3.5,
-      "userRatingCount": 28,
+      "userRatingCount": 29,
       "country": "FRA"
     }
   ]

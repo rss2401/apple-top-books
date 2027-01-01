@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        267061663
+      ],
+      "formattedPrice": "9,99 €",
+      "artistId": 267061663,
+      "releaseDate": "2009-03-17T07:00:00Z",
+      "artistName": "Kerstin Gier",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "trackId": 374944765,
+      "trackName": "Gegensätze ziehen sich aus",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Was macht Frauen glücklich? <br /><br />\nMit der Boutique Pumps und Pomps kann sich die MÜTTER-MAFIA, die kreative Gegenbewegung zu allen Super-Muttis, bald alle Träume selbst erfüllen. Hier gibt es nicht nur traumhafte Stilettos, wunderschöne Stiefel und köstlichen Cappuccino, sondern auch die besten Tipps in Herzensangelegenheiten. <br /><br />\nUnd die kann Constanze, genannt DIE PATIN, selber gut gebrauchen. Denn die Zukunftspläne ihrer ganz großen Liebe Anton passen leider so gar nicht zu ihren eigenen ...",
+      "trackCensoredName": "Gegensätze ziehen sich aus",
+      "artistViewUrl": "https://books.apple.com/de/artist/kerstin-gier/267061663?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/gegens%C3%A4tze-ziehen-sich-aus/id374944765?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/47/d6/0747d6e7-cc04-8f01-1413-e642f749e812/9783838700700.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/47/d6/0747d6e7-cc04-8f01-1413-e642f749e812/9783838700700.jpg/100x100bb.jpg",
+      "genres": [
+        "Liebesromane",
+        "Bücher"
+      ],
+      "price": 9.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 174,
+      "country": "DEU"
+    }
+  ]
+}

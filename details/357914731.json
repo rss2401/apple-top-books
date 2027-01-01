@@ -2,17 +2,14 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "$9.99",
+      "artistIds": [
+        296898111
+      ],
       "trackCensoredName": "Dune Messiah",
       "artistViewUrl": "https://books.apple.com/us/artist/frank-herbert/296898111?uo=4",
       "trackViewUrl": "https://books.apple.com/us/book/dune-messiah/id357914731?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/22/c1/1c22c1a6-5be1-2ce9-3ee3-d2e0ebba1ed3/9781101157879.d.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/22/c1/1c22c1a6-5be1-2ce9-3ee3-d2e0ebba1ed3/9781101157879.d.jpg/100x100bb.jpg",
-      "artistIds": [
-        296898111
-      ],
-      "artistId": 296898111,
-      "artistName": "Frank Herbert",
       "genres": [
         "Science Fiction",
         "Books",
@@ -22,10 +19,9 @@
         "Fiction & Literature",
         "Classics"
       ],
+      "artistId": 296898111,
+      "artistName": "Frank Herbert",
       "price": 9.99,
-      "releaseDate": "1974-04-01T07:00:00Z",
-      "trackName": "Dune Messiah",
-      "trackId": 357914731,
       "genreIds": [
         "10063",
         "38",
@@ -35,11 +31,15 @@
         "9031",
         "10042"
       ],
+      "releaseDate": "1974-04-01T07:00:00Z",
       "kind": "ebook",
       "currency": "USD",
       "description": "<b>DUNE: PART THREE • THE MAJOR MOTION PICTURE • Directed by Denis Villeneuve, screenplay by Denis Villeneuve and Brian K. Vaughan, based on the novels written by Frank Herbert • Starring Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, with Charlotte Rampling, with Anya Taylor-Joy, and Robert Pattinson, and Javier Bardem<br /><br />Book Two in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time<br /><br /></b><i>Dune Messiah</i> continues the story of Paul Atreides, better known—and feared—as the man christened Muad’Dib. As Emperor of the known universe, he possesses more power than a single man was ever meant to wield. Worshipped as a religious icon by the fanatical Fremen, Paul faces the enmity of the political houses he displaced when he assumed the throne—and a conspiracy conducted within his own sphere of influence.<br /><br />And even as House Atreides begins to crumble around him from the machinations of his enemies, the true threat to Paul comes to his lover, Chani, and the unborn heir to his family’s dynasty...",
+      "formattedPrice": "$9.99",
+      "trackId": 357914731,
+      "trackName": "Dune Messiah",
       "averageUserRating": 4,
-      "userRatingCount": 3016,
+      "userRatingCount": 3022,
       "country": "USA"
     }
   ]

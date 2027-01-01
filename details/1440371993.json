@@ -1,0 +1,52 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$11.99",
+      "trackCensoredName": "Keeper of the Light",
+      "artistViewUrl": "https://books.apple.com/us/artist/diane-chamberlain/82392588?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/keeper-of-the-light/id1440371993?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/f3/33/ff/f333ff7c-1d77-2701-c81b-51be498cfa1f/9781488052095.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/f3/33/ff/f333ff7c-1d77-2701-c81b-51be498cfa1f/9781488052095.jpg/100x100bb.jpg",
+      "artistIds": [
+        82392588
+      ],
+      "artistId": 82392588,
+      "artistName": "Diane Chamberlain",
+      "genres": [
+        "Family Fiction & Literature",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction",
+        "Romance",
+        "Contemporary Romance",
+        "Nonfiction",
+        "Social Science",
+        "Society",
+        "Romantic Suspense"
+      ],
+      "price": 11.99,
+      "trackId": 1440371993,
+      "trackName": "Keeper of the Light",
+      "genreIds": [
+        "11050",
+        "38",
+        "9031",
+        "10049",
+        "9003",
+        "10057",
+        "9002",
+        "10120",
+        "11076",
+        "10061"
+      ],
+      "releaseDate": "2019-02-11T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Lose yourself in this captivating tale of love and betrayal, lies and forgiveness, from New York Times bestselling author Diane Chamberlain.<br /><br />Dr. Olivia Simon is on duty in the emergency room of North Carolina’s Outer Banks Hospital when a gunshot victim is brought in. Midway through the desperate effort to save the young woman’s life, Olivia realizes who she is—Annie O’Neill. The woman Olivia’s husband, Paul, is in love with.<br /><br />When Annie dies on the operating table, she leaves behind three other victims. Alec O’Neill, who thought he had the perfect marriage. Paul, whose fixation on Annie is unshakable. And Olivia, who is desperate to understand the woman who destroyed her marriage.<br /><br />Now they are left with unanswered questions about who Annie really was. And about the secrets she kept hidden so well.<br /><br />Originally published in 2011",
+      "averageUserRating": 4,
+      "userRatingCount": 154,
+      "country": "USA"
+    }
+  ]
+}

@@ -2,12 +2,29 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "3,99 €",
+      "trackViewUrl": "https://books.apple.com/de/book/dirty-ice-eine-spicy-hockey-romance/id6844414130?uo=4",
       "artistIds": [
         6800474551
       ],
+      "trackCensoredName": "Dirty Ice: Eine Spicy Hockey Romance",
       "artistId": 6800474551,
       "artistName": "Alice Fox",
+      "releaseDate": "2026-12-04T08:00:00Z",
+      "genreIds": [
+        "11042",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "SIENNA<br /><br />Unsere Ehe sollte fake sein.<br /><br />Die Ringe waren aus Tape. Der Vertrag hatte ein Enddatum. Dann habe ich mich in meinen Mann verliebt, und jetzt bin ich schwanger von ihm, und er weiß es nicht.<br /><br />Ich kann es ihm nicht sagen. Noch nicht. Ich habe zugesehen, wie ein Mann aus Pflichtgefühl geblieben ist und jeden einzelnen Tag gehasst hat, und lieber verliere ich Ronan Wolfe, als der Grund zu sein, warum er nicht gehen kann.<br /><br />Also behalte ich das Geheimnis für mich. Und das Geheimnis fängt an, sich zu zeigen.<br /><br />Dann leakt jemand den Vertrag. Die Stadt, die uns geliebt hat, wendet sich über Nacht gegen uns, und der Job, den ich mir mein Leben lang gewünscht habe, hängt an einem seidenen Faden.<br /><br />Einer von uns muss gehen. Ich hätte nie gedacht, dass er das ohne mich entscheidet.<br /><br />RONAN<br /><br />Mein ganzes Leben lang hat man mir gesagt, ich sei zu viel. Zu groß, zu laut, zu gefährlich, um mich zu behalten.<br /><br />Sie behält mich trotzdem.<br /><br />Ich bin in meine Frau verliebt. Ich habe es ihr in der Küche meiner Großmutter gesagt, in der Stadt, in der ich aufgewachsen bin, und sie hat geweint und es nicht zurückgesagt, und das ist mir egal. Ich sage es für uns beide.<br /><br />Dann findet die ganze Liga heraus, dass unsere Ehe als Lüge angefangen hat.<br /><br />Sie wollen ihren Job. Sie wollen meinen Vertrag. Sie wollen, dass jemand dafür bezahlt.<br /><br />Also bezahle ich. Leise. Bevor sie mich aufhalten kann.<br /><br />Sie wird mich dafür hassen. Aber sie wird trotzdem alles haben, was sie sich je gewünscht hat.<br /><br />Dies ist der zweite Band der Reihe „The Big Bad Wolfe“. Reihenfolge:<br /><br />Reckless Ice.<br /><br />Dirty Ice.<br /><br />Fearless Ice.",
+      "artistViewUrl": "https://books.apple.com/de/artist/alice-fox/6800474551?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7a/ff/1c/7aff1c53-6132-fec1-9956-a20b47d9a038/6610001645656.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7a/ff/1c/7aff1c53-6132-fec1-9956-a20b47d9a038/6610001645656.jpg/100x100bb.jpg",
+      "formattedPrice": "3,99 €",
+      "trackName": "Dirty Ice: Eine Spicy Hockey Romance",
+      "trackId": 6844414130,
       "genres": [
         "Romantische Komödien",
         "Bücher",
@@ -15,23 +32,6 @@
         "Zeitgenössische Liebesromane"
       ],
       "price": 3.99,
-      "genreIds": [
-        "11042",
-        "38",
-        "9003",
-        "10057"
-      ],
-      "releaseDate": "2026-12-04T08:00:00Z",
-      "trackId": 6844414130,
-      "trackName": "Dirty Ice: Eine Spicy Hockey Romance",
-      "kind": "ebook",
-      "currency": "EUR",
-      "description": "SIENNA<br /><br />Unsere Ehe sollte fake sein.<br /><br />Die Ringe waren aus Tape. Der Vertrag hatte ein Enddatum. Dann habe ich mich in meinen Mann verliebt, und jetzt bin ich schwanger von ihm, und er weiß es nicht.<br /><br />Ich kann es ihm nicht sagen. Noch nicht. Ich habe zugesehen, wie ein Mann aus Pflichtgefühl geblieben ist und jeden einzelnen Tag gehasst hat, und lieber verliere ich Ronan Wolfe, als der Grund zu sein, warum er nicht gehen kann.<br /><br />Also behalte ich das Geheimnis für mich. Und das Geheimnis fängt an, sich zu zeigen.<br /><br />Dann leakt jemand den Vertrag. Die Stadt, die uns geliebt hat, wendet sich über Nacht gegen uns, und der Job, den ich mir mein Leben lang gewünscht habe, hängt an einem seidenen Faden.<br /><br />Einer von uns muss gehen. Ich hätte nie gedacht, dass er das ohne mich entscheidet.<br /><br />RONAN<br /><br />Mein ganzes Leben lang hat man mir gesagt, ich sei zu viel. Zu groß, zu laut, zu gefährlich, um mich zu behalten.<br /><br />Sie behält mich trotzdem.<br /><br />Ich bin in meine Frau verliebt. Ich habe es ihr in der Küche meiner Großmutter gesagt, in der Stadt, in der ich aufgewachsen bin, und sie hat geweint und es nicht zurückgesagt, und das ist mir egal. Ich sage es für uns beide.<br /><br />Dann findet die ganze Liga heraus, dass unsere Ehe als Lüge angefangen hat.<br /><br />Sie wollen ihren Job. Sie wollen meinen Vertrag. Sie wollen, dass jemand dafür bezahlt.<br /><br />Also bezahle ich. Leise. Bevor sie mich aufhalten kann.<br /><br />Sie wird mich dafür hassen. Aber sie wird trotzdem alles haben, was sie sich je gewünscht hat.<br /><br />Dies ist der zweite Band der Reihe „The Big Bad Wolfe“. Reihenfolge:<br /><br />Reckless Ice.<br /><br />Dirty Ice.<br /><br />Fearless Ice.",
-      "trackCensoredName": "Dirty Ice: Eine Spicy Hockey Romance",
-      "artistViewUrl": "https://books.apple.com/de/artist/alice-fox/6800474551?uo=4",
-      "trackViewUrl": "https://books.apple.com/de/book/dirty-ice-eine-spicy-hockey-romance/id6844414130?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7a/ff/1c/7aff1c53-6132-fec1-9956-a20b47d9a038/6610001645656.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7a/ff/1c/7aff1c53-6132-fec1-9956-a20b47d9a038/6610001645656.jpg/100x100bb.jpg",
       "country": "DEU"
     }
   ]

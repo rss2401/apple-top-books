@@ -2,36 +2,38 @@
   "resultCount": 1,
   "results": [
     {
+      "trackCensoredName": "カグラバチ 13",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%A4%96%E8%96%97%E5%81%A5/1722986958?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%AB%E3%82%B0%E3%83%A9%E3%83%90%E3%83%81-13/id6842267862?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2c/0a/1f/2c0a1f64-4667-9a4b-30b4-b1bc74ae38a9/08X10000000076893700.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2c/0a/1f/2c0a1f64-4667-9a4b-30b4-b1bc74ae38a9/08X10000000076893700.jpg/100x100bb.jpg",
       "artistIds": [
         1722986958
       ],
-      "price": 580,
+      "artistId": 1722986958,
+      "artistName": "外薗健",
       "genres": [
         "アクション",
         "ブック",
         "マンガ／グラフィックノベル",
         "マンガ"
       ],
-      "artistId": 1722986958,
-      "artistName": "外薗健",
+      "price": 580,
       "releaseDate": "2026-12-28T08:00:00Z",
       "trackName": "カグラバチ 13",
       "trackId": 6842267862,
-      "kind": "ebook",
-      "currency": "JPY",
-      "description": "斉廷戦争編開幕! 日本近海に突如現れた小国と雫天石! 未知なる鉱石を解析すべく、柴が訪ねたのは若き日の国重のもとで…!? そして、小国より出し邪悪な影が日本に忍び寄る――!! 小国の戦士が携えるのは、妖術では太刀打ちできぬ圧倒的な力! 剥き出しの暴力を前に、国を守るため日本最強の部隊が躍動する!",
-      "trackCensoredName": "カグラバチ 13",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%A4%96%E8%96%97%E5%81%A5/1722986958?uo=4",
-      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%AB%E3%82%B0%E3%83%A9%E3%83%90%E3%83%81-13/id6842267862?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2c/0a/1f/2c0a1f64-4667-9a4b-30b4-b1bc74ae38a9/08X10000000076893700.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2c/0a/1f/2c0a1f64-4667-9a4b-30b4-b1bc74ae38a9/08X10000000076893700.jpg/100x100bb.jpg",
-      "formattedPrice": "¥580",
       "genreIds": [
         "50000071",
         "38",
         "9026",
         "10016"
       ],
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "斉廷戦争編開幕! 日本近海に突如現れた小国と雫天石! 未知なる鉱石を解析すべく、柴が訪ねたのは若き日の国重のもとで…!? そして、小国より出し邪悪な影が日本に忍び寄る――!! 小国の戦士が携えるのは、妖術では太刀打ちできぬ圧倒的な力! 剥き出しの暴力を前に、国を守るため日本最強の部隊が躍動する!",
+      "formattedPrice": "¥580",
+      "averageUserRating": 4.5,
+      "userRatingCount": 26,
       "country": "JPN"
     }
   ]

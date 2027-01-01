@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1279181039,
+        1502659215
+      ],
+      "formattedPrice": "14,99 €",
+      "artistId": 1279181039,
+      "artistName": "Pascal Engman & Johannes Selåker",
+      "trackName": "Totenlicht",
+      "trackId": 6761530938,
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "10052"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Mit dem Sommer kommt der Tod&#xa0;</b><br /><br /><b>»Kraftvolle &amp; zeitgemäße Krimis, die einen packen und nicht mehr loslassen. Unbedingt lesen!« Arne Dahl&#xa0;</b><br /><br /><b>Sommer 1997. </b>Beim großen Volksfest in Stockholm herrscht ausgelassene Stimmung. Polizist Tomas Wolf genießt mit seinen Kindern das Bootsrennen, als plötzlich vor ihren Augen eine Leiche an die Oberfläche treibt. Tomas erkennt das Tattoo auf dem Arm des Toten sofort. Und weiß im selben Moment, dass dieser Sommer kein guter wird.<br />Zwei Erzählstränge, die sich zu einem Thriller verdichten: Polizeiarbeit und investigativer JournalismusStockholm und Malmö in den späten 1990er-JahrenFür Fans von Charlotte Link und skandinavischen KriminalromanenMit ex­klu­siven Farbschnitt in der ersten Auflage<br />Zur selben Zeit in Malmö: Die Journalistin Vera Berg kauft auf einem verlassenen Parkplatz ein Sturmgewehr, um ihren Lesern zu zeigen, wie leicht Waffen zu bekommen sind. Sie folgt dem Verkäufer bis vor das Clubhaus einer ihr sehr gut bekannten <b>Motorradgang</b>, wo nur Sekunden später Schüsse fallen …&#xa0;<br /><br />Was Tomas und Vera nicht wissen: <b>Sie ermitteln im selben Fall</b>. Und sie brauchen einander. Der letzte Anruf des Toten ging an eine Nummer, die Tomas auswendig kennt die seines Bruders. Er kann ihn decken oder ausliefern. Beides kann ihn alles kosten.<br /><br />»Packend und brillant geschrieben – ein echter Pageturner!« Ölandsbladet&#xa0;<br /><br />»Engman &amp; Selåker sind die aufregendsten Autoren auf der schwedischen Krimi-Landkarte.« Alex Schulman&#xa0;<br /><br />»Pascal Engman ist ein Meister seines Fachs – Figuren, Plot, Sog. Alles sitzt. Einmal angefangen, legt man seine Bücher nicht mehr aus der Hand.« Hans Rosenfeldt&#xa0;",
+      "trackCensoredName": "Totenlicht",
+      "artistViewUrl": "https://books.apple.com/de/artist/pascal-engman-johannes-sel%C3%A5ker/1279181039?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/totenlicht/id6761530938?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/4e/65/854e657c-72fb-b951-6b8d-0d7892373e9c/9783843739467.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/4e/65/854e657c-72fb-b951-6b8d-0d7892373e9c/9783843739467.jpg/100x100bb.jpg",
+      "price": 14.99,
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Polizeiromane"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

@@ -11,30 +11,30 @@
         1498155236,
         1125646542
       ],
-      "formattedPrice": "¥1,000",
+      "artistId": 1498155236,
+      "artistName": "杉浦次郎 & うめ丸",
       "genres": [
         "ファンタジー",
         "ブック",
         "マンガ／グラフィックノベル",
         "マンガ"
       ],
-      "artistId": 1498155236,
-      "artistName": "杉浦次郎 & うめ丸",
       "price": 1000,
-      "trackId": 6843854991,
+      "releaseDate": "2026-12-23T08:00:00Z",
       "trackName": "ニセモノの錬金術師 6",
+      "trackId": 6843854991,
       "genreIds": [
         "50000074",
         "38",
         "9026",
         "10016"
       ],
-      "releaseDate": "2026-12-23T08:00:00Z",
       "kind": "ebook",
       "currency": "JPY",
       "description": "ノラとノルンの救出作戦により、『鏡の世界』からの脱出に成功したパラケルスス。一緒に脱出に成功したダリアとともにノラとの三人での生活が始まった。しかしパラケルススの「セーブメーカー」と「天地万物のレシピ」が何者かによって使用不可能にさせられてしまい…!?",
+      "formattedPrice": "¥1,000",
       "averageUserRating": 4.5,
-      "userRatingCount": 30,
+      "userRatingCount": 38,
       "country": "JPN"
     }
   ]

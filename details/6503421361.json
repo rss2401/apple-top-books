@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£1.99",
+      "artistIds": [
+        2795469
+      ],
+      "trackCensoredName": "What Does it Feel Like?",
+      "artistViewUrl": "https://books.apple.com/gb/artist/sophie-kinsella/2795469?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/what-does-it-feel-like/id6503421361?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9e/3d/f3/9e3df3e3-cd72-5a64-dddf-62ae130a981c/9781529946116.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9e/3d/f3/9e3df3e3-cd72-5a64-dddf-62ae130a981c/9781529946116.jpg/100x100bb.jpg",
+      "artistId": 2795469,
+      "artistName": "Sophie Kinsella",
+      "genres": [
+        "Literary Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Health & Well-Being",
+        "Family Fiction & Literature"
+      ],
+      "price": 1.99,
+      "trackId": 6503421361,
+      "trackName": "What Does it Feel Like?",
+      "releaseDate": "2024-10-10T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>THE INSTANT <i>SUNDAY TIMES</i> BESTSELLER!</b><br /><br /><b>**A WATERSTONES PAPERBACK OF THE YEAR 2026**</b><br /><br />'Only Sophie Kinsella can make you laugh like this while she's got you crying . . . This is one of the <b>gutsiest moves I've seen from a writer in a long time</b>. I could not put it down.' TAYLOR JENKINS REID<br /><br />'A <b>deeply funny and affecting </b>love story.' <i>The Guardian</i><br /><br /><b>'I laughed. And I cried</b>. And then I thought about the meaning of life. <b>A jewel of a book</b>.' JOJO MOYES<br /><br />'<b>Emotional</b> and affecting, this gave me <b>a new appreciation for life's small joys</b>.' <i>Red</i><br /><br />'The <b>bravest</b> book you'll read all year.' JODI PICOULT<br /><br /><b>------------------</b><br /><br /><b>From Number One bestselling author Sophie Kinsella, an unforgettable story – by turns heartbreaking and life-affirming – of a renowned novelist facing a devastating diagnosis and learning to live and love anew.</b><br /><br />‘What Does It Feel Like? <i>is fiction, but it is my most autobiographical work to date. Eve’s story is my story</i>.’ — SOPHIE KINSELLA<br /><br />Eve is a successful novelist who wakes up one day in a hospital bed with no memory of how she got there. Her husband, never far from her side, explains that she has had an operation to remove the large, malignant tumour growing in her brain.<br /><br />As Eve learns to walk, talk, and write again — and as she wrestles with her diagnosis, and how and when to explain it to her beloved children — she begins to recall what’s most important to her: long walks with her husband’s hand clasped firmly around her own, family game nights and always buying <i>that </i>dress when she sees it.<br /><br />Recounted in brief anecdotes, each one is an attempt to answer the type of impossible questions recognizable to anyone navigating the labyrinth of grief. This extraordinary novella is a celebration of life, shot through with warmth and humour – it will both break your heart and put it back together again.<br /><br />‘<i>Why did I write such a personal book? I have always processed my life through writing. Hiding behind my fictional characters, I have always turned my own life into a narrative. It is my version of therapy, maybe. Writing is my happy place, and writing this book, although tough going at times, was immensely satisfying and therapeutic for me.</i>’ – SOPHIE KINSELLA<br /><br /><b>------------------</b><br /><br />'I was gripped and moved and <b>I loved every word</b>.' LISA JEWELL<br /><br />'Sophie Kinsella's final autobiographical novella inspired me to step out of my comfort zone. I'll be forever grateful to this <b>incredible </b>woman.' FREIDA McFADDEN<br /><br />'A<b> beautiful love story</b> and a <b>glowing beacon of hope</b>.' JENNY COLGAN<br /><br />'Heartbreaking yet <b>hopeful,</b> this <b>life-affirming</b> read <b>encourages</b> us all to take life by the horns.' <i>Prima</i><br /><br />'Of all the books I have read about living with cancer this is <b>by far the best</b>. Beautifully written, profound and deeply moving.' HENRY MARSH<br /><br />Sophie Kinsella, Number 1 <i>Sunday Times </i>bestseller, June 2024<br />Sophie Kinsella, <i>Sunday Times</i> bestseller, October 2024",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031",
+        "9025",
+        "11050"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 82,
+      "country": "GBR"
+    }
+  ]
+}

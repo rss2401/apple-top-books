@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        530508900
+      ],
+      "formattedPrice": "3,99 €",
+      "artistId": 530508900,
+      "releaseDate": "1608-01-01T08:00:00Z",
+      "artistName": "Graeme Simsion",
+      "genreIds": [
+        "11040",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "trackId": 761984492,
+      "trackName": "Das Rosie-Projekt",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Der Weltbestseller mit Humor und Gefühl: die romantische Komödie ›Das Rosie-Projekt‹ von Graeme Simsion <br />Don Tillman will heiraten. Allerdings findet er menschliche Beziehungen oft höchst verwirrend und irrational. Was tun? Don entwickelt das Ehefrau-Projekt: Mit einem 16-seitigen Fragebogen will er auf wissenschaftlich exakte Weise die ideale Frau finden. Also keine, die raucht, trinkt, unpünktlich oder Veganerin ist. <br />Und dann kommt Rosie. Unpünktlich, Barkeeperin, Raucherin. Offensichtlich ungeeignet. Aber Rosie verfolgt ihr eigenes Projekt: Sie sucht ihren biologischen Vater. Dafür braucht sie Dons Kenntnisse als Genetiker. Ohne recht zu verstehen, wie ihm geschieht, lernt Don staunend die Welt jenseits beweisbarer Fakten kennen und stellt fest: Gefühle haben ihre eigene Logik.",
+      "trackCensoredName": "Das Rosie-Projekt",
+      "artistViewUrl": "https://books.apple.com/de/artist/graeme-simsion/530508900?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-rosie-projekt/id761984492?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/fe/75/86fe752f-d778-5720-12ef-0edde5330f34/1019075215.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/fe/75/86fe752f-d778-5720-12ef-0edde5330f34/1019075215.jpg/100x100bb.jpg",
+      "genres": [
+        "New Adult-Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Zeitgenössische Liebesromane"
+      ],
+      "price": 3.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 303,
+      "country": "DEU"
+    }
+  ]
+}

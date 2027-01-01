@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "超人X 3",
+      "formattedPrice": "¥100",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-3/id1616472677?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e3/83/e6/e383e61e-d8a6-0550-c616-364c300f1cd1/08X10000000020851800.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e3/83/e6/e383e61e-d8a6-0550-c616-364c300f1cd1/08X10000000020851800.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/680268572?uo=4",
+      "artistIds": [
+        680268572
+      ],
+      "artistId": 680268572,
+      "artistName": "石田スイ",
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 100,
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "trackId": 1616472677,
+      "trackName": "超人X 3",
+      "releaseDate": "2022-05-18T07:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "超人になった乙田エリイは、“獣化の超人”の黒原トキオと同じ高校に編入することに。学校への道を迷ったエリイは東アヅマと出会う。アヅマは超人として生きていくことに迷うトキオに、親友として寄り添いながらも自身の心にも大きな迷いが生じていることに気がつき始めていた。僕は正しい選択をする…。",
+      "averageUserRating": 4,
+      "userRatingCount": 101,
+      "country": "JPN"
+    }
+  ]
+}

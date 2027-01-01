@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "The Minimalist Entertains",
+      "artistViewUrl": "https://books.apple.com/us/artist/mark-bittman/358477971?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-minimalist-entertains/id6760734323?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/52/29/8352296a-d572-9513-a193-dff82d041144/1064845496.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/52/29/8352296a-d572-9513-a193-dff82d041144/1064845496.jpg/100x100bb.jpg",
+      "artistIds": [
+        358477971
+      ],
+      "artistId": 358477971,
+      "artistName": "Mark Bittman",
+      "genres": [
+        "Cookbooks, Food & Wine",
+        "Books",
+        "Special Occasion Cookbooks"
+      ],
+      "price": 1.99,
+      "trackId": 6760734323,
+      "trackName": "The Minimalist Entertains",
+      "genreIds": [
+        "9028",
+        "38",
+        "10029"
+      ],
+      "releaseDate": "2026-05-26T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>\"This book perfectly describes simple and easy entertaining for each season\", from a </b><i><b>New York Times</b></i><b>–bestselling and James Beard Award–winning food writer (Daniel Boulud).</b><br /><br />No matter the occasion—from cocktail parties to buffets to elegant sit-down dinners—Mark Bittman has you covered. Toss out the idea that you have to deliver near-perfect, super expensive food to entertain family and friends. His creative menus are packed with simple, flavorful dishes for starters, main courses, sides, and desserts—all made with easily found ingredients and requiring minimal preparation.&#xa0;<br /><br />Organized by menus and seasons, this book serves up recipes along with \"Keys to Success\" that focus on stand-out ingredients and offer suggestions for adding a dish or two to make the menu more elaborate; a \"Timetable\" section that gives you tips and tricks on organizing the meal prep; and basic wine selections.<br /><br />From a Pan-Asian Dinner in the spring (Risotto with Coconut Milk and Seafood, Broiled Lamb Chops with Mint Chutney, Herbed Green Salad with Soy Vinaigrette, and Pineapple-Ginger Sorbet) to a wintertime Informal Italian Dinner (Pasta with Fast Sausage Ragù, Chicken with Pancetta and Balsamic Vinegar, Porcini-Scented \"Wild\" Mushroom Sauté, and Ricotta with Walnuts and Honey), <i>The Minimalist Entertains&#xa0;</i>makes it easier than ever to combine food, fun, and friends. &#xa0;&#xa0;<br /><br /><b>\"Let's face it: entertaining is a slightly scary business for just about everybody. But in this book, Mark Bittman's trademark brand of delicious but easy recipes is joined by a 'let's just have fun' attitude that makes you actually want to have folks over for dinner.\" —John Willoughby and Chris Schlesinger, coauthors of </b><i><b>The Thrill of the Grill&#xa0;</b></i><b>and </b><i><b>License to Grill</b></i>",
+      "country": "USA"
+    }
+  ]
+}

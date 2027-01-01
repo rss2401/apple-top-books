@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1109941323,
+        1604515788,
+        1682405248
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 1109941323,
+      "artistName": "紺子ゆきめ, 瑪々子 & ぽっとう",
+      "price": 0,
+      "releaseDate": "2026-01-20T08:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6757894554,
+      "trackName": "不遇の令嬢は稀代の光魔法使いに見初められ花開く～咲き誇る純愛の花～ 第2話【単話版】",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "侯爵家の夜会へ参加することになったシルヴィア。<br/>\nランダルに見合うよう着飾ったものの、それは無慈悲に否定されてしまう――。<br/>\n<br/>\n※価格は販売サイトによって多少差異が出る場合があります。<br/>\n※コミックライドアイビーvol.35収録の内容です。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%B4%BA%E5%AD%90%E3%82%86%E3%81%8D%E3%82%81-%E7%91%AA%E3%80%85%E5%AD%90-%E3%81%BD%E3%81%A3%E3%81%A8%E3%81%86/1109941323?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E4%B8%8D%E9%81%87%E3%81%AE%E4%BB%A4%E5%AC%A2%E3%81%AF%E7%A8%80%E4%BB%A3%E3%81%AE%E5%85%89%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AB%E8%A6%8B%E5%88%9D%E3%82%81%E3%82%89%E3%82%8C%E8%8A%B1%E9%96%8B%E3%81%8F-%E5%92%B2%E3%81%8D%E8%AA%87%E3%82%8B%E7%B4%94%E6%84%9B%E3%81%AE%E8%8A%B1-%E7%AC%AC2%E8%A9%B1-%E5%8D%98%E8%A9%B1%E7%89%88/id6757894554?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/04/6b/4f/046b4f51-950d-2abb-7219-d5ee2a8af2b8/20427_130216723_001_001_artwork_20260116112109.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/04/6b/4f/046b4f51-950d-2abb-7219-d5ee2a8af2b8/20427_130216723_001_001_artwork_20260116112109.jpg/100x100bb.jpg",
+      "trackCensoredName": "不遇の令嬢は稀代の光魔法使いに見初められ花開く～咲き誇る純愛の花～ 第2話【単話版】",
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackViewUrl": "https://books.apple.com/de/book/liebe-jenseits-der-zeit/id6838096683?uo=4",
+      "artistIds": [
+        773217885
+      ],
+      "trackCensoredName": "Liebe Jenseits der Zeit",
+      "artistId": 773217885,
+      "artistName": "Bethany Claire",
+      "releaseDate": "2026-11-22T08:00:00Z",
+      "genreIds": [
+        "10058",
+        "38",
+        "9003",
+        "10059"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein gut aussehender schottischer Gutsherr. Eine zeitreisende Lehrerin. Eine tragische Geschichte, die niemand außer ihr verhindern kann.\n\nDie Lehrerin Brielle \"Bri\" Montgomery fragt sich bereits seit einiger Zeit, was mit all den guten Männern geschehen ist. Sie weiß auf jeden Fall, dass es in Texas keine mehr zu geben scheint, wo sie ihr äußerst aufgeräumtes Leben lebt. Um endlich einmal ihre Komfortzone zu verlassen, begleitet sie ihre Mutter - eine Archäologin - zu Ausgrabungen nach Schottland … und findet sich plötzlich 400 Jahre in der Vergangenheit wieder. Konsterniert muss sie feststellen, dass sie drauf und dran ist, einen unglaublich heißen Schotten zu heiraten.\n\nEoin Conall hat überhaupt kein Interesse daran, die Frau zu heiraten, die ihm den letzten Nerv raubt. Sein Vater hat ihm jedoch am Sterbebett ein Versprechen abgerungen und so überwindet er sich schließlich dazu, seiner unerträglichen Braut das Jawort zu geben. Er muss jedoch überrascht feststellen, dass sie plötzlich irgendwie anders ist. Irgendwie unwiderstehlich. Ist es möglich, dass er sich am Ende in die Ehefrau verliebt, die er nie wollte?\n\nDa steht nun der Mann ihrer Träume vor ihr und Bri wünschte, sie wüsste nichts von dem grausamen Schicksal, dem Eoin und der gesamte Conall Clan geweiht sind. Weil sie diese Menschen nicht sehenden Auges in ihr Unglück gehen lassen kann, entscheidet sich Bri, ihre Geschichte neu zu schreiben.\n\nWerden Bri und Eoin ihre außergewöhnliche Liebe beschützen können oder ist ihr Scheitern unausweichlich?",
+      "artistViewUrl": "https://books.apple.com/de/artist/bethany-claire/773217885?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6c/f1/a8/6cf1a85f-a5d8-9ce6-a61a-58bd53f0ea65/aa63462e-7b5a-49f3-bea2-5bdc48956139_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6c/f1/a8/6cf1a85f-a5d8-9ce6-a61a-58bd53f0ea65/aa63462e-7b5a-49f3-bea2-5bdc48956139_cover_image.jpg/100x100bb.jpg",
+      "formattedPrice": "Gratis",
+      "trackName": "Liebe Jenseits der Zeit",
+      "trackId": 6838096683,
+      "genres": [
+        "Paranormale Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Historische Liebesromane"
+      ],
+      "price": 0,
+      "country": "DEU"
+    }
+  ]
+}

@@ -2,15 +2,10 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "£1.99",
       "artistIds": [
         126325885
       ],
-      "trackCensoredName": "A Cottage in the Country",
-      "artistViewUrl": "https://books.apple.com/gb/artist/katie-fforde/126325885?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/a-cottage-in-the-country/id6745231528?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/61/fe/ad61fe3c-08d6-770a-56b7-04f5fc1658ba/1056342676.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/61/fe/ad61fe3c-08d6-770a-56b7-04f5fc1658ba/1056342676.jpg/100x100bb.jpg",
+      "formattedPrice": "£1.99",
       "artistId": 126325885,
       "artistName": "Katie Fforde",
       "genres": [
@@ -18,6 +13,9 @@
         "Books",
         "Contemporary Romance"
       ],
+      "price": 1.99,
+      "trackName": "A Cottage in the Country",
+      "trackId": 6745231528,
       "genreIds": [
         "9003",
         "38",
@@ -26,12 +24,14 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "Be enchanted by the cosy, heartwarming and feel-good new novel from the queen of romantic fiction, Katie Fforde. Available now!<br/>\n<br/>\n---------------------------------<br/>\n<br/>\nHattie&#39;s job is to find people their dream homes. But she doesn&#39;t have one of her own.<br/>\n<br/>\nInstead, she moves from house to house and never settles. That&#39;s because she has her heart set on a beautiful cottage owned by a wonderful elderly woman, Mary, who&#39;d simply love for Hattie to have it.<br/>\n<br/>\nBut nothing is ever that simple. Especially when Mary&#39;s family get in the way.<br/>\n<br/>\nSuddenly put in charge of her teenage nephew and juggling her clients&#39; many dramas, the one person Hattie can rely on is Luke, her best friend. And when Hattie needs a place to stay, of course Luke offers his own. As she and Luke grow closer and unexpected sparks fly, will Hattie find out what truly makes a house a home?<br/>\n<br/>\n---------------------------------<br/>\n<br/>\nLove for A Cottage in the Country:<br/>\n<br/>\n&#39;Another perfect comfort read ... I loved it&#39; Jill Mansell<br/>\n<br/>\n&#39;A treasure chest of wonderful characters, a fabulous setting, and a captivating storyline. In short - absolutely charming&#39; Milly Johnson<br/>\n<br/>\n&#39;An escapist, romantic story of love, friendship and gorgeous houses... Warm, wise and wonderful&#39; Lucy Diamond",
+      "trackCensoredName": "A Cottage in the Country",
+      "artistViewUrl": "https://books.apple.com/gb/artist/katie-fforde/126325885?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/a-cottage-in-the-country/id6745231528?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/61/fe/ad61fe3c-08d6-770a-56b7-04f5fc1658ba/1056342676.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ad/61/fe/ad61fe3c-08d6-770a-56b7-04f5fc1658ba/1056342676.jpg/100x100bb.jpg",
       "releaseDate": "2026-02-12T08:00:00Z",
-      "trackId": 6745231528,
-      "trackName": "A Cottage in the Country",
-      "price": 1.99,
       "averageUserRating": 4,
-      "userRatingCount": 80,
+      "userRatingCount": 82,
       "country": "GBR"
     }
   ]

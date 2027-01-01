@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        678365311
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "La maîtresse d'Alessandro",
+      "artistViewUrl": "https://books.apple.com/fr/artist/tara-pammi/678365311?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-ma%C3%AEtresse-dalessandro/id6839595869?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/47/b0/5447b00e-27c0-2f22-14b3-aa824b1afd1d/9782280538558-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/47/b0/5447b00e-27c0-2f22-14b3-aa824b1afd1d/9782280538558-001-x.jpeg/100x100bb.jpg",
+      "artistId": 678365311,
+      "artistName": "Tara Pammi",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "price": 3.99,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "trackId": 6839595869,
+      "trackName": "La maîtresse d'Alessandro",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Rescapée d'une lourde opération, Sameera est déterminée à vivre sa vie comme elle l'entend, sans regret. Inquiète du silence de son ex-fiancé, elle se rend donc chez lui au lac de Côme pour le confronter... et le découvre promis à une autre ! Si elle comprend que leur histoire est bel et bien finie, elle est troublée par l'accueil que lui réserve le frère de ce dernier. Résolu à empêcher un scandale familial, Alessandro Ricci se met en tête de la faire passer pour sa maîtresse ! Un jeu bien trop dangereux quand tous deux réalisent à quel point ils voudraient le voir devenir réalité...",
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2684161
+      ],
+      "formattedPrice": "Gratuit",
+      "trackCensoredName": "Littérature et Philosophie mêlées",
+      "artistViewUrl": "https://books.apple.com/fr/artist/victor-hugo/2684161?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/litt%C3%A9rature-et-philosophie-m%C3%AAl%C3%A9es/id506183519?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/97/83/0d/97830d48-87f8-794a-0dd0-0acda0153288/coverArt.7e63ea.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/97/83/0d/97830d48-87f8-794a-0dd0-0acda0153288/coverArt.7e63ea.jpg/100x100bb.jpg",
+      "artistId": 2684161,
+      "artistName": "Victor Hugo",
+      "genres": [
+        "Philosophie",
+        "Livres",
+        "Essais et sciences humaines"
+      ],
+      "price": 0,
+      "releaseDate": "1834-01-01T07:00:00Z",
+      "genreIds": [
+        "10091",
+        "38",
+        "9002"
+      ],
+      "trackId": 506183519,
+      "trackName": "Littérature et Philosophie mêlées",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Extrait: Il y a dans la vie de tout écrivain consciencieux un moment où il sent le besoin de compter avec le passé, de classer en ordre et de dater les diverses empreintes qu'il a prises de la forme de son esprit à différentes époques, de coordonner, tout en les mettant franchement en lumière, les contradictions plutôt superficielles que radicales de sa vie, et de montrer, s'il y a lieu, par quels rapports mystérieux et intimes les idées divergentes en apparence de sa première jeunesse se rattachent à la pensée unique et centrale qui s'est peu à peu dégagée du milieu d'elles et qui a fini par les résorber toutes.",
+      "averageUserRating": 3.5,
+      "userRatingCount": 7,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$9.99",
+      "trackCensoredName": "The Last Letter",
+      "artistViewUrl": "https://books.apple.com/us/artist/rebecca-yarros/802770747?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-last-letter/id1409702116?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a1/4f/a1/a14fa1ba-5534-0a77-8667-b3015898a0b0/9781640635340.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a1/4f/a1/a14fa1ba-5534-0a77-8667-b3015898a0b0/9781640635340.jpg/100x100bb.jpg",
+      "artistIds": [
+        802770747
+      ],
+      "artistId": 802770747,
+      "artistName": "Rebecca Yarros",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance",
+        "Contemporary Romance",
+        "Military Romance"
+      ],
+      "price": 9.99,
+      "trackId": 1409702116,
+      "trackName": "The Last Letter",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003",
+        "10057",
+        "11233"
+      ],
+      "releaseDate": "2019-02-26T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>“<i>The Last Letter</i> is a haunting, heartbreaking and ultimately inspirational love story.“—<i>InTouch Weekly</i></b><br /><br />Beckett,<br /><br />If you’re reading this, well, you know the last-letter drill. You made it. I didn’t. Get off the guilt train, because I know if there was any chance you could have saved me, you would have.<br /><br />I need one thing from you: get out of the army and get to Telluride.<br /><br />My little sister Ella’s raising the twins alone. She’s too independent and won’t accept help easily, but she has lost our grandmother, our parents, and now me. It’s too much for anyone to endure. It’s not fair.<br /><br />And here’s the kicker: there’s something else you don’t know that’s tearing her family apart. She’s going to need help.<br /><br />So if I’m gone, that means I can’t be there for Ella. I can’t help them through this. But you can. So I’m begging you, as my best friend, go take care of my sister, my family.<br /><br />Please don’t make her go through it alone. <br /><br />Ryan",
+      "averageUserRating": 4.5,
+      "userRatingCount": 3143,
+      "country": "USA"
+    }
+  ]
+}

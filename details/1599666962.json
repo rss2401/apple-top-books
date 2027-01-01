@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "La Méthode simple pour en finir avec la cigarette",
+      "artistViewUrl": "https://books.apple.com/fr/artist/allen-carr/134881193?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/la-m%C3%A9thode-simple-pour-en-finir-avec-la-cigarette/id1599666962?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/0d/8b/2d/0d8b2d21-4863-40e3-e0ec-60bf4f20e3d9/9782823886924.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/0d/8b/2d/0d8b2d21-4863-40e3-e0ec-60bf4f20e3d9/9782823886924.jpg/100x100bb.jpg",
+      "genres": [
+        "Santé et bien-être",
+        "Livres"
+      ],
+      "artistId": 134881193,
+      "artistName": "Allen Carr",
+      "price": 10.99,
+      "releaseDate": "2022-01-06T08:00:00Z",
+      "artistIds": [
+        134881193
+      ],
+      "trackId": 1599666962,
+      "trackName": "La Méthode simple pour en finir avec la cigarette",
+      "genreIds": [
+        "9025",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Voici la nouvelle édition de la célèbre méthode pour arrêter de fumer.<br /><br />En 1983,<b>Allen CARR</b>a conçu<i>La Méthode simple pour en finir avec la cigarette</i>, qui deviendra un best-seller vendu à plus de 14 millions d'exemplaires dans le monde. Il est considéré comme l'expert n°1 de l'assistance aux fumeurs et a adapté sa méthode à de nombreux autres domaines. Retrouvez les méthodes de l'auteur sur :www.allencarr.com<br /><br />Voici LA méthode pour arrêter de fumer. Une méthode douce éprouvée qui a déjà permis à des millions de fumeurs à travers le monde d'écraser leur dernière cigarette.<br />Vous aussi, vous pouvez vous débarrasser du tabac, définitivement. Et cela, sans médicaments, sans substituts, ni prise de poids grâce aux conseils avisés du spécialiste du tabagisme : Allen Carr.<i>Stop smoking</i>, lisez ce livre !",
+      "formattedPrice": "10,99 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 94,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        270864639,
+        1623706806
+      ],
+      "formattedPrice": "2,49 €",
+      "artistId": 270864639,
+      "artistName": "Christian Montillon & Marie Erikson",
+      "trackName": "Perry Rhodan 3411: Nichts-Null",
+      "trackId": 6757167753,
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "genreIds": [
+        "9020",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Wir schreiben das Jahr 2266 Neuer Galaktischer Zeitrechnung, gut viertausend Jahre von unserer heutigen Zeit entfernt. Zehn Jahre sind vergangen, seit die Superintelligenz ES die Milchstraße verlassen hat. Damit ist eine Abfolge von Krisen zu Ende gegangen. <br/>\n<br/>\nDie aktuellen Zeichen stehen gut: Mit dem Elysion wird ein uralter Menschheitstraum für alle Völker der Milchstraße und der benachbarten Galaxien wahr. Ein wehrhaftes, demokratisches Bündnis entsteht, das von Austausch und Diplomatie lebt. Die ersten Gefahren sind gebannt, der Blick geht nach vorne. Mit Feuereifer forschen Wissenschaftler an neuen Technologien, die in die Zukunft weisen können. <br/>\n<br/>\nWegen eines technischen Unglücks gerät Perry Rhodan in den Tartaros – so nennt seine Begleiterin Anzu Gotjian den unglaublich wirkenden Schacht ins Nichts. Darin leben fremde Völker, es scheint ein altes Gefängnis der Kosmokraten zu sein, beschirmt von einer beispiellosen Maschine. <br/>\n<br/>\nAuf der Nullsohle des Tartaros gerät das gesamte Konstrukt in Gefahr, als Dilial-Gor seinen Platz in dieser mysteriösen Maschine verlässt und ihn an den Terraner Arion Mbinguni abtritt. Perry Rhodan und seine Gefährten haben sich dessen Befreiung zum Ziel gesetzt – und bedienen sich der Hilfe von NICHTS-NULL …",
+      "trackCensoredName": "Perry Rhodan 3411: Nichts-Null",
+      "artistViewUrl": "https://books.apple.com/de/artist/christian-montillon-marie-erikson/270864639?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/perry-rhodan-3411-nichts-null/id6757167753?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4c/20/39/4c2039c2-d965-b8a8-d084-7763702519ee/1062888613.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4c/20/39/4c2039c2-d965-b8a8-d084-7763702519ee/1062888613.jpg/100x100bb.jpg",
+      "price": 2.49,
+      "genres": [
+        "Science-Fiction und Fantasy",
+        "Bücher"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

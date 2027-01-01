@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "舞姫",
+      "formattedPrice": "無料",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%88%9E%E5%A7%AB/id566869108?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/6b/59/9d/6b599dd2-2caa-e357-de16-e594d30f0da7/coverArt.904925.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/6b/59/9d/6b599dd2-2caa-e357-de16-e594d30f0da7/coverArt.904925.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%A3%AE%E9%B4%8E%E5%A4%96/128338013?uo=4",
+      "artistIds": [
+        128338013
+      ],
+      "artistId": 128338013,
+      "artistName": "森鴎外",
+      "genres": [
+        "名作",
+        "ブック",
+        "小説／文学"
+      ],
+      "price": 0,
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
+      "trackId": 566869108,
+      "trackName": "舞姫",
+      "releaseDate": "1889-12-31T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「舞姫」は明治・大正時代の文学者、森鴎外の代表的な短編小説作品。主人公、太田豊太郎はエリート官吏である。彼はドイツ留学中に舞姫エリスと出会い、二人で暮らし始める。しかし、そのことによって周囲から中傷され官職を辞することになる。やがて、豊太郎は、前途を案じる友人からの勧めに応じて、エリスとの別れを決意。事情を知り発狂した身重のエリスを残し、豊太郎は日本へと帰国する。近代文学の代表的なロマンチシズム溢れる作品である。",
+      "averageUserRating": 3.5,
+      "userRatingCount": 75,
+      "country": "JPN"
+    }
+  ]
+}

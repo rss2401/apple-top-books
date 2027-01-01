@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1549794458,
+        115120198,
+        731978453
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1549794458,
+      "releaseDate": "2023-03-14T07:00:00Z",
+      "artistName": "James Kestrel, Stefan Lux & Thomas Wörtche",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "10051",
+        "9031",
+        "9002",
+        "10149"
+      ],
+      "trackId": 6443733989,
+      "trackName": "Fünf Winter",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Honolulu, 1946: Vor fünf Jahren untersuchte Detective Joe McGrady den Mord an einem jungen Mann und dessen Freundin, einer Japanerin. Die Spur führte nach Hong Kong, wo McGrady in Kriegswirren geriet, verhaftet und verschleppt wurde und schließlich in Japan untertauchen musste. Nach nunmehr fünf Wintern kehrt McGrady als Privatdetektiv nach Hawaii zurück, fest entschlossen, den Fall, der ihn nie losließ, endlich abzuschließen …<br /><br />Fünf Winter ist ein gewaltiges Epos im Cinemascope-Format, das einem für immer im Gedächtnis bleiben wird: ein fesselnder Thriller, eine Geschichte des Überlebens trotz aller Widrigkeiten, ein erschütterndes Porträt des Krieges und eine herzzerreißende Liebesgeschichte in einem.<br /><br />»Eine höllisch gute Geschichte. Fünf Winter hat mich umgehauen.« Stephen King<br /><br />»Ein Krimi-Epos für die Ewigkeit.« Dennis Lehane",
+      "trackCensoredName": "Fünf Winter",
+      "artistViewUrl": "https://books.apple.com/de/artist/james-kestrel-stefan-lux-thomas-w%C3%B6rtche/1549794458?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/f%C3%BCnf-winter/id6443733989?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1a/1b/38/1a1b3851-eb63-bb08-7711-ee27a364fa13/9783518775868.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1a/1b/38/1a1b3851-eb63-bb08-7711-ee27a364fa13/9783518775868.jpg/100x100bb.jpg",
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Historische Krimis",
+        "Belletristik und Literatur",
+        "Sachbücher",
+        "Wahre Kriminalfälle"
+      ],
+      "price": 4.99,
+      "averageUserRating": 4.5,
+      "userRatingCount": 197,
+      "country": "DEU"
+    }
+  ]
+}

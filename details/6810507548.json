@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1441625840,
+        1628584617,
+        6797396364,
+        1727520017
+      ],
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 1441625840,
+      "artistName": "茨木野, Clappers, booklistaSTUDIO & MUGEN FACTORY",
+      "price": 0,
+      "releaseDate": "2026-09-18T07:00:00Z",
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6810507548,
+      "trackName": "追放された最強の結界師は嫁とのんびり旅したい(2)",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「結界魔法しか使えない欠陥品は、このパーティーには必要ない。リクト・ガードマン、貴様はクビだ!」<br/>\n<br/>\n勇者の職業をもつ王太子のダンジョン攻略に同行するため、パーティーに加わっていた宮廷魔導師のリクトだったが、王太子の独断と偏見により、宮廷魔導師の資格を剥奪、さらに国外追放まで言い渡されてしまう。<br/>\nそんなリクトを優しくなぐさめてくれたのは、同じ孤児院で育った幼馴染の少女フレアだった。<br/>\n<br/>\n「あなたが国を出るなら、わたしもついていきます!」<br/>\n<br/>\n長年、思いを寄せていた最愛の人とともにのんびりとした旅が始まる予定だったのだが、たった一人で国の守護を担ってきたほどの最強かつ有能な結界師を、世間が放っておくはずもなく……。<br/>\n<br/>\n一方、王太子は俺のかけてあげた最強の結界が解けて、弱体化し、落ちぶれていく。<br/>\nいまさら土下座されても、戻る気ねえから!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%8C%A8%E6%9C%A8%E9%87%8E-clappers-booklistastudio-mugen-factory/1441625840?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E6%9C%80%E5%BC%B7%E3%81%AE%E7%B5%90%E7%95%8C%E5%B8%AB%E3%81%AF%E5%AB%81%E3%81%A8%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E6%97%85%E3%81%97%E3%81%9F%E3%81%84-2/id6810507548?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/13/cf/d5/13cfd511-0d1f-b33b-028a-fc9bf2f397e1/21465_131648591_001_001_artwork_20260910122304.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/13/cf/d5/13cfd511-0d1f-b33b-028a-fc9bf2f397e1/21465_131648591_001_001_artwork_20260910122304.jpg/100x100bb.jpg",
+      "trackCensoredName": "追放された最強の結界師は嫁とのんびり旅したい(2)",
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1491272649,
+        1679287661,
+        1509917654
+      ],
+      "genres": [
+        "青年",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 540,
+      "trackName": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで3",
+      "trackId": 6759241928,
+      "genreIds": [
+        "11338",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "releaseDate": "2026-03-02T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "国家冒険者試験を順調に突破してきたクラウスだが、本試験に進むには上級国民三名以上の推薦が必要だった。<br />この国に来たばかりでコネを持たない彼にとって、それは大きな壁となる。<br />推薦の手がかりを求め、上級国民が集う社交パーティーへと臨むが、妹のセリアも学校の関係で出席することに。<br />ドレスが用意できず困る妹のため、クラウスは従魔由来の素材で一級品のドレスを仕立て上げる。<br />だが当日、セリアの装いは注目と反感を集め、騒動へと発展してしまい――。<br /><br />Webで超人気の冒険者テイマーファンタジー!!<br />待望の第3巻!",
+      "formattedPrice": "¥540",
+      "trackCensoredName": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで3",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%BE%E3%82%8B%E3%81%9B%E3%81%84-%E6%98%A5%E5%A4%8F%E5%86%AC%E5%94%AF%E4%BA%BA-%E7%8F%80%E7%9F%B3%E7%A2%A7/1491272649?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%A5%B3%E7%A5%9E%E3%81%8B%E3%82%89-%E5%AD%B5%E5%8C%96-%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E6%8E%88%E3%81%8B%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C-%E3%81%AA%E3%81%9C%E3%81%8B%E5%B9%BB%E7%8D%A3%E3%82%84%E7%A5%9E%E7%8D%A3%E3%82%92%E5%BE%93%E3%81%88%E3%82%8B%E6%9C%80%E5%BC%B7%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A73/id6759241928?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/de/26/19/de2619dc-2484-eb0b-d3a1-959b7598f6f8/BT000178090300300301900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/de/26/19/de2619dc-2484-eb0b-d3a1-959b7598f6f8/BT000178090300300301900209.jpg/100x100bb.jpg",
+      "artistId": 1491272649,
+      "artistName": "まるせい, 春夏冬唯人 & 珀石碧",
+      "userRatingCount": 21,
+      "averageUserRating": 4.5,
+      "country": "JPN"
+    }
+  ]
+}

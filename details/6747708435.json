@@ -2,21 +2,16 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "£0.99",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/27/36/5f273674-a31e-5df6-bd2f-7569f11f1d55/9781529448788.jpg/100x100bb.jpg",
       "artistIds": [
         1089181034
       ],
-      "trackCensoredName": "The Move",
-      "artistViewUrl": "https://books.apple.com/gb/artist/j-p-delaney/1089181034?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/the-move/id6747708435?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/27/36/5f273674-a31e-5df6-bd2f-7569f11f1d55/9781529448788.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/27/36/5f273674-a31e-5df6-bd2f-7569f11f1d55/9781529448788.jpg/100x100bb.jpg",
       "artistId": 1089181034,
       "artistName": "J.P. Delaney",
-      "genres": [
-        "Crime & Thrillers",
-        "Books"
-      ],
+      "price": 0.99,
+      "releaseDate": "2026-03-12T07:00:00Z",
+      "trackId": 6747708435,
+      "trackName": "The Move",
       "genreIds": [
         "9032",
         "38"
@@ -24,12 +19,17 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "'Taut and absorbing . . . Another triumph from JP Delaney' <b>B A PARIS</b><br /><br />'A tense psychological thriller in the spirit of Daphne du Maurier . . . I loved it' <b>ELLY GRIFFITHS</b><br /><br />'JP Delaney has a gift for the unputdownable story' <b>MICK HERRON</b><br /><br /><b>From the multi-million copy bestselling author of <i>The Girl Before </i>and <i>Playing Nice</i>, now major television series.</b><br /><br /><i><b>New beginnings c</b><b>an be deadly . . . </b></i><br /><br />Kate and Matt Crowther are finally moving out of London, in search of a better life for their young family. Trade Cottage seems to be the house of their dreams - and they immediately hit it off with the sellers, Rosemary and Paul Finch, who brought up their own family there. <br /><br />When Kate and Matt move in, they're pleased to discover the Finches still very much in evidence: offering advice, introducing them to the local community, and becoming honorary grandparents to Will, 11, and Tilly, 9. But when the Finches take exception to Kate and Matt's renovations, relations with the neighbours sour, and Kate and Matt find themselves subjected to a vicious campaign of hate.<br /><br />But Kate isn't giving up her dream home without a fight. And it turns out Trade Cottage has secrets of its own to reveal - secrets that may endanger the very family Kate has moved there to protect . . .<br /><br />'JP Delaney is King of Thrillers' <b>FIONA CUMMINS</b><br /><br />'Twisty, unexpected and utterly convincing' <i><b>DAILY MAIL</b></i><br /><br />READERS LOVE JP DELANEY<br /><br />'My favourite author!' ⭐⭐⭐⭐⭐ <br /><br />'The twists and turns are always unexpected' ⭐⭐⭐⭐⭐ <br /><br />'The master of spinning stories' ⭐⭐⭐⭐⭐<br /><br />'An all-time favourite of mine' ⭐⭐⭐⭐⭐ <br /><br />'Love this author's books, so clever!' ⭐⭐⭐⭐⭐",
-      "releaseDate": "2026-03-12T07:00:00Z",
-      "trackId": 6747708435,
-      "trackName": "The Move",
-      "price": 0.99,
+      "trackCensoredName": "The Move",
+      "artistViewUrl": "https://books.apple.com/gb/artist/j-p-delaney/1089181034?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-move/id6747708435?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/27/36/5f273674-a31e-5df6-bd2f-7569f11f1d55/9781529448788.jpg/60x60bb.jpg",
+      "genres": [
+        "Crime & Thrillers",
+        "Books"
+      ],
+      "formattedPrice": "£0.99",
       "averageUserRating": 4,
-      "userRatingCount": 26,
+      "userRatingCount": 31,
       "country": "GBR"
     }
   ]

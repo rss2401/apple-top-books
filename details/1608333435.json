@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Merci, Grazie, Thank you",
+      "artistViewUrl": "https://books.apple.com/fr/artist/julien-sandrel/1356140736?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/merci-grazie-thank-you/id1608333435?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/81/96/54/81965411-47e0-a13e-3af8-e2b0f3fd573b/9782702183762-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/81/96/54/81965411-47e0-a13e-3af8-e2b0f3fd573b/9782702183762-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 1356140736,
+      "artistName": "Julien Sandrel",
+      "price": 7.49,
+      "releaseDate": "2022-03-02T08:00:00Z",
+      "artistIds": [
+        1356140736
+      ],
+      "trackId": 1608333435,
+      "trackName": "Merci, Grazie, Thank you",
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Il n’est jamais trop tard pour dire merci<br />Gina, charmante vieille dame d’origine italienne qui mène une existence modeste à Paris, a un péché mignon que tout le monde ignore : elle va chaque mois jouer aux machines à sous. Et voilà qu’un jour, elle gagne…<br /><br />Aussitôt, Gina prend une folle décision : cet argent, elle va le partager avec chacune des personnes qui ont joué un rôle dans sa vie et qu’elle n’a jamais pu remercier. Alors sans rien révéler à quiconque de son gain ni de ses intentions, Gina s’envole sur les traces de son passé…<br /><br />Lorsque sa petite-fille Chloé découvre la « fugue » de sa grand–mère adorée vers New York, elle décide de partir à sa recherche, accompagnée, à son corps défendant, par la très loufoque et envahissante meilleure amie de Gina qui a le don pour les mettre dans des situations impossibles.<br /><br />Commence alors pour les trois femmes un voyage riche en émotions fortes, entre fous rires et larmes, entre gratitude et transmission, rythmé par les secrets de Gina et les soubresauts d’une Histoire pas si lointaine...<br /><br />Toute la puissance d’émotion de Julien Sandrel",
+      "formattedPrice": "7,49 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 105,
+      "country": "FRA"
+    }
+  ]
+}

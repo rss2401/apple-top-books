@@ -2,36 +2,36 @@
   "resultCount": 1,
   "results": [
     {
-      "artistIds": [
-        1894625026
-      ],
       "artistViewUrl": "https://books.apple.com/de/artist/tom-willhaus/1894625026?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/73/c9/c073c91c-8851-b172-5d2d-eae0ff6ee1ae/9783757254575.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/73/c9/c073c91c-8851-b172-5d2d-eae0ff6ee1ae/9783757254575.jpg/100x100bb.jpg",
-      "artistId": 1894625026,
-      "artistName": "Tom Willhaus",
+      "trackCensoredName": "Klare Küste und die letzte Tasse Tee: Ostfrieslandkrimi",
+      "trackViewUrl": "https://books.apple.com/de/book/klare-k%C3%BCste-und-die-letzte-tasse-tee-ostfrieslandkrimi/id6850026688?uo=4",
+      "artistIds": [
+        1894625026
+      ],
       "genres": [
         "Hard-boiled-Krimis",
         "Bücher",
         "Krimis und Thriller",
         "Cosy Crime"
       ],
-      "price": 0,
+      "artistId": 1894625026,
+      "artistName": "Tom Willhaus",
+      "trackName": "Klare Küste und die letzte Tasse Tee: Ostfrieslandkrimi",
+      "trackId": 6850026688,
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "von TOM WILLHAUS\n\n\n\nKlare Küste und die letzte Tasse Tee\n\n\n\nEin Ostfrieslandkrimi für Hauptkommissar Keno Behrends\n\n\n\nEin klarer Septembermorgen über dem Leeraner Museumshafen, der würzige Duft von frisch gemischtem Schwarztee in der Luft – doch hinter den ehrwürdigen Backsteinmauern des traditionsreichen Teehandelshauses van Dyk &amp; Söhne lauert der Tod. Kurz vor Beginn der großen Herbst-Teewoche wird der langjährige Chef-Verkoster Onno Siebels leblos in der Probierstube aufgefunden.\n\n\n\nAuf den ersten Blick deutet alles auf einen plötzlichen Herzstillstand hin. Doch Hauptkommissar Keno Behrends und sein junger Kollege Holger Jansen stoßen schnell auf Ungereimtheiten: Warum stehen vierundzwanzig kalt gewordene Probierbecher unberührt auf dem Drehtisch, während eine fünfundzwanzigste Tasse frisch ausgespült und abgetrocknet wurde? Und weshalb fehlt ausgerechnet die letzte Seite im streng geführten Verkostungsbuch?\n\n\n\nAls die Rechtsmedizin ein hochgefährliches Pflanzengift nachweist, das in einem besonders kräftigen Roh-Assam verborgen wurde, wird klar: Onno Siebels musste sterben, weil sein unbestechlicher Gaumen einem skrupellosen Betrug auf die Spur gekommen war. Zwischen fragwürdigen Übersee-Lieferungen, gefälschten Laborzertifikaten und der Angst vor dem finanziellen Ruin gerät die ruhige Fassade des Traditionskontors ins Wanken – und Behrends muss den Täter stellen, bevor die vergiftete Ware in den Handel gelangt.",
+      "formattedPrice": "Gratis",
       "genreIds": [
         "10050",
         "38",
         "9032",
         "11259"
       ],
-      "trackId": 6850026688,
-      "trackName": "Klare Küste und die letzte Tasse Tee: Ostfrieslandkrimi",
       "releaseDate": "2026-12-21T08:00:00Z",
-      "kind": "ebook",
-      "currency": "EUR",
-      "description": "von TOM WILLHAUS\n\n\n\nKlare Küste und die letzte Tasse Tee\n\n\n\nEin Ostfrieslandkrimi für Hauptkommissar Keno Behrends\n\n\n\nEin klarer Septembermorgen über dem Leeraner Museumshafen, der würzige Duft von frisch gemischtem Schwarztee in der Luft – doch hinter den ehrwürdigen Backsteinmauern des traditionsreichen Teehandelshauses van Dyk &amp; Söhne lauert der Tod. Kurz vor Beginn der großen Herbst-Teewoche wird der langjährige Chef-Verkoster Onno Siebels leblos in der Probierstube aufgefunden.\n\n\n\nAuf den ersten Blick deutet alles auf einen plötzlichen Herzstillstand hin. Doch Hauptkommissar Keno Behrends und sein junger Kollege Holger Jansen stoßen schnell auf Ungereimtheiten: Warum stehen vierundzwanzig kalt gewordene Probierbecher unberührt auf dem Drehtisch, während eine fünfundzwanzigste Tasse frisch ausgespült und abgetrocknet wurde? Und weshalb fehlt ausgerechnet die letzte Seite im streng geführten Verkostungsbuch?\n\n\n\nAls die Rechtsmedizin ein hochgefährliches Pflanzengift nachweist, das in einem besonders kräftigen Roh-Assam verborgen wurde, wird klar: Onno Siebels musste sterben, weil sein unbestechlicher Gaumen einem skrupellosen Betrug auf die Spur gekommen war. Zwischen fragwürdigen Übersee-Lieferungen, gefälschten Laborzertifikaten und der Angst vor dem finanziellen Ruin gerät die ruhige Fassade des Traditionskontors ins Wanken – und Behrends muss den Täter stellen, bevor die vergiftete Ware in den Handel gelangt.",
-      "trackCensoredName": "Klare Küste und die letzte Tasse Tee: Ostfrieslandkrimi",
-      "formattedPrice": "Gratis",
-      "trackViewUrl": "https://books.apple.com/de/book/klare-k%C3%BCste-und-die-letzte-tasse-tee-ostfrieslandkrimi/id6850026688?uo=4",
+      "price": 0,
       "country": "DEU"
     }
   ]

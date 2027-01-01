@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1245629696
+      ],
+      "artistId": 1245629696,
+      "artistName": "Lisa Hobman",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance"
+      ],
+      "price": 1.99,
+      "formattedPrice": "£1.99",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003"
+      ],
+      "trackId": 6783766493,
+      "trackName": "A Year of Finding Happiness",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "A beautifully uplifting, heart-warming and gorgeously romantic read, this is a love-story with pure, unadulterated happiness at its heart. Perfect for the fans of Mhairi McFarlane and Maxine Morrey<br /><br />Little things in life can make you smile, even when you think you might never laugh again...<br /><br />Happiness doesn't factor on the deliciously rugged but utterly heartbroken Greg's radar much these days. His days are filled with odd jobs and playing guitar around the west highlands. Only his beloved Labrador Angus seems to understand his search for a way to make sense of tragedy, until he meets new neighbour, Yorkshire lass Mallory Westerman...<br /><br />Instantly they know that the other understands how they feel, and over time, as romance blossoms, they dare to wonder if they might, one day, be truly happy again...<br /><br />There are two sides to every story, and A Year of Finding Happiness is Greg's journey back from the darkest depths to happiness...<br /><br />A Year of Finding Happiness was previously published as Bridge of Hope.<br /><br />Praise for Lisa Hobman:<br /><br />Involving and intriguing!' - Sue Moorcroft<br /><br />'Heart-warming and sometimes heart-wrenching journey of discovery' - Heidi Swain<br /><br />'I love it! - A feel-good, uplifting story of lost love and second chances...' - Holly Martin<br /><br />'I loved the book. It’s a captivating story with a relatable heroine and beautifully vivid settings. A perfect holiday read!' - Darcie Boleyn<br /><br />'Simply gorgeous’ - Jessica Redland<br /><br />'A really uplifting, feel-good read about hope and love that really did warm my heart.' - Kim Nash<br /><br />'A gorgeous, heart-warming romantic journey, reminds us to never give up on love...' - Lucy Coleman<br /><br />'You will fall in love with this story of fresh starts and mending broken hearts' - Mandy Baggot<br /><br />'Be prepared to fall in love over and over again.' - Nancy Barone<br /><br />'What a beautiful read' - Sarah Bennett",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lisa-hobman/1245629696?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/68/05/9a68056f-7cc2-3d00-4ce2-e7b059a09886/9781808116841.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/68/05/9a68056f-7cc2-3d00-4ce2-e7b059a09886/9781808116841.jpg/100x100bb.jpg",
+      "trackCensoredName": "A Year of Finding Happiness",
+      "trackViewUrl": "https://books.apple.com/gb/book/a-year-of-finding-happiness/id6783766493?uo=4",
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "country": "GBR"
+    }
+  ]
+}

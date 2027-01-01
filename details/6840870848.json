@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1635917393,
+        1727520017
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 1635917393,
+      "artistName": "Toho & MUGEN FACTORY",
+      "price": 0,
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6840870848,
+      "trackName": "シャドーマスター -月下の無双劇- 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "荒んだ街<ロストエリア>で、迫害されながら生きてきたドッペルゲンガーの少年・ソルト。孤独なソルトを救ったのは、洛奈(らくな)という一人の少女だった。洛奈と出会い、ようやく手にした穏やかな日常――だがそれは、長くは続かなかった。突如世界に出現した大量の怪異が、次々と人間を襲い始める。混乱の中、無残にも目の前で洛奈を殺されたソルトは、絶望と怒りに震え発狂。その時、ソルトの内に眠っていた力が覚醒する。未来を変える鍵を握る謎の少女・ハクアと出会い、全てを取り戻すために過去へと遡るソルト。怪異への復讐を果たすため、そして大切な人を救うため――戦い続ける心優しき“怪異”の少年による無双劇が、いま幕を開ける。(C)2026 TOHO / MUGENUP",
+      "artistViewUrl": "https://books.apple.com/jp/artist/toho-mugen-factory/1635917393?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%B7%E3%83%A3%E3%83%89%E3%83%BC%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E6%9C%88%E4%B8%8B%E3%81%AE%E7%84%A1%E5%8F%8C%E5%8A%87-1/id6840870848?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/33/3a/dc/333adc7b-269f-d3de-a198-1bfbe80c7bcf/21465_132147912_001_001_artwork_20261130135154.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/33/3a/dc/333adc7b-269f-d3de-a198-1bfbe80c7bcf/21465_132147912_001_001_artwork_20261130135154.jpg/100x100bb.jpg",
+      "trackCensoredName": "シャドーマスター -月下の無双劇- 1",
+      "country": "JPN"
+    }
+  ]
+}

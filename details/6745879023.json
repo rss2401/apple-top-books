@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2087642
+      ],
+      "formattedPrice": "9,99 €",
+      "trackCensoredName": "Sous les eaux d'Avalon",
+      "artistViewUrl": "https://books.apple.com/fr/artist/michael-connelly/2087642?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/sous-les-eaux-davalon/id6745879023?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/5c/4c/c05c4c86-d6ca-55d5-a4ac-50a14d0be18f/9782702194836-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/5c/4c/c05c4c86-d6ca-55d5-a4ac-50a14d0be18f/9782702194836-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "artistId": 2087642,
+      "artistName": "Michael Connelly",
+      "price": 9.99,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "releaseDate": "2025-06-11T07:00:00Z",
+      "trackId": 6745879023,
+      "trackName": "Sous les eaux d'Avalon",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Pour retrouver un meurtrier, l’inspecteur Stilwell doit mener l’enquête, seul contre tous…<br /><br />Sur l’île paradisiaque de Santa Catalina, au large de Los Angeles, les journées sont calmes pour l’inspecteur Stilwell, récemment débarqué de l’unité des Homicides du LAPD, occupé essentiellement par des cas de violences domestiques et d’ébriété sur la voie publique.<br />La découverte du corps d’une jeune femme dans le port de la ville d’Avalon, enroulé dans une bâche et lesté, est donc un véritable choc, non seulement pour Stilwell et ses collègues, mais également pour les personnalités les plus notables de l’île, qui apprécient peu cette mauvaise publicité.<br />En dépit des pressions publiques et des ordres de sa hiérarchie à Los Angeles, Stilwell va méthodiquement enquêter, et révéler des secrets que beaucoup auraient préféré voir rester engloutis sous les eaux d’Avalon à tout jamais.<br /><br />« Un nouveau page turner de Michael Connelly »&#xa0; Booklist",
+      "averageUserRating": 4,
+      "userRatingCount": 108,
+      "country": "FRA"
+    }
+  ]
+}

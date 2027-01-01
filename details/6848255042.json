@@ -14,9 +14,8 @@
         "Romantic Suspense"
       ],
       "price": 0,
-      "trackId": 6848255042,
       "trackName": "The Boss's Secret: A Billionaire Boss Romance",
-      "releaseDate": "2026-12-11T08:00:00Z",
+      "trackId": 6848255042,
       "genreIds": [
         "9003",
         "38",
@@ -30,6 +29,7 @@
       "trackViewUrl": "https://books.apple.com/gb/book/the-bosss-secret-a-billionaire-boss-romance/id6848255042?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/8a/64/f98a642f-2787-8014-68ac-0fce014fceca/6610001707125.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/8a/64/f98a642f-2787-8014-68ac-0fce014fceca/6610001707125.jpg/100x100bb.jpg",
+      "releaseDate": "2026-12-11T08:00:00Z",
       "country": "GBR"
     }
   ]

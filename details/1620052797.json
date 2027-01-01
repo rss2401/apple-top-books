@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1620052798
+      ],
+      "formattedPrice": "1,99 €",
+      "artistId": 1620052798,
+      "artistName": "Jennifer Mentges",
+      "trackName": "Elternhaus",
+      "trackId": 1620052797,
+      "releaseDate": "2022-07-01T07:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Das Haus stand seit Jahren leer. Der Charme des Verlassenen umwehte es. Und noch etwas anderes, Dunkleres ...</b><br /><br />Abend für Abend zieht es Barpianist Tobias Hansen zu einer seit Jahren leerstehenden alten Villa in einem noblen Hamburger Elbvorort. Er parkt, bleibt im Auto sitzen und blickt für einige Minuten zum dunklen Haus hinüber. Bis zu dem Tag, als Yvette Winkler mit ihrer Familie einzieht. Yvette will mit der alten Villa ihren Traum vom perfekten Zuhause verwirklichen. Und einen Neustart wagen – auch für ihre in Schieflage geratene Ehe.&#xa0;<br /><br />Tobias Hansen freundet sich schnell mit den Winklers an, gibt den Kindern Klavierunterricht und geht bald mit großer Selbstverständlichkeit bei ihnen ein und aus. Lange ahnt niemand, wen sie wirklich in ihre eigenen vier Wände gelassen haben. Bis zu dem Abend, als er mit Yvette und den Kindern allein im Haus ist ...<br /><br />Unter die Haut gehende Psychospannung, die nicht mehr loslässt",
+      "trackCensoredName": "Elternhaus",
+      "artistViewUrl": "https://books.apple.com/de/artist/jennifer-mentges/1620052798?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/elternhaus/id1620052797?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/27/9c/4e279ceb-c5fa-85ea-9f67-00577fd4331b/1036066635.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/27/9c/4e279ceb-c5fa-85ea-9f67-00577fd4331b/1036066635.jpg/100x100bb.jpg",
+      "price": 1.99,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 27,
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1859372968
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1859372968,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "artistName": "Lisa Howells",
+      "genreIds": [
+        "10052",
+        "38",
+        "9032",
+        "9031"
+      ],
+      "trackId": 6793701225,
+      "trackName": "Wolf Point",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Ein Küstenort ohne Verbindung zur Außenwelt, ein verschwundenes Mädchen im Schnee - und eine unerträglich große Schuld.<br />Willkomen an einem ganz besonderen Ort: \"In Wolf Point bist du entweder Raubtier oder Beute.\" </b><b>Das Thriller-Ereignis mit dem einzigartigen, rauen Setting Alaska lässt das Blut in den Adern gefrieren. <br /></b><b></b>Winter in Wolf Point ist Kälte, Dunkelheit und Isolation. In der\"endlosen Nacht\" wird es selbst am Tag in der kleinen Hafenstadt nicht hell. Vorn liegt der weite Ozean, hinten der schwarze Wald und der mächtige Gletschertunnel aus Eis und Fels. Er ist die einzige Verbindung zur Außenwelt. Aber wenn der Eiswind über Alaska fegt, ist er monatelang versperrt. Alle kennen die Regeln des Winters. Warum also verschwindet eine 18jährige nur mit ihrem dünnen blutroten Cardigan bekleidet in diesem endlosen Weiß?<br />Die Polizeichefin Terril Black ist persönlich betroffen, denn das Mädchen ist ihre Patentochter. Und sie ist überzeugt, dass Angela nicht freiwillig gegangen ist. Der Tunnel ist zu. Die ersten Stunden in der Kälte sind entscheidend. <br />Kann sie das erbarmungslose Schweigen der verschworenen Community brechen, bevor der nahende Sturm die grausamen Geheimnisse für immer in der Dunkelheit des Eises begräbt? Und bevor es Tote gibt?<br /><b>Der Auftakt einer packenden Thrillerreihe mit der fantastischen Polizeichefin Terril Black, die im Angesicht unsagbarer Verbrechen an ihre Grenzen geht und trotzdem ihren moralischen Kompass nicht aufgibt.&#xa0;</b>",
+      "trackCensoredName": "Wolf Point",
+      "artistViewUrl": "https://books.apple.com/de/artist/lisa-howells/1859372968?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/wolf-point/id6793701225?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f5/eb/ea/f5ebea5b-1804-1047-fbd7-21d72c509f09/1067480952.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f5/eb/ea/f5ebea5b-1804-1047-fbd7-21d72c509f09/1067480952.jpg/100x100bb.jpg",
+      "genres": [
+        "Polizeiromane",
+        "Bücher",
+        "Krimis und Thriller",
+        "Belletristik und Literatur"
+      ],
+      "price": 4.99,
+      "country": "DEU"
+    }
+  ]
+}

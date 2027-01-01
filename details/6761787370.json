@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        662831540
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 662831540,
+      "artistName": "Dani Atkins",
+      "trackName": "Für ein Leben mit dir",
+      "trackId": 6761787370,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "10057",
+        "38",
+        "9003",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>»Wir waren zu zweit unter diesem Baum an jenem Tag. Wir beide überlebten. Manche haben es als Wunder bezeichnet. Vielleicht war es das auch.«</b><br /><br /><b>Gänsehautgarantie:</b> der neue hochemotionale und <b>mitreißende Liebesroman</b> von Dani Atkins, der <b>Meisterin der ganz großen Gefühle</b><br /><br />Es heißt, die Liebe kann dich treffen wie ein Blitzschlag. Weder an das eine noch das andere verschwendet die erfolgreiche Geschäftsfrau Ellie Harker einen Gedanken, als sie in einem Gewittersturm Zuflucht unter einer großen Eiche sucht. Sie nimmt noch die eindringlichen grünen Augen des Mannes wahr, der neben ihr unter dem Baum steht, sowie seinen Namen auf seinem Kaffeebecher – bevor alles erst gleißend hell und dann dunkel wird. Als sie wieder zu sich kommt, ist der Name Rhys das Einzige, woran sie denken kann. Zahlreiche andere wichtige Details scheint sie dagegen vergessen zu haben. Führt sie eine Beziehung? Wann hat sie das letzte Mal mit ihren Freunden und ihrer Familie gesprochen? Ellie begibt sich auf die Suche nach den fehlenden Erinnerungen, und bald schon ist in ihrem Leben nichts mehr wie zuvor ...<br /><br />Perfekter Lesestoff für alle, die <b>dramatische Geschichten</b> voller Gefühl sowie die Romane von Colleen Hoover, Cecelia Ahern und Jojo Moyes lieben<br /><br />Zuletzt von Bestsellerautorin Dani Atkins bei Knaur erschienen:<br /><br />Was die Sterne dir schenken<br />Versprich mir, dass du tanzt",
+      "trackCensoredName": "Für ein Leben mit dir",
+      "artistViewUrl": "https://books.apple.com/de/artist/dani-atkins/662831540?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/f%C3%BCr-ein-leben-mit-dir/id6761787370?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/91/ef/99/91ef998a-a0a1-d70d-2f09-be17ba1e0f29/1065013839.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/91/ef/99/91ef998a-a0a1-d70d-2f09-be17ba1e0f29/1065013839.jpg/100x100bb.jpg",
+      "price": 4.99,
+      "genres": [
+        "Zeitgenössische Liebesromane",
+        "Bücher",
+        "Liebesromane",
+        "Belletristik und Literatur",
+        "Familienbelletristik und Literatur"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        486820735
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 486820735,
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "artistName": "Rüdiger Schäfer",
+      "genreIds": [
+        "9020",
+        "38"
+      ],
+      "trackId": 6757167982,
+      "trackName": "Perry Rhodan Neo 399: Das GESETZ",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Im Jahr 2482: Das kleine Sternenreich der Menschen gedeiht. Neue Welten werden besiedelt, mit anderen galaktischen Zivilisationen besteht ein freundschaftlicher Austausch.<br/>\n<br/>\nVom Rand der Milchstraße breiten sich jedoch zerstörerische Raum-Zeit-Phänomene aus, die auch die Erde erreichen. Ein wagemutiger Plan der Terraner und ihrer Verbündeten soll die Bedrohung abwehren, scheitert aber wegen eines Verräters. <br/>\n<br/>\nDie Vergangenheit scheint sich verändert zu haben, und die Zukunft ist in großer Gefahr. Doch vielleicht gibt es eine allerletzte Chance. Perry Rhodan wird Zeuge einer Geschichte, die Äonen und Universen umspannt. Lässt sich das alles vernichtende Chaos aufhalten? Von entscheidender Rolle ist das GESETZ ...",
+      "trackCensoredName": "Perry Rhodan Neo 399: Das GESETZ",
+      "artistViewUrl": "https://books.apple.com/de/artist/r%C3%BCdiger-sch%C3%A4fer/486820735?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/perry-rhodan-neo-399-das-gesetz/id6757167982?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/51/ce/3151ce4c-fe3e-5082-b005-510378a9359a/1062888050.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/51/ce/3151ce4c-fe3e-5082-b005-510378a9359a/1062888050.jpg/100x100bb.jpg",
+      "genres": [
+        "Science-Fiction und Fantasy",
+        "Bücher"
+      ],
+      "price": 4.99,
+      "country": "DEU"
+    }
+  ]
+}

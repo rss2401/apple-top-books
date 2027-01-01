@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1706782869,
+        1470179384,
+        1806381903
+      ],
+      "genres": [
+        "ヒューマンドラマ",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "少年",
+        "ファンタジー",
+        "アクション"
+      ],
+      "artistId": 1706782869,
+      "artistName": "村壱雀, 岡崎圭 & 月待紫雲",
+      "price": 0,
+      "releaseDate": "2026-11-27T08:00:00Z",
+      "genreIds": [
+        "11052",
+        "38",
+        "9026",
+        "10016",
+        "11337",
+        "50000074",
+        "50000071"
+      ],
+      "trackId": 6822866895,
+      "trackName": "ソロ冒険者レニー 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "ソロの冒険者・レニーは、いつものように酒場で食事を取ろうとして、相席を頼まれる。相手はギルドでも人気の受付嬢・フリジットだった。酒と愚痴に付き合ううち、レニーは彼女から奇妙な依頼を受ける。――恋人のフリをしてほしい、と。ソロ冒険者・レニーと、個性豊かな冒険者たちが織りなす冒険ファンタジー!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%9D%91%E5%A3%B1%E9%9B%80-%E5%B2%A1%E5%B4%8E%E5%9C%AD-%E6%9C%88%E5%BE%85%E7%B4%AB%E9%9B%B2/1706782869?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%BD%E3%83%AD%E5%86%92%E9%99%BA%E8%80%85%E3%83%AC%E3%83%8B%E3%83%BC-1/id6822866895?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ca/4c/4e/ca4c4eb6-d58d-e5ca-4acf-ec3b8cf60824/BT000247782000100101900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ca/4c/4e/ca4c4eb6-d58d-e5ca-4acf-ec3b8cf60824/BT000247782000100101900209.jpg/100x100bb.jpg",
+      "trackCensoredName": "ソロ冒険者レニー 1",
+      "country": "JPN"
+    }
+  ]
+}

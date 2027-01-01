@@ -2,11 +2,18 @@
   "resultCount": 1,
   "results": [
     {
+      "trackCensoredName": "【電子限定版】無職転生 ～異世界行ったら本気だす～ 失意の魔術師編 1",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%B1%B3%E7%94%B0%E5%92%8C%E4%BD%90-%E7%90%86%E4%B8%8D%E5%B0%BD%E3%81%AA%E5%AD%AB%E3%81%AE%E6%89%8B-%E3%82%B7%E3%83%AD%E3%82%BF%E3%82%AB/883150512?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E7%89%88-%E7%84%A1%E8%81%B7%E8%BB%A2%E7%94%9F-%E7%95%B0%E4%B8%96%E7%95%8C%E8%A1%8C%E3%81%A3%E3%81%9F%E3%82%89%E6%9C%AC%E6%B0%97%E3%81%A0%E3%81%99-%E5%A4%B1%E6%84%8F%E3%81%AE%E9%AD%94%E8%A1%93%E5%B8%AB%E7%B7%A8-1/id6443290612?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/fa/17/2d/fa172d35-cf25-0523-517e-d818c350fd22/BT000120145400100101900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/fa/17/2d/fa172d35-cf25-0523-517e-d818c350fd22/BT000120145400100101900209.jpg/100x100bb.jpg",
       "artistIds": [
         883150512,
         816853305,
         816853308
       ],
+      "artistId": 883150512,
+      "artistName": "米田和佐, 理不尽な孫の手 & シロタカ",
       "genres": [
         "青年",
         "ブック",
@@ -16,6 +23,8 @@
       ],
       "price": 0,
       "releaseDate": "2022-08-18T07:00:00Z",
+      "trackName": "【電子限定版】無職転生 ～異世界行ったら本気だす～ 失意の魔術師編 1",
+      "trackId": 6443290612,
       "genreIds": [
         "11338",
         "38",
@@ -23,19 +32,10 @@
         "10016",
         "50000074"
       ],
-      "trackId": 6443290612,
-      "trackName": "【電子限定版】無職転生 ～異世界行ったら本気だす～ 失意の魔術師編 1",
       "kind": "ebook",
       "currency": "JPY",
       "description": "エリスと別れ、失意の底に落ちるルーデウス。<br />行方不明の母ゼニスを捜すため、バシェラント公国、第二都市ローゼンバーグを訪れる。<br />自暴自棄に陥るルーデウスは、名をあげようと高ランクの依頼を一人きりで受けようとする。<br />しかし、ひょんなことからBランク冒険者パーティ『カウンターアロー』と行動を共にすることに。<br />そのパーティメンバーにはどこかエリスの面影を感じさせるサラという少女がいて…!?<br /><br />エリスと別れたルーデウスのその後を描く、原作小説7巻を完全コミカライズ!!",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%B1%B3%E7%94%B0%E5%92%8C%E4%BD%90-%E7%90%86%E4%B8%8D%E5%B0%BD%E3%81%AA%E5%AD%AB%E3%81%AE%E6%89%8B-%E3%82%B7%E3%83%AD%E3%82%BF%E3%82%AB/883150512?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/fa/17/2d/fa172d35-cf25-0523-517e-d818c350fd22/BT000120145400100101900209.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/fa/17/2d/fa172d35-cf25-0523-517e-d818c350fd22/BT000120145400100101900209.jpg/100x100bb.jpg",
-      "trackCensoredName": "【電子限定版】無職転生 ～異世界行ったら本気だす～ 失意の魔術師編 1",
-      "trackViewUrl": "https://books.apple.com/jp/book/%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E7%89%88-%E7%84%A1%E8%81%B7%E8%BB%A2%E7%94%9F-%E7%95%B0%E4%B8%96%E7%95%8C%E8%A1%8C%E3%81%A3%E3%81%9F%E3%82%89%E6%9C%AC%E6%B0%97%E3%81%A0%E3%81%99-%E5%A4%B1%E6%84%8F%E3%81%AE%E9%AD%94%E8%A1%93%E5%B8%AB%E7%B7%A8-1/id6443290612?uo=4",
       "formattedPrice": "無料",
-      "artistId": 883150512,
-      "artistName": "米田和佐, 理不尽な孫の手 & シロタカ",
       "averageUserRating": 4.5,
       "userRatingCount": 40,
       "country": "JPN"

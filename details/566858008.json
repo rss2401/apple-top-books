@@ -38,14 +38,14 @@
       "artistIds": [
         173331980
       ],
-      "artistId": 173331980,
-      "artistName": "太宰治",
+      "price": 0,
       "genres": [
         "名作",
         "ブック",
         "小説／文学"
       ],
-      "price": 0,
+      "trackId": 566858008,
+      "trackName": "斜陽",
       "genreIds": [
         "10042",
         "38",
@@ -60,8 +60,8 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E6%96%9C%E9%99%BD/id566858008?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/6a/0d/36/6a0d36ee-8fb9-9949-e564-6c8bdc5f34d3/0000000001565.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/6a/0d/36/6a0d36ee-8fb9-9949-e564-6c8bdc5f34d3/0000000001565.jpg/100x100bb.jpg",
-      "trackName": "斜陽",
-      "trackId": 566858008,
+      "artistId": 173331980,
+      "artistName": "太宰治",
       "averageUserRating": 4,
       "userRatingCount": 2589,
       "country": "JPN"

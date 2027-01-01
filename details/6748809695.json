@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1491272649,
+        1679287661,
+        1509917654
+      ],
+      "genres": [
+        "青年",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ"
+      ],
+      "price": 540,
+      "trackName": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで2",
+      "trackId": 6748809695,
+      "genreIds": [
+        "11338",
+        "38",
+        "9026",
+        "10016"
+      ],
+      "releaseDate": "2025-08-01T07:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "「孵化」スキルで生まれた魔物パープルと共に、国家冒険者試験の第二次試験に挑むクラウス。<br />レアアイテムを求めて森を進む中、強敵・パラライズビーの群れに襲われるが、成長したパープルの活躍で窮地を脱する。<br />さらに、謎の卵を偶然発見し、「孵化」スキルを使ってみると――なんとSランク幻獣フェニックスが誕生!超希少な力を持つフェニとの出会いが、クラウスの能力を一気に引き上げていく!<br />自分で孵した最強の相棒たちと歩む、Webで超人気の冒険者テイマーファンタジー!!",
+      "formattedPrice": "¥540",
+      "trackCensoredName": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで2",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%BE%E3%82%8B%E3%81%9B%E3%81%84-%E6%98%A5%E5%A4%8F%E5%86%AC%E5%94%AF%E4%BA%BA-%E7%8F%80%E7%9F%B3%E7%A2%A7/1491272649?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%A5%B3%E7%A5%9E%E3%81%8B%E3%82%89-%E5%AD%B5%E5%8C%96-%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E6%8E%88%E3%81%8B%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C-%E3%81%AA%E3%81%9C%E3%81%8B%E5%B9%BB%E7%8D%A3%E3%82%84%E7%A5%9E%E7%8D%A3%E3%82%92%E5%BE%93%E3%81%88%E3%82%8B%E6%9C%80%E5%BC%B7%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A72/id6748809695?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f7/b3/be/f7b3bebf-6473-7704-04fe-40beb2827c6a/BT000178090300200201900209.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f7/b3/be/f7b3bebf-6473-7704-04fe-40beb2827c6a/BT000178090300200201900209.jpg/100x100bb.jpg",
+      "artistId": 1491272649,
+      "artistName": "まるせい, 春夏冬唯人 & 珀石碧",
+      "userRatingCount": 22,
+      "averageUserRating": 4.5,
+      "country": "JPN"
+    }
+  ]
+}

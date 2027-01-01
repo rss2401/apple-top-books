@@ -1,0 +1,54 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$1.99",
+      "artistIds": [
+        49940319
+      ],
+      "artistId": 49940319,
+      "artistName": "Debbie Macomber",
+      "genreIds": [
+        "11231",
+        "38",
+        "9003",
+        "9031",
+        "10057",
+        "11042",
+        "11232",
+        "10058",
+        "10048",
+        "10041",
+        "11045"
+      ],
+      "releaseDate": "2011-06-28T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "From the #1 New York Times and USA Today bestselling author Debbie Macomber comes a beautiful repackage of the classic novel that started it all.<br /><br />Wishes for love bring hope from above.<br /><br />Shirley, Goodness, and Mercy—three willing but sometimes wayward angels—are each given someone's prayer to answer . . .<br /><br />Shirley: She's sent to help nine-year-old Timmy Potter, who longs for a new father. And although his mother, Jody, has vowed never to trust any man, Shirley is determined to help her love again.<br /><br />Goodness: She knows Monica Fischer longs for a husband and home of her own, but the young woman has practically given up on finding the right man to stand by her side . . . until Goodness steps in to help.<br /><br />Mercy: Can Mercy bring hope back into Leah Lundberg's life? This maternity nurse desperately wants a child to fill up the home she’s made with her husband, Andrew.<br /><br />But there's just one catch: Each angel must teach her charge a memorable lesson before the prayer can be granted . . .",
+      "trackCensoredName": "A Season of Angels",
+      "artistViewUrl": "https://books.apple.com/us/artist/debbie-macomber/49940319?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/a-season-of-angels/id439726749?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication/7e/9e/a7/mzi.rjusayhy.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/7e/9e/a7/mzi.rjusayhy.jpg/100x100bb.jpg",
+      "price": 1.99,
+      "genres": [
+        "Holiday Romance",
+        "Books",
+        "Romance",
+        "Fiction & Literature",
+        "Contemporary Romance",
+        "Romantic Comedies",
+        "Wholesome Romance",
+        "Paranormal Romance",
+        "Horror",
+        "Religious Fiction",
+        "Literary Anthologies"
+      ],
+      "trackId": 439726749,
+      "trackName": "A Season of Angels",
+      "averageUserRating": 4.5,
+      "userRatingCount": 251,
+      "country": "USA"
+    }
+  ]
+}

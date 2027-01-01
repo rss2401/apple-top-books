@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$0.99",
+      "trackCensoredName": "Lonesome Road",
+      "artistViewUrl": "https://books.apple.com/us/artist/patricia-wentworth/262799817?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/lonesome-road/id446104961?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/e3/90/86e3907e-e29a-30ed-8560-16dbed6245d5/1058321991.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/86/e3/90/86e3907e-e29a-30ed-8560-16dbed6245d5/1058321991.jpg/100x100bb.jpg",
+      "artistIds": [
+        262799817
+      ],
+      "artistId": 262799817,
+      "artistName": "Patricia Wentworth",
+      "genres": [
+        "Cozy Mysteries",
+        "Books",
+        "Mysteries & Thrillers",
+        "Women Sleuths"
+      ],
+      "price": 0.99,
+      "trackId": 446104961,
+      "trackName": "Lonesome Road",
+      "genreIds": [
+        "11259",
+        "38",
+        "9032",
+        "10055"
+      ],
+      "releaseDate": "2011-06-28T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Governess-turned-sleuth Miss Silver must follow a trail of poison-pen letters to save an heiress from murder.</b><br />\n    Rachel Treherne has always had a steady head on her shoulders; it's why her late father named her the sole trustee of his considerable fortune. But the decision galled a number of Rachel's relatives, including her married older sister, her socialist nephew, and her father's ambitious young cousin.\n   <br />\n    Rachel fears she may be overreacting to the anonymous letters she's received threatening her life, but then someone tampers with the chocolates she bought herself. If her cousin hadn't partaken first and noticed an unwholesome taste, who knows what may have happened? Miss Silver suspects someone in Rachel's inner circle has grown tired of being a poor relation, and she travels incognito to the Treherne country home to unmask the culprit—before it's too late—in this intriguing entry in the beloved series featuring a contemporary of Agatha Christie's Miss Marple.\n   <br />\n    Lonesome Road <i>is the 3rd book in the Miss Silver Mysteries, but you may enjoy reading the series in any order.</i>",
+      "averageUserRating": 4,
+      "userRatingCount": 46,
+      "country": "USA"
+    }
+  ]
+}

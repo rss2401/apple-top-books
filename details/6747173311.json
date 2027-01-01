@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Throne of Glass - Tome 3",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sarah-j-maas/535404063?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/throne-of-glass-tome-3/id6747173311?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d3/51/35/d35135b1-e146-8211-4a05-9239ae282a2c/9791040122760.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d3/51/35/d35135b1-e146-8211-4a05-9239ae282a2c/9791040122760.jpg/100x100bb.jpg",
+      "genres": [
+        "Fiction pour jeunes adultes",
+        "Livres",
+        "Jeunes adultes",
+        "SF et fantasy",
+        "Fantasy"
+      ],
+      "artistId": 535404063,
+      "artistName": "Sarah J. Maas",
+      "price": 13.99,
+      "releaseDate": "2025-06-06T07:00:00Z",
+      "artistIds": [
+        535404063
+      ],
+      "trackId": 6747173311,
+      "trackName": "Throne of Glass - Tome 3",
+      "genreIds": [
+        "11177",
+        "38",
+        "11165",
+        "9020",
+        "10044"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "L’HÉRITIÈRE DU FEU NE S’INCLINE DEVANT PERSONNE.<br /><br />Celaena Sardothien a survécu à des épreuves mortelles et à des chagrins dévastateurs. Envoyée de force dans le lointain royaume des Fae, l’heure est venue pour elle de se confronter à ses origines et à ses démons intérieurs.<br />Pendant ce temps, des forces monstrueuses se rassemblent dans le royaume d’Adarlan, prêtes à plonger l’avenir dans les ténèbres.<br />Pour sauver son monde, Celaena devra se battre.<br />Trouvera-t-elle le courage d’affronter son destin et la force de faire brûler la flamme de sa volonté ?",
+      "formattedPrice": "13,99 €",
+      "averageUserRating": 4.5,
+      "userRatingCount": 29,
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "薬屋のひとりごと 18巻",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8-18%E5%B7%BB/id6851578044?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/96/54/25/9654256b-5a78-31f0-af87-f28a0f30f596/coverArt.5192d6.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/96/54/25/9654256b-5a78-31f0-af87-f28a0f30f596/coverArt.5192d6.png/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%97%A5%E5%90%91%E5%A4%8F-%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E6%96%87%E5%BA%AB-%E3%82%A4%E3%83%9E%E3%82%B8%E3%82%AB%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A9%E3%82%B9-%E3%81%AD%E3%81%93%E3%82%AF%E3%83%A9%E3%82%B2-%E4%B8%83%E7%B7%92%E4%B8%80%E7%B6%BA-%E3%81%97%E3%81%AE%E3%81%A8%E3%81%86%E3%81%93/1689601474?uo=4",
+      "artistIds": [
+        1689601474,
+        1447780739,
+        1447780741,
+        919847137
+      ],
+      "artistId": 1689601474,
+      "artistName": "日向夏(ヒーロー文庫/イマジカインフォス), ねこクラゲ, 七緒一綺 & しのとうこ",
+      "genres": [
+        "ミステリー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "少女",
+        "歴史",
+        "メディア化"
+      ],
+      "genreIds": [
+        "50000081",
+        "38",
+        "9026",
+        "10016",
+        "11339",
+        "50000079",
+        "11347"
+      ],
+      "trackId": 6851578044,
+      "trackName": "薬屋のひとりごと 18巻",
+      "releaseDate": "2027-02-25T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "2027年2月25日発売予定「薬屋のひとりごと 18巻」のデジタル版です。<br />※配信開始日や価格、収録内容は予告なく変更になる可能性があります。",
+      "country": "JPN"
+    }
+  ]
+}

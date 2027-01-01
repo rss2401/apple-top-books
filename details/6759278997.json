@@ -2,17 +2,16 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "無料",
       "artistIds": [
         1829347194,
         1720681844,
         1545865190
       ],
-      "trackCensoredName": "恋愛魔法学院～乙女ゲー世界で最強を目指す～ 1【電子限定おまけ付き】",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%AF%E3%81%AE%E3%81%84-%E5%B2%A1%E6%9D%91%E8%B1%8A%E8%94%B5-parum/1829347194?uo=4",
       "trackViewUrl": "https://books.apple.com/jp/book/%E6%81%8B%E6%84%9B%E9%AD%94%E6%B3%95%E5%AD%A6%E9%99%A2-%E4%B9%99%E5%A5%B3%E3%82%B2%E3%83%BC%E4%B8%96%E7%95%8C%E3%81%A7%E6%9C%80%E5%BC%B7%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6759278997?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a1/95/b7/a195b7de-04ea-85aa-093b-460d72e18589/20427_130420565_001_001_artwork_20260226134758.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a1/95/b7/a195b7de-04ea-85aa-093b-460d72e18589/20427_130420565_001_001_artwork_20260226134758.jpg/100x100bb.jpg",
+      "trackCensoredName": "恋愛魔法学院～乙女ゲー世界で最強を目指す～ 1【電子限定おまけ付き】",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E3%81%AF%E3%81%AE%E3%81%84-%E5%B2%A1%E6%9D%91%E8%B1%8A%E8%94%B5-parum/1829347194?uo=4",
       "artistId": 1829347194,
       "artistName": "はのい, 岡村豊蔵 & Parum",
       "genres": [
@@ -24,6 +23,8 @@
       ],
       "price": 0,
       "releaseDate": "2026-02-27T08:00:00Z",
+      "trackId": 6759278997,
+      "trackName": "恋愛魔法学院～乙女ゲー世界で最強を目指す～ 1【電子限定おまけ付き】",
       "genreIds": [
         "50000074",
         "38",
@@ -31,13 +32,12 @@
         "10016",
         "10015"
       ],
-      "trackId": 6759278997,
-      "trackName": "恋愛魔法学院～乙女ゲー世界で最強を目指す～ 1【電子限定おまけ付き】",
       "kind": "ebook",
       "currency": "JPY",
       "description": "舞台は乙女ゲーム。<br/>\n学院で美麗なキャラクター達との恋愛が楽しめる煌びやかな世界。<br/>\nしかし、主人公が求めるのは心躍る闘争!!<br/>\n乙女ゲームの攻略キャラに転生してしまったアリウスによる、<br/>\n恋愛そっちのけ王道バトルアクション!!",
-      "averageUserRating": 4.5,
-      "userRatingCount": 7,
+      "formattedPrice": "無料",
+      "averageUserRating": 5,
+      "userRatingCount": 12,
       "country": "JPN"
     }
   ]

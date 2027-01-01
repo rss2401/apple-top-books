@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        573560497
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "Le secret d'une vengeance",
+      "artistViewUrl": "https://books.apple.com/fr/artist/maya-blake/573560497?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/le-secret-dune-vengeance/id6839597249?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/7e/a5/477ea5c6-4982-b98f-7bab-ef5309735444/9782280538480-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/7e/a5/477ea5c6-4982-b98f-7bab-ef5309735444/9782280538480-001-x.jpeg/100x100bb.jpg",
+      "artistId": 573560497,
+      "artistName": "Maya Blake",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "price": 3.99,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "trackId": 6839597249,
+      "trackName": "Le secret d'une vengeance",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Vayle est prête à tout pour sauver l'hôtel qui porte son nom - son héritage. Hélas, le milliardaire Nelios Petralis a mis la main dessus par pur esprit de vengeance ! Résolue à le convaincre de renoncer à ses sombres plans, elle embarque clandestinement dans son jet privé. Aussitôt démasquée, elle n'a d'autre choix que de suivre Nelios dans un voyage d'affaires, qui prend vite un tour passionné. Après une nuit de délices inattendue, les amants ennemis se séparent, pour se retrouver un an plus tard autour d'un secret bouleversant...",
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        278357221
+      ],
+      "trackCensoredName": "The Third Grave",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lisa-jackson/278357221?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-third-grave/id1540903137?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/18/d1/b7/18d1b755-b4ca-2659-7626-7b2fcaaf2f97/9781529304404.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/18/d1/b7/18d1b755-b4ca-2659-7626-7b2fcaaf2f97/9781529304404.jpg/100x100bb.jpg",
+      "artistId": 278357221,
+      "artistName": "Lisa Jackson",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Police Procedural",
+        "Fiction & Literature",
+        "Women Sleuths",
+        "Hard-Boiled Mysteries",
+        "Non-Fiction",
+        "True Crime"
+      ],
+      "price": 0.99,
+      "trackId": 1540903137,
+      "trackName": "The Third Grave",
+      "releaseDate": "2021-06-29T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>'Wow and wow... I could not put it down' Reader review </b><b>⭐⭐⭐⭐⭐</b><br /><br /><b>'Will keep you on the edge of your seat' Reader review </b><b>⭐⭐⭐⭐⭐</b><br /><br /><b>'Lisa Jackson is a master story teller' Reader review </b><b>⭐⭐⭐⭐⭐</b><br /><br /> Amongst the ruins of the old Beaumont mansion lies a terrible secret. In the cellar are three graves - but only two skeletons. They belong to Holly and Poppy Duval who disappeared 20 years ago. But where is their missing youngest sister?<br /><br /> Detective Pierce Reed is assigned to the case, which becomes complicated by his reporter wife, Nikki, trying to get the scoop on the ground-breaking new find. <br /><br />As Reed and Nikki start to piece together what really happened all those years ago, it becomes clear that the killer is anything but finished...<br /><br /><b>Don't miss the next thrilling book in the Savannah Series by <i>New York Times</i> Bestselling author Lisa Jackson, perfect for fans of Claire Douglas and Karin Slaughter!</b><br /><br /><b>Readers LOVE Lisa Jackson:</b><br /> 'Superb story line. Had lots of twists surprises to the plot. Great compelling characters that caught your attention. Great read!' <b>Reader review </b><b>⭐⭐⭐⭐⭐</b><br /><br /> 'Shiveringly good suspense!'<b> Lisa Gardner</b><br /><br /> 'The perfect \"who dunnit\", with twist and turns to keep you guessing' <b>Reader review </b><b>⭐⭐⭐⭐⭐</b><br /><br /> 'She is one of the best'<b> Harlan Coben</b><br /><br /> 'If you love thrillers and trying to find out who the killer is, read this book!' <b>Reader review </b><b>⭐⭐⭐⭐⭐</b><br /><br /> 'Very well written, loved it' <b>Reader review </b><b>⭐⭐⭐⭐⭐</b>",
+      "genreIds": [
+        "9032",
+        "38",
+        "10052",
+        "9031",
+        "10055",
+        "10050",
+        "9002",
+        "10149"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 5,
+      "country": "GBR"
+    }
+  ]
+}

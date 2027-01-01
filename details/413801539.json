@@ -2,28 +2,16 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "£0.99",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/21/62/df216248-3b99-22b3-549a-888d3805282b/9780575104402.jpg/100x100bb.jpg",
       "artistIds": [
         296898111
       ],
-      "trackCensoredName": "Children Of Dune",
-      "artistViewUrl": "https://books.apple.com/gb/artist/frank-herbert/296898111?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/children-of-dune/id413801539?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/21/62/df216248-3b99-22b3-549a-888d3805282b/9780575104402.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/21/62/df216248-3b99-22b3-549a-888d3805282b/9780575104402.jpg/100x100bb.jpg",
       "artistId": 296898111,
       "artistName": "Frank Herbert",
-      "genres": [
-        "Science Fiction",
-        "Books",
-        "Sci-Fi & Fantasy",
-        "Science & Nature",
-        "Ecology",
-        "Science Fiction",
-        "High Tech Sci‑Fi",
-        "Fiction & Literature",
-        "Classics"
-      ],
+      "price": 0.99,
+      "releaseDate": "2010-12-30T08:00:00Z",
+      "trackId": 413801539,
+      "trackName": "Children Of Dune",
       "genreIds": [
         "10063",
         "38",
@@ -38,10 +26,22 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "<b>What <i>The Lord of the Rings</i> is to fantasy, <i>Dune</i> is to science fiction. Presenting <i>Children of Dune</i>, the third book in one of the most influential series of all time, which has inspired countless other stories for more than half a century, this is an awe-inspiring world, and a story of truly epic scope.</b><br /><br />The sand-blasted world of Arrakis has become green, watered and fertile. Old Paul Atreides, who led the desert Fremen to political and religious domination of the galaxy, is gone.<br /><br />But for the children of Dune, the very blossoming of their land contains the seeds of its own destruction. The altered climate is destroying the giant sandworms, and this in turn is disastrous for the planet's economy.<br /><br />Leto and Ghanima, Paul Atreides's twin children and his heirs, can see possible solutions - but fanatics begin to challenge the rule of the all-powerful Atreides empire, and more than economic disaster threatens ...<br /><br /><b>Read the series which inspired the Academy Award-winning and jaw-dropping cinematic events <i>Dune: Part One</i>  and <i>Dune: Part Two</i>. A science fiction spectacular like no other, this is a deeply climate conscious novel, and a compelling family saga for the ages.</b><br /><br /><b>Dune reading order:</b><br /><br /> <i>Dune</i><br /> <i>Dune Messiah</i><br /> <i>Children of Dune</i><br /> <i>God Emperor of Dune</i><br /> <i>Heretics of Dune</i><br /> <i>Chapterhouse Dune</i>",
-      "releaseDate": "2010-12-30T08:00:00Z",
-      "trackId": 413801539,
-      "trackName": "Children Of Dune",
-      "price": 0.99,
+      "trackCensoredName": "Children Of Dune",
+      "artistViewUrl": "https://books.apple.com/gb/artist/frank-herbert/296898111?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/children-of-dune/id413801539?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/21/62/df216248-3b99-22b3-549a-888d3805282b/9780575104402.jpg/60x60bb.jpg",
+      "genres": [
+        "Science Fiction",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Science & Nature",
+        "Ecology",
+        "Science Fiction",
+        "High Tech Sci‑Fi",
+        "Fiction & Literature",
+        "Classics"
+      ],
+      "formattedPrice": "£0.99",
       "averageUserRating": 4.5,
       "userRatingCount": 141,
       "country": "GBR"

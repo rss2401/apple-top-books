@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        392625423
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "Héritier de la haine",
+      "artistViewUrl": "https://books.apple.com/fr/artist/caitlin-crews/392625423?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/h%C3%A9ritier-de-la-haine/id6839595795?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/56/fc/ec56fcdf-f7f9-4ff2-fa03-cfbd7c17e657/9782280538497-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/56/fc/ec56fcdf-f7f9-4ff2-fa03-cfbd7c17e657/9782280538497-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "artistId": 392625423,
+      "artistName": "Caitlin Crews",
+      "price": 3.99,
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "trackId": 6839595795,
+      "trackName": "Héritier de la haine",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Sa Majesté Xavier Tadeo Santiago sait qu'il est temps pour lui de mettre un terme à son mariage. Durant sept ans, il s'est assuré de ne voir Esme que lorsque leurs obligations l'exigeaient, et jamais en privé. La raison en était simple : il était fermement décidé à ne pas avoir d'enfant. Hélas, cinq mois plus tôt, il a succombé à la tentation. Pendant une nuit délicieuse, il s'est uni à sa magnifique épouse... Or, au moment même où il se résout à divorcer, il doit faire face à l'impensable : Esme est enceinte !",
+      "country": "FRA"
+    }
+  ]
+}

@@ -2,15 +2,10 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "£0.99",
       "artistIds": [
         80833190
       ],
-      "trackCensoredName": "The Scene of the Crime",
-      "artistViewUrl": "https://books.apple.com/gb/artist/lynda-la-plante/80833190?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/the-scene-of-the-crime/id6743289019?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b2/1a/64/b21a6473-7632-9f96-9fd9-bf90b136c2f3/9781838779962.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b2/1a/64/b21a6473-7632-9f96-9fd9-bf90b136c2f3/9781838779962.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
       "artistId": 80833190,
       "artistName": "Lynda La Plante",
       "genres": [
@@ -19,6 +14,9 @@
         "Crime & Thrillers",
         "Police Procedural"
       ],
+      "price": 0.99,
+      "trackName": "The Scene of the Crime",
+      "trackId": 6743289019,
       "genreIds": [
         "10055",
         "38",
@@ -28,12 +26,14 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "<b>Book 1 in the Jessica Russell Series</b><br /><b></b><br /><b>The instant <i>Sunday Times</i> bestselling thriller from Lynda La Plante</b><br /><b></b><br /><b>A Richard and Judy Book Club pick</b><br /><br />The husband of a prominent and notoriously ruthless barrister is discovered brutally assaulted following a robbery. With the victim now in a coma, a major investigation is launched by the newly established, experimental Metropolitan Police Serious Crime Analysis Unit.<br /><br />Jessica Russell is an experienced crime scene investigator with degrees in psychology and criminology, and a specialist understanding of human behaviour. But leading MSCAN presents an entirely new challenge: assembling a team of three trusted officers to unravel the complex puzzle at the heart of this brutal crime.<br /><br />If this was a robbery that went horrifically wrong, what could have been so valuable that someone was willing to go this far to steal it?<br /><br /><i>'The UK's most celebrated female crime author' <b>Daily Mail</b></i><br /><br /><i>'Lynda La Plante practically invented the thriller'</i><b> Karin Slaughter</b><br /><br /><i>'La Plante excels in her ability to pick out the surprising but plausible details that give her portrayal of everyday life in a police station a rare ring of authenticity' <b>Sunday Telegraph</b></i>",
+      "trackCensoredName": "The Scene of the Crime",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lynda-la-plante/80833190?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-scene-of-the-crime/id6743289019?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b2/1a/64/b21a6473-7632-9f96-9fd9-bf90b136c2f3/9781838779962.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b2/1a/64/b21a6473-7632-9f96-9fd9-bf90b136c2f3/9781838779962.jpg/100x100bb.jpg",
       "releaseDate": "2025-07-31T07:00:00Z",
-      "trackId": 6743289019,
-      "trackName": "The Scene of the Crime",
-      "price": 0.99,
       "averageUserRating": 4,
-      "userRatingCount": 26,
+      "userRatingCount": 28,
       "country": "GBR"
     }
   ]

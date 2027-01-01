@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1493759983,
+        816907715,
+        688275694
+      ],
+      "genres": [
+        "マンガ／グラフィックノベル",
+        "ブック",
+        "マンガ"
+      ],
+      "artistId": 1493759983,
+      "artistName": "森下りんご, みわべさくら & 森みさき",
+      "price": 0,
+      "releaseDate": "2023-05-12T07:00:00Z",
+      "genreIds": [
+        "9026",
+        "38",
+        "10016"
+      ],
+      "trackId": 6448618712,
+      "trackName": "転生前は男だったので逆ハーレムはお断りしております 完璧淑女への道 2",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "選ばれし貴族の令嬢のみが入学を許される女学院『女王の薔薇』での暮らしが始まったソフィー。<br />\n“秘密の花園”でボロが出ないよう目立たず3年間を過ごす決意をした前世25歳男子に声を掛けてきたのは、第一王子の婚約者クリスティーナだった。<br />\nソフィ—は一度交わせば相手が死ぬまで続く“姉妹の契り“をクリスティーナと交わし…。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%A3%AE%E4%B8%8B%E3%82%8A%E3%82%93%E3%81%94-%E3%81%BF%E3%82%8F%E3%81%B9%E3%81%95%E3%81%8F%E3%82%89-%E6%A3%AE%E3%81%BF%E3%81%95%E3%81%8D/1493759983?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%BB%A2%E7%94%9F%E5%89%8D%E3%81%AF%E7%94%B7%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E9%80%86%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%A0%E3%81%AF%E3%81%8A%E6%96%AD%E3%82%8A%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E5%AE%8C%E7%92%A7%E6%B7%91%E5%A5%B3%E3%81%B8%E3%81%AE%E9%81%93-2/id6448618712?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/67/fe/c0/67fec037-75c4-bdc4-8626-9c8788500adb/JAMTVAP0000000001069.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/67/fe/c0/67fec037-75c4-bdc4-8626-9c8788500adb/JAMTVAP0000000001069.jpg/100x100bb.jpg",
+      "trackCensoredName": "転生前は男だったので逆ハーレムはお断りしております 完璧淑女への道 2",
+      "averageUserRating": 4.5,
+      "userRatingCount": 39,
+      "country": "JPN"
+    }
+  ]
+}

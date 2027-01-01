@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        294316362
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "Obsession ennemie",
+      "artistViewUrl": "https://books.apple.com/fr/artist/natalie-anderson/294316362?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/obsession-ennemie/id6839596238?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/a8/8c/52a88c47-4ab6-5031-0ebf-668639bb4cb0/9782280538527-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/a8/8c/52a88c47-4ab6-5031-0ebf-668639bb4cb0/9782280538527-001-x.jpeg/100x100bb.jpg",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "artistId": 294316362,
+      "artistName": "Natalie Anderson",
+      "price": 3.99,
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "trackId": 6839596238,
+      "trackName": "Obsession ennemie",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Série « Les magnats ennemis » - Tome 1/2</b><br /><br /><b><i>Ils ont tout pour eux, la haine aussi...</i></b><br /><br />Sante est consterné lorsqu'il fait la connaissance de sa nouvelle assistante. La belle Mia n'est autre que la soeur de son plus grand rival ! Pire encore, l'alchimie entre eux est aussi brûlante que leur haine réciproque. Un comble pour Sante, qui a toujours fait passer le devoir avant le désir. Hélas, lorsqu'il se retrouve coincé en tête à tête avec Mia durant une nuit, il perd tout à fait le contrôle... C'est bien simple, la femme qu'il devrait détester nourrit chez lui une coupable obsession !",
+      "country": "FRA"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1312888521
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1312888521,
+      "artistName": "Ellen Barksdale",
+      "trackName": "Tee? Kaffee? Mord! - Folge 41: Die Lügen der Toten",
+      "trackId": 6808540559,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "11259",
+        "38",
+        "9032",
+        "10055",
+        "9031",
+        "10065"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Olga unter Verdacht! Während einer Feier mit ihren Freunden wird die Gerichtsmedizinerin plötzlich verhaftet. Sie soll zwei Menschen ermordet und Obduktionsberichte gefälscht haben. Die vom britischen Inlandsgeheimdienst MI5 gegen sie gesammelten Beweise sind erdrückend.<br /><br />Nathalie und Louise sind sich jedoch sicher, dass ihre Freundin unschuldig ist. Gemeinsam beginnen sie, auf eigene Faust zu ermitteln. Wer will Olga die Taten in die Schuhe schieben? Und warum? <br /><br />Doch ihre Ermittlungen kommen nur schleppend voran, und die Zeit rennt ihnen davon: Olga sitzt bereits in einer Zelle auf der Polizeiwache in Earlsraven - und wenn Nathalie und Louise nicht schnell herausfinden, was wirklich passiert ist, könnte ihre Freundin schon bald für sehr lange Zeit hinter Gittern landen ...<br /><br />ÜBER DIE SERIE<br />Davon stand nichts im Testament ... Cottages, englische Rosen und sanft geschwungene Hügel - das ist Earlsraven. Mittendrin: das »Black Feather«. Dieses gemütliche Café erbt die junge Nathalie Ames völlig unerwartet von ihrer Tante - und deren geheimes Doppelleben gleich mit! Die hat nämlich Kriminalfälle gelöst, zusammen mit ihrer Köchin Louise, einer ehemaligen Agentin der britischen Krone. Und während Nathalie noch dabei ist, mit den skurrilen Dorfbewohnern warmzuwerden, stellt sie fest: Der Spürsinn liegt in der Familie ...<br /><br />eBooks von beTHRILLED - mörderisch gute Unterhaltung!",
+      "trackCensoredName": "Tee? Kaffee? Mord! - Folge 41: Die Lügen der Toten",
+      "artistViewUrl": "https://books.apple.com/de/artist/ellen-barksdale/1312888521?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/tee-kaffee-mord-folge-41-die-l%C3%BCgen-der-toten/id6808540559?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/90/e7/a6/90e7a622-b04e-f8d7-b075-f00e75c3057e/9783751775861.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/90/e7/a6/90e7a622-b04e-f8d7-b075-f00e75c3057e/9783751775861.jpg/100x100bb.jpg",
+      "price": 4.99,
+      "genres": [
+        "Cosy Crime",
+        "Bücher",
+        "Krimis und Thriller",
+        "Weibliche Spürnasen",
+        "Belletristik und Literatur",
+        "Kurzgeschichten"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

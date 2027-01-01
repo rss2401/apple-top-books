@@ -2,10 +2,17 @@
   "resultCount": 1,
   "results": [
     {
+      "trackCensoredName": "竜騎士さまとはじめるモフモフ子竜の世話係 2",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%BC%8F%E9%83%A8%E7%8E%B2-%E7%B4%AB%E6%9C%88%E9%9F%B3%E6%B9%96/1548853417?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E7%AB%9C%E9%A8%8E%E5%A3%AB%E3%81%95%E3%81%BE%E3%81%A8%E3%81%AF%E3%81%98%E3%82%81%E3%82%8B%E3%83%A2%E3%83%95%E3%83%A2%E3%83%95%E5%AD%90%E7%AB%9C%E3%81%AE%E4%B8%96%E8%A9%B1%E4%BF%82-2/id6763484268?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/49/23/ff4923f8-d5bb-400a-c9fc-e53ffb28f50d/20427_130836161_001_001_artwork_20260424115907.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/49/23/ff4923f8-d5bb-400a-c9fc-e53ffb28f50d/20427_130836161_001_001_artwork_20260424115907.jpg/100x100bb.jpg",
       "artistIds": [
         1548853417,
         1741883908
       ],
+      "artistId": 1548853417,
+      "artistName": "式部玲 & 紫月音湖",
       "genres": [
         "ファンタジー",
         "ブック",
@@ -15,6 +22,8 @@
       ],
       "price": 0,
       "releaseDate": "2026-03-31T07:00:00Z",
+      "trackName": "竜騎士さまとはじめるモフモフ子竜の世話係 2",
+      "trackId": 6763484268,
       "genreIds": [
         "50000074",
         "38",
@@ -22,19 +31,10 @@
         "10016",
         "10015"
       ],
-      "trackId": 6763484268,
-      "trackName": "竜騎士さまとはじめるモフモフ子竜の世話係 2",
       "kind": "ebook",
       "currency": "JPY",
       "description": "ひょんなことから幻竜・ルルを育てることになったフィオナ。<br/>\n子竜の成長を促すため王命により、<br/>\n竜騎士団長・ヴィクトールと仮初めの婚約者になることに!<br/>\n穏やかな日々を送るフィオナとルルだったが、<br/>\n平和な村で突如命の危機にさらされる。<br/>\n憔悴しながらも責務を果たそうとする彼女の姿にヴィクトールは心を突き動かされ……。<br/>\n2人の変化はルルの成長にも影響を与える――!?<br/>\nモフモフ子竜が繋ぐ子育てラブロマンス、待望の第2巻!<br/>\n<br/>\nWEBコミック誌「コミックライドアイビーvol.26～vol.33、vol.35～vol.36」<br/>\n同単話版6話～10話までを収録しています。",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%BC%8F%E9%83%A8%E7%8E%B2-%E7%B4%AB%E6%9C%88%E9%9F%B3%E6%B9%96/1548853417?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/49/23/ff4923f8-d5bb-400a-c9fc-e53ffb28f50d/20427_130836161_001_001_artwork_20260424115907.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/49/23/ff4923f8-d5bb-400a-c9fc-e53ffb28f50d/20427_130836161_001_001_artwork_20260424115907.jpg/100x100bb.jpg",
-      "trackCensoredName": "竜騎士さまとはじめるモフモフ子竜の世話係 2",
-      "trackViewUrl": "https://books.apple.com/jp/book/%E7%AB%9C%E9%A8%8E%E5%A3%AB%E3%81%95%E3%81%BE%E3%81%A8%E3%81%AF%E3%81%98%E3%82%81%E3%82%8B%E3%83%A2%E3%83%95%E3%83%A2%E3%83%95%E5%AD%90%E7%AB%9C%E3%81%AE%E4%B8%96%E8%A9%B1%E4%BF%82-2/id6763484268?uo=4",
       "formattedPrice": "無料",
-      "artistId": 1548853417,
-      "artistName": "式部玲 & 紫月音湖",
       "country": "JPN"
     }
   ]

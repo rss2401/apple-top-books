@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1788878034
+      ],
+      "formattedPrice": "6,99 €",
+      "trackCensoredName": "Douce folie meurtrière",
+      "artistViewUrl": "https://books.apple.com/fr/artist/laura-ezrena/1788878034?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/douce-folie-meurtri%C3%A8re/id6747059369?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/57/f1/9d/57f19d4a-8bf1-3f9b-9b8c-37a318d88db0/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/57/f1/9d/57f19d4a-8bf1-3f9b-9b8c-37a318d88db0/cover.jpg/100x100bb.jpg",
+      "genres": [
+        "Thriller romantique",
+        "Livres",
+        "Romance",
+        "Romance contemporaine"
+      ],
+      "artistId": 1788878034,
+      "artistName": "Laura Ezrena",
+      "price": 6.99,
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "releaseDate": "2025-06-27T07:00:00Z",
+      "trackId": 6747059369,
+      "trackName": "Douce folie meurtrière",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>DARK ROMANCE RÉSERVÉE À UN PUBLIC AVERTI</b> <br /> <br />Damon Dark est surnommé le roi des monstres de New York. Il organise de célèbres Murder Party dans son labyrinthe horrifique et possède le Soulless, un manoir renommé pour ses salles de torture où ses clients peuvent s’adonner à tous leurs vices.<br /> <br />Lorsqu’il découvre une jolie blonde recouverte de sang dans une ruelle, Damon y voit là une marque du destin : elle sera la prochaine proie de l’une de ses chasses.<br /> <br />La jeune inconnue ne le demeure néanmoins pas longtemps. Son visage fait rapidement la une de la presse. Sage est en réalité la fille d’un pasteur adulé par sa communauté. Sa famille a été massacrée, et il semblerait que le meurtrier cherche à finir le travail.<br /> <br />Mais Damon n'est pas un héros. Sévices, soumission, plaisirs malsains et meurtres... Il ne connaît pas de limites.<br /> <br />Elle est amnésique, l'esprit aussi vierge qu'une toile d'artiste, et le diable compte bien y peindre toutes les couleurs de sa folie.",
+      "averageUserRating": 4,
+      "userRatingCount": 95,
+      "country": "FRA"
+    }
+  ]
+}

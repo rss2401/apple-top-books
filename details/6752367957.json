@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "Two Can Play",
+      "artistViewUrl": "https://books.apple.com/us/artist/ali-hazelwood/1549344169?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/two-can-play/id6752367957?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/97/fa/9897fa78-3c61-3b79-f2bf-89a368fb6fca/9798217192342.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/97/fa/9897fa78-3c61-3b79-f2bf-89a368fb6fca/9798217192342.d.jpg/100x100bb.jpg",
+      "artistIds": [
+        1549344169
+      ],
+      "artistId": 1549344169,
+      "artistName": "Ali Hazelwood",
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Comedies"
+      ],
+      "price": 2.99,
+      "trackId": 6752367957,
+      "trackName": "Two Can Play",
+      "genreIds": [
+        "9003",
+        "38",
+        "11042"
+      ],
+      "releaseDate": "2026-02-10T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>The Instant <i>New York Times</i> Bestseller!<br /><br />An enemies-to-lovers spicy novella set in the world of video gaming from the <i>New York Times</i> bestselling author of <i>Problematic Summer Romance</i>—now in print and ebook!<br /></b><br /><b>Includes an all-new bonus chapter!</b><br /><br />Viola Bowen has the chance of a lifetime: to design a video game based on her all-time favorite book series. The only problem? Her co-lead is Jesse F-ing Andrews, aka her archnemesis. Jesse has made it abundantly clear over the years that he wants nothing to do with her—and Viola has no idea why.<br /><br />When their bosses insist a wintery retreat is the perfect team-building exercise, Viola can’t think of anything worse. Being freezing cold in a remote mountain lodge knowing Jesse is right next door? No, thank you.<br /><br />But as the snow piles on, Viola discovers there’s more to Jesse than she knew, and heat builds in more ways than one.",
+      "averageUserRating": 4,
+      "userRatingCount": 235,
+      "country": "USA"
+    }
+  ]
+}

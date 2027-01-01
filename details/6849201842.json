@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        1896712526
+      ],
+      "price": 0,
+      "genres": [
+        "Historical Romance",
+        "Books",
+        "Romance",
+        "Holiday Romance"
+      ],
+      "artistId": 1896712526,
+      "artistName": "Clara Wetherby",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003",
+        "11231"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "For twenty-six years, the great hall at Thornleigh has stood dark on Christmas Eve.\n\nWhen he was nine years old, Theodore lit forty candles in the window so his family could see the way home. They never came. Now the Duke of Thornleigh lives by his ledgers, sees no callers and keeps one rule above all others: no one lights those candles again.\n\nThen a storm brings down the village school roof. Hester Wynne, the penniless schoolmistress, refuses to let her twenty-two pupils lose their schooling. She pushes a handcart of slates up the hill in the pouring rain and asks for the one room no one has entered in decades.\n\nHe gives her the hall, with strict conditions. No heating. No singing. Nothing on the dais to be touched. And the arrangement ends on Christmas Eve.\n\nBut Hester argues with every rule. Before long, the coldest room in Shropshire is full of chalk dust, laughter and children in new boots. A silent little girl starts to smile. A lonely duke starts to feel things he has kept locked away. And the village gossips start to talk.\n\nThen one small hand reaches for the box on the top shelf.\n\nA tender, slow-burn Regency Christmas romance about grief, healing and the found family that brings a broken man back into the light.\n\nBook One ends on a cliffhanger. Hester and the Duke's story concludes in Book Two, The Duke Who Lit Them for Her.",
+      "trackCensoredName": "The Duke Who Never Lit The Candles",
+      "artistViewUrl": "https://books.apple.com/us/artist/clara-wetherby/1896712526?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-duke-who-never-lit-the-candles/id6849201842?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7d/41/0f/7d410fd0-e2b1-ccdb-39b0-2a0c8719d256/5be70296-96c4-414a-9ee7-f3cfc8ceb90c_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7d/41/0f/7d410fd0-e2b1-ccdb-39b0-2a0c8719d256/5be70296-96c4-414a-9ee7-f3cfc8ceb90c_cover_image.jpg/100x100bb.jpg",
+      "trackName": "The Duke Who Never Lit The Candles",
+      "trackId": 6849201842,
+      "country": "USA"
+    }
+  ]
+}

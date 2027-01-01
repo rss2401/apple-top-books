@@ -38,14 +38,14 @@
       "artistIds": [
         121333054
       ],
-      "artistId": 121333054,
-      "artistName": "夏目漱石",
+      "price": 0,
       "genres": [
         "名作",
         "ブック",
         "小説／文学"
       ],
-      "price": 0,
+      "trackId": 566312371,
+      "trackName": "坊っちゃん",
       "genreIds": [
         "10042",
         "38",
@@ -60,10 +60,10 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93/id566312371?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/84/f9/52/84f95240-9f83-5adb-a0fd-6b5347d225ac/0000000000752.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/84/f9/52/84f95240-9f83-5adb-a0fd-6b5347d225ac/0000000000752.jpg/100x100bb.jpg",
-      "trackName": "坊っちゃん",
-      "trackId": 566312371,
+      "artistId": 121333054,
+      "artistName": "夏目漱石",
       "averageUserRating": 4,
-      "userRatingCount": 2330,
+      "userRatingCount": 2331,
       "country": "JPN"
     }
   ]

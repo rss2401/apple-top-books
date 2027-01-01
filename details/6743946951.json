@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        924089499
+      ],
+      "trackCensoredName": "Kill for Me",
+      "artistViewUrl": "https://books.apple.com/de/artist/steve-cavanagh/924089499?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/kill-for-me/id6743946951?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/0f/b2/dd0fb284-fef7-5f81-e15b-9656d8d1056a/9783641305475.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/0f/b2/dd0fb284-fef7-5f81-e15b-9656d8d1056a/9783641305475.jpg/100x100bb.jpg",
+      "artistId": 924089499,
+      "artistName": "Steve Cavanagh",
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "price": 5.99,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "releaseDate": "2026-02-18T08:00:00Z",
+      "trackId": 6743946951,
+      "trackName": "Kill for Me",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>\"Selbst erfahrenste Thrillerfans werden sich bei dieser rasanten Achterbahnfahrt an ihrem Sitz festklammern.\" Publishers Weekly</b><br /><br />An einem kalten New Yorker Abend lernen sich zwei Frauen in einer Selbsthilfegruppe für Trauernde kennen: Amanda und Wendy können nicht mit der Vergangenheit abschließen, nachdem sie ihre Liebsten durch brutale Verbrechen verloren haben. Beide warten vergeblich darauf, dass der Täter zur Rechenschaft gezogen wird. So schließen sie einen Pakt: Amanda wird den Mann töten, der Wendys Tochter vergewaltigt und ermordet hat. Und Wendy wird Wallace Crone umbringen, den Mörder von Amandas kleiner Jess. Doch der Plan geht schrecklich schief. Denn eine der beiden spielt ein falsches Spiel …",
+      "formattedPrice": "5,99 €",
+      "averageUserRating": 4,
+      "userRatingCount": 38,
+      "country": "DEU"
+    }
+  ]
+}

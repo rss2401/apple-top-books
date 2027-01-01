@@ -38,14 +38,14 @@
       "artistIds": [
         368035988
       ],
-      "artistId": 368035988,
-      "artistName": "江戸川乱歩",
+      "price": 0,
       "genres": [
         "名作",
         "ブック",
         "小説／文学"
       ],
-      "price": 0,
+      "trackId": 6670192277,
+      "trackName": "怪人二十面相",
       "genreIds": [
         "10042",
         "38",
@@ -60,8 +60,8 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E6%80%AA%E4%BA%BA%E4%BA%8C%E5%8D%81%E9%9D%A2%E7%9B%B8/id6670192277?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/ce/eb/09/ceeb09d2-9326-1374-0d70-c37d7bf60969/mza_4100190408225707232.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/ce/eb/09/ceeb09d2-9326-1374-0d70-c37d7bf60969/mza_4100190408225707232.png/100x100bb.jpg",
-      "trackName": "怪人二十面相",
-      "trackId": 6670192277,
+      "artistId": 368035988,
+      "artistName": "江戸川乱歩",
       "averageUserRating": 4.5,
       "userRatingCount": 280,
       "country": "JPN"

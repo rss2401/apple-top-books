@@ -2,15 +2,14 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "6,99 €",
+      "artistViewUrl": "https://books.apple.com/de/artist/lars-heising/1890438410?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e5/75/84/e57584fc-43a5-97b8-fe4a-122e8533e162/9783641346966.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e5/75/84/e57584fc-43a5-97b8-fe4a-122e8533e162/9783641346966.jpg/100x100bb.jpg",
+      "trackCensoredName": "Der Strom",
+      "trackViewUrl": "https://books.apple.com/de/book/der-strom/id6761610900?uo=4",
       "artistIds": [
         1890438410
       ],
-      "trackCensoredName": "Der Strom",
-      "artistViewUrl": "https://books.apple.com/de/artist/lars-heising/1890438410?uo=4",
-      "trackViewUrl": "https://books.apple.com/de/book/der-strom/id6761610900?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e5/75/84/e57584fc-43a5-97b8-fe4a-122e8533e162/9783641346966.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e5/75/84/e57584fc-43a5-97b8-fe4a-122e8533e162/9783641346966.jpg/100x100bb.jpg",
       "genres": [
         "Krimis und Thriller",
         "Bücher",
@@ -19,18 +18,19 @@
       ],
       "artistId": 1890438410,
       "artistName": "Lars Heising",
-      "releaseDate": "2026-12-26T08:00:00Z",
-      "trackId": 6761610900,
       "trackName": "Der Strom",
+      "trackId": 6761610900,
       "kind": "ebook",
       "currency": "EUR",
       "description": "<b>Eine mumifizierte Frauenleiche auf einem Floß, das neblig-düstere Odertal und ein ermordeter Tech-Milliardär – der Auftakt einer meisterhaften Thrillerserie, die die Abgründe des Bösen ausleuchtet.</b><br /><br />Ein gruseliger Fund an einem nebligen Morgen an der Oder: Auf einem mit Blumen geschmückten Floß treibt eine mumifizierte Frauenleiche, drapiert wie für ein Ritual. Kommissar Ernesto Singer, nach dem Tod seiner 13-jährigen Tochter von Trauer gezeichnet, will sich dem Fall zunächst entziehen. Kurz darauf wird ein ermordeter Unternehmer aufgefunden, neben ihm ein Foto der Oderleiche. Was verbindet die Fälle? Je mehr sich Singer auf die Ermittlungen einlässt, desto deutlicher zeigt sich ein Netz aus Gewalt, Macht und Grausamkeit. Und er muss – zunächst unwillig – akzeptieren, dass er auf seine junge Kollegin Bian Vu angewiesen ist. \"Der Strom\" ist der grandiose Auftakt einer neuen Serie – rasant, düster und mit epischer Wucht. Lars Heising, die neue Stimme des deutschsprachigen Thrillers, liefert abgründige Spannung auf höchstem Niveau.",
+      "formattedPrice": "6,99 €",
       "genreIds": [
         "9032",
         "38",
         "10052",
         "10055"
       ],
+      "releaseDate": "2026-12-26T08:00:00Z",
       "price": 6.99,
       "country": "DEU"
     }

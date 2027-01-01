@@ -2,15 +2,14 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "3,99 €",
+      "artistViewUrl": "https://books.apple.com/de/artist/alice-fox/6800474551?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/02/4d/45024d05-d7ad-cf50-3676-31fde7bb772d/6610001645649.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/02/4d/45024d05-d7ad-cf50-3676-31fde7bb772d/6610001645649.jpg/100x100bb.jpg",
+      "trackCensoredName": "Fearless Ice: Eine Spicy Hockey Romance",
+      "trackViewUrl": "https://books.apple.com/de/book/fearless-ice-eine-spicy-hockey-romance/id6844414226?uo=4",
       "artistIds": [
         6800474551
       ],
-      "trackCensoredName": "Fearless Ice: Eine Spicy Hockey Romance",
-      "artistViewUrl": "https://books.apple.com/de/artist/alice-fox/6800474551?uo=4",
-      "trackViewUrl": "https://books.apple.com/de/book/fearless-ice-eine-spicy-hockey-romance/id6844414226?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/02/4d/45024d05-d7ad-cf50-3676-31fde7bb772d/6610001645649.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/02/4d/45024d05-d7ad-cf50-3676-31fde7bb772d/6610001645649.jpg/100x100bb.jpg",
       "genres": [
         "Romantische Komödien",
         "Bücher",
@@ -19,18 +18,19 @@
       ],
       "artistId": 6800474551,
       "artistName": "Alice Fox",
-      "releaseDate": "2026-12-04T08:00:00Z",
-      "trackId": 6844414226,
       "trackName": "Fearless Ice: Eine Spicy Hockey Romance",
+      "trackId": 6844414226,
       "kind": "ebook",
       "currency": "EUR",
       "description": "SIENNA<br /><br />Er ist am anderen Ende des Kontinents und spielt für den Gegner. Ich bin in unserem Haus, mit seiner Großmutter, seiner einäugigen Katze und einem Baby, das unterwegs ist.<br /><br />Wir sind immer noch verheiratet. Auf dem Papier. Bis zur Schlusssirene der Saison, wenn der Vertrag, mit dem alles angefangen hat, endlich ausläuft.<br /><br />Dann beginnen die Playoffs, und unsere beiden Teams gewinnen und gewinnen.<br /><br />Jedes Spiel bringt uns näher an die eine Nacht, in der wir auf gegenüberliegenden Bänken sitzen, und alles steht auf dem Spiel.<br /><br />Ich weiß nicht, was passiert, wenn die Sirene ertönt. Ich weiß nicht, ob er mich noch will, wenn er nicht mehr muss.<br /><br />Ich weiß nur, dass ich es satthabe, allein mutig zu sein.<br /><br />RONAN<br /><br />Ich habe mein Team aufgegeben, um ihren Job zu retten. Ich würde es wieder tun.<br /><br />Jetzt wache ich in einer Stadt auf, deren Sprache ich nicht spreche, teile mir ein Zimmer mit einem Goalie, der kaum ein Wort sagt, und zähle die Tage auf einem Kalender, der an der Rückseite einer Tür klebt.<br /><br />Briefe. Anrufe um drei Uhr morgens. Ein Besuch, sechs Stunden lang.<br /><br />Und ein Stanley Cup Finale, in dem die Frau, die ich liebe, auf der anderen Bank sitzt.<br /><br />Alle wollen wissen, auf welcher Seite ich stehe.<br /><br />Es gab immer nur eine Seite. Ihre.<br /><br />Dies ist der dritte Band der Reihe „The Big Bad Wolfe“. Reihenfolge:<br /><br />Reckless Ice.<br /><br />Dirty Ice.<br /><br />Fearless Ice.",
+      "formattedPrice": "3,99 €",
       "genreIds": [
         "11042",
         "38",
         "9003",
         "10057"
       ],
+      "releaseDate": "2026-12-04T08:00:00Z",
       "price": 3.99,
       "country": "DEU"
     }

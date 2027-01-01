@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        700970128
+      ],
+      "trackCensoredName": "The Death Watcher",
+      "artistViewUrl": "https://books.apple.com/gb/artist/chris-carter/700970128?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-death-watcher/id6466091296?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a3/08/6c/a3086cbc-2bc8-9b81-49a8-0785ac7d4dfa/9781471197635.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a3/08/6c/a3086cbc-2bc8-9b81-49a8-0785ac7d4dfa/9781471197635.jpg/100x100bb.jpg",
+      "artistId": 700970128,
+      "artistName": "Chris Carter",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Horror",
+        "Police Procedural"
+      ],
+      "price": 0.99,
+      "trackId": 6466091296,
+      "trackName": "The Death Watcher",
+      "releaseDate": "2024-06-06T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The 13th adrenaline-packed Robert Hunter thriller and Top Ten </b><i><b>Sunday Times </b></i><b>bestseller.</b><br /><br /><b>‘Gruesome but utterly riveting – and all the more so for being at least partly true’ </b><i>Daily Mail</i><br /><b>'Dark, chilling and full of clever little plot kinks designed to send the reader off on a wild goose chase – and succeeding’ </b><i>Crime Fiction Lover</i><br /><b>‘Prepare to be terrified’ </b><i>Crime Monthly</i><br /><br /><b>When a routine autopsy on what looked like a straightforward hit-and-run leads the LA Chief Medical Examiner, Dr Carolyn Hove, to discover some puzzling inconsistencies, she calls in Detective Robert Hunter of the LAPD Ultra Violent Crimes Unit. </b>Not only did Dr Hove discover that the death wasn’t caused by a hit-and-run, but she also found indications that the victim had been severely tortured prior to death.<br /><br />What no one realises is that what Dr Hove has stumbled upon is just the tip of the iceberg and it will lead Hunter and his partner, Carlos Garcia, on the trail of a twisted and clever killer who hides in plain sight. A serial killer no one even knew existed – a killer who has always operated under the radar, expertly disguising every gruesome murder as an accidental death.<br /><br />But with no leads as to why the victim was targeted, the investigation comes to a standstill, until another body is discovered with an alternative cause of death.<br /><br />What becomes clear is that this serial killer isn’t going to stop – unless Hunter and Garcia can get to him.<br /><br /><b>But how do you investigate a murder when you have no victims? How do you catch a killer who leaves behind no crime scene? How do you stop a ghost who no one can prove even exists?</b><br /><br /><i><b>Readers can't get enough of The Death Watcher . . .</b></i><br /><br />'Nothing less than a banger,<b> from start to finish this book had a chokehold on me</b> that I couldn’t put this down.'<br /><i><b>'</b></i>Chris Carter.. <b>wow, just wow.</b> I don’t know how he does it, but<b> every single time I finish one of his books I just applaud. </b>Amazing stuff once again.'<br />'I am a <b>HUGE fan </b>of this brilliant series.'<br />'I just <b>love the story, the plot, the characters. </b>all so well thought through and no boring in between. <b>just pure joy to read.</b>'<br /><i>'</i>Chris carter<b> never fails to thrill the readers a</b>nd definitely not this one. <b>An excellent one, don't miss this</b>.'<br />(five star reader reviews)",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10048",
+        "10052"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 106,
+      "country": "GBR"
+    }
+  ]
+}

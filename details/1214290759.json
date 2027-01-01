@@ -19,9 +19,8 @@
         "Family Fiction & Literature"
       ],
       "price": 0.99,
-      "trackId": 1214290759,
       "trackName": "The Break",
-      "releaseDate": "2017-09-07T07:00:00Z",
+      "trackId": 1214290759,
       "genreIds": [
         "9031",
         "38",
@@ -40,8 +39,9 @@
       "trackViewUrl": "https://books.apple.com/gb/book/the-break/id1214290759?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/84/06/ac840618-9729-0a0d-010b-3cbed3805eae/9781405918770.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/84/06/ac840618-9729-0a0d-010b-3cbed3805eae/9781405918770.jpg/100x100bb.jpg",
+      "releaseDate": "2017-09-07T07:00:00Z",
       "averageUserRating": 4.5,
-      "userRatingCount": 622,
+      "userRatingCount": 624,
       "country": "GBR"
     }
   ]

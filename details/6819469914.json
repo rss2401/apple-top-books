@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1156034841
+      ],
+      "formattedPrice": "5,99 €",
+      "artistId": 1156034841,
+      "artistName": "Sidonie Bonnec",
+      "trackName": "Das Au-pair-Mädchen",
+      "trackId": 6819469914,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "11050"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Hinter den Mauern von Hidden Grove hört dich niemand schreien</b><br /><br />Emmylou lebt in einer Kleinstadt in der Bretagne und hat nur einen Traum: Journalistin zu werden, um von dort wegzukommen. Nach dem tragischen Selbstmord ihrer besten Freundin flieht die 18-Jährige nach England. Eine Stelle als Au-pair-Mädchen in Hidden Grove, einer exklusiven Vorort-Siedlung in London, scheint der perfekte Neuanfang zu sein.<br /><br />Doch die makellose Fassade der Reichen bröckelt schnell: identische Häuser, nächtliche Gebete und eine undurchdringliche Außenmauer. Emmylou erkennt zu spät, dass sie in einem goldenen Gefängnis sitzt. Warum ausgerechnet sie? Was will diese Gastfamilie von ihr? Je mehr Emmylou herausfindet, desto mehr begibt sie sich in Lebensgefahr.<br /><br />Mit <i>Das Au-pair-Mädchen</i> liefert Sidonie Bonnec einen packenden Psychothriller voller unerwarteter Twists. Ein atmosphärischer Pageturner für alle, die Spannung bis zur letzten Seite lieben.",
+      "trackCensoredName": "Das Au-pair-Mädchen",
+      "artistViewUrl": "https://books.apple.com/de/artist/sidonie-bonnec/1156034841?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/das-au-pair-m%C3%A4dchen/id6819469914?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/44/47/c1/4447c1df-ac2c-c51a-c247-913c94d469f7/1069004388.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/44/47/c1/4447c1df-ac2c-c51a-c247-913c94d469f7/1069004388.jpg/100x100bb.jpg",
+      "price": 5.99,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Familienbelletristik und Literatur"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

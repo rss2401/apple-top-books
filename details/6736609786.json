@@ -2,11 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "artistIds": [
-        359772603
-      ],
-      "artistId": 359772603,
-      "artistName": "Amelia Blackwell",
       "genres": [
         "Women Sleuths",
         "Books",
@@ -16,7 +11,10 @@
         "Fiction & Literature",
         "Paranormal Romance"
       ],
-      "price": 0,
+      "artistId": 359772603,
+      "artistName": "Amelia Blackwell",
+      "trackId": 6736609786,
+      "trackName": "A Crime Through Time",
       "releaseDate": "2025-07-10T07:00:00Z",
       "genreIds": [
         "10055",
@@ -30,14 +28,16 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "<b>‘Pemberley, murder, hilarity and a romance to span the ages’ – Rachel Wolf, author of <i>Five Nights</i></b><br /><br /><b>Cosy, quirky and utterly gripping, <i>A Crime Through Time</i> is the debut from Amelia Blackwell – the start of a series where crime, time travel and Jane Austen collide.</b><br /><br /><b>Pemberley, 1799. </b>When Miss Georgiana Darcy attempts to escape an unwanted marriage proposal, she isn’t expecting to end up <i>quite</i> so far from home. But after encountering a mysterious object in the nearby woods, she finds herself transported almost two hundred years into the future.<br /><br /><b>Saltram, 1995.</b> At a grand country house where a film crew are busy shooting the latest Jane Austen adaptation, a terrible crime has been committed. And Miss Darcy – newly arrived, impeccably dressed and thoroughly confused – is the only witness.<br /><br />It soon becomes clear that, somehow, Georgiana was <i>meant</i> to solve this riddle. With the help of a distractingly handsome Irishman named Quinn and a border collie named Watson, she sets out to stop the killer before they can strike again. But trouble is brewing back at Pemberley and time, it seems, is not on her side . . .<br /><br /><b>***</b><br /><br /><b>Praise for <i>A Crime Through Time</i>:</b><br /><br /><b>‘A twisty, diverting romp . . . Clear your diary to finish it in one go’ – Rebecca Reid, author of <i>The Will</i></b><br /><br /><b>‘An irresistible mix of laugh-out-loud humour, gripping mystery and endearing love story’ – Saskia Sarginson, author of <i>One Dark Summer</i></b><br /><br /><b>‘Wonderfully original . . . a twisty cosy crime’ – Emma Pass, author of <i>Before the Dawn</i></b><br /><br /><b>‘The perfect escapist read’ – Katy Moran, author of the Regency Romance Trilogy</b>",
-      "formattedPrice": "Free",
-      "trackCensoredName": "A Crime Through Time",
-      "artistViewUrl": "https://books.apple.com/gb/artist/amelia-blackwell/359772603?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/a-crime-through-time/id6736609786?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f7/f6/6f/f7f66f46-ae57-7660-8da0-e07c35002d73/9781035054121.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f7/f6/6f/f7f66f46-ae57-7660-8da0-e07c35002d73/9781035054121.jpg/100x100bb.jpg",
-      "trackId": 6736609786,
-      "trackName": "A Crime Through Time",
+      "artistViewUrl": "https://books.apple.com/gb/artist/amelia-blackwell/359772603?uo=4",
+      "trackCensoredName": "A Crime Through Time",
+      "formattedPrice": "Free",
+      "trackViewUrl": "https://books.apple.com/gb/book/a-crime-through-time/id6736609786?uo=4",
+      "price": 0,
+      "artistIds": [
+        359772603
+      ],
       "country": "GBR"
     }
   ]

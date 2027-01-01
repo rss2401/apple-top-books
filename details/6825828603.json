@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1626725175
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1626725175,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "artistName": "B.K. Borison",
+      "genreIds": [
+        "11040",
+        "38",
+        "9003"
+      ],
+      "trackId": 6825828603,
+      "trackName": "And Now, Back to You",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b><b>Eine Liebe gegen jede Vorhersage — Der Sunday-Times und New-York-Times-Bestseller endlich auf Deutsch!</b></b><br /><br /><b>Zwei Konkurrenten, ein Jahrhundertsturm – Die neue Cosy Winter Romance von B.K. Borison ist der 2. Band der Heartstrings-Serie. </b><b>Weathergirl meets Weatherboy: Mit den Tropes Workplace Romance, Opposites Attract , Grumpy meets Sunshine, Forced Proximity und viel Spice</b><br /><br />Eigentlich können sich Jackson und Delilah nicht ausstehen. Während er pedantisch Post-its auf ihrem falsch geparkten Auto hinterlässt, schüttet sie ihm aus Versehen, und wirklich aus Versehen, Kaffee über sein eigens für jeden Wochentag ausgesuchtes Hemd. Doch als die beiden Wettermoderatoren gemeinsam über einen Jahrhundertschneesturm berichten sollen, müssen sie nicht nur lernen, einander zu vertrauen, sondern auch ihren eigenen Unsicherheiten ins Auge zu sehen. Zwischen verschneiten Nächten und leisen Geständnissen stellt sich die Frage, ob ausgerechnet der Mensch, den sie am wenigsten verstehen, ihnen am nächsten kommen könnte.<br /><br /><b>Mit exklusiver Leseprobe zu ›Longtime Listener‹!</b><br /><br /><b>Alle lieben B.K. Borison - und sie liebt die Liebe:</b><br />»Die leichtesten 5 Sterne, die ich je vergeben habe!«»Die perfekte Mischung aus Slow Burn, witzigem Schlagabtausch, zarten Momenten und genau der richtigen Prise Spice.«»Vertrau mir, du wirst dich genauso unsterblich verlieben wie ich.«<br /><b>»Mit ihrem typischen Wortwitz, viel Gefühl und jeder Menge eingeschneiter Romantik trifft Borison wieder voll ins Schwarze.« — New York Times</b><b></b><br /><br /><b>Die Heartstrings-Serie: Für alle, die lachen, weinen und sich hoffnungslos verlieben wollen.</b><br /><br />Band 1: First Time Caller<br /><br />Band 2: And Now Back to You<br /><br />Band 3: Longtime Listener<br /><br />Alle Bände können unabhängig voneinander gelesen werden.",
+      "trackCensoredName": "And Now, Back to You",
+      "artistViewUrl": "https://books.apple.com/de/artist/b-k-borison/1626725175?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/and-now-back-to-you/id6825828603?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/48/66/ec4866d1-be67-3655-df50-3088ae16136d/1069498945.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/48/66/ec4866d1-be67-3655-df50-3088ae16136d/1069498945.jpg/100x100bb.jpg",
+      "genres": [
+        "New Adult-Liebesromane",
+        "Bücher",
+        "Liebesromane"
+      ],
+      "price": 4.99,
+      "country": "DEU"
+    }
+  ]
+}

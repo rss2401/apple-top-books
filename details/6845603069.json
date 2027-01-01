@@ -5,6 +5,7 @@
       "artistIds": [
         1758423300
       ],
+      "formattedPrice": "$3.99",
       "artistId": 1758423300,
       "artistName": "Daisy Bloom",
       "genres": [
@@ -14,6 +15,12 @@
         "Contemporary Romance"
       ],
       "price": 3.99,
+      "trackCensoredName": "Tempting the Boss: A Billionaire Boss Romance",
+      "artistViewUrl": "https://books.apple.com/us/artist/daisy-bloom/1758423300?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/tempting-the-boss-a-billionaire-boss-romance/id6845603069?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e8/bd/f2/e8bdf27c-3bca-cc05-3843-dad459bd4b85/6610001657383.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e8/bd/f2/e8bdf27c-3bca-cc05-3843-dad459bd4b85/6610001657383.jpg/100x100bb.jpg",
+      "releaseDate": "2026-12-01T08:00:00Z",
       "trackId": 6845603069,
       "trackName": "Tempting the Boss: A Billionaire Boss Romance",
       "genreIds": [
@@ -22,16 +29,11 @@
         "11042",
         "10057"
       ],
-      "releaseDate": "2026-12-01T08:00:00Z",
       "kind": "ebook",
       "currency": "USD",
       "description": "ELENI<br /><br />I came home to Chicago to keep my father off the grill, not to fall for his best friend.<br /><br />One summer. That's all I promised myself. Cook lunch for six rich lawyers at the top of a glass tower by the river, keep my family's diner running, and get back on a plane to France before anybody could ask me to stay.<br /><br />Then the managing partner walked into my kitchen at six in the morning.<br /><br />Silver hair. Blue eyes. Reading glasses he puts on like he's about to read me the terms. Eighteen years older than me, my boss, and the one man my father trusts with his life.<br /><br />He's the last man I should want, and the only one I can't stop feeding.<br /><br />Every morning he eats whatever I put in front of him. Every night I tell myself it means nothing. But nothing doesn't taste like this, and if my father ever finds out, mine won't be the only heart that breaks.<br /><br />BENNETT<br /><br />I stood beside her father at her mother's funeral. I've known her family my whole life. I have no business wanting her.<br /><br />She threw an onion at my head the morning we met, and I haven't been still since.<br /><br />I'm forty-six. I run a firm founded on a drunken bet that none of us would ever fall, and I have never once broken my word.<br /><br />She's twenty-eight, and she deserves forty years I can't promise her.<br /><br />So I'll keep my distance. I'll keep my hands to myself. I'll keep the secret from the one man I've never lied to.<br /><br />And I'll keep telling myself I'm too old to fall.",
-      "trackCensoredName": "Tempting the Boss: A Billionaire Boss Romance",
-      "artistViewUrl": "https://books.apple.com/us/artist/daisy-bloom/1758423300?uo=4",
-      "trackViewUrl": "https://books.apple.com/us/book/tempting-the-boss-a-billionaire-boss-romance/id6845603069?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e8/bd/f2/e8bdf27c-3bca-cc05-3843-dad459bd4b85/6610001657383.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e8/bd/f2/e8bdf27c-3bca-cc05-3843-dad459bd4b85/6610001657383.jpg/100x100bb.jpg",
-      "formattedPrice": "$3.99",
+      "averageUserRating": 4.5,
+      "userRatingCount": 6,
       "country": "USA"
     }
   ]

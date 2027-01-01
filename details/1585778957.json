@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        1429579876
+      ],
+      "trackCensoredName": "The Couple in the Photograph",
+      "artistViewUrl": "https://books.apple.com/gb/artist/valerie-keogh/1429579876?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-couple-in-the-photograph/id1585778957?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cf/cd/00/cfcd0078-4a63-b793-6458-e12ecbde34bd/1058633841.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cf/cd/00/cfcd0078-4a63-b793-6458-e12ecbde34bd/1058633841.jpg/100x100bb.jpg",
+      "artistId": 1429579876,
+      "artistName": "Valerie Keogh",
+      "genres": [
+        "Crime & Thrillers",
+        "Books"
+      ],
+      "price": 0.99,
+      "trackId": 1585778957,
+      "trackName": "The Couple in the Photograph",
+      "releaseDate": "2021-10-04T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>An innocent anniversary gift may lead to the end of a marriage—and the end of a life—in this suspenseful tale by the author of&#xa0;<i>The Perfect Life</i>.</b><br />\n    On their anniversary, Keri and Nathan Metcalfe's children surprise them by having a honeymoon photo blown up to poster size and displayed around the city, captioned \"Twenty-five years of marital bliss.\" Nathan is thrilled—but Keri is worried that the man she'd been having an affair with will see it&#xa0;.&#xa0;.&#xa0;.\n   <br />\n    He does. And he doesn't take it well. When he says she'll regret it, Keri grows concerned. A funeral wreath is delivered to their home—and then an employee at Keri and Nathan's company is murdered.\n   <br />\n    Now Keri is faced with some pressing questions: Is her ex-lover responsible or is someone else behind the threats? Can her marriage survive? And is it always right to tell the truth?\n   <br /><b>Discover an unmissable new psychological thriller by the bestselling author of&#xa0;<i>The Three Women</i>, <i>The Perfect Life</i>, and <i>The Little Lies</i>.</b>",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 16,
+      "country": "GBR"
+    }
+  ]
+}

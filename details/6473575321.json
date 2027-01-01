@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$1.99",
+      "artistIds": [
+        1084655977
+      ],
+      "price": 1.99,
+      "genres": [
+        "Family Fiction & Literature",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "artistId": 1084655977,
+      "artistName": "Chris Whitaker",
+      "releaseDate": "2024-06-25T07:00:00Z",
+      "genreIds": [
+        "11050",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>ONE OF <i>THE NEW YORK TIMES</i>’S 50 BEST THRILLERS OF THE CENTURY •<i> NEW YORK TIMES</i> BESTSELLER • OVER ONE MILLION COPIES SOLD • From the author of <i>We Begin at the End </i>comes a soaring thriller and an epic love story that “hits like a sledgehammer . . . an absolutely must-read novel” (Gillian Flynn, author of <i>Gone Girl</i>).</b><br /><br /><b>Read with Jenna Book Club Pick as Featured on <i>Today<br /></i><br />A Best Book of the Year: <i>Washington Post, She Reads, Kirkus Reviews</i></b><br /><br /><b>“Kept me frantically turning the pages and somehow made me cry at the end . . . Brava!”—Kristin Hannah, author of <i>The Women</i></b><br /><br /><b>“Melds tense suspense with a powerful exploration of devotion, obsession, and love.”—<i>People</i><br /></b><br />1975 is a time of change in America. The Vietnam War is ending. Muhammad Ali is fighting Joe Frazier. And in the smalltown of Monta Clare, Missouri, girls are disappearing.<br /><br />When the daughter of a wealthy family is targeted, the most unlikely hero emerges—Patch, a local boy, who saves the girl, and, in doing so, leaves heartache in his wake.<br /><br />Patch and those who love him soon discover that the line between triumph and tragedy has never been finer. And that their search for answers will lead them to truths that could mean losing one another.<br /><br />A missing person mystery, a serial killer thriller, a love story, a unique twist on each, Chris Whitaker has written a novel about what lurks in the shadows of obsession and the blinding light of hope.",
+      "trackCensoredName": "All the Colors of the Dark: A Read with Jenna Pick",
+      "artistViewUrl": "https://books.apple.com/us/artist/chris-whitaker/1084655977?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/all-the-colors-of-the-dark-a-read-with-jenna-pick/id6473575321?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b4/de/50/b4de500e-29b6-3798-9dff-f1690c32d709/9780593798881.d.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b4/de/50/b4de500e-29b6-3798-9dff-f1690c32d709/9780593798881.d.jpg/100x100bb.jpg",
+      "trackName": "All the Colors of the Dark: A Read with Jenna Pick",
+      "trackId": 6473575321,
+      "averageUserRating": 4.5,
+      "userRatingCount": 4579,
+      "country": "USA"
+    }
+  ]
+}

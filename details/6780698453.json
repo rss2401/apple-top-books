@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        531122103
+      ],
+      "formattedPrice": "14,99 €",
+      "trackCensoredName": "Les Enracinés - Tome 1 Des Racines et des Armes",
+      "artistViewUrl": "https://books.apple.com/fr/artist/claire-norton/531122103?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-enracin%C3%A9s-tome-1-des-racines-et-des-armes/id6780698453?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/57/eb/9a/57eb9a4d-0908-314a-4ab1-d0a0eb60f14e/9782221288627.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/57/eb/9a/57eb9a4d-0908-314a-4ab1-d0a0eb60f14e/9782221288627.jpg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 531122103,
+      "artistName": "Claire Norton",
+      "price": 14.99,
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "releaseDate": "2026-08-13T07:00:00Z",
+      "trackId": 6780698453,
+      "trackName": "Les Enracinés - Tome 1 Des Racines et des Armes",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>PRIX HONORÉ DE BALZAC 2026</b><br />Dans la Bretagne du siècle dernier, une jeune paysanne va construire son destin.<br /><br />Été 1912.<br />Dans un champ de blé, une charrette bascule, une femme meurt.<br /><br />Mais les larmes n'ont pas leur place dans ce monde paysan, où la vie tient au travail incessant des bras et des saisons : à dix-sept ans, Marie Guillou doit taire sa peine et assurer la suite de sa mère, apprendre à son tour le labeur des champs, conduire la demeure familiale. Au sein de ce modeste hameau où vit sa famille, les jeunes filles n'ont pas la possibilité de se plaindre, encore moins d'aimer ou de rêver.<br /><br />Pourtant, Marie sent en elle le désir d'une autre vie. Attachée à sa terre, émancipée par les romans qu'elle découvre à l'insu de sa famille et secrètement amoureuse, elle avance, silencieuse et révoltée. La guerre qui approche, bouleversant un peu plus encore l'ordre établi, va l'amener à faire des choix qui vont changer son destin, et celui de son village.",
+      "averageUserRating": 4.5,
+      "userRatingCount": 10,
+      "country": "FRA"
+    }
+  ]
+}

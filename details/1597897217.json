@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        680268572
+      ],
+      "genres": [
+        "アクション",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "ファンタジー"
+      ],
+      "price": 100,
+      "trackName": "超人X 2",
+      "trackId": 1597897217,
+      "genreIds": [
+        "50000071",
+        "38",
+        "9026",
+        "10016",
+        "50000074"
+      ],
+      "releaseDate": "2021-12-17T08:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【ページ数が多いビッグボリューム版!】閉園後の動物園で、超人になったばかりの高校生・黒原トキオと、「トメイト」農家の娘・乙田エリイは“白蛇の超人”ナリとの熾烈な戦いを強いられていた。大蛇となり襲ってくるナリに全く歯が立たない二人。手立ては浮かばず、糸口も見つからず狼狽えるトキオに、エリイは「にげろ…っ」と小さく叫んだ。俺に何ができる――?",
+      "formattedPrice": "¥100",
+      "trackCensoredName": "超人X 2",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/680268572?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-2/id1597897217?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/4d/03/39/4d03393b-cea2-e950-c6b5-266e98c5af79/08X10000000019072500.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/4d/03/39/4d03393b-cea2-e950-c6b5-266e98c5af79/08X10000000019072500.jpg/100x100bb.jpg",
+      "artistId": 680268572,
+      "artistName": "石田スイ",
+      "userRatingCount": 113,
+      "averageUserRating": 3.5,
+      "country": "JPN"
+    }
+  ]
+}

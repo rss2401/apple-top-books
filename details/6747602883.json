@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        1412445387
+      ],
+      "trackCensoredName": "Across the Vanishing Sky",
+      "artistViewUrl": "https://books.apple.com/gb/artist/catherine-cowles/1412445387?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/across-the-vanishing-sky/id6747602883?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/21/d6/32/21d63224-c259-bca0-ae9b-f868726259bc/9781911747291.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/21/d6/32/21d63224-c259-bca0-ae9b-f868726259bc/9781911747291.jpg/100x100bb.jpg",
+      "artistId": 1412445387,
+      "artistName": "Catherine Cowles",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance",
+        "Contemporary Romance",
+        "Western Romance",
+        "Crime & Thrillers",
+        "Women Sleuths"
+      ],
+      "price": 0.99,
+      "trackId": 6747602883,
+      "trackName": "Across the Vanishing Sky",
+      "releaseDate": "2026-03-03T08:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>Get ready for your next reading obsession, the spicy small-town romance filled with mystery and suspense from the New York Times bestselling author, perfect for fans of Elsie Silver and Colleen Hoover.</b><br /><br />'Five stars isn't enough'<b> 5* Reader Review</b><br />'I devoured this book' <b>5* Reader Review</b><br />'Epic' <b>5* Reader Review</b><br /><br />Braedyn Winslow never expected to return to Starlight Grove—the town that took everything from her. Not after her best friend, the one who’d sacrificed so much for her, vanished without a trace. But with a young son to raise and a past that won’t stay buried, Brae is back…and determined to uncover the truth.<br /><br />She just didn’t count on the brooding, reclusive mountain man living next door.<br /><br />Dex Archer is the stuff of local legend—silent, rugged, and surrounded by whispers of his and his brothers’ violent father. But Brae sees through the scowl and his parentage to the man beneath: fiercely loyal, unexpectedly kind…and just dangerous enough to protect her when someone starts warning her off her search.<br /><br />The closer she gets to the truth, the harder it is to stay away from Dex. And as things get more perilous, Brae realizes the only person she can rely on is the one man who swore never to trust again.<br /><br />Only someone isn’t happy that Brae has been digging, and they’ll do anything to stop her. But Dex? He’ll do anything to save her, even slip back into the dark.<br /><br />Readers are obsessed with Catherine Cowles:<br />‘A s<b>picy, small-town romance</b> with the perfect amount of suspense. You could not ask for a better MMC’ 5*<b> Reader review</b><br />‘Wow. Wow. Wow. Wow.’ <b>5* Reader review</b><br />‘The <b>queen of small-town</b> romance’ <b>5* Reader review</b><br />‘I couldn’t put it down!’<b> 5* Reader review</b><br />‘Pure <b>perfection</b>’ <b>5* Reader review</b><br />‘Once again I am blown away by the <b>genius story tellin</b>g from Catherine Cowles’ <b>5* Reader review</b><br />‘The most perfect balance of <b>romance and suspense</b>’ <b>5* Reader review</b><br />‘Genuinely cannot get enough’ 5* Reader review<br />‘Has a little bit of everything – <b>humour, spice, danger</b> and a huge plot twist that I didn’t see coming…I think I have found a new fave author!’ <b>5* Reader review</b>",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "10057",
+        "10062",
+        "9032",
+        "10055"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 13,
+      "country": "GBR"
+    }
+  ]
+}

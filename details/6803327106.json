@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1454501622,
+        6797396364,
+        1727520017
+      ],
+      "genres": [
+        "学園",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 1454501622,
+      "artistName": "藤のよう, booklistaSTUDIO & MUGEN FACTORY",
+      "price": 0,
+      "releaseDate": "2026-09-02T07:00:00Z",
+      "genreIds": [
+        "11051",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6803327106,
+      "trackName": "吸血嬢はズッ友をご所望です(1)",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "高校生の宗太は、幼少の頃から人生を設計通りに歩んできた。夢は官僚になること。ある日宗太は、謎の老人と美少女に拉致され、『千年以上生き続ける 吸血鬼えりさを支える後見人』になってほしいと告げられた。謎の人物からの怪しい要求を拒否する宗太。それを見ていたえりさは、宗太に自分の血を与え吸血鬼にしてしまうーーー。生き残りの吸血鬼は、後見人が居ないと現代社会での生活が困難である。そして長い間生き続けた吸血鬼は、自分の意思というものを持ち合わせてない。しかし、宗太に感化されえりさはずっと心の奥に閉じ込めていた感情に気づいてしまった。『自分と対等な友達がほしい』吸血鬼の少女と、吸血鬼にさせられてしまった少年が、生きづらく孤独な人間社会を、たくましく生きようとする物語。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E8%97%A4%E3%81%AE%E3%82%88%E3%81%86-booklistastudio-mugen-factory/1454501622?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%90%B8%E8%A1%80%E5%AC%A2%E3%81%AF%E3%82%BA%E3%83%83%E5%8F%8B%E3%82%92%E3%81%94%E6%89%80%E6%9C%9B%E3%81%A7%E3%81%99-1/id6803327106?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/26/84/092684a9-48b7-f643-31b5-e9c99aeae4d7/21465_131520816_001_001_artwork_20260820113148.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/26/84/092684a9-48b7-f643-31b5-e9c99aeae4d7/21465_131520816_001_001_artwork_20260820113148.jpg/100x100bb.jpg",
+      "trackCensoredName": "吸血嬢はズッ友をご所望です(1)",
+      "country": "JPN"
+    }
+  ]
+}

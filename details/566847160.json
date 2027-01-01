@@ -38,14 +38,14 @@
       "artistIds": [
         106372604
       ],
-      "artistId": 106372604,
-      "artistName": "芥川龍之介",
+      "price": 0,
       "genres": [
         "名作",
         "ブック",
         "小説／文学"
       ],
-      "price": 0,
+      "trackId": 566847160,
+      "trackName": "蜘蛛の糸",
       "genreIds": [
         "10042",
         "38",
@@ -60,10 +60,10 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E8%9C%98%E8%9B%9B%E3%81%AE%E7%B3%B8/id566847160?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d7/67/6b/d7676bff-f334-8675-e3df-ac711875bff1/0000000000092.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d7/67/6b/d7676bff-f334-8675-e3df-ac711875bff1/0000000000092.jpg/100x100bb.jpg",
-      "trackName": "蜘蛛の糸",
-      "trackId": 566847160,
+      "artistId": 106372604,
+      "artistName": "芥川龍之介",
       "averageUserRating": 4,
-      "userRatingCount": 3821,
+      "userRatingCount": 3820,
       "country": "JPN"
     }
   ]

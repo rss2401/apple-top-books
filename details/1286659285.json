@@ -2,14 +2,10 @@
   "resultCount": 1,
   "results": [
     {
-      "trackCensoredName": "Unsheltered",
-      "artistViewUrl": "https://books.apple.com/us/artist/barbara-kingsolver/129691798?uo=4",
-      "trackViewUrl": "https://books.apple.com/us/book/unsheltered/id1286659285?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a1/3b/17/a13b1799-021a-4a84-6f4e-ad78aa3a71b3/9780062684745.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a1/3b/17/a13b1799-021a-4a84-6f4e-ad78aa3a71b3/9780062684745.jpg/100x100bb.jpg",
       "artistIds": [
         129691798
       ],
+      "formattedPrice": "$1.99",
       "artistId": 129691798,
       "artistName": "Barbara Kingsolver",
       "genres": [
@@ -23,7 +19,14 @@
         "Society"
       ],
       "price": 1.99,
+      "trackCensoredName": "Unsheltered",
+      "artistViewUrl": "https://books.apple.com/us/artist/barbara-kingsolver/129691798?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/unsheltered/id1286659285?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a1/3b/17/a13b1799-021a-4a84-6f4e-ad78aa3a71b3/9780062684745.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a1/3b/17/a13b1799-021a-4a84-6f4e-ad78aa3a71b3/9780062684745.jpg/100x100bb.jpg",
       "releaseDate": "2018-10-16T07:00:00Z",
+      "trackId": 1286659285,
+      "trackName": "Unsheltered",
       "genreIds": [
         "10049",
         "38",
@@ -34,14 +37,11 @@
         "10120",
         "11076"
       ],
-      "trackName": "Unsheltered",
-      "trackId": 1286659285,
       "kind": "ebook",
       "currency": "USD",
       "description": "New York Times&#xa0;Bestseller • Named one of the Best Books of the Year by NPR, O: The Oprah Magazine, San Francisco Chronicle, Christian Science Monitor and Newsweek<br /><br />“Kingsolver brilliantly captures both the price of profound change and how it can pave the way not only for future generations, but also for a radiant, unexpected expansion of the heart.”&#xa0;—&#xa0;O: The Oprah Magazine<br /><br />The acclaimed author of The Poisonwood Bible and The Bean Trees, and recipient of numerous literary awards—including the National Humanities Medal, the Dayton Literary Peace Prize, and the National Book Foundation's Medal for Distinguish Contribution to American Letters—returns with a story about two families, in two centuries, navigating what seems to be the end of the world as they know it. With history as their tantalizing canvas, these characters paint a startlingly relevant portrait of life in precarious times when the foundations of the past have failed to prepare us for the future.<br /><br />How could two hardworking people do everything right in life, a woman asks, and end up destitute? Willa Knox and her husband followed all the rules as responsible parents and professionals, and have nothing to show for it but debts and an inherited brick house that is falling apart. The magazine where Willa worked has folded; the college where her husband had tenure has closed. Their dubious shelter is also the only option for a disabled father-in-law and an exasperating, free-spirited daughter. When the family’s one success story, an Ivy-educated son, is uprooted by tragedy he seems likely to join them, with dark complications of his own.<br /><br />In another time, a troubled husband and public servant asks, How can a man tell the truth, and be reviled for it? A science teacher with a passion for honest investigation, Thatcher Greenwood finds himself under siege: his employer forbids him to speak of the exciting work just published by Charles Darwin. His young bride and social-climbing mother-in-law bristle at the risk of scandal, and dismiss his worries that their elegant house is unsound. In a village ostensibly founded as a benevolent Utopia, Thatcher wants only to honor his duties, but his friendships with a woman scientist and a renegade newspaper editor threaten to draw him into a vendetta with the town’s powerful men.<br /><br />A timely and \"utterly captivating\" novel (San Francisco Chronicle), Unsheltered interweaves past and present to explore the human capacity for resiliency and compassion in times of great upheaval.",
-      "formattedPrice": "$1.99",
       "averageUserRating": 4,
-      "userRatingCount": 1004,
+      "userRatingCount": 1005,
       "country": "USA"
     }
   ]

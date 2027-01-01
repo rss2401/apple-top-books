@@ -2,17 +2,24 @@
   "resultCount": 1,
   "results": [
     {
+      "formattedPrice": "無料",
       "artistIds": [
         207913436
       ],
-      "formattedPrice": "無料",
       "genres": [
         "名作",
         "ブック",
         "小説／文学"
       ],
+      "artistId": 207913436,
+      "artistName": "梶井基次郎",
       "price": 0,
       "releaseDate": "2026-10-07T07:00:00Z",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031"
+      ],
       "trackId": 6820027352,
       "trackName": "檸檬",
       "kind": "ebook",
@@ -23,13 +30,6 @@
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e6/38/bc/e638bcc2-cb21-8512-b3ae-e2c21b18f6bb/0694ed2d-f107-4c0e-81e5-c38811c3eec6_cover_image.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e6/38/bc/e638bcc2-cb21-8512-b3ae-e2c21b18f6bb/0694ed2d-f107-4c0e-81e5-c38811c3eec6_cover_image.png/100x100bb.jpg",
       "trackCensoredName": "檸檬",
-      "genreIds": [
-        "10042",
-        "38",
-        "9031"
-      ],
-      "artistId": 207913436,
-      "artistName": "梶井基次郎",
       "country": "JPN"
     }
   ]

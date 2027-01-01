@@ -7,17 +7,12 @@
         488708622,
         1527545207
       ],
-      "formattedPrice": "16,99 €",
+      "formattedPrice": "6,99 €",
       "artistId": 341249606,
       "artistName": "Jussi Adler-Olsen, Stine Bolther & Line Holm",
-      "genres": [
-        "Krimis und Thriller",
-        "Bücher"
-      ],
-      "price": 16.99,
-      "releaseDate": "2025-10-01T07:00:00Z",
-      "trackId": 6741540349,
       "trackName": "Tote Seelen singen nicht",
+      "trackId": 6741540349,
+      "releaseDate": "2025-10-01T07:00:00Z",
       "genreIds": [
         "9032",
         "38"
@@ -30,8 +25,13 @@
       "trackViewUrl": "https://books.apple.com/de/book/tote-seelen-singen-nicht/id6741540349?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/49/8e/43/498e4386-fe1d-beae-be2e-614e688ed222/9783641319526.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/49/8e/43/498e4386-fe1d-beae-be2e-614e688ed222/9783641319526.jpg/100x100bb.jpg",
+      "price": 6.99,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
       "averageUserRating": 4.5,
-      "userRatingCount": 139,
+      "userRatingCount": 141,
       "country": "DEU"
     }
   ]

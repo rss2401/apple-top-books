@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£1.99",
+      "artistIds": [
+        1245629696
+      ],
+      "trackCensoredName": "A Seaside Escape",
+      "artistViewUrl": "https://books.apple.com/gb/artist/lisa-hobman/1245629696?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/a-seaside-escape/id6808197613?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c8/68/57/c86857a3-9673-21b1-7253-75ff9ca508ce/9781808116957.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c8/68/57/c86857a3-9673-21b1-7253-75ff9ca508ce/9781808116957.jpg/100x100bb.jpg",
+      "artistId": 1245629696,
+      "artistName": "Lisa Hobman",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance",
+        "Contemporary Romance"
+      ],
+      "price": 1.99,
+      "trackId": 6808197613,
+      "trackName": "A Seaside Escape",
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "A gorgeously heartwarming,feel-good romance to curl up with. Perfect for the fans of Marian Keyes and Veronica Henry.<br /><br />All work and no love can make for a dull life. <br /> But cupid's arrow has a habit of striking when you least expect it...<br /><br />Mallory Westerman is the successful proprietor of Le Petit Cadeau, a gift shop extraordinaire in thriving Leeds.<br /><br />Concentrating solely on her business, she has almost given up on finding someone to love. That is until she literally falls into the arms of a handsome, intriguing stranger who becomes her Knight in shining armour.<br /><br />The whirlwind romance that ensues changes her life-path irrevocably and results in a relocation to the stunning west highlands of Scotland close to the well known Bridge Over the Atlantic. However, the road to true love is never smooth and things don't always turn out how you expect...<br /><br />Praise for Lisa Hobman:<br /><br />Involving and intriguing!' - Sue Moorcroft<br /><br />'Heart-warming and sometimes heart-wrenching journey of discovery' - Heidi Swain<br /><br />'I love it! - A feel-good, uplifting story of lost love and second chances...' - Holly Martin<br /><br />'I loved the book. It’s a captivating story with a relatable heroine and beautifully vivid settings. A perfect holiday read!' - Darcie Boleyn<br /><br />'Simply gorgeous’ - Jessica Redland<br /><br />'A really uplifting, feel-good read about hope and love that really did warm my heart.' - Kim Nash<br /><br />'A gorgeous, heart-warming romantic journey, reminds us to never give up on love...' - Lucy Coleman<br /><br />'You will fall in love with this story of fresh starts and mending broken hearts' - Mandy Baggot<br /><br />'Be prepared to fall in love over and over again.' - Nancy Barone<br /><br />'What a beautiful read' - Sarah Bennett",
+      "genreIds": [
+        "9031",
+        "38",
+        "9003",
+        "10057"
+      ],
+      "country": "GBR"
+    }
+  ]
+}

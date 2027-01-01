@@ -42,14 +42,14 @@
         566891058,
         566891061
       ],
-      "artistId": 1177904300,
-      "artistName": "アルフレッド・テニソン, 菅野徳助 & 奈倉次郎",
+      "price": 0,
       "genres": [
         "小説／文学",
         "ブック",
         "名作"
       ],
-      "price": 0,
+      "trackId": 6748213591,
+      "trackName": "アーサー王物語",
       "genreIds": [
         "9031",
         "38",
@@ -64,8 +64,8 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E7%8E%8B%E7%89%A9%E8%AA%9E/id6748213591?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/e8/78/ee/e878ee7a-6978-94e7-3fb7-f9375161ddb9/mza_3975372640599257473.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/e8/78/ee/e878ee7a-6978-94e7-3fb7-f9375161ddb9/mza_3975372640599257473.png/100x100bb.jpg",
-      "trackName": "アーサー王物語",
-      "trackId": 6748213591,
+      "artistId": 1177904300,
+      "artistName": "アルフレッド・テニソン, 菅野徳助 & 奈倉次郎",
       "averageUserRating": 3,
       "userRatingCount": 25,
       "country": "JPN"

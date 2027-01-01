@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        41828779,
+        394620092,
+        374944810,
+        214021100
+      ],
+      "formattedPrice": "6,99 €",
+      "artistId": 41828779,
+      "releaseDate": "2020-09-15T07:00:00Z",
+      "artistName": "Ken Follett, Markus Weber, Dietmar Schmidt & Rainer Schumacher",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "9003",
+        "10059",
+        "9015",
+        "10075",
+        "9029",
+        "10083"
+      ],
+      "trackId": 1489306100,
+      "trackName": "Kingsbridge - Der Morgen einer neuen Zeit",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein Epos um Gut und Böse, Liebe und Hass - die Vorgeschichte zu Ken Folletts Weltbestseller \"Die Säulen der Erde\"<br /><br />England im Jahr 997. Im Morgengrauen wartet der junge Bootsbauer Edgar auf seine Geliebte. Deshalb ist er der Erste, der die Gefahr am Horizont entdeckt: Drachenboote. Jeder weiß: Die Wikinger bringen Tod und Verderben über Land und Leute.<br /><br />Edgar versucht alles, um die Bürger von Combe zu warnen. Doch er kommt zu spät. Die Stadt wird beinahe völlig zerstört. Viele Menschen sterben, auch Edgars Familie bleibt nicht verschont. Die Werft der Bootsbauer brennt nieder. Edgar bleibt nur ein Ausweg: ein verlassener Bauernhof in einem Weiler fern der Küste.<br /><br />Während Edgar ums Überleben kämpft, streiten andere um Reichtum und Macht in England. Unter ihnen: der gleichermaßen ehrgeizige wie skrupellose Bischof Wynstan, der idealistische Mönch Aldred und Ragna, die Tochter eines normannischen Grafen ...<br /><br />Edgar, Ragna, Wynstan, Aldred - ihre Schicksale sind untrennbar miteinander und mit ihrer Zeit verbunden. Ihr Land, das England der Angelsachsen, ist eine Gesellschaft voller Gewalt. Eine Gesellschaft, in der selbst der König es schwer hat, Recht und Gerechtigkeit durchzusetzen.<br /><br />Gemeinsam mit Edgar, Ragna, Wynstan und Aldred erleben wir den Übergang von dunklen Zeiten ins englische Mittelalter - und den Aufstieg eines unbedeutenden Weilers zum Ort Kingsbridge, den wir seit \"Die Säulen der Erde\" kennen und lieben.",
+      "trackCensoredName": "Kingsbridge - Der Morgen einer neuen Zeit",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett-markus-weber-dietmar-schmidt-rainer-schumacher/41828779?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/kingsbridge-der-morgen-einer-neuen-zeit/id1489306100?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d9/c9/79/d9c979d4-180a-502c-c1d9-54cecefc7c88/9783732594221.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d9/c9/79/d9c979d4-180a-502c-c1d9-54cecefc7c88/9783732594221.jpg/100x100bb.jpg",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur",
+        "Liebesromane",
+        "Historische Liebesromane",
+        "Geschichte",
+        "Europäische Geschichte",
+        "Gewerbe und Technik",
+        "Rechtswesen"
+      ],
+      "price": 6.99,
+      "averageUserRating": 4,
+      "userRatingCount": 539,
+      "country": "DEU"
+    }
+  ]
+}

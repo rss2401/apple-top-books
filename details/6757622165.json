@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1689629859
+      ],
+      "price": 1.99,
+      "genres": [
+        "Fiction & Literature",
+        "Books"
+      ],
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "releaseDate": "2026-10-08T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>'The perfect </b><b>companion for a cosy winter </b><b>night in - heaven!' <i>Sunday Post</i></b><br /><br /><b>'Grace is a force of nature - it's impossible not to be swept up in admiration for her' LUCY CALDWELL, author of <i>These Days</i></b><br /><br /><b>'Fantastic hero ... Grace is a fabulous character' <i>GOOD HOUSEKEEPING</i></b><br /><br />Standing on the edge of the icy Irish sea, the village of Ballybrady typically has a warm embrace for locals and a cold shoulder for outsiders. So when corporate interests threaten the nearby island colony of rare birds, all-weather swimmer Grace - usually so keen to do things on her own - is alarmed to find that her allies in the fight are the Duckie Divers Swimming Club, a raft of city women with expensive gear and good intentions. <br /><br />Grace reluctantly joins forces with the Duckies to mount an audacious fundraising event that will draw in villagers and city folk alike. As she teaches them the art of the cold swim, she finds herself softening in their company, learning that each woman has her own powerful reason to commit to their cause. Irreverent and irrepressible like Grace herself, <i>Snow Birds</i> is a delightful celebration of found family, unlikely friendship and the thrill of open water.",
+      "trackCensoredName": "Snow Birds",
+      "artistViewUrl": "https://books.apple.com/gb/artist/roisin-maguire/1689629859?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/snow-birds/id6757622165?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ab/9e/c9/ab9ec9ba-56f6-76f0-09cc-d7340e852891/9781806490820.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ab/9e/c9/ab9ec9ba-56f6-76f0-09cc-d7340e852891/9781806490820.jpg/100x100bb.jpg",
+      "formattedPrice": "£1.99",
+      "trackId": 6757622165,
+      "trackName": "Snow Birds",
+      "artistId": 1689629859,
+      "artistName": "Roisin Maguire",
+      "country": "GBR"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        364647678
+      ],
+      "price": 0,
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance",
+        "Mysteries & Thrillers"
+      ],
+      "artistId": 364647678,
+      "artistName": "Cheyenne McCray",
+      "releaseDate": "2023-02-04T08:00:00Z",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Hidden\nLyra Collins thought she was safe, hiding in a sleepy artists’ community in Arizona. Having escaped from a cult five years ago, she keeps a low profile, making a living as a sculptor. But when a mysterious man with a dark, dangerous look appears on her doorstep, she knows it’s time to run again.\n \nHero\nFormer lawman, now PI, Dare Lancaster accidentally leads a bunch of fanatical cult members straight to Lyra’s door. Now it’s up to him to protect her. The danger, as well as their growing attraction, is greater than anything’s he’s ever faced before.\n\nHorror\nNeal Barker, the grandson of the first Prophet Jericho, rules the Temple of Light commune unchecked. According to his visions, he and Lyra are destined to produce the new Messiah, so he will stop at nothing to make her his own. Dare soon discovers just how far he’s willing to go to safeguard Lyra—and never let her go.",
+      "trackCensoredName": "Chosen Prey",
+      "artistViewUrl": "https://books.apple.com/us/artist/cheyenne-mccray/364647678?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/chosen-prey/id6445592566?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/9a/ff/cc/9affcc61-06f1-2c4a-a6b6-0356d7c6b401/8f7a8301-292c-4249-8a17-151a4f5ab4f4_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/9a/ff/cc/9affcc61-06f1-2c4a-a6b6-0356d7c6b401/8f7a8301-292c-4249-8a17-151a4f5ab4f4_cover_image.jpg/100x100bb.jpg",
+      "trackName": "Chosen Prey",
+      "trackId": 6445592566,
+      "averageUserRating": 4.5,
+      "userRatingCount": 35,
+      "country": "USA"
+    },
+    {
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/9a/ff/cc/9affcc61-06f1-2c4a-a6b6-0356d7c6b401/8f7a8301-292c-4249-8a17-151a4f5ab4f4_cover_image.jpg/100x100bb.jpg",
+      "artistIds": [
+        364647678
+      ],
+      "artistId": 364647678,
+      "artistName": "Cheyenne McCray",
+      "price": 0,
+      "releaseDate": "2023-02-04T08:00:00Z",
+      "trackId": 6445592566,
+      "trackName": "Chosen Prey",
+      "genreIds": [
+        "10061",
+        "38",
+        "9003",
+        "9032"
+      ],
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Hidden\nLyra Collins thought she was safe, hiding in a sleepy artists’ community in Arizona. Having escaped from a cult five years ago, she keeps a low profile, making a living as a sculptor. But when a mysterious man with a dark, dangerous look appears on her doorstep, she knows it’s time to run again.\n \nHero\nFormer lawman, now PI, Dare Lancaster accidentally leads a bunch of fanatical cult members straight to Lyra’s door. Now it’s up to him to protect her. The danger, as well as their growing attraction, is greater than anything’s he’s ever faced before.\n\nHorror\nNeal Barker, the grandson of the first Prophet Jericho, rules the Temple of Light commune unchecked. According to his visions, he and Lyra are destined to produce the new Messiah, so he will stop at nothing to make her his own. Dare soon discovers just how far he’s willing to go to safeguard Lyra—and never let her go.",
+      "trackCensoredName": "Chosen Prey",
+      "artistViewUrl": "https://books.apple.com/gb/artist/cheyenne-mccray/364647678?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/chosen-prey/id6445592566?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/9a/ff/cc/9affcc61-06f1-2c4a-a6b6-0356d7c6b401/8f7a8301-292c-4249-8a17-151a4f5ab4f4_cover_image.jpg/60x60bb.jpg",
+      "genres": [
+        "Romantic Suspense",
+        "Books",
+        "Romance",
+        "Crime & Thrillers"
+      ],
+      "formattedPrice": "Free",
+      "country": "GBR"
+    }
+  ]
+}

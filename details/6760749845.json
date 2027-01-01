@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1726144103
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 1726144103,
+      "artistName": "Katy Crown",
+      "trackName": "Suits & Scandals - Office Heat",
+      "trackId": 6760749845,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Er ist ihr größter Konkurrent um die Kanzlei-Partnerschaft - und der Mann, der ihr einst das Herz gebrochen hat.</b><br /><br />Ein neuer Job in Boston. Die Chance auf die Partnerschaft in einer der renommiertesten Kanzleien der Stadt. Ruby Moore hat hart gearbeitet, um endlich dort anzukommen, wo sie immer hinwollte. Bei Graham &amp; Montgomery steht für sie alles auf dem Spiel. Doch statt sich voll und ganz auf ihren nächsten Karriereschritt zu konzentrieren, muss sie plötzlich mit Nicolas Graham zusammenarbeiten. Dem arroganten Rich Kid, der sie schon an der Uni zur Weißglut gebracht hat. Und der ihr Herz vor Jahren gebrochen hat.<br /><br />Nicolas ist brillant, viel zu charmant und leider noch immer verdammt attraktiv. Doch Ruby hat nicht vergessen, wie er sie damals per Nachricht abserviert hat. Dass zwischen ihnen noch immer jede Menge ungelöste Gefühle, verletzter Stolz und gefährliche Anziehung stehen, macht die Zusammenarbeit nicht gerade leichter.<br /><br />Als ein scheinbar unkomplizierter Scheidungsfall immer größere Geheimnisse ans Licht bringt, müssen Ruby und Nicolas ihre Rivalität überwinden. Denn nur gemeinsam können sie den Fall gewinnen - und verhindern, dass ihre Vergangenheit sie erneut auseinanderbringt.<br /><br /><b>Spritzige Dialoge, ordentlich Spice und Herzklopfen inklusive - absolut süchtig machend! Die neue Office-Romance der Spiegel-Bestseller-Autorin Katy Crown.</b><br /><br /><b>Mit den Trend-Tropes Second Chance, Enemies to Lovers, Forced Proximity.</b><br /><br />eBooks von beHEARTBEAT - Herzklopfen garantiert.",
+      "trackCensoredName": "Suits & Scandals - Office Heat",
+      "artistViewUrl": "https://books.apple.com/de/artist/katy-crown/1726144103?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/suits-scandals-office-heat/id6760749845?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/92/af/0992af69-5c4f-fa38-8f4c-b468cae09b50/9783751785136.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/92/af/0992af69-5c4f-fa38-8f4c-b468cae09b50/9783751785136.jpg/100x100bb.jpg",
+      "price": 4.99,
+      "genres": [
+        "Liebesromane",
+        "Bücher"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

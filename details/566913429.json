@@ -40,14 +40,14 @@
         17268605,
         566890692
       ],
-      "artistId": 17268605,
-      "artistName": "フランツ・カフカ & 原田義人",
+      "price": 0,
       "genres": [
         "名作",
         "ブック",
         "小説／文学"
       ],
-      "price": 0,
+      "trackId": 566913429,
+      "trackName": "変身",
       "genreIds": [
         "10042",
         "38",
@@ -62,8 +62,8 @@
       "trackViewUrl": "https://books.apple.com/jp/book/%E5%A4%89%E8%BA%AB/id566913429?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/3d/ee/b9/3deeb9c2-bac8-b90f-9c76-bf8a2f6bf79b/0000000049866.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/3d/ee/b9/3deeb9c2-bac8-b90f-9c76-bf8a2f6bf79b/0000000049866.jpg/100x100bb.jpg",
-      "trackName": "変身",
-      "trackId": 566913429,
+      "artistId": 17268605,
+      "artistName": "フランツ・カフカ & 原田義人",
       "averageUserRating": 4,
       "userRatingCount": 956,
       "country": "JPN"

@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        994760495
+      ],
+      "formattedPrice": "5,99 €",
+      "artistId": 994760495,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "artistName": "Angela Lautenschläger",
+      "genreIds": [
+        "10055",
+        "38",
+        "9032"
+      ],
+      "trackId": 6808598982,
+      "trackName": "Tiefes Schweigen",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Eine tote Lehrerin – ein flüchtiger Schüler … Als Schornsteinfegerin Lena Becker die Lehrerin Marion Wegner ermordet auffindet, fällt der Verdacht sofort auf einen ihrer Abiturienten. Der bekannte Unruhestifter soll seinen Klassenkameraden Geld entwendet haben und ist wie vom Erdboden verschluckt. Polizeiobermeister Timmermann hat mit der Fahndung nach dem Mörder alle Hände voll zu tun. Aber ist der Junge wirklich der Täter? Lena und der Bürgermeister Hajo von Kiesow werden misstrauisch, als gleich zwei Personen in Jork plötzlich viel Geld für lange aufgeschobene Renovierungen haben. Kann es sein, dass hinter dem Mord noch mehr steckt – und jemand davon gewaltig profitiert hat?",
+      "trackCensoredName": "Tiefes Schweigen",
+      "artistViewUrl": "https://books.apple.com/de/artist/angela-lautenschl%C3%A4ger/994760495?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/tiefes-schweigen/id6808598982?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/6e/f7/3f6ef782-ecf9-7fbd-77ec-ae4864635b66/1068462702.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/6e/f7/3f6ef782-ecf9-7fbd-77ec-ae4864635b66/1068462702.jpg/100x100bb.jpg",
+      "genres": [
+        "Weibliche Spürnasen",
+        "Bücher",
+        "Krimis und Thriller"
+      ],
+      "price": 5.99,
+      "country": "DEU"
+    }
+  ]
+}

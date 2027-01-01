@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        694677154
+      ],
+      "formattedPrice": "3,99 €",
+      "trackCensoredName": "Princesse et prisonnière",
+      "artistViewUrl": "https://books.apple.com/fr/artist/millie-adams/694677154?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/princesse-et-prisonni%C3%A8re/id6839596381?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/85/99/5b/85995b35-65a0-12d1-2487-91b0dfeb609d/9782280538534-001-x.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/85/99/5b/85995b35-65a0-12d1-2487-91b0dfeb609d/9782280538534-001-x.jpeg/100x100bb.jpg",
+      "artistId": 694677154,
+      "artistName": "Millie Adams",
+      "genres": [
+        "Romance",
+        "Livres"
+      ],
+      "price": 3.99,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38"
+      ],
+      "trackId": 6839596381,
+      "trackName": "Princesse et prisonnière",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Série « Tentation royale » - Tome 1/3<i></i></b><br /><br /><b><i>Leur désir est un ordre.</i></b><br /><br />La princesse Emerald connaît son devoir : elle doit se marier pour le bien de son royaume. Pourtant, alors qu'elle fixe le test de grossesse dans sa main, elle est prise de vertige. L'enfant qu'elle attend n'est pas celui de son promis mais celui d'Andrei Ardelean, son garde du corps. Il lui a fallu redoubler d'efforts pour que son ami d'enfance lui avoue enfin ses sentiments, avant de la faire sienne. Peut-elle renoncer à lui au moment même où le destin les unit à travers cet enfant qui verra bientôt le jour ?",
+      "country": "FRA"
+    }
+  ]
+}

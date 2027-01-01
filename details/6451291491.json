@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        342687837
+      ],
+      "formattedPrice": "4,49 €",
+      "trackCensoredName": "Veiller sur elle - Prix Goncourt 2023",
+      "artistViewUrl": "https://books.apple.com/fr/artist/jean-baptiste-andrea/342687837?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/veiller-sur-elle-prix-goncourt-2023/id6451291491?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f4/b9/ca/f4b9ca80-061e-5796-23e6-3176964c222a/9782378803933.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f4/b9/ca/f4b9ca80-061e-5796-23e6-3176964c222a/9782378803933.jpg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 342687837,
+      "artistName": "Jean-Baptiste Andrea",
+      "price": 4.49,
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "releaseDate": "2023-08-17T07:00:00Z",
+      "trackId": 6451291491,
+      "trackName": "Veiller sur elle - Prix Goncourt 2023",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Prix du roman FNAC<br /><br />Au grand jeu du destin, Mimo a tiré les mauvaises cartes. Né pauvre, il est confié en apprentissage à un sculpteur de pierre sans envergure. Mais il a du génie entre les mains. Toutes les fées ou presque se sont penchées sur Viola Orsini. Héritière d'une famille prestigieuse, elle a passé son enfance à l'ombre d'un palais génois. Mais elle a trop d'ambition pour se résigner à la place qu'on lui assigne.<br />Ces deux-là n'auraient jamais dû se rencontrer. Au premier regard, ils se reconnaissent et se jurent de ne jamais se quitter. Viola et Mimo ne peuvent ni vivre ensemble, ni rester longtemps loin de l'autre. Liés par une attraction indéfectible, ils traversent des années de fureur quand l'Italie bascule dans le fascisme. Mimo prend sa revanche sur le sort, mais à quoi bon la gloire s'il doit perdre Viola ?<br />Un roman plein de fougue et d'éclats, habité par la grâce et la beauté.",
+      "averageUserRating": 4.5,
+      "userRatingCount": 551,
+      "country": "FRA"
+    }
+  ]
+}

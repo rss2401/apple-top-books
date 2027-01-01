@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        419340933
+      ],
+      "formattedPrice": "Gratuit",
+      "trackCensoredName": "Startup Academy",
+      "artistViewUrl": "https://books.apple.com/fr/artist/philippe-bloch/419340933?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/startup-academy/id1435379166?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/83/fd/b3/83fdb359-f232-7278-021d-3c2d2c86362d/9782919728350.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/83/fd/b3/83fdb359-f232-7278-021d-3c2d2c86362d/9782919728350.jpg/100x100bb.jpg",
+      "artistId": 419340933,
+      "artistName": "Philippe Bloch",
+      "genres": [
+        "Management et direction",
+        "Livres",
+        "Entreprise et management"
+      ],
+      "price": 0,
+      "releaseDate": "2018-09-27T07:00:00Z",
+      "genreIds": [
+        "10014",
+        "38",
+        "9009"
+      ],
+      "trackId": 1435379166,
+      "trackName": "Startup Academy",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Objet de tous les fantasmes à travers le monde à mesure que ses acteurs révolutionnent notre quotidien, le phénomène startup fascine autant qu’il inquiète. Aucun secteur d’activités n’échappe plus aux audaces et aux attaques de ces nouveaux entrepreneurs, semant parfois un vent de panique dans la « vieille économie » et provoquant d’innombrables remises en cause au sein des états-majors. Aucune organisation, façon de faire ou recette ne peut plus être considérée comme définitive. Tout peut et doit être remis en question régulièrement, même et surtout quand cela commence à bien fonctionner. Si aucune entreprise ne se pose plus désormais la question du « pourquoi » accélérer sa transformation digitale (« disruptez ou soyez disrupté ! »), toutes s’interrogent sur le « quoi » accélérer, et plus encore sur le « comment » y parvenir. Avec son regard habituel d’entrepreneur optimiste, bienveillant et parfois critique, Philippe Bloch résume en douze chapitres les clés à reproduire par quiconque souhaite s’inspirer du meilleur des startups pour rester dans la course à l’innovation et l’agilité dans un monde incertain où tout s’accélère.",
+      "averageUserRating": 4,
+      "userRatingCount": 54,
+      "country": "FRA"
+    }
+  ]
+}

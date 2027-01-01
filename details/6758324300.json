@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1682409543,
+        1673626779,
+        646741540
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 1682409543,
+      "artistName": "梁世いづる, 安崎依代 & 縞",
+      "price": 0,
+      "releaseDate": "2026-01-29T08:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6758324300,
+      "trackName": "比翼は連理を望まない 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "【俺が代わりに戦います!!!】<br/>\n妖怪を祓い、都の安寧を守る宮廷退魔師。<br/>\n新米の黄季(おうき)は、攻撃の呪い(まじない)がからっきしの落ちこぼれ。<br/>\nある日の任務中、妖怪に追われ迷い込んだ先で出会ったのは、<br/>\n強大な力を持ちながら自ら戦う意思を失った美貌の退魔師・氷柳(ひりゅう)だった。<br/>\n迫りくる妖怪を前に黄季の取った行動は……!!<br/>\n<br/>\n落ちこぼれ雛鳥退魔師は闇を祓い、傷負う鳳(おおとり)を守れるか――!?<br/>\n中華師弟バディ譚、開幕!!<br/>\n<br/>\nWEBコミック誌「コミックライドアイビーvol.30～vol.33」<br/>\n同単話版1話～5話を収録しています。",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%A2%81%E4%B8%96%E3%81%84%E3%81%A5%E3%82%8B-%E5%AE%89%E5%B4%8E%E4%BE%9D%E4%BB%A3-%E7%B8%9E/1682409543?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E6%AF%94%E7%BF%BC%E3%81%AF%E9%80%A3%E7%90%86%E3%82%92%E6%9C%9B%E3%81%BE%E3%81%AA%E3%81%84-1/id6758324300?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bf/e8/27/bfe827e5-e777-1fd4-9463-8319d752258a/20427_130288616_001_001_artwork_20260127121731.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bf/e8/27/bfe827e5-e777-1fd4-9463-8319d752258a/20427_130288616_001_001_artwork_20260127121731.jpg/100x100bb.jpg",
+      "trackCensoredName": "比翼は連理を望まない 1",
+      "country": "JPN"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        432984487
+      ],
+      "formattedPrice": "6,99 €",
+      "trackCensoredName": "Tempête dans le Pacifique, une mission de l'agence Mozart, tome 5",
+      "artistViewUrl": "https://books.apple.com/fr/artist/alain-bauer/432984487?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/temp%C3%AAte-dans-le-pacifique-une-mission-de-lagence/id6833089135?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/cc/74/dfcc74ac-5387-4368-7854-73328701768b/9782412111390.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/cc/74/dfcc74ac-5387-4368-7854-73328701768b/9782412111390.jpg/100x100bb.jpg",
+      "genres": [
+        "Policier et suspense",
+        "Livres"
+      ],
+      "artistId": 432984487,
+      "artistName": "Alain Bauer",
+      "price": 6.99,
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "releaseDate": "2026-11-19T08:00:00Z",
+      "trackId": 6833089135,
+      "trackName": "Tempête dans le Pacifique, une mission de l'agence Mozart, tome 5",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Un nouveau tome de la série à succès d'Alain Bauer, qui entraîne les Mozart en Nouvelle-Calédonie.</b><br /><br />À peine sa mission au siège de l'ONU bouclée, l'agence Mozart est appelée en Nouvelle-Calédonie pour enquêter sur une série d'événements inquiétants, entre violences politiques, tensions indépendantistes et soupçons d'ingérence internationale.<br />Rapidement, les agents découvrent qu'ils sont eux-mêmes devenus des cibles. Leur première mission est désormais de survivre aux multiples menaces qui pèsent sur eux.<br />Djatoua va quant à elle devoir affronter son propre passé, sur les traces de son père assassiné vingt-trois ans plus tôt.<br />Une mission Mozart pleine de révélations sur les agents, leurs parcours et l'avenir de l'agence face au chaos du monde.",
+      "country": "FRA"
+    }
+  ]
+}

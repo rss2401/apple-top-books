@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackViewUrl": "https://books.apple.com/de/book/dieken-und-der-druck-aus-der-tiefe-ostfrieslandkrimi/id6853316256?uo=4",
+      "artistIds": [
+        1894625026
+      ],
+      "trackCensoredName": "Dieken und der Druck aus der Tiefe: Ostfrieslandkrimi",
+      "artistId": 1894625026,
+      "artistName": "Tom Willhaus",
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "genreIds": [
+        "10050",
+        "38",
+        "9032",
+        "11259"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Ein mörderisches Geheimnis in der Tiefe – mitten im flachen Ostfriesland.\n\n\n\nVor Emden zieht ein Krabbenfischer einen abgerissenen Fuß aus dem trüben Wasser. Wenig später wird im Schlick des Wattenmeers die dazugehörige Leiche geborgen: Hauke Petersen, leitender Sicherheitsingenieur beim grünen Vorzeige-Start-up Nautis Energy . Doch der Mann ist nicht ertrunken. Sein Körper wurde von einem gewaltigen Druck zerquetscht, wie er sonst nur in achthundert Metern Meerestiefe herrscht – ein physikalisches Ding der Unmöglichkeit in der flachen Nordsee.\n\n\n\nKriminalhauptkommissarin Rieke Holland zieht den exzentrischen Wissenschaftler Dr. Keno Dieken hinzu. In seinem Labor in der alten Heringspackerei entschlüsselt Dieken die mikroskopischen Spuren an der Leiche: Petersen starb nicht im Meer, sondern in einer hochspezialisierten Titan-Druckkammer. Die Spur führt direkt in die gläserne Chefetage von Nautis Energy , wo die skrupellose Visionärin Dr. Valerie Dorn ein Milliardenprojekt zur Energiewende vorantreibt – koste es, was es wolle.\n\n\n\nDoch Dorn verschanzt sich hinter einem scheinbar unfälschbaren digitalen Alibi und mächtigen politischen Verbündeten. Während ein ambitionierter Podcaster die Gerüchteküche anheizt, steigt der Druck auf alle Beteiligten – bis jemand bereit ist, die letzten Beweise um jeden Preis zu vernichten.",
+      "artistViewUrl": "https://books.apple.com/de/artist/tom-willhaus/1894625026?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4e/7b/cc/4e7bcc46-5008-a7e8-d630-a32d7a6a3b73/9783757255015.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4e/7b/cc/4e7bcc46-5008-a7e8-d630-a32d7a6a3b73/9783757255015.jpg/100x100bb.jpg",
+      "formattedPrice": "Gratis",
+      "trackName": "Dieken und der Druck aus der Tiefe: Ostfrieslandkrimi",
+      "trackId": 6853316256,
+      "genres": [
+        "Hard-boiled-Krimis",
+        "Bücher",
+        "Krimis und Thriller",
+        "Cosy Crime"
+      ],
+      "price": 0,
+      "country": "DEU"
+    }
+  ]
+}

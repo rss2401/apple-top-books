@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        1896712526
+      ],
+      "price": 0,
+      "genres": [
+        "Historical Romance",
+        "Books",
+        "Romance"
+      ],
+      "artistId": 1896712526,
+      "artistName": "Clara Wetherby",
+      "releaseDate": "2026-12-19T08:00:00Z",
+      "genreIds": [
+        "10059",
+        "38",
+        "9003"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "He married her for one reason: she promised to leave.\n\nLondon, 1816. Imogen Fairlie has buried her father, her family is drowning in debt, and she has a talent no one will pay a woman for. She marches into the Duke of Wraybourne's house to collect the money he owes her, and walks out with something far stranger: a proposal.\n\nThe Duke needs a wife to keep custody of his young half-sister. Imogen needs her family's debts paid. Her terms are simple. Separate rooms. No pretending. And after Twelfth Night, she leaves with a fortune of her own and no questions asked.\n\nBut Wraybourne Hall is full of locked doors. There's an empty blue chair no one is allowed to sit in. There's a little girl who keeps a list of every governess who has left her. And there's a cold, careful duke who has never once asked anyone to stay.\n\nAs Imogen brings the estate's drowned meadows back to life and wins over a lonely child, the bargain begins to unravel. Then a scheming uncle drags their marriage into court, and one betrayal forces them both to face the question they've avoided from the start:\n\nWhat happens when the woman you married to leave is the one you can't let go?\n\nThe Duke She Promised to Leave is a complete standalone Regency romance with no cliffhanger. It's a heartfelt, slow-burn marriage of convenience about found family and a hero who must learn to say one word. Closed door, with a guaranteed happily ever after.",
+      "trackCensoredName": "The Duke She Promised To Leave",
+      "artistViewUrl": "https://books.apple.com/us/artist/clara-wetherby/1896712526?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-duke-she-promised-to-leave/id6849543311?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/de/ed/80deedd5-930d-f9bd-a0f1-e2c33988697e/1509d68e-6ab5-4bdb-93c8-94df9cdcd15b_cover_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/de/ed/80deedd5-930d-f9bd-a0f1-e2c33988697e/1509d68e-6ab5-4bdb-93c8-94df9cdcd15b_cover_image.jpg/100x100bb.jpg",
+      "trackName": "The Duke She Promised To Leave",
+      "trackId": 6849543311,
+      "averageUserRating": 4,
+      "userRatingCount": 10,
+      "country": "USA"
+    }
+  ]
+}

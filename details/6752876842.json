@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$1.99",
+      "trackCensoredName": "The Hard SF Renaissance",
+      "artistViewUrl": "https://books.apple.com/us/artist/david-g-hartwell/364509502?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-hard-sf-renaissance/id6752876842?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8c/cc/d9/8cccd9a7-9f70-346d-4a64-2f715ad962a2/1061813893.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8c/cc/d9/8cccd9a7-9f70-346d-4a64-2f715ad962a2/1061813893.jpg/100x100bb.jpg",
+      "artistIds": [
+        364509502
+      ],
+      "artistId": 364509502,
+      "artistName": "David G. Hartwell",
+      "genres": [
+        "Sci-Fi Short Stories",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Science Fiction",
+        "High Tech Sci-Fi"
+      ],
+      "price": 1.99,
+      "trackId": 6752876842,
+      "trackName": "The Hard SF Renaissance",
+      "genreIds": [
+        "11008",
+        "38",
+        "9020",
+        "10064",
+        "11007"
+      ],
+      "releaseDate": "2003-10-01T07:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>A major anthology of the \"hard SF\" subgenre-arguing that it's not only the genre's core, but also its future.</b><br />\n   Something exciting has been happening in modern science fiction. After decades of confusion, many of the field's best writers have been returning to the subgenre called, roughly, \"hard SF\"--science fiction focused on science and technology, often with strong adventure plots. Now, World Fantasy Award-winning editors David G. Hartwell and Kathryn Cramer present an immense, authoritative anthology that maps the development and modern-day resurgence of this form, argues for its special virtues and present preeminence-and entertains us with some spectacular storytelling along the way.<br />\n   Included are major stories by contemporary and classic names such as Poul Anderson, Stephen Baxter, Gregory Benford, Ben Bova, David Brin, Arthur C. Clarke, Hal Clement, Greg Egan, Joe Haldeman, Nancy Kress, Paul McAuley, Frederik Pohl, Alastair Reynolds, Kim Stanley Robinson, Robert J. Sawyer, Karl Schroeder, Charles Sheffield, Brian Stableford, Allen Steele, Bruce Sterling, Michael Swanwick, and Vernor Vinge.<br /><i>The Hard SF Renaissance</i> is an anthology that SF readers will return to for years to come.<br />\n   At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+      "country": "USA"
+    }
+  ]
+}

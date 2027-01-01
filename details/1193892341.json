@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        3810273
+      ],
+      "trackCensoredName": "Munich",
+      "artistViewUrl": "https://books.apple.com/gb/artist/robert-harris/3810273?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/munich/id1193892341?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/9f/03/aa/9f03aa62-35eb-5012-b817-1099dc22c2c2/9781473519695.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/9f/03/aa/9f03aa62-35eb-5012-b817-1099dc22c2c2/9781473519695.jpg/100x100bb.jpg",
+      "artistId": 3810273,
+      "artistName": "Robert Harris",
+      "genres": [
+        "Crime & Thrillers",
+        "Books",
+        "Fiction & Literature",
+        "Action & Adventure",
+        "Historical Fiction"
+      ],
+      "price": 0.99,
+      "trackId": 1193892341,
+      "trackName": "Munich",
+      "releaseDate": "2017-09-21T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>**ROBERT HARRIS RETURNS TO ANCIENT ROME IN <i>AGRIPPA -- </i>OUT NOW**</b><br /><br /><b>NOW A MAJOR NETFLIX FILM STARRING JEREMONY IRONS</b><br /><br /><b>SPYING. BETRAYAL. MURDER. IS ANY PRICE TOO HIGH FOR PEACE?</b><br /><br /><b>'A brilliantly constructed spy novel'</b> <i>OBSERVER</i><br /><b>'Grips from start to finish ... Superb'</b> <i>MAIL ON SUNDAY</i><br /><br />Munich, September 1938.<br /><br />Hitler is determined to start a war. Chamberlain is desperate to preserve the peace.<br /><br />They will meet in a city which forever afterwards will be notorious for what is about to take place.<br /><br />As Chamberlain's plane judders over the channel and the Fuhrer's train steams south, two young men travel with their leaders. Former friends from a more peaceful time, they are now on opposing sides.<br /><br />As Britain's darkest hour approaches, the fate of millions could depend on them - and the secrets they're hiding.<br /><br />Robert Harris, <i>Sunday Times </i>bestselling author, May 2024",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031",
+        "10039",
+        "10047"
+      ],
+      "averageUserRating": 4,
+      "userRatingCount": 313,
+      "country": "GBR"
+    }
+  ]
+}

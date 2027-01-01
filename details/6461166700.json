@@ -2,30 +2,16 @@
   "resultCount": 1,
   "results": [
     {
-      "trackCensoredName": "You Are Here",
-      "artistViewUrl": "https://books.apple.com/gb/artist/david-nicholls/345201562?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/you-are-here/id6461166700?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a9/36/5b/a9365b0d-f472-0e73-6460-fdef0ed97e03/9781444715477.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a9/36/5b/a9365b0d-f472-0e73-6460-fdef0ed97e03/9781444715477.jpg/100x100bb.jpg",
       "artistIds": [
         345201562
       ],
-      "genres": [
-        "Fiction & Literature",
-        "Books",
-        "Romance",
-        "Contemporary Romance",
-        "Holiday Romance",
-        "Literary Fiction",
-        "Romantic Comedies",
-        "Family Fiction & Literature",
-        "Wholesome Romance"
-      ],
       "artistId": 345201562,
       "artistName": "David Nicholls",
+      "price": 0.99,
+      "releaseDate": "2024-04-23T07:00:00Z",
       "trackId": 6461166700,
       "trackName": "You Are Here",
-      "releaseDate": "2024-04-23T07:00:00Z",
       "genreIds": [
         "9031",
         "38",
@@ -40,8 +26,22 @@
       "kind": "ebook",
       "currency": "GBP",
       "description": "<b>THE INSTANTLY ICONIC LOVE STORY</b><br /><br />Soon to be a BBC series starring Claire Foy and Matthew Macfadyen<br /><br />'A triumph, a real gift of a novel'<br /><i><b>Sunday Times</b></i><br /><br />'Pure pleasure'<br /><b><i>Guardian</i></b><br />'It makes you want to tell someone - anyone - that you love or care about them'<br /><b><i>Independent</i></b><br /><br /><b>Sometimes you need to get lost to find your way...</b><br /><br /><b>Marnie is stuck. </b><br />Stuck working alone in her London flat, stuck battling the long afternoons and a life that often feels like it's passing her by.<br /><br /><b>Michael is coming undone. </b><br />Reeling from his wife's departure, increasingly reclusive, taking himself on long, solitary walks across the moors and fells. <br /><br />When a persistent mutual friend and some very English weather conspire to bring them together, Marnie and Michael suddenly find themselves alone on the most epic of walks and on the precipice of a new friendship.<br /><br /><b>But can they survive the journey?</b><br /><br />'Romantic, funny and hopeful'<br /><b>Dolly Alderton</b><br /><br />'Such a lovely book!'<br /><b>Nigella Lawson</b><br /><br />'You become so invested in the outcome of this romance that it makes the whole world shimmer with a kind of secret possibility'<br /><b><i>Observer</i></b><br /><br />'The irresistible feel of a classic romance'<br /><b><i>Mail on Sunday</i></b><br /><br /><b>One of the 18 best novels of the year for the </b><i><b>Sunday Times</b></i><br /><br /><b>A book of the year pick in the <i>Guardian</i>, <i>Observer</i>, <i>Independent</i>, <i>Mail on Sunday</i>,<i> GQ, Good Housekeeping</i>, NetGalley and <i>Red</i></b><br /><br /><b>Winner of the Books Are My Bag Readers Award for Fiction 2024</b><br /><b>Shortlisted for the Bollinger Everyman Wodehouse Prize for comic fiction 2024</b><br /><b>Shortlisted for the Edward Stanford Travel Writing Award 2025</b><br /><b>Shortlisted for Best Fiction Book at the British Book Awards 2025</b><br /><br /><b>ONE OF BRITAIN'S MOST ACCLAIMED WRITERS</b><br /><br /> 'One of the most astute chroniclers of England as it is now'<br /> <b><i>FINANCIAL TIMES</i></b><br /><br />'An uncanny ability to make us laugh out loud, but also care passionately about his characters'<br /> <b><i>DAILY TELEGRAPH</i></b><br /><br /> 'No one else writes novels that are both relatable and revelatory in the way he does'<br /> <b><i>EVENING STANDARD</i></b>",
+      "trackCensoredName": "You Are Here",
+      "artistViewUrl": "https://books.apple.com/gb/artist/david-nicholls/345201562?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/you-are-here/id6461166700?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a9/36/5b/a9365b0d-f472-0e73-6460-fdef0ed97e03/9781444715477.jpg/60x60bb.jpg",
+      "genres": [
+        "Fiction & Literature",
+        "Books",
+        "Romance",
+        "Contemporary Romance",
+        "Holiday Romance",
+        "Literary Fiction",
+        "Romantic Comedies",
+        "Family Fiction & Literature",
+        "Wholesome Romance"
+      ],
       "formattedPrice": "£0.99",
-      "price": 0.99,
       "averageUserRating": 4.5,
       "userRatingCount": 417,
       "country": "GBR"

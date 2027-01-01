@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£5.49",
+      "artistIds": [
+        1821176430
+      ],
+      "trackCensoredName": "The Good the Bad and the Healthy: Recipes for Real Life",
+      "artistViewUrl": "https://books.apple.com/gb/artist/sunna-van-kampen/1821176430?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/the-good-the-bad-and-the-healthy-recipes-for-real-life/id6806738338?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a2/f7/13/a2f7138d-8934-f6c5-fd1a-f252ddc4f41a/9781918658187.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a2/f7/13/a2f7138d-8934-f6c5-fd1a-f252ddc4f41a/9781918658187.jpg/100x100bb.jpg",
+      "artistId": 1821176430,
+      "artistName": "Sunna van Kampen",
+      "genres": [
+        "Food & Drink",
+        "Books",
+        "Special Diet Cookbooks"
+      ],
+      "price": 5.49,
+      "trackId": 6806738338,
+      "trackName": "The Good the Bad and the Healthy: Recipes for Real Life",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "A new recipe book from the author of the instant Sunday Times bestseller, The Good, the Bad and the Healthy <br /><br />I'll let you into a secret: healthy eating doesn't have to be complicated and expensive; cooking everything from scratch and avoiding anything processed. That's all fine, but for most of us, health lies somewhere between \"the good\" and \"the bad\".<br /><br />As I know well, real life means late nights, empty cupboards, hungry children and twenty minutes to get dinner on the table. And that's exactly why I've written this book. <br /><br />It's full of simple, affordable recipes, clever kitchen shortcuts and surprisingly healthy swaps. My aim is set you up with fast, vibrant, tasty meals you'll make again and again.<br /><br />And if I've done my job right, it'll be the last cookbook you ever need to buy.",
+      "genreIds": [
+        "9028",
+        "38",
+        "10028"
+      ],
+      "country": "GBR"
+    }
+  ]
+}

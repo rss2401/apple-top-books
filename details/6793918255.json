@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        271415883
+      ],
+      "formattedPrice": "19,99 €",
+      "artistId": 271415883,
+      "artistName": "Camilla Läckberg",
+      "trackName": "Friedhofsmädchen",
+      "trackId": 6793918255,
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Der Nummer 1-Bestseller aus Schweden: Erica Falck ermittelt in einem dramatischen Fall um eine verschwundene Jugendliche.</b><br /><br />Als auf dem Friedhof von Fjällbacka unter einem Sarg die Leiche einer zweiten Frau entdeckt wird, nimmt Kommissar Patrik Hedström einen ungelösten Vermisstenfall wieder auf. Der Ring an der Hand der Toten bestätigt: Es ist Sofie Rudberg, die nach einer Party nie nach Hause kam.<br />Erica Falck und Patrik Hedström auf der Suche nach der WahrheitAtmosphärischer <b>Schwedenkrimi mit psychologischer Spannung</b><b>Band 12</b> der erfolgreichen <b>Falck-Hedström-Krimireihe</b>Der<b> Nummer-1-Bestseller aus Schweden von Camilla Läckberg</b><br />Eigentlich soll nur das Grab eines gewalttätigen Mannes geöffnet werden. Eine alte Frau hat gestanden, ihn vor vielen Jahren vergiftet zu haben. Doch der Fund unter dem Sarg stellt die Polizei vor ein viel größeres Rätsel.<br /><br />Patrik Hedström beginnt, die Ereignisse von damals zu rekonstruieren. Seine Frau Erica Falck, Schriftstellerin und selbst in Fjällbacka aufgewachsen, spricht mit ihren früheren Schulfreundinnen. Sofies Clique war älter als sie, unangepasst und damals besonders angesehen. Doch hinter der Fassade aus Coolness und Zusammenhalt verbargen sich Geheimnisse, die bis in die Gegenwart reichen.<br /><br />Für alle, die skandinavische Krimis, Cold Cases und atmosphärische Ermittlungen mit überraschenden Wendungen lieben.",
+      "trackCensoredName": "Friedhofsmädchen",
+      "artistViewUrl": "https://books.apple.com/de/artist/camilla-l%C3%A4ckberg/271415883?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/friedhofsm%C3%A4dchen/id6793918255?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/8f/63/568f63bd-31a6-6fe0-3d22-2eca98ec1e3d/9783843739191.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/8f/63/568f63bd-31a6-6fe0-3d22-2eca98ec1e3d/9783843739191.jpg/100x100bb.jpg",
+      "price": 19.99,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

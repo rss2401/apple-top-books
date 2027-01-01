@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        445956337
+      ],
+      "price": 0,
+      "genres": [
+        "Romance",
+        "Books",
+        "Romantic Comedies"
+      ],
+      "artistId": 445956337,
+      "artistName": "Tawna Fenske",
+      "releaseDate": "2016-03-22T07:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "11042"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "<b>Reese Clark has one goal—save her family’s Oregon vineyard.</b><br />\nStep one: build a new tasting room . . . uh, yesterday.<br />\nStep two: dodge PR disasters while wrangling her eccentric family.<br />\nToo bad her contractor turns out to be Clay Henderson.<br />\nHer ex’s best friend. The most forbidden guy in her orbit.<br />\nThe old Clay was a wild blend of bad decisions and bar fights.<br />\nBut new Clay is sober, serious, and sexier than a cellar-aged cabernet.<br />\nToo bad he’s still off-limits.<br />\nAnd Reese has her hands full already.<br />\nBetween her pot-growing grandpa, her parents behaving like smitten teens,&#xa0;<br />\nand an alpaca with a groin-butting vendetta,<br />\nReese needs more drama like she needs bonus holes in her wine barrels.<br />\nBut Clay’s steady presence—paired with a bad-boy-gone-good vibe—&#xa0;<br />\nhas Reese spiraling faster than a busted corkscrew.<br />\nOne taste proves forbidden fruit only gets better with age.<br />\nBut the past—just like love—can’t stay bottled up forever.<br />\nAnd everything Clay and Reese have built could come crashing down around them.<br />\n<b><i>One-click this hilarious and heartfelt small-town romance featuring forbidden love, chaotic family vibes, and a slow-burn second chance worth savoring.</i></b>",
+      "trackCensoredName": "Let It Breathe",
+      "artistViewUrl": "https://books.apple.com/us/artist/tawna-fenske/445956337?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/let-it-breathe/id6748327373?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/99/7a/9f997a74-76c4-df9f-6e23-38810f2c8c18/Let-It-Breathe-Apple.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/99/7a/9f997a74-76c4-df9f-6e23-38810f2c8c18/Let-It-Breathe-Apple.jpg/100x100bb.jpg",
+      "trackName": "Let It Breathe",
+      "trackId": 6748327373,
+      "averageUserRating": 4.5,
+      "userRatingCount": 129,
+      "country": "USA"
+    }
+  ]
+}

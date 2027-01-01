@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "Madelaine avant l'aube - Prix Goncourt des lycéens 2024",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sandrine-collette/589194241?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/madelaine-avant-laube-prix-goncourt-des-lyc%C3%A9ens-2024/id6526462564?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/70/e3/2e70e3c7-d949-9be4-2cb0-354ad72cb29d/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/70/e3/2e70e3c7-d949-9be4-2cb0-354ad72cb29d/cover.jpg/100x100bb.jpg",
+      "genres": [
+        "Fiction et littérature",
+        "Livres",
+        "Romans et littérature"
+      ],
+      "artistId": 589194241,
+      "artistName": "Sandrine Collette",
+      "price": 3.99,
+      "releaseDate": "2024-08-21T07:00:00Z",
+      "artistIds": [
+        589194241
+      ],
+      "trackId": 6526462564,
+      "trackName": "Madelaine avant l'aube - Prix Goncourt des lycéens 2024",
+      "genreIds": [
+        "10049",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Prix Goncourt des lycéens 2024</b> <br /><br />C’est un endroit à l’abri du temps. Ce minuscule hameau, qu’on appelle Les Montées, est un pays à lui seul pour les jumelles Ambre et Aelis, et la vieille Rose.<br />Ici, l’existence n’a jamais été douce. Les familles travaillent une terre avare qui appartient à d’autres, endurent en serrant les dents l’injustice. Mais c’est ainsi depuis toujours.<br />Jusqu’au jour où surgit Madelaine. Une fillette affamée et sauvage, sortie des forêts. Adoptée par Les Montées, Madelaine les ravit, passionnée, courageuse, si vivante. Pourtant, il reste dans ses yeux cette petite flamme pas tout à fait droite. Une petite flamme qui fera un jour brûler le monde.<br /><br />Avec <i>Madelaine avant l’aube</i>, Sandrine Collette questionne l’ordre des choses, sonde l’instinct de révolte, et nous offre, servie par une écriture éblouissante, une ode aux liens familiaux.<br /><br />Sandrine Collette est notamment l’auteure de <i>Et toujours les Forêts</i>, Grand prix RTL Lire, prix du Livre France Bleu – PAGE des libraires, prix de La Closerie des Lilas ainsi que de <i>On était des loups</i>, prix Renaudot des Lycéens, prix Giono, et en cours d'adaptation audiovisuelle.",
+      "formattedPrice": "3,99 €",
+      "averageUserRating": 4,
+      "userRatingCount": 105,
+      "country": "FRA"
+    }
+  ]
+}

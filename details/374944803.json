@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        41828779
+      ],
+      "formattedPrice": "6,99 €",
+      "artistId": 41828779,
+      "releaseDate": "2009-03-17T07:00:00Z",
+      "artistName": "Ken Follett",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031"
+      ],
+      "trackId": 374944803,
+      "trackName": "Die Tore der Welt",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "England im Jahre 1327. Vier junge Menschen versuchen in England ihr Glück zu machen: der rebellische Merthin, ein Nachfahre des großen Baumeisters Jack. Sein Bruder Ralph, der in den Ritterstand aufstrebt. Das Mädchen Caris, das sich nach Freiheit sehnt. Und Gwenda, die Tochter eines Taglöhners, die nur der Liebe folgen will.<br/>\n<br/>\nUnd da ist noch Godwyn, ein aufstrebender Mönch, der nur ein Ziel vor Augen hat. Er will Prior der Abtei von Kingsbridge werden. Um jeden Preis.<br/>\n<br/>\nDie lang ersehnte Fortsetzung des Weltbestsellers Die Säulen der Erde<br/>\n<br/>\nAuch als Hörbuch bei Lübbe Audio",
+      "trackCensoredName": "Die Tore der Welt",
+      "artistViewUrl": "https://books.apple.com/de/artist/ken-follett/41828779?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/die-tore-der-welt/id374944803?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/8e/a5/c08ea543-c7e3-1a81-852f-817890edcbdb/9783838701134.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/8e/a5/c08ea543-c7e3-1a81-852f-817890edcbdb/9783838701134.jpg/100x100bb.jpg",
+      "genres": [
+        "Historische Romane",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "price": 6.99,
+      "averageUserRating": 4,
+      "userRatingCount": 448,
+      "country": "DEU"
+    }
+  ]
+}

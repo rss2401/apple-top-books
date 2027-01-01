@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "£0.99",
+      "artistIds": [
+        203150427
+      ],
+      "trackCensoredName": "Hamnet",
+      "artistViewUrl": "https://books.apple.com/gb/artist/maggie-ofarrell/203150427?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/hamnet/id1468629191?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/73/c6/c073c644-1a3a-f20e-884f-347d229d3b64/9781472223814.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/73/c6/c073c644-1a3a-f20e-884f-347d229d3b64/9781472223814.jpg/100x100bb.jpg",
+      "artistId": 203150427,
+      "artistName": "Maggie O'Farrell",
+      "genres": [
+        "Historical Fiction",
+        "Books",
+        "Fiction & Literature",
+        "Family Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "price": 0.99,
+      "trackId": 1468629191,
+      "trackName": "Hamnet",
+      "releaseDate": "2020-03-31T07:00:00Z",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "<b>The no. 1 bestseller that inspired the major film starring Jessie Buckley and Paul Mescal</b><br /><br />✨<b>WINNER: BEST ACTRESS AT THE ACADEMY AWARDS</b>✨  <br />✨<b>WINNER: BEST PICTURE (DRAMA) AND BEST ACTRESS AT THE GOLDEN GLOBES</b>✨<br />✨<b>WINNER: OUTSTANDING BRITISH FILM AND BEST ACTRESS AT THE BAFTAS</b>✨   <br /><br /><b>'A</b><b> thing of shimmering wonder' David Mitchell</b><br /><br /><b>A LOVE THAT DRAWS THEM TOGETHER. A LOSS THAT THREATENS TO TEAR THEM APART.</b><br /><b>The untold love story that inspired Shakespeare's greatest masterpiece.</b><br /><br />On a summer's day in 1596, a young girl in Stratford-upon-Avon takes to her bed with a sudden fever. Her twin brother, Hamnet, searches everywhere for help. Why is nobody at home?<br /><br /> Their mother, Agnes, is over a mile away, in the garden where she grows medicinal herbs. Their father is working in London.<br /><br /> Neither parent knows that Hamnet will not survive the week.<br /><br /><i>Hamnet </i>tells the powerful story of Agnes and Will, and of the son whose life has been all but forgotten, but who inspired one of the greatest plays ever written. <br /><br />🌟<b>Fall in love with HAMNET this year </b>🌟<br /><br />'HAMNET is a feast for the senses'<br /><br />'One of my favourite books of the year. Simply gorgeous' <br /><br />'Words fail me... this story had me feeling everything'<br /><br />'I read and reread passages throughout this exceptional novel'",
+      "genreIds": [
+        "10047",
+        "38",
+        "9031",
+        "11050",
+        "10049"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 624,
+      "country": "GBR"
+    }
+  ]
+}

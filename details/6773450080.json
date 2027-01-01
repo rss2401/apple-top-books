@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1701832360
+      ],
+      "formattedPrice": "7,99 €",
+      "trackCensoredName": "Les Péchés du Serpent",
+      "artistViewUrl": "https://books.apple.com/fr/artist/vero-heath/1701832360?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/les-p%C3%A9ch%C3%A9s-du-serpent/id6773450080?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/32/25/e7322599-b898-4cef-e12e-aa475c66d7d5/0004280407.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/32/25/e7322599-b898-4cef-e12e-aa475c66d7d5/0004280407.jpg/100x100bb.jpg",
+      "artistId": 1701832360,
+      "artistName": "Vero Heath",
+      "genres": [
+        "Romance",
+        "Livres",
+        "Thriller romantique",
+        "Romance contemporaine"
+      ],
+      "price": 7.99,
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "genreIds": [
+        "9003",
+        "38",
+        "10061",
+        "10057"
+      ],
+      "trackId": 6773450080,
+      "trackName": "Les Péchés du Serpent",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Severu Serpico est l'homme que j'aime en secret depuis des années.<br /><br />C'est le chef impitoyable de l'un des clans de la Camorra les plus dangereux du Canada.<br /><br />Et aussi… il est mort.<br /><br />Personne n'a jamais su mes sentiments pour lui. Pas même Severu lui-même. En silence, je porte le deuil de sa disparition. Une blessure qui suppure sans un bruit.<br /><br />Jusqu'au jour où ma famille essaie de me marier à un autre. Prise de panique, j'invente le seul mensonge assez énorme pour me sauver :<br /><br />J'annonce à tout le monde que je suis fiancée au défunt Severu Serpico. En étant pratiquement veuve, je ne risque pas d'épouser un autre homme de sitôt.<br /><br />De toute façon, Severu ne reviendra pas d'entre les morts pour dévoiler mon subterfuge.<br /><br />Jusqu'à ce qu'il réapparaisse tout à coup, à Toronto.<br /><br />Ensanglanté. Fou de rage… et bien <i>vivant</i>.<br /><br /><i>Les Péchés du Serpent</i> est la première partie d'une duologie et le premier tome de la série <i>Créatures de la Camorra</i>. C'est une romance dark sur fond de mafia, sur le thème de la différence d'âge. L'intrigue se déroule selon la même chronologie et dans le même univers que les autres livres de Vero Heath.",
+      "country": "FRA"
+    }
+  ]
+}

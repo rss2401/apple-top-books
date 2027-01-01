@@ -1,0 +1,42 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackCensoredName": "こういうのがいい 1",
+      "formattedPrice": "¥100",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84-1/id1564879815?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/63/62/db/6362db4a-1ea1-08c1-a385-8afcb6eab030/08X10000000014395900.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/63/62/db/6362db4a-1ea1-08c1-a385-8afcb6eab030/08X10000000014395900.jpg/100x100bb.jpg",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E5%8F%8C%E9%BE%8D/292629498?uo=4",
+      "artistIds": [
+        292629498
+      ],
+      "artistId": 292629498,
+      "artistName": "双龍",
+      "genres": [
+        "青年",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "恋愛／ロマンス"
+      ],
+      "price": 100,
+      "genreIds": [
+        "11338",
+        "38",
+        "9026",
+        "10016",
+        "50000084"
+      ],
+      "trackId": 1564879815,
+      "trackName": "こういうのがいい 1",
+      "releaseDate": "2021-05-19T07:00:00Z",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "ノーモア彼女。グッバイ彼氏。束縛彼女にモラハラ彼氏、過去の恋人関係に辟易していた村田♂と友香♀は、オンラインゲームのオフ会で意気投合し、そのままラブホテルへ。一夜限りでもなく、付き合う訳でもなく、身体のみの関係でもない、ゆるくて気楽で、なおかつえっちぃ――自由な男女が織りなす大人の日常系、スタート。",
+      "averageUserRating": 4,
+      "userRatingCount": 570,
+      "country": "JPN"
+    }
+  ]
+}

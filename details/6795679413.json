@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        1283149755
+      ],
+      "formattedPrice": "5,99 €",
+      "artistId": 1283149755,
+      "artistName": "Emily Rudolf",
+      "trackName": "Can You Keep a Secret?",
+      "trackId": 6795679413,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "9032",
+        "38",
+        "9031"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>Sie dachten, dieses Geheimnis würde sie retten. Doch jetzt könnte es sie alles kosten. Auch ihr Leben.</b><br /><br />Wo ist Isabella? Als die junge Interior Designerin nicht zu einer Hausbegehung erscheint, ist ihre Freundin und Geschäftspartnerin Mona alarmiert. In der imposanten Villa des prominenten Ehepaars Herzog findet sie Hinweise, die einen furchtbaren Verdacht aufkeimen lassen. Fieberhaft beginnt Mona nach Isabella zu suchen. Kennt sie ihre beste Freundin wirklich so gut, wie sie dachte? Was hat das merkwürdige Verhalten von Nia und Raphael Herzog zu bedeuten? Welche Geheimnisse birgt das Anwesen? Mona ahnt nicht, dass längst ein Countdown läuft, den nur sie aufhalten kann.<br /><br /><b>Der&#xa0;neue&#xa0;Thriller&#xa0;von&#xa0;SPIEGEL-Bestseller-Autorin Emily Rudolf&#xa0;enthüllt ein brisantes Geheimnis nach dem anderen – trügerisch und psychologisch raffiniert.</b>",
+      "trackCensoredName": "Can You Keep a Secret?",
+      "artistViewUrl": "https://books.apple.com/de/artist/emily-rudolf/1283149755?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/can-you-keep-a-secret/id6795679413?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8d/37/3b/8d373bbd-439d-7180-97fc-f4bc07596251/1067435162.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8d/37/3b/8d373bbd-439d-7180-97fc-f4bc07596251/1067435162.jpg/100x100bb.jpg",
+      "price": 5.99,
+      "genres": [
+        "Krimis und Thriller",
+        "Bücher",
+        "Belletristik und Literatur"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

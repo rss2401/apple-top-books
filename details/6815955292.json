@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        610291307,
+        1727520017
+      ],
+      "genres": [
+        "ファンタジー",
+        "ブック",
+        "マンガ／グラフィックノベル",
+        "マンガ",
+        "グラフィックノベル"
+      ],
+      "artistId": 610291307,
+      "artistName": "柊平ハルモ & MUGEN FACTORY",
+      "price": 0,
+      "releaseDate": "2026-10-09T07:00:00Z",
+      "genreIds": [
+        "50000074",
+        "38",
+        "9026",
+        "10016",
+        "10015"
+      ],
+      "trackId": 6815955292,
+      "trackName": "執愛は聖女を二度殺す(3)",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "あなたに殺されるなら、この命、少しも惜しくないわーー。そして聖女エレナは愛する男に殺された。血飛沫の向こうにいる、無表情の男・ファリスを見つめ、どうか彼が最後に思い出す自分が彼と幸せな時を過ごした自分でありますように、そう願って微笑んだ。……はずだった。気がづけば「時」はファリスを出会う前に巻き戻っていた。同じ日同じ時間、神官が自分を聖女候補だと迎えにきた。この先にファリスとの未来がある。もう一度やり直せるのなら、今度こそ彼を破滅の運命から救いたい。そう誓い、運命に抗う決意をしたエレナはーー!?",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%9F%8A%E5%B9%B3%E3%83%8F%E3%83%AB%E3%83%A2-mugen-factory/610291307?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E5%9F%B7%E6%84%9B%E3%81%AF%E8%81%96%E5%A5%B3%E3%82%92%E4%BA%8C%E5%BA%A6%E6%AE%BA%E3%81%99-3/id6815955292?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c5/99/ef/c599ef72-127d-6474-455a-8cc107f072ab/21465_131710814_001_001_artwork_20260925125719.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c5/99/ef/c599ef72-127d-6474-455a-8cc107f072ab/21465_131710814_001_001_artwork_20260925125719.jpg/100x100bb.jpg",
+      "trackCensoredName": "執愛は聖女を二度殺す(3)",
+      "country": "JPN"
+    }
+  ]
+}

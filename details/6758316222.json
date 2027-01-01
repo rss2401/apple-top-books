@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        294387313
+      ],
+      "formattedPrice": "4,99 €",
+      "artistId": 294387313,
+      "artistName": "Anna Schneider",
+      "trackName": "Grenzfall – Die Wut in seinem Blick",
+      "trackId": 6758316222,
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "genreIds": [
+        "10055",
+        "38",
+        "9032",
+        "10052"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "<b>»Lassen Sie sich mit der Grenzfall-Serie auf die dunkle Seite der Alpen entführen. Allerfeinste Krimiunterhaltung!« Romy Fölck&#xa0;</b><br /><br /><b>Das Böse sprengt jede Grenze – der siebte Band der SPIEGEL-Bestseller-Serie um das deutsch-österreichische Ermittlerteam Alexa Jahn und Bernhard Krammer</b><br /><br />Alexa Jahn ist gerade bei ihrem Vater, Chefinspektor Bernhard Krammer, in Innsbruck zu Besuch, als dieser zu einem erschütternden Einsatz gerufen wird: Ein Mann ist mit einem Rettungswagen in die Fußgängerzone gerast. Mehrere Menschen starben, unzählige sind verletzt, einige schweben in Lebensgefahr. Und der Fahrer konnte fliehen.<br /><br />Es herrscht Chaos, die Stadt befindet sich im Ausnahmezustand. Alexa unterstützt Krammer und seine Kollegin Roza Szabo nach Kräften bei der Suche nach dem Täter, aber er scheint unauffindbar, niemand kennt sein Motiv. Ihre einzige Chance ist der Super-Recognizer Lorenz Bischof, der die Fähigkeit hat, ein Gesicht unter Hunderten wiederzuerkennen. Doch die Zeit arbeitet gegen sie, es wird vermutet, dass der Mann einen weiteren Anschlag plant …<br /><br />Jeder Band der SPIEGEL-Bestsellerserie behandelt einen eigenständigen und abgeschlossenen Fall, alle Bände können unabhängig voneinander gelesen werden.",
+      "trackCensoredName": "Grenzfall – Die Wut in seinem Blick",
+      "artistViewUrl": "https://books.apple.com/de/artist/anna-schneider/294387313?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/grenzfall-die-wut-in-seinem-blick/id6758316222?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/60/43/76/60437691-040c-905d-6429-08a62563d52b/1063009250.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/60/43/76/60437691-040c-905d-6429-08a62563d52b/1063009250.jpg/100x100bb.jpg",
+      "price": 4.99,
+      "genres": [
+        "Weibliche Spürnasen",
+        "Bücher",
+        "Krimis und Thriller",
+        "Polizeiromane"
+      ],
+      "country": "DEU"
+    }
+  ]
+}

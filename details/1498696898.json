@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "$2.99",
+      "trackCensoredName": "The Quiet American",
+      "artistViewUrl": "https://books.apple.com/us/artist/graham-greene/7032334?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/the-quiet-american/id1498696898?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/34/e2/dc/34e2dcc7-365f-7846-7016-e54ed5a8a3c2/Greene_Graham_-_Quiet_American_2.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/34/e2/dc/34e2dcc7-365f-7846-7016-e54ed5a8a3c2/Greene_Graham_-_Quiet_American_2.jpg/100x100bb.jpg",
+      "artistIds": [
+        7032334
+      ],
+      "artistId": 7032334,
+      "artistName": "Graham Greene",
+      "genres": [
+        "Classics",
+        "Books",
+        "Fiction & Literature",
+        "Literary Fiction"
+      ],
+      "price": 2.99,
+      "trackId": 1498696898,
+      "trackName": "The Quiet American",
+      "genreIds": [
+        "10042",
+        "38",
+        "9031",
+        "10049"
+      ],
+      "releaseDate": "2015-02-11T08:00:00Z",
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Graham Greene's classic exploration of love, innocence, and morality in Vietnam<br /><br />\n\"I never knew a man who had better motives for all the trouble he caused,\" Graham Greene's narrator Fowler remarks of Alden Pyle, the eponymous \"Quiet American\" of what is perhaps the most controversial novel of his career. Pyle is the brash young idealist sent out by Washington on a mysterious mission to Saigon, where the French Army struggles against the Vietminh guerrillas. As young Pyle's well-intentioned policies blunder into bloodshed, Fowler, a seasoned and cynical British reporter, finds it impossible to stand safely aside as an observer. But Fowler's motives for intervening are suspect, both to the police and himself, for Pyle has stolen Fowler's beautiful Vietnamese mistress.<br /><br />\nFirst published in 1956 and twice adapted to film, The Quiet American remains a terrifiying and prescient portrait of innocence at large.",
+      "averageUserRating": 4,
+      "userRatingCount": 138,
+      "country": "USA"
+    }
+  ]
+}

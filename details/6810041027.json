@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        74199428
+      ],
+      "formattedPrice": "15,99 €",
+      "trackCensoredName": "Brumes sur Venise",
+      "artistViewUrl": "https://books.apple.com/fr/artist/john-banville/74199428?uo=4",
+      "trackViewUrl": "https://books.apple.com/fr/book/brumes-sur-venise/id6810041027?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/af/15/cd/af15cdcb-f849-00b9-03cf-fbc46a5745ab/9782221277027.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/af/15/cd/af15cdcb-f849-00b9-03cf-fbc46a5745ab/9782221277027.jpg/100x100bb.jpg",
+      "genres": [
+        "Romans et littérature",
+        "Livres"
+      ],
+      "artistId": 74199428,
+      "artistName": "John Banville",
+      "price": 15.99,
+      "genreIds": [
+        "9031",
+        "38"
+      ],
+      "releaseDate": "2026-10-22T07:00:00Z",
+      "trackId": 6810041027,
+      "trackName": "Brumes sur Venise",
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "Dans les brumes de la cité des Doges, pris dans un jeu de dupes, un piège se referme inexorablement sur Evelyn Dolman. Un tour de force littéraire. Du grand John Banville.<br /><br />1899. À l'aube du nouveau siècle, Evelyn Dolman, écrivain anglais de bas étage, épouse Laura Rensselaer, fille d'un magnat américain du pétrole. Evelyn espère que Laura et lui hériteront d'une fortune considérable et mèneront une vie confortable. Mais ses espoirs sont anéantis lorsque, à la suite d'une mystérieuse brouille entre Laura et son père, juste avant la mort du patriarche, la jeune femme est déshéritée.<br />Les jeunes mariés malheureux se rendent à Venise pour célébrer le Nouvel An au Palazzo Dioscuri, la demeure ancestrale du charmant mais perfide comte Barbarigo. Dès leur installation dans le palais, une série d'événements étranges se produit. Les nerfs déjà à vif d'Evelyn sont sur le point de lâcher. Est-ce dû au brouillard qui recouvre la Sérénissime ? Est-il l'objet d'une manigance qu'il ne comprend pas encore ? ou est-il tout simplement en train de perdre la raison ?<br />Dans ce roman réjouissant, John Banville plonge le lecteur dans une perplexité grandissante, au cœur d'une Venise pleine de mystères, d'arnaqueurs, de passions charnelles et d'entourloupes, avec une intensité cinématographique. Un habile pastiche de la littérature de la fin du XIXe truffé de scènes burlesques.",
+      "country": "FRA"
+    }
+  ]
+}

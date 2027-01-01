@@ -2,16 +2,15 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "無料",
       "artistIds": [
         1688671257,
         1024425897
       ],
-      "trackCensoredName": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 1",
-      "artistViewUrl": "https://books.apple.com/jp/artist/%E9%A6%99%E6%9C%88%E3%81%82%E3%81%93-%E3%82%82%E3%82%8A/1688671257?uo=4",
       "trackViewUrl": "https://books.apple.com/jp/book/10%E5%9B%9E%E5%A9%9A%E7%B4%84%E7%A0%B4%E6%A3%84%E3%81%95%E3%82%8C%E3%81%9F%E7%A7%81%E3%81%8C%E5%86%B7%E5%BE%B9%E5%85%AC%E7%88%B5%E6%A7%98%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AA%E3%82%93%E3%81%A6%E7%BD%A0%E3%81%A7%E3%81%99%E3%81%8B-1/id6742433986?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5f/d8/c5/5fd8c5b8-3aab-1bcb-6f25-7f5bff97adde/20427_128199580_001_001_artwork_20250225122355.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5f/d8/c5/5fd8c5b8-3aab-1bcb-6f25-7f5bff97adde/20427_128199580_001_001_artwork_20250225122355.jpg/100x100bb.jpg",
+      "trackCensoredName": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 1",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E9%A6%99%E6%9C%88%E3%81%82%E3%81%93-%E3%82%82%E3%82%8A/1688671257?uo=4",
       "artistId": 1688671257,
       "artistName": "香月あこ & もり",
       "genres": [
@@ -23,6 +22,8 @@
       ],
       "price": 0,
       "releaseDate": "2025-02-27T08:00:00Z",
+      "trackId": 6742433986,
+      "trackName": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 1",
       "genreIds": [
         "10015",
         "38",
@@ -30,11 +31,12 @@
         "10016",
         "50000072"
       ],
-      "trackId": 6742433986,
-      "trackName": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 1",
       "kind": "ebook",
       "currency": "JPY",
       "description": "おかしい……。なぜみんな逃げ出すの?<br/>\n<br/>\n伯爵子息に婚約破棄をされてから、<br/>\n10回連続で婚約破棄をされている伯爵令嬢シャルロット。<br/>\n<br/>\n悔しい気持ちを堪えて出席した元婚約者の結婚式で、<br/>\n隣国の宰相で冷徹相と噂されるレオンハルトにプロポーズされて――!?<br/>\n<br/>\n婚活連敗中のお転婆令嬢と無慈悲で非情(?)な公爵様のとんでもラブコメディ!<br/>\n<br/>\nWEBコミック誌「コミックライドアイビーvol.16～vol.20、vol.22」<br/>\n同単話版1～5話、番外編を収録。",
+      "formattedPrice": "無料",
+      "averageUserRating": 4,
+      "userRatingCount": 5,
       "country": "JPN"
     }
   ]

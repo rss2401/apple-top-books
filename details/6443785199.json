@@ -1,0 +1,50 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "artistIds": [
+        2035795
+      ],
+      "formattedPrice": "Gratis",
+      "artistId": 2035795,
+      "artistName": "Agatha Christie",
+      "trackName": "Dumb Witness",
+      "trackId": 6443785199,
+      "releaseDate": "2023-08-10T07:00:00Z",
+      "genreIds": [
+        "11259",
+        "38",
+        "9032",
+        "9031",
+        "10042",
+        "11165",
+        "11177",
+        "11180",
+        "11191"
+      ],
+      "kind": "ebook",
+      "currency": "EUR",
+      "description": "An elderly spinster has been poisoned in her country home. Everyone blamed Emily’s accident on a rubber ball left on the stairs by her frisky terrier. But the more she thought about her fall, the more convinced she became that one of her relatives was trying to kill her. On April 17th she wrote her suspicions in a letter to Hercule Poirot. Mysteriously he didn’t receive the letter until June 28th… by which time Emily was already dead.",
+      "trackCensoredName": "Dumb Witness",
+      "artistViewUrl": "https://books.apple.com/de/artist/agatha-christie/2035795?uo=4",
+      "trackViewUrl": "https://books.apple.com/de/book/dumb-witness/id6443785199?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/bb/65/a1/bb65a1ee-85ca-7fb4-cd23-1a5368bc0ced/Hum-Books-Cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/bb/65/a1/bb65a1ee-85ca-7fb4-cd23-1a5368bc0ced/Hum-Books-Cover.jpg/100x100bb.jpg",
+      "price": 0,
+      "genres": [
+        "Cosy Crime",
+        "Bücher",
+        "Krimis und Thriller",
+        "Belletristik und Literatur",
+        "Klassiker",
+        "Jugend",
+        "Belletristik für Jugendliche",
+        "Klassiker für Jugendliche",
+        "Krimis für Jugendliche"
+      ],
+      "averageUserRating": 4.5,
+      "userRatingCount": 17,
+      "country": "DEU"
+    }
+  ]
+}

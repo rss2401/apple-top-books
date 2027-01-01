@@ -2,15 +2,10 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "£0.99",
       "artistIds": [
         380128356
       ],
-      "trackCensoredName": "Body Check",
-      "artistViewUrl": "https://books.apple.com/gb/artist/elle-kennedy/380128356?uo=4",
-      "trackViewUrl": "https://books.apple.com/gb/book/body-check/id6477695887?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/c3/20/03c3201a-df5d-8d1a-3e3f-cbf7c709923b/9780008939854.jpg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/c3/20/03c3201a-df5d-8d1a-3e3f-cbf7c709923b/9780008939854.jpg/100x100bb.jpg",
+      "formattedPrice": "£0.99",
       "artistId": 380128356,
       "artistName": "Elle Kennedy",
       "genres": [
@@ -20,10 +15,13 @@
         "New Adult Romance",
         "Fiction & Literature",
         "Military Romance",
+        "Erotic Romance",
         "Romantic Comedies",
-        "Erotica",
-        "Erotic Romance"
+        "Erotica"
       ],
+      "price": 0.99,
+      "trackName": "Body Check",
+      "trackId": 6477695887,
       "genreIds": [
         "9003",
         "38",
@@ -31,19 +29,21 @@
         "11040",
         "9031",
         "11233",
+        "10056",
         "11042",
-        "10043",
-        "10056"
+        "10043"
       ],
       "kind": "ebook",
       "currency": "GBP",
       "description": "🏒A bad boy hockey player is exactly what she never wanted …🏒<br /><br />The original story from the QUEEN of hockey romance – now with new and expanded scenes – Elle Kennedy, author of BookTok sensation Off-Campus, now a major TV series!<br /><br />***<br /><br />After a childhood spent being dragged around the country by her hockey coach father, Hayden Houston intends to take some time to figure out her future. Whether that future will include her currently off-again boyfriend remains to be seen. What it certainly won’t include is the for-one-night-only guy she just met at a bar.<br /><br />It seems hockey star Brody Croft did not get the memo about being temporary. Big, bold and driven, he’s dedicated in everything he does. Up till now, that’s been his team – the one owned by Hayden’s dad. But his night with Hayden has sparked something he didn’t expect. The two of them are good together. Really good. There’s a connection he’s never experienced before, one he knows they’d be wrong to ignore. Even with a game-fixing scandal testing both their loyalties – to teammates, to friends … to family.<br /><br />Part of Hayden wants to turn tail and run. A complicated relationship with a bad boy hockey player is exactly what she never wanted. But when it comes to Brody, Hayden is realizing that people can be so much more than what they seem …<br /><br />Readers are OBSESSED with Body Check:<br /><br />'Warning … you'll fall in love with Brody' ★★★★★<br /><br />'Perfect for the hockey romance lover inside you' ★★★★★<br /><br />'Elle Kennedy’s steamy writing keeps me coming back for more' ★★★★★<br /><br />'Elle Kennedy writes the best hockey romances I have ever read' ★★★★★<br /><br />'Excellent characters, great plot … and steamy scenes' ★★★★★<br /><br />'Loved every second' ★★★★★<br /><br />Perfect for fans of:<br /><br />💞Good girl x Bad boy<br /><br />💞Boy obsessed<br /><br />💞Dual POV<br /><br />💞He falls first<br /><br />Reviews<br /><br />Praise for Elle Kennedy<br /><br />‘Utterly adorable, completely charming, and sexy as hell’ MEGHAN QUINN<br /><br />‘A sexy, fun, delicious read, don’t miss it! JILL SHALVIS<br /><br />‘Elle Kennedy’s ability to build a college town universe that is delicious, complicated and drama-filled, is unparalleled’  LJ SHEN<br /><br />‘Peak Elle Kennedy writing – magnetic banter, intoxicating chemistry, and plenty of spice’ K.A. TUCKER<br /><br />‘Everything you could ask for in a New Adult. Sexy, sweet, and emotionally satisfying. I loved this book and did not want it to end’ KRISTEN CALLIHAN<br /><br />About the author<br /><br />A New York Times, USA Today, and Wall Street Journal bestselling author, Elle Kennedy grew up in the suburbs of Toronto, Ontario, and holds a BA in English from York University. From an early age, she knew she wanted to be a writer and actively began pursuing that dream when she was a teenager. She loves strong heroines and sexy alpha heroes, and just enough heat and danger to keep things interesting!<br /><br />Elle loves to hear from her readers. Visit her website www.ellekennedy.com or sign up for her newsletter to receive updates about upcoming books and exclusive excerpts.",
+      "trackCensoredName": "Body Check",
+      "artistViewUrl": "https://books.apple.com/gb/artist/elle-kennedy/380128356?uo=4",
+      "trackViewUrl": "https://books.apple.com/gb/book/body-check/id6477695887?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/c3/20/03c3201a-df5d-8d1a-3e3f-cbf7c709923b/9780008939854.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/c3/20/03c3201a-df5d-8d1a-3e3f-cbf7c709923b/9780008939854.jpg/100x100bb.jpg",
       "releaseDate": "2024-05-23T07:00:00Z",
-      "trackId": 6477695887,
-      "trackName": "Body Check",
-      "price": 0.99,
       "averageUserRating": 4,
-      "userRatingCount": 68,
+      "userRatingCount": 71,
       "country": "GBR"
     }
   ]

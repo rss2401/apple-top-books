@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "formattedPrice": "無料",
+      "artistIds": [
+        1493759983,
+        816907715,
+        688275694
+      ],
+      "genres": [
+        "マンガ／グラフィックノベル",
+        "ブック",
+        "マンガ"
+      ],
+      "artistId": 1493759983,
+      "artistName": "森下りんご, みわべさくら & 森みさき",
+      "price": 0,
+      "releaseDate": "2022-11-11T08:00:00Z",
+      "genreIds": [
+        "9026",
+        "38",
+        "10016"
+      ],
+      "trackId": 6444249740,
+      "trackName": "転生前は男だったので逆ハーレムはお断りしております 完璧淑女への道 1",
+      "kind": "ebook",
+      "currency": "JPY",
+      "description": "目が覚めたら25歳男子⇒6歳女子<br />\n二度目の人生は可愛いご令嬢として輝きますわ<br /><br />\n海難事故で海に投げ出され、25年の生涯を閉じた平凡な会社員、中村祐。<br />\nところが、目を開けると、6歳の男爵令嬢ソフィー・リニエールの姿になっていた。<br />\nあまりもの変化に戸惑ったのも束の間、異世界で淑女として生きていくことを決意する祐改めソフィー。<br />\n25歳男子の魂を持つ、可愛くて有能、時に残念な6歳女子の奮闘が始まる…!!",
+      "artistViewUrl": "https://books.apple.com/jp/artist/%E6%A3%AE%E4%B8%8B%E3%82%8A%E3%82%93%E3%81%94-%E3%81%BF%E3%82%8F%E3%81%B9%E3%81%95%E3%81%8F%E3%82%89-%E6%A3%AE%E3%81%BF%E3%81%95%E3%81%8D/1493759983?uo=4",
+      "trackViewUrl": "https://books.apple.com/jp/book/%E8%BB%A2%E7%94%9F%E5%89%8D%E3%81%AF%E7%94%B7%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E9%80%86%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%A0%E3%81%AF%E3%81%8A%E6%96%AD%E3%82%8A%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E5%AE%8C%E7%92%A7%E6%B7%91%E5%A5%B3%E3%81%B8%E3%81%AE%E9%81%93-1/id6444249740?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/bf/9c/e7/bf9ce795-0aa3-1c6e-38b3-886352e8719a/JAMTVAP0000000000975.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/bf/9c/e7/bf9ce795-0aa3-1c6e-38b3-886352e8719a/JAMTVAP0000000000975.jpg/100x100bb.jpg",
+      "trackCensoredName": "転生前は男だったので逆ハーレムはお断りしております 完璧淑女への道 1",
+      "averageUserRating": 4.5,
+      "userRatingCount": 39,
+      "country": "JPN"
+    }
+  ]
+}

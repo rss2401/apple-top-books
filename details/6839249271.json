@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "formattedPrice": "Free",
+      "artistIds": [
+        1485825270
+      ],
+      "price": 0,
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Epic Fantasy"
+      ],
+      "artistId": 1485825270,
+      "artistName": "JC Anderson",
+      "releaseDate": "2026-11-24T08:00:00Z",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11002"
+      ],
+      "kind": "ebook",
+      "currency": "USD",
+      "description": "Ten years in the Wastes turned Cale Arcanus into a legend no one can name. Now he is back in civilization, hidden behind a glamour that makes him forgettable, with one reason to stay: his little sister at Arclight Academy. The nobles circling her are about to learn exactly what he is. An overpowered hero who hides it, until he can't.",
+      "trackCensoredName": "Ghost of the Wastes: Volume 1",
+      "artistViewUrl": "https://books.apple.com/us/artist/jc-anderson/1485825270?uo=4",
+      "trackViewUrl": "https://books.apple.com/us/book/ghost-of-the-wastes-volume-1/id6839249271?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/39/f7/1b/39f71bfa-a204-c65d-926f-194e788f1d82/0004523564.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/39/f7/1b/39f71bfa-a204-c65d-926f-194e788f1d82/0004523564.jpg/100x100bb.jpg",
+      "trackName": "Ghost of the Wastes: Volume 1",
+      "trackId": 6839249271,
+      "country": "USA"
+    },
+    {
+      "artistIds": [
+        1485825270
+      ],
+      "artistId": 1485825270,
+      "artistName": "JC Anderson",
+      "genres": [
+        "Fantasy",
+        "Books",
+        "Sci-Fi & Fantasy",
+        "Epic Fantasy"
+      ],
+      "price": 0,
+      "formattedPrice": "Free",
+      "genreIds": [
+        "10044",
+        "38",
+        "9020",
+        "11002"
+      ],
+      "trackId": 6839249271,
+      "trackName": "Ghost of the Wastes: Volume 1",
+      "kind": "ebook",
+      "currency": "GBP",
+      "description": "Ten years in the Wastes turned Cale Arcanus into a legend no one can name. Now he is back in civilization, hidden behind a glamour that makes him forgettable, with one reason to stay: his little sister at Arclight Academy. The nobles circling her are about to learn exactly what he is. An overpowered hero who hides it, until he can't.",
+      "artistViewUrl": "https://books.apple.com/gb/artist/jc-anderson/1485825270?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/39/f7/1b/39f71bfa-a204-c65d-926f-194e788f1d82/0004523564.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/39/f7/1b/39f71bfa-a204-c65d-926f-194e788f1d82/0004523564.jpg/100x100bb.jpg",
+      "trackCensoredName": "Ghost of the Wastes: Volume 1",
+      "trackViewUrl": "https://books.apple.com/gb/book/ghost-of-the-wastes-volume-1/id6839249271?uo=4",
+      "releaseDate": "2026-11-24T08:00:00Z",
+      "country": "GBR"
+    }
+  ]
+}
