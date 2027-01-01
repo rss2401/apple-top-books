@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 34,
+      "artistName": "Sophie Kinsella",
+      "id": "6503421361",
+      "name": "What Does it Feel Like?",
+      "releaseDate": "2024-10-10",
+      "kind": "books",
+      "artistId": "2795469",
+      "artistUrl": "https://books.apple.com/gb/author/sophie-kinsella/id2795469",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9e/3d/f3/9e3df3e3-cd72-5a64-dddf-62ae130a981c/9781529946116.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health & Well-Being",
+          "url": "https://itunes.apple.com/gb/genre/id9025"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/what-does-it-feel-like/id6503421361"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,45 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 88,
+      "artistName": "Alice Fox",
+      "id": "6844414130",
+      "name": "Dirty Ice: Eine Spicy Hockey Romance",
+      "releaseDate": "2026-12-04",
+      "kind": "books",
+      "artistId": "6800474551",
+      "artistUrl": "https://books.apple.com/de/author/alice-fox/id6800474551",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7a/ff/1c/7aff1c53-6132-fec1-9956-a20b47d9a038/6610001645656.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/dirty-ice-eine-spicy-hockey-romance/id6844414130"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 95,
       "artistName": "Alice Fox",
       "id": "6844414130",
       "name": "Dirty Ice: Eine Spicy Hockey Romance",

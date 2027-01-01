@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 50,
+      "artistName": "Karen Hao",
+      "id": "6739553360",
+      "name": "Empire of AI",
+      "releaseDate": "2025-05-20",
+      "kind": "books",
+      "artistId": "1786018520",
+      "artistUrl": "https://books.apple.com/us/author/karen-hao/id1786018520",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/91/9e/99/919e998f-fe15-2dfd-88ee-daa853ae2025/9780593657515.d.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10137",
+          "name": "Engineering",
+          "url": "https://itunes.apple.com/us/genre/id10137"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9029",
+          "name": "Professional & Technical",
+          "url": "https://itunes.apple.com/us/genre/id9029"
+        },
+        {
+          "genreId": "9034",
+          "name": "Politics & Current Events",
+          "url": "https://itunes.apple.com/us/genre/id9034"
+        },
+        {
+          "genreId": "11264",
+          "name": "Political Science",
+          "url": "https://itunes.apple.com/us/genre/id11264"
+        },
+        {
+          "genreId": "9009",
+          "name": "Business & Personal Finance",
+          "url": "https://itunes.apple.com/us/genre/id9009"
+        },
+        {
+          "genreId": "10011",
+          "name": "Economics",
+          "url": "https://itunes.apple.com/us/genre/id10011"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/empire-of-ai/id6739553360"
+    }
+  ]
+}

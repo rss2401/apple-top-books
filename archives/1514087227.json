@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,54 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 70,
+      "artistName": "Robert Thorogood",
+      "id": "1514087227",
+      "name": "The Marlow Murder Club",
+      "releaseDate": "2021-01-07",
+      "kind": "books",
+      "artistId": "920952800",
+      "artistUrl": "https://books.apple.com/gb/author/robert-thorogood/id920952800",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4d/4a/44/4d4a4446-7cbc-1c9b-c06c-f0d89a4dd1dc/9780008238261.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "11259",
+          "name": "Cosy Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id11259"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        },
+        {
+          "genreId": "10042",
+          "name": "Classics",
+          "url": "https://itunes.apple.com/gb/genre/id10042"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-marlow-murder-club/id1514087227"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 62,
       "artistName": "Robert Thorogood",
       "id": "1514087227",
       "name": "The Marlow Murder Club",

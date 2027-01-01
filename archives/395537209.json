@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 89,
+      "artistName": "Arthur Conan Doyle",
+      "id": "395537209",
+      "name": "The Sign of the Four",
+      "releaseDate": "1930-01-01",
+      "kind": "books",
+      "artistId": "2023824",
+      "artistUrl": "https://books.apple.com/de/author/arthur-conan-doyle/id2023824",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/db/7a/28/db7a283e-2c58-5fb1-a23a-9f82c92f5f2f/etext2097.png/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "10051",
+          "name": "Historische Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10051"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/the-sign-of-the-four/id395537209"
+    }
+  ]
+}

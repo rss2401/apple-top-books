@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 35,
+      "artistName": "Nadine Wilmschen",
+      "id": "6842029479",
+      "name": "Head Over Skates – Für immer vielleicht",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "1529285595",
+      "artistUrl": "https://books.apple.com/de/author/nadine-wilmschen/id1529285595",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d3/54/7f/d3547f7c-31ce-d64b-c45a-749849708751/1069941795.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "11040",
+          "name": "New Adult-Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/head-over-skates-f%C3%BCr-immer-vielleicht/id6842029479"
+    }
+  ]
+}

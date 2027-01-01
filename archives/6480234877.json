@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202610",
+      "month": "202701",
       "country": "de",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 58,
+      "rank": 84,
       "artistName": "Freida McFadden",
       "id": "6480234877",
       "name": "Sie wird dich finden",
@@ -27,14 +27,9 @@
           "url": "https://itunes.apple.com/de/genre/id38"
         },
         {
-          "genreId": "9031",
-          "name": "Belletristik und Literatur",
-          "url": "https://itunes.apple.com/de/genre/id9031"
-        },
-        {
-          "genreId": "11050",
-          "name": "Familienbelletristik und Literatur",
-          "url": "https://itunes.apple.com/de/genre/id11050"
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
         }
       ],
       "url": "https://books.apple.com/de/book/sie-wird-dich-finden/id6480234877"

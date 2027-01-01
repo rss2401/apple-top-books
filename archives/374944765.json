@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 69,
+      "artistName": "Kerstin Gier",
+      "id": "374944765",
+      "name": "Gegensätze ziehen sich aus",
+      "releaseDate": "2009-03-17",
+      "kind": "books",
+      "artistId": "267061663",
+      "artistUrl": "https://books.apple.com/de/author/kerstin-gier/id267061663",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/47/d6/0747d6e7-cc04-8f01-1413-e642f749e812/9783838700700.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/gegens%C3%A4tze-ziehen-sich-aus/id374944765"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 18,
+      "artistName": "Bethany Claire",
+      "id": "6838096683",
+      "name": "Liebe Jenseits der Zeit",
+      "releaseDate": "2026-11-22",
+      "kind": "books",
+      "artistId": "773217885",
+      "artistUrl": "https://books.apple.com/de/author/bethany-claire/id773217885",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6c/f1/a8/6cf1a85f-a5d8-9ce6-a61a-58bd53f0ea65/aa63462e-7b5a-49f3-bea2-5bdc48956139_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormale Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10059",
+          "name": "Historische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10059"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/liebe-jenseits-der-zeit/id6838096683"
+    }
+  ]
+}

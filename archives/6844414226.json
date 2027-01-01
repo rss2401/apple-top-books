@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,45 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 46,
+      "artistName": "Alice Fox",
+      "id": "6844414226",
+      "name": "Fearless Ice: Eine Spicy Hockey Romance",
+      "releaseDate": "2026-12-04",
+      "kind": "books",
+      "artistId": "6800474551",
+      "artistUrl": "https://books.apple.com/de/author/alice-fox/id6800474551",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/02/4d/45024d05-d7ad-cf50-3676-31fde7bb772d/6610001645649.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11042",
+          "name": "Romantische Komödien",
+          "url": "https://itunes.apple.com/de/genre/id11042"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/fearless-ice-eine-spicy-hockey-romance/id6844414226"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 49,
       "artistName": "Alice Fox",
       "id": "6844414226",
       "name": "Fearless Ice: Eine Spicy Hockey Romance",

@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 92,
+      "artistName": "山川杏",
+      "id": "6822869066",
+      "name": "復讐マネージャー 1",
+      "releaseDate": "2026-11-27",
+      "kind": "books",
+      "artistId": "6822860906",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%B1%B1%E5%B7%9D%E6%9D%8F/id6822860906",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dc/29/88/dc2988aa-5631-845b-2d2a-7f5c11b0d491/BT000247781900100101900209.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "11052",
+          "name": "ヒューマンドラマ",
+          "url": "https://itunes.apple.com/jp/genre/id11052"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000081",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000081"
+        },
+        {
+          "genreId": "11051",
+          "name": "学園",
+          "url": "https://itunes.apple.com/jp/genre/id11051"
+        },
+        {
+          "genreId": "11338",
+          "name": "青年",
+          "url": "https://itunes.apple.com/jp/genre/id11338"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%BE%A9%E8%AE%90%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC-1/id6822869066"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 97,
+      "artistName": "石田スイ",
+      "id": "1597897217",
+      "name": "超人X 2",
+      "releaseDate": "2021-12-17",
+      "kind": "books",
+      "artistId": "680268572",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/id680268572",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/4d/03/39/4d03393b-cea2-e950-c6b5-266e98c5af79/08X10000000019072500.jpg/100x124bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-2/id1597897217"
+    }
+  ]
+}

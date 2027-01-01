@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 30,
+      "artistName": "Angela Lautenschläger",
+      "id": "6808598982",
+      "name": "Tiefes Schweigen",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "994760495",
+      "artistUrl": "https://books.apple.com/de/author/angela-lautenschl%C3%A4ger/id994760495",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/6e/f7/3f6ef782-ecf9-7fbd-77ec-ae4864635b66/1068462702.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/tiefes-schweigen/id6808598982"
+    }
+  ]
+}

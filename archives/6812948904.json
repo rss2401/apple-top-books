@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,39 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 69,
+      "artistName": "Beth Brower",
+      "id": "6812948904",
+      "name": "The Unselected Journals of Emma M. Lion: Vol. 1",
+      "releaseDate": "2019-11-02",
+      "kind": "books",
+      "artistId": "1820986739",
+      "artistUrl": "https://books.apple.com/us/author/beth-brower/id1820986739",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/9a/fd/1e9afd2f-5d06-3f12-c9f0-710beefc6c41/9780593513842.d.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10047"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-unselected-journals-of-emma-m-lion-vol-1/id6812948904"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 38,
       "artistName": "Beth Brower",
       "id": "6812948904",
       "name": "The Unselected Journals of Emma M. Lion: Vol. 1",

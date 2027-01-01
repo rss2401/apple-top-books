@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,49 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 45,
+      "artistName": "Rachel Gillig",
+      "id": "6504087496",
+      "name": "The Knight and the Moth",
+      "releaseDate": "2025-05-20",
+      "kind": "books",
+      "artistId": "1582411143",
+      "artistUrl": "https://books.apple.com/gb/author/rachel-gillig/id1582411143",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f2/96/0b/f2960bd7-95fa-aab3-f484-73df6bc6e0b6/9780356522951.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "9020",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/gb/genre/id9020"
+        },
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/gb/genre/id10044"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-knight-and-the-moth/id6504087496"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 67,
       "artistName": "Rachel Gillig",
       "id": "6504087496",
       "name": "The Knight and the Moth",

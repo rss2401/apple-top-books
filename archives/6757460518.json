@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,59 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 85,
+      "artistName": "Ryan Holiday & Stephen Hanselman",
+      "id": "6757460518",
+      "name": "The Daily Stoic 10th Anniversary Edition",
+      "releaseDate": "2016-10-18",
+      "kind": "books",
+      "artistId": "499954451",
+      "artistUrl": "https://books.apple.com/us/author/ryan-holiday/id499954451",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/97/82/df978240-7a69-fc03-a685-42395d5913a4/9798217182466.d.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "10014",
+          "name": "Management & Leadership",
+          "url": "https://itunes.apple.com/us/genre/id10014"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9009",
+          "name": "Business & Personal Finance",
+          "url": "https://itunes.apple.com/us/genre/id9009"
+        },
+        {
+          "genreId": "9002",
+          "name": "Nonfiction",
+          "url": "https://itunes.apple.com/us/genre/id9002"
+        },
+        {
+          "genreId": "10091",
+          "name": "Philosophy",
+          "url": "https://itunes.apple.com/us/genre/id10091"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health, Mind & Body",
+          "url": "https://itunes.apple.com/us/genre/id9025"
+        },
+        {
+          "genreId": "10119",
+          "name": "Self-Improvement",
+          "url": "https://itunes.apple.com/us/genre/id10119"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-daily-stoic-10th-anniversary-edition/id6757460518"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 72,
       "artistName": "Ryan Holiday & Stephen Hanselman",
       "id": "6757460518",
       "name": "The Daily Stoic 10th Anniversary Edition",

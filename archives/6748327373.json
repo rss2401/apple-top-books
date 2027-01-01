@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 4,
+      "artistName": "Tawna Fenske",
+      "id": "6748327373",
+      "name": "Let It Breathe",
+      "releaseDate": "2016-03-22",
+      "kind": "books",
+      "artistId": "445956337",
+      "artistUrl": "https://books.apple.com/us/author/tawna-fenske/id445956337",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/99/7a/9f997a74-76c4-df9f-6e23-38810f2c8c18/Let-It-Breathe-Apple.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/us/genre/id11042"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/let-it-breathe/id6748327373"
+    }
+  ]
+}

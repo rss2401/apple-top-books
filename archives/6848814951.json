@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 59,
+      "artistName": "Romy Esterhall",
+      "id": "6848814951",
+      "name": "A Duchess of No Account",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "6838398441",
+      "artistUrl": "https://books.apple.com/gb/author/romy-esterhall/id6838398441",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b9/a5/cf/b9a5cfa7-9364-a609-afc5-a5f8cbdd831d/9a54ddbc-a451-4ca0-9c33-d7295058dcb3_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10059",
+          "name": "Historical Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10059"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/a-duchess-of-no-account/id6848814951"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 90,
+      "artistName": "Romy Esterhall",
+      "id": "6848814951",
+      "name": "A Duchess of No Account",
+      "releaseDate": "2026-12-17",
+      "kind": "books",
+      "artistId": "6838398441",
+      "artistUrl": "https://books.apple.com/us/author/romy-esterhall/id6838398441",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b9/a5/cf/b9a5cfa7-9364-a609-afc5-a5f8cbdd831d/9a54ddbc-a451-4ca0-9c33-d7295058dcb3_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10059",
+          "name": "Historical Romance",
+          "url": "https://itunes.apple.com/us/genre/id10059"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/a-duchess-of-no-account/id6848814951"
+    }
+  ]
+}

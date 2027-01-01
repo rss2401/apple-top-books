@@ -1,0 +1,73 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 81,
+      "artistName": "Diane Chamberlain",
+      "id": "1440371993",
+      "name": "Keeper of the Light",
+      "releaseDate": "2019-02-11",
+      "kind": "books",
+      "artistId": "82392588",
+      "artistUrl": "https://books.apple.com/us/author/diane-chamberlain/id82392588",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/f3/33/ff/f333ff7c-1d77-2701-c81b-51be498cfa1f/9781488052095.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id11050"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "9002",
+          "name": "Nonfiction",
+          "url": "https://itunes.apple.com/us/genre/id9002"
+        },
+        {
+          "genreId": "10120",
+          "name": "Social Science",
+          "url": "https://itunes.apple.com/us/genre/id10120"
+        },
+        {
+          "genreId": "11076",
+          "name": "Society",
+          "url": "https://itunes.apple.com/us/genre/id11076"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/keeper-of-the-light/id1440371993"
+    }
+  ]
+}

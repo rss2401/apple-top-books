@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 85,
+      "artistName": "Mimi Lawrence",
+      "id": "6795679315",
+      "name": "Jetzt geht's los!",
+      "releaseDate": "2026-12-30",
+      "kind": "books",
+      "artistId": "1774073394",
+      "artistUrl": "https://books.apple.com/de/author/mimi-lawrence/id1774073394",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/7f/e5/3d7fe516-c6f8-cc9e-676f-7a25678d1ff8/1067435147.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "10069",
+          "name": "Gesundheit und Fitness",
+          "url": "https://itunes.apple.com/de/genre/id10069"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9025",
+          "name": "Gesundheit, Körper und Geist",
+          "url": "https://itunes.apple.com/de/genre/id9025"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/jetzt-gehts-los/id6795679315"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 80,
+      "artistName": "Romy Esterhall",
+      "id": "6844503096",
+      "name": "A Countess by Arithmetic",
+      "releaseDate": "2026-12-08",
+      "kind": "books",
+      "artistId": "6838398441",
+      "artistUrl": "https://books.apple.com/gb/author/romy-esterhall/id6838398441",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b1/9c/03/b19c031a-1687-a33a-bd34-d40eb2bd354f/d3e14b4c-c943-4e96-a4a8-0be2bec647f5_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10059",
+          "name": "Historical Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10059"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/a-countess-by-arithmetic/id6844503096"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 77,
+      "artistName": "Julien Sandrel",
+      "id": "1608333435",
+      "name": "Merci, Grazie, Thank you",
+      "releaseDate": "2022-03-02",
+      "kind": "books",
+      "artistId": "1356140736",
+      "artistUrl": "https://books.apple.com/fr/author/julien-sandrel/id1356140736",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/81/96/54/81965411-47e0-a13e-3af8-e2b0f3fd573b/9782702183762-001-x.jpeg/100x166bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/merci-grazie-thank-you/id1608333435"
+    }
+  ]
+}

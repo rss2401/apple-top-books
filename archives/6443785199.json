@@ -1,0 +1,68 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 95,
+      "artistName": "Agatha Christie",
+      "id": "6443785199",
+      "name": "Dumb Witness",
+      "releaseDate": "2023-08-10",
+      "kind": "books",
+      "artistId": "2035795",
+      "artistUrl": "https://books.apple.com/de/author/agatha-christie/id2035795",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/bb/65/a1/bb65a1ee-85ca-7fb4-cd23-1a5368bc0ced/Hum-Books-Cover.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10042",
+          "name": "Klassiker",
+          "url": "https://itunes.apple.com/de/genre/id10042"
+        },
+        {
+          "genreId": "11165",
+          "name": "Jugend",
+          "url": "https://itunes.apple.com/de/genre/id11165"
+        },
+        {
+          "genreId": "11177",
+          "name": "Belletristik für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11177"
+        },
+        {
+          "genreId": "11180",
+          "name": "Klassiker für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11180"
+        },
+        {
+          "genreId": "11191",
+          "name": "Krimis für Jugendliche",
+          "url": "https://itunes.apple.com/de/genre/id11191"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/dumb-witness/id6443785199"
+    }
+  ]
+}

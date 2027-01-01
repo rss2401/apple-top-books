@@ -1,0 +1,81 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 26,
+      "artistName": "Elizabeth Lennox",
+      "id": "6811346892",
+      "name": "The Prince's Challenge",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "561426859",
+      "artistUrl": "https://books.apple.com/gb/author/elizabeth-lennox/id561426859",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2b/22/33/2b2233b9-e546-16ae-6acb-361f23e5f4b8/369a91fd-9d01-4d98-bffa-963b22a9c063_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/gb/genre/id10061"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-princes-challenge/id6811346892"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 12,
+      "artistName": "Elizabeth Lennox",
+      "id": "6811346892",
+      "name": "The Prince's Challenge",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "561426859",
+      "artistUrl": "https://books.apple.com/us/author/elizabeth-lennox/id561426859",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2b/22/33/2b2233b9-e546-16ae-6acb-361f23e5f4b8/369a91fd-9d01-4d98-bffa-963b22a9c063_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-princes-challenge/id6811346892"
+    }
+  ]
+}

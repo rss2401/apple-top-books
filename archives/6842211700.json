@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 44,
+      "artistName": "Allie Therin",
+      "id": "6842211700",
+      "name": "Magie à Manhattan - L'intégrale",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "1450077941",
+      "artistUrl": "https://books.apple.com/fr/author/allie-therin/id1450077941",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/49/58/1f/49581f76-d8ca-b955-1a31-24071fd1f59d/9791038155732.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Romance paranormale",
+          "url": "https://itunes.apple.com/fr/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/magie-%C3%A0-manhattan-lint%C3%A9grale/id6842211700"
+    }
+  ]
+}

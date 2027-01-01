@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 70,
+      "artistName": "Charlie Dark",
+      "id": "6808265322",
+      "name": "Try",
+      "releaseDate": "2026-11-30",
+      "kind": "books",
+      "artistId": "3868565",
+      "artistUrl": "https://books.apple.com/fr/author/charlie-dark/id3868565",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/76/5d/3b/765d3bf0-2ded-2948-b54e-45746b830f16/cover.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "11043",
+          "name": "Romance LGBTQIA+",
+          "url": "https://itunes.apple.com/fr/genre/id11043"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/try/id6808265322"
+    }
+  ]
+}

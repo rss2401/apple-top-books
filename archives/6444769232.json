@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 2,
+      "artistName": "Leo Tolstoy",
+      "id": "6444769232",
+      "name": "War and Peace",
+      "releaseDate": "2020-07-28",
+      "kind": "books",
+      "artistId": "2718686",
+      "artistUrl": "https://books.apple.com/us/author/leo-tolstoy/id2718686",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/c1/be/15/c1be1509-206a-db11-f5ca-683638c8bfdc/cover.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/war-and-peace/id6444769232"
+    }
+  ]
+}

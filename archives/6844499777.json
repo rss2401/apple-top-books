@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -33,6 +33,39 @@
         }
       ],
       "url": "https://books.apple.com/gb/book/stack-the-hay-hold-the-twins-a-sweet-montana-cowboy-romance/id6844499777"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 78,
+      "artistName": "Romy Esterhall",
+      "id": "6844499777",
+      "name": "Stack the Hay, Hold the Twins",
+      "releaseDate": "2026-12-08",
+      "kind": "books",
+      "artistId": "6838398441",
+      "artistUrl": "https://books.apple.com/us/author/romy-esterhall/id6838398441",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/24/12/a7/2412a7af-3f06-36ef-82c6-297cbde213ee/25135f81-8fcb-4884-ac55-d0a60691bba6_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10062",
+          "name": "Western Romance",
+          "url": "https://itunes.apple.com/us/genre/id10062"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/stack-the-hay-hold-the-twins/id6844499777"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 24,
+      "artistName": "Lisa Hobman",
+      "id": "6783766493",
+      "name": "A Year of Finding Happiness",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "1245629696",
+      "artistUrl": "https://books.apple.com/gb/author/lisa-hobman/id1245629696",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/68/05/9a68056f-7cc2-3d00-4ce2-e7b059a09886/9781808116841.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/a-year-of-finding-happiness/id6783766493"
+    }
+  ]
+}

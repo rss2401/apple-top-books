@@ -1,0 +1,68 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 74,
+      "artistName": "Mitch Albom",
+      "id": "375522776",
+      "name": "Tuesdays With Morrie",
+      "releaseDate": "2009-06-11",
+      "kind": "books",
+      "artistId": "14886003",
+      "artistUrl": "https://books.apple.com/gb/author/mitch-albom/id14886003",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/15/bb/34/15bb3408-4580-95e4-d757-0ce434f93fb5/9780748112616.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9008",
+          "name": "Biography",
+          "url": "https://itunes.apple.com/gb/genre/id9008"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9029",
+          "name": "Professional & Technical",
+          "url": "https://itunes.apple.com/gb/genre/id9029"
+        },
+        {
+          "genreId": "10037",
+          "name": "Education",
+          "url": "https://itunes.apple.com/gb/genre/id10037"
+        },
+        {
+          "genreId": "9002",
+          "name": "Non-Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id9002"
+        },
+        {
+          "genreId": "10091",
+          "name": "Philosophy",
+          "url": "https://itunes.apple.com/gb/genre/id10091"
+        },
+        {
+          "genreId": "9025",
+          "name": "Health & Well-Being",
+          "url": "https://itunes.apple.com/gb/genre/id9025"
+        },
+        {
+          "genreId": "10069",
+          "name": "Health & Fitness",
+          "url": "https://itunes.apple.com/gb/genre/id10069"
+        },
+        {
+          "genreId": "9018",
+          "name": "Religion & Spirituality",
+          "url": "https://itunes.apple.com/gb/genre/id9018"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/tuesdays-with-morrie/id375522776"
+    }
+  ]
+}

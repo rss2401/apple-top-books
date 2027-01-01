@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 3,
+      "artistName": "Liv Stone",
+      "id": "6819651023",
+      "name": "Witch and God - Les dieux du temps - Tome 3",
+      "releaseDate": "2026-12-30",
+      "kind": "books",
+      "artistId": "410731721",
+      "artistUrl": "https://books.apple.com/fr/author/liv-stone/id410731721",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/9d/3f/839d3f78-19f1-e9ee-4669-0f95b028d383/9782017219064-001-x.jpeg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/witch-and-god-les-dieux-du-temps-tome-3/id6819651023"
+    }
+  ]
+}

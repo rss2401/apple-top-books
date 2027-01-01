@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 27,
+      "artistName": "Reb̴ecса Yаrrοѕ",
+      "id": "6847174231",
+      "name": "Peculiar Star̴s: (English Edition)",
+      "releaseDate": "2026-12-14",
+      "kind": "books",
+      "artistId": "6853232982",
+      "artistUrl": "https://books.apple.com/us/author/reb-ec%D1%81%D0%B0-y%D0%B0rr%CE%BF%D1%95/id6853232982",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e0/29/ce/e029ce93-12d7-fe9c-aee7-7f3a43c0243a/d8d98197-4e81-45c5-9169-f24d24d5b56c_cover_image.png/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id10044"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id9020"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/peculiar-star-s-english-edition/id6847174231"
+    }
+  ]
+}

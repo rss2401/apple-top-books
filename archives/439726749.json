@@ -1,0 +1,78 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 95,
+      "artistName": "Debbie Macomber",
+      "id": "439726749",
+      "name": "A Season of Angels",
+      "releaseDate": "2011-06-28",
+      "kind": "books",
+      "artistId": "49940319",
+      "artistUrl": "https://books.apple.com/us/author/debbie-macomber/id49940319",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication/7e/9e/a7/mzi.rjusayhy.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "11231",
+          "name": "Holiday Romance",
+          "url": "https://itunes.apple.com/us/genre/id11231"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/us/genre/id11042"
+        },
+        {
+          "genreId": "11232",
+          "name": "Wholesome Romance",
+          "url": "https://itunes.apple.com/us/genre/id11232"
+        },
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/us/genre/id10058"
+        },
+        {
+          "genreId": "10048",
+          "name": "Horror",
+          "url": "https://itunes.apple.com/us/genre/id10048"
+        },
+        {
+          "genreId": "10041",
+          "name": "Religious Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10041"
+        },
+        {
+          "genreId": "11045",
+          "name": "Literary Anthologies",
+          "url": "https://itunes.apple.com/us/genre/id11045"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/a-season-of-angels/id439726749"
+    }
+  ]
+}

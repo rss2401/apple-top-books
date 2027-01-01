@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 80,
+      "artistName": "Sunna van Kampen",
+      "id": "6806738338",
+      "name": "The Good the Bad and the Healthy: Recipes for Real Life",
+      "releaseDate": "2026-12-31",
+      "kind": "books",
+      "artistId": "1821176430",
+      "artistUrl": "https://books.apple.com/gb/author/sunna-van-kampen/id1821176430",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a2/f7/13/a2f7138d-8934-f6c5-fd1a-f252ddc4f41a/9781918658187.jpg/100x130bb.png",
+      "genres": [
+        {
+          "genreId": "9028",
+          "name": "Food & Drink",
+          "url": "https://itunes.apple.com/gb/genre/id9028"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10028",
+          "name": "Special Diet Cookbooks",
+          "url": "https://itunes.apple.com/gb/genre/id10028"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-good-the-bad-and-the-healthy-recipes-for-real-life/id6806738338"
+    }
+  ]
+}

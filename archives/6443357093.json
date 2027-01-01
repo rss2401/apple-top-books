@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,54 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 10,
+      "artistName": "Richard Osman",
+      "id": "6443357093",
+      "name": "The Last Devil To Die",
+      "releaseDate": "2023-09-14",
+      "kind": "books",
+      "artistId": "563523549",
+      "artistUrl": "https://books.apple.com/gb/author/richard-osman/id563523549",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0a/9c/f3/0a9cf3d7-c335-7ad4-e36d-335da6de3780/9780241992418.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-last-devil-to-die/id6443357093"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 11,
       "artistName": "Richard Osman",
       "id": "6443357093",
       "name": "The Last Devil To Die",

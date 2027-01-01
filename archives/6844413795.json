@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,40 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 86,
+      "artistName": "Alice Fox",
+      "id": "6844413795",
+      "name": "Boss After Dark: Eine Billionaire Boss Romance",
+      "releaseDate": "2026-12-04",
+      "kind": "books",
+      "artistId": "6800474551",
+      "artistUrl": "https://books.apple.com/de/author/alice-fox/id6800474551",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/34/af/ec34afe3-371b-a7b0-ba22-c3913bc1b7dc/6610001645618.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantische Thriller",
+          "url": "https://itunes.apple.com/de/genre/id10061"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/boss-after-dark-eine-billionaire-boss-romance/id6844413795"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 66,
       "artistName": "Alice Fox",
       "id": "6844413795",
       "name": "Boss After Dark: Eine Billionaire Boss Romance",

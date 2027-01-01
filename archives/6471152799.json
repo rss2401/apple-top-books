@@ -1,0 +1,81 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 51,
+      "artistName": "Rylie Dark",
+      "id": "6471152799",
+      "name": "His Other Side (A Jessie Reach Mystery—Book One)",
+      "releaseDate": "2023-12-08",
+      "kind": "books",
+      "artistId": "1568547070",
+      "artistUrl": "https://books.apple.com/gb/author/rylie-dark/id1568547070",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/fd/22/b0/fd22b0cc-9026-b2ca-0a57-0f141c08eddc/Jessie_Reach--book_1_COVER_FINAL.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "10052",
+          "name": "Police Procedural",
+          "url": "https://itunes.apple.com/gb/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/his-other-side-a-jessie-reach-mystery-book-one/id6471152799"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 51,
+      "artistName": "Rylie Dark",
+      "id": "6471152799",
+      "name": "His Other Side (A Jessie Reach Mystery—Book One)",
+      "releaseDate": "2023-12-08",
+      "kind": "books",
+      "artistId": "1568547070",
+      "artistUrl": "https://books.apple.com/us/author/rylie-dark/id1568547070",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/fd/22/b0/fd22b0cc-9026-b2ca-0a57-0f141c08eddc/Jessie_Reach--book_1_COVER_FINAL.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/us/genre/id10055"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "10052",
+          "name": "Police Procedural",
+          "url": "https://itunes.apple.com/us/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/his-other-side-a-jessie-reach-mystery-book-one/id6471152799"
+    }
+  ]
+}

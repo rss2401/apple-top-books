@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 42,
+      "artistName": "Mila Marelli",
+      "id": "6758016240",
+      "name": "Dive with me",
+      "releaseDate": "2026-02-18",
+      "kind": "books",
+      "artistId": "1448159313",
+      "artistUrl": "https://books.apple.com/fr/author/mila-marelli/id1448159313",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/0b/2f/6b0b2fea-9342-9c41-df77-80889b973322/cover.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        },
+        {
+          "genreId": "11040",
+          "name": "Romance jeunes adultes",
+          "url": "https://itunes.apple.com/fr/genre/id11040"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/dive-with-me/id6758016240"
+    }
+  ]
+}

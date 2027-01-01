@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202610",
+      "month": "202701",
       "country": "gb",
       "mediaType": "books",
       "feed": "top-paid",
-      "rank": 75,
+      "rank": 85,
       "artistName": "Xand van Tulleken",
       "id": "6756401991",
       "name": "Make Me Well",
@@ -27,6 +27,11 @@
           "url": "https://itunes.apple.com/gb/genre/id38"
         },
         {
+          "genreId": "10119",
+          "name": "Self Help",
+          "url": "https://itunes.apple.com/gb/genre/id10119"
+        },
+        {
           "genreId": "9009",
           "name": "Business & Personal Finance",
           "url": "https://itunes.apple.com/gb/genre/id9009"
@@ -35,6 +40,11 @@
           "genreId": "10005",
           "name": "Industries & Professions",
           "url": "https://itunes.apple.com/gb/genre/id10005"
+        },
+        {
+          "genreId": "10014",
+          "name": "Management & Leadership",
+          "url": "https://itunes.apple.com/gb/genre/id10014"
         },
         {
           "genreId": "11062",
@@ -50,11 +60,6 @@
           "genreId": "11013",
           "name": "Journalism",
           "url": "https://itunes.apple.com/gb/genre/id11013"
-        },
-        {
-          "genreId": "10014",
-          "name": "Management & Leadership",
-          "url": "https://itunes.apple.com/gb/genre/id10014"
         },
         {
           "genreId": "9029",

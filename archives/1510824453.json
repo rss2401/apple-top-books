@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 64,
+      "artistName": "Jack Mars",
+      "id": "1510824453",
+      "name": "Primärziel: Der Werdegang von Luke Stone—Buch #1 (ein Action Thriller)",
+      "releaseDate": "2020-04-29",
+      "kind": "books",
+      "artistId": "1061297233",
+      "artistUrl": "https://books.apple.com/de/author/jack-mars/id1061297233",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/8d/7f/c0/8d7fc0e0-e2c7-a9d5-38ed-2cb964231b6e/Primary_Target--German--Cover.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/prim%C3%A4rziel-der-werdegang-von-luke-stone-buch-1-ein/id1510824453"
+    }
+  ]
+}

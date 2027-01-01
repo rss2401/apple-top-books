@@ -1,0 +1,53 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 8,
+      "artistName": "Ellen Barksdale",
+      "id": "6808540559",
+      "name": "Tee? Kaffee? Mord! - Folge 41: Die Lügen der Toten",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "1312888521",
+      "artistUrl": "https://books.apple.com/de/author/ellen-barksdale/id1312888521",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/90/e7/a6/90e7a622-b04e-f8d7-b075-f00e75c3057e/9783751775861.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "10055",
+          "name": "Weibliche Spürnasen",
+          "url": "https://itunes.apple.com/de/genre/id10055"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10065",
+          "name": "Kurzgeschichten",
+          "url": "https://itunes.apple.com/de/genre/id10065"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/tee-kaffee-mord-folge-41-die-l%C3%BCgen-der-toten/id6808540559"
+    }
+  ]
+}

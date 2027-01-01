@@ -1,8 +1,51 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 10,
+      "artistName": "金城宗幸 & ノ村優介",
+      "id": "6852039283",
+      "name": "ブルーロック(42)",
+      "releaseDate": "2027-01-15",
+      "kind": "books",
+      "artistId": "608703982",
+      "artistUrl": "https://books.apple.com/jp/author/%E9%87%91%E5%9F%8E%E5%AE%97%E5%B9%B8/id608703982",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/20/ab/ec20ab2c-e5ac-07c5-d56a-039a6c67b66a/BT000056109604204201900206.jpg/100x132bb.png",
+      "genres": [
+        {
+          "genreId": "50000087",
+          "name": "スポーツ",
+          "url": "https://itunes.apple.com/jp/genre/id50000087"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "11337",
+          "name": "少年",
+          "url": "https://itunes.apple.com/jp/genre/id11337"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF-42/id6852039283"
+    },
+    {
+      "month": "202701",
       "country": "jp",
       "mediaType": "books",
       "feed": "top-paid",

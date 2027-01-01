@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 7,
+      "artistName": "Christian Montillon & Marie Erikson",
+      "id": "6757167753",
+      "name": "Perry Rhodan 3411: Nichts-Null",
+      "releaseDate": "2026-12-30",
+      "kind": "books",
+      "artistId": "270864639",
+      "artistUrl": "https://books.apple.com/de/author/christian-montillon/id270864639",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4c/20/39/4c2039c2-d965-b8a8-d084-7763702519ee/1062888613.jpg/100x146bb.png",
+      "genres": [
+        {
+          "genreId": "9020",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id9020"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/perry-rhodan-3411-nichts-null/id6757167753"
+    }
+  ]
+}

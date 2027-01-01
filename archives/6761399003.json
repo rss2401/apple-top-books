@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 85,
+      "artistName": "Danny Meyer",
+      "id": "6761399003",
+      "name": "What Could Possibly Go Right?",
+      "releaseDate": "2026-09-29",
+      "kind": "books",
+      "artistId": "199217609",
+      "artistUrl": "https://books.apple.com/us/author/danny-meyer/id199217609",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/ff/55/bcff5592-e6d9-b0cd-ab3f-625f13bd7c03/9780593731796.d.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10014",
+          "name": "Management & Leadership",
+          "url": "https://itunes.apple.com/us/genre/id10014"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9009",
+          "name": "Business & Personal Finance",
+          "url": "https://itunes.apple.com/us/genre/id9009"
+        },
+        {
+          "genreId": "9008",
+          "name": "Biographies & Memoirs",
+          "url": "https://itunes.apple.com/us/genre/id9008"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/what-could-possibly-go-right/id6761399003"
+    }
+  ]
+}

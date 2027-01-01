@@ -1,0 +1,58 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 34,
+      "artistName": "James Kestrel, Stefan Lux & Thomas Wörtche",
+      "id": "6443733989",
+      "name": "Fünf Winter",
+      "releaseDate": "2023-03-14",
+      "kind": "books",
+      "artistId": "1549794458",
+      "artistUrl": "https://books.apple.com/de/author/james-kestrel/id1549794458",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1a/1b/38/1a1b3851-eb63-bb08-7711-ee27a364fa13/9783518775868.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "10051",
+          "name": "Historische Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10051"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "9002",
+          "name": "Sachbücher",
+          "url": "https://itunes.apple.com/de/genre/id9002"
+        },
+        {
+          "genreId": "10149",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id10149"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/f%C3%BCnf-winter/id6443733989"
+    }
+  ]
+}

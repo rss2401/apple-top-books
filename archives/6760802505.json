@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 87,
+      "artistName": "風都ノリ, 黒留ハガネ & かやはら",
+      "id": "6760802505",
+      "name": "崩壊世界の魔法杖職人【分冊版】 1",
+      "releaseDate": "2026-03-26",
+      "kind": "books",
+      "artistId": "598289452",
+      "artistUrl": "https://books.apple.com/jp/author/%E9%A2%A8%E9%83%BD%E3%83%8E%E3%83%AA/id598289452",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/86/36/7a/86367a59-b1f9-a45c-ac5e-39cf24191518/04000000A25599300000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%B4%A9%E5%A3%8A%E4%B8%96%E7%95%8C%E3%81%AE%E9%AD%94%E6%B3%95%E6%9D%96%E8%81%B7%E4%BA%BA-%E5%88%86%E5%86%8A%E7%89%88-1/id6760802505"
+    }
+  ]
+}

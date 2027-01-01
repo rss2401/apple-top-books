@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202611",
@@ -40,6 +40,39 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 73,
+      "artistName": "Mary Lawson",
+      "id": "6760377677",
+      "name": "Solace in Winter: Oprah's Book Club",
+      "releaseDate": "2026-11-10",
+      "kind": "books",
+      "artistId": "299126753",
+      "artistUrl": "https://books.apple.com/us/author/mary-lawson/id299126753",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/68/3b/7a/683b7a7b-58b4-33eb-ea42-4205c4a61bcf/9781039059900.d.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/solace-in-winter-oprahs-book-club/id6760377677"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 58,
       "artistName": "Mary Lawson",
       "id": "6760377677",
       "name": "Solace in Winter: Oprah's Book Club",

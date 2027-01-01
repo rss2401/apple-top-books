@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 71,
+      "artistName": "Rose Pascoe",
+      "id": "1623260056",
+      "name": "Murder in the Devil’s Half Acre",
+      "releaseDate": "2022-06-01",
+      "kind": "books",
+      "artistId": "1520623204",
+      "artistUrl": "https://books.apple.com/us/author/rose-pascoe/id1520623204",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/25/0b/63/250b63dc-3fae-17e7-b6fb-5b65a0f63e6e/0000862939.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10051",
+          "name": "Historical Mysteries",
+          "url": "https://itunes.apple.com/us/genre/id10051"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/us/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/murder-in-the-devils-half-acre/id1623260056"
+    }
+  ]
+}

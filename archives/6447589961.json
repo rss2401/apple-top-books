@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 11,
+      "artistName": "Anne Mette Hancock",
+      "id": "6447589961",
+      "name": "Teufelsinsel",
+      "releaseDate": "2026-12-30",
+      "kind": "books",
+      "artistId": "534494101",
+      "artistUrl": "https://books.apple.com/de/author/anne-mette-hancock/id534494101",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9f/33/20/9f332059-b3d5-9f75-8e2a-dcc3787a7d42/1039952021.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/teufelsinsel/id6447589961"
+    }
+  ]
+}

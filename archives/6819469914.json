@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 15,
+      "artistName": "Sidonie Bonnec",
+      "id": "6819469914",
+      "name": "Das Au-pair-Mädchen",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "1156034841",
+      "artistUrl": "https://books.apple.com/de/author/sidonie-bonnec/id1156034841",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/44/47/c1/4447c1df-ac2c-c51a-c247-913c94d469f7/1069004388.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Familienbelletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/das-au-pair-m%C3%A4dchen/id6819469914"
+    }
+  ]
+}

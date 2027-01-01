@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 72,
+      "artistName": "Eckart von Hirschhausen",
+      "id": "6797562764",
+      "name": "Die Seele wächst mit ihren Aufgaben",
+      "releaseDate": "2026-12-08",
+      "kind": "books",
+      "artistId": "117707581",
+      "artistUrl": "https://books.apple.com/de/author/eckart-von-hirschhausen/id117707581",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b3/ed/60/b3ed60a5-f070-1777-b696-3c78f8b34b5a/1067797801.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9029",
+          "name": "Gewerbe und Technik",
+          "url": "https://itunes.apple.com/de/genre/id9029"
+        },
+        {
+          "genreId": "10086",
+          "name": "Medizin",
+          "url": "https://itunes.apple.com/de/genre/id10086"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/die-seele-w%C3%A4chst-mit-ihren-aufgaben/id6797562764"
+    }
+  ]
+}

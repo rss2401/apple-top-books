@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,64 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 11,
+      "artistName": "Marian Keyes",
+      "id": "1214290759",
+      "name": "The Break",
+      "releaseDate": "2017-09-07",
+      "kind": "books",
+      "artistId": "44885449",
+      "artistUrl": "https://books.apple.com/gb/author/marian-keyes/id44885449",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/84/06/ac840618-9729-0a0d-010b-3cbed3805eae/9781405918770.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10049"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        },
+        {
+          "genreId": "10042",
+          "name": "Classics",
+          "url": "https://itunes.apple.com/gb/genre/id10042"
+        },
+        {
+          "genreId": "11042",
+          "name": "Romantic Comedies",
+          "url": "https://itunes.apple.com/gb/genre/id11042"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-break/id1214290759"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 4,
       "artistName": "Marian Keyes",
       "id": "1214290759",
       "name": "The Break",

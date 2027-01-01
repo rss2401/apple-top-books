@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 67,
+      "artistName": "Lauren Collins",
+      "id": "6753966097",
+      "name": "They Stole a City",
+      "releaseDate": "2026-07-14",
+      "kind": "books",
+      "artistId": "205061152",
+      "artistUrl": "https://books.apple.com/us/author/lauren-collins/id205061152",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d7/e2/2a/d7e22a14-604e-8bae-92a0-c084a69411d3/9781984878823.d.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10079",
+          "name": "U.S. History",
+          "url": "https://itunes.apple.com/us/genre/id10079"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9015",
+          "name": "History",
+          "url": "https://itunes.apple.com/us/genre/id9015"
+        },
+        {
+          "genreId": "9034",
+          "name": "Politics & Current Events",
+          "url": "https://itunes.apple.com/us/genre/id9034"
+        },
+        {
+          "genreId": "11264",
+          "name": "Political Science",
+          "url": "https://itunes.apple.com/us/genre/id11264"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/they-stole-a-city/id6753966097"
+    }
+  ]
+}

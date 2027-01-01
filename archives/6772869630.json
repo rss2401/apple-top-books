@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,49 @@
       "mediaType": "books",
       "feed": "top-free",
       "rank": 7,
+      "artistName": "森みさき & 榊一郎",
+      "id": "6772869630",
+      "name": "エルフ先生と呼ばないで! 1【電子限定おまけ付き】",
+      "releaseDate": "2026-05-28",
+      "kind": "books",
+      "artistId": "688275694",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%A3%AE%E3%81%BF%E3%81%95%E3%81%8D/id688275694",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/fa/00/8bfa00ca-a974-f722-df68-82f63a2612ea/20427_130960137_001_001_artwork_20260525113419.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%82%A8%E3%83%AB%E3%83%95%E5%85%88%E7%94%9F%E3%81%A8%E5%91%BC%E3%81%B0%E3%81%AA%E3%81%84%E3%81%A7-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6772869630"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 16,
       "artistName": "森みさき & 榊一郎",
       "id": "6772869630",
       "name": "エルフ先生と呼ばないで! 1【電子限定おまけ付き】",

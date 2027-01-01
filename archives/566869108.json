@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 100,
+      "artistName": "森鴎外",
+      "id": "566869108",
+      "name": "舞姫",
+      "releaseDate": "1889-12-31",
+      "kind": "books",
+      "artistId": "128338013",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%A3%AE%E9%B4%8E%E5%A4%96/id128338013",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/6b/59/9d/6b599dd2-2caa-e357-de16-e594d30f0da7/coverArt.904925.jpg/100x148bb.png",
+      "genres": [
+        {
+          "genreId": "10042",
+          "name": "名作",
+          "url": "https://itunes.apple.com/jp/genre/id10042"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "小説／文学",
+          "url": "https://itunes.apple.com/jp/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E8%88%9E%E5%A7%AB/id566869108"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 9,
+      "artistName": "Camilla Läckberg",
+      "id": "6793918255",
+      "name": "Friedhofsmädchen",
+      "releaseDate": "2026-12-31",
+      "kind": "books",
+      "artistId": "271415883",
+      "artistUrl": "https://books.apple.com/de/author/camilla-l%C3%A4ckberg/id271415883",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/8f/63/568f63bd-31a6-6fe0-3d22-2eca98ec1e3d/9783843739191.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/friedhofsm%C3%A4dchen/id6793918255"
+    }
+  ]
+}

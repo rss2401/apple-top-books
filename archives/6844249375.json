@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 22,
+      "artistName": "Living Faith",
+      "id": "6844249375",
+      "name": "Living Faith - Daily Catholic Devotions January, February, March 2027",
+      "releaseDate": "2026-12-07",
+      "kind": "books",
+      "artistId": "1406577048",
+      "artistUrl": "https://books.apple.com/us/author/living-faith/id1406577048",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fd/d5/0f/fdd50f87-e456-34f0-8b21-1a7cc4604896/899620d6-f0bb-4316-a434-8398994b318a_cover_image.jpg/100x133bb.png",
+      "genres": [
+        {
+          "genreId": "10107",
+          "name": "Christianity",
+          "url": "https://itunes.apple.com/us/genre/id10107"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9018",
+          "name": "Religion & Spirituality",
+          "url": "https://itunes.apple.com/us/genre/id9018"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/living-faith-daily-catholic-devotions-january-february/id6844249375"
+    }
+  ]
+}

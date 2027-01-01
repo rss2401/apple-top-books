@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 5,
+      "artistName": "Katy Crown",
+      "id": "6760749845",
+      "name": "Suits & Scandals - Office Heat",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "1726144103",
+      "artistUrl": "https://books.apple.com/de/author/katy-crown/id1726144103",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/92/af/0992af69-5c4f-fa38-8f4c-b468cae09b50/9783751785136.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/suits-scandals-office-heat/id6760749845"
+    }
+  ]
+}

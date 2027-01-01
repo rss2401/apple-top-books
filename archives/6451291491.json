@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 52,
+      "artistName": "Jean-Baptiste Andrea",
+      "id": "6451291491",
+      "name": "Veiller sur elle - Prix Goncourt 2023",
+      "releaseDate": "2023-08-17",
+      "kind": "books",
+      "artistId": "342687837",
+      "artistUrl": "https://books.apple.com/fr/author/jean-baptiste-andrea/id342687837",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f4/b9/ca/f4b9ca80-061e-5796-23e6-3176964c222a/9782378803933.jpg/100x138bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/veiller-sur-elle-prix-goncourt-2023/id6451291491"
+    }
+  ]
+}

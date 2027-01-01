@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 94,
+      "artistName": "Philippe Bloch",
+      "id": "1435379166",
+      "name": "Startup Academy",
+      "releaseDate": "2018-09-27",
+      "kind": "books",
+      "artistId": "419340933",
+      "artistUrl": "https://books.apple.com/fr/author/philippe-bloch/id419340933",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/83/fd/b3/83fdb359-f232-7278-021d-3c2d2c86362d/9782919728350.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "10014",
+          "name": "Management et direction",
+          "url": "https://itunes.apple.com/fr/genre/id10014"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9009",
+          "name": "Entreprise et management",
+          "url": "https://itunes.apple.com/fr/genre/id9009"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/startup-academy/id1435379166"
+    }
+  ]
+}

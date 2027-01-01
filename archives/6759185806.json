@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202611",
@@ -63,6 +63,69 @@
         }
       ],
       "url": "https://books.apple.com/gb/book/the-hollow/id6759185806"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "Michael Connelly",
+      "id": "6759185806",
+      "name": "The Hollow",
+      "releaseDate": "2026-10-27",
+      "kind": "books",
+      "artistId": "2087642",
+      "artistUrl": "https://books.apple.com/fr/author/michael-connelly/id2087642",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dc/db/35/dcdb3590-5d69-2df8-b5d9-a11e2e276f3a/9781398719149.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Famille",
+          "url": "https://itunes.apple.com/fr/genre/id11050"
+        },
+        {
+          "genreId": "9002",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id9002"
+        },
+        {
+          "genreId": "10120",
+          "name": "Sciences sociales",
+          "url": "https://itunes.apple.com/fr/genre/id10120"
+        },
+        {
+          "genreId": "10038",
+          "name": "Famille et relations",
+          "url": "https://itunes.apple.com/fr/genre/id10038"
+        },
+        {
+          "genreId": "11075",
+          "name": "Assistance sociale",
+          "url": "https://itunes.apple.com/fr/genre/id11075"
+        },
+        {
+          "genreId": "10052",
+          "name": "Procédures policières",
+          "url": "https://itunes.apple.com/fr/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/the-hollow/id6759185806"
     }
   ]
 }

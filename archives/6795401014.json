@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,50 @@
       "mediaType": "books",
       "feed": "top-free",
       "rank": 2,
+      "artistName": "みしべハマタ, 柊咲 & さかむけ",
+      "id": "6795401014",
+      "name": "人気配信者たちのマネージャーになったら、全員元カノだった THE COMIC 1【電子限定おまけ付き】",
+      "releaseDate": "2026-07-31",
+      "kind": "books",
+      "artistId": "1859533104",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%81%BF%E3%81%97%E3%81%B9%E3%83%8F%E3%83%9E%E3%82%BF/id1859533104",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d8/a9/18/d8a91825-0122-f785-b188-845c1c5e7c9a/20427_131382828_001_001_artwork_20260728130911.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E4%BA%BA%E6%B0%97%E9%85%8D%E4%BF%A1%E8%80%85%E3%81%9F%E3%81%A1%E3%81%AE%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89-%E5%85%A8%E5%93%A1%E5%85%83%E3%82%AB%E3%83%8E%E3%81%A0%E3%81%A3%E3%81%9F-the-comic-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6795401014"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 3,
       "artistName": "みしべハマタ, 柊咲 & さかむけ",
       "id": "6795401014",
       "name": "人気配信者たちのマネージャーになったら、全員元カノだった THE COMIC 1【電子限定おまけ付き】",

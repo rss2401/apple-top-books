@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 85,
+      "artistName": "Platon",
+      "id": "579922887",
+      "name": "Platon: Oeuvres Complètes- Les 43 titres",
+      "releaseDate": "2020-10-28",
+      "kind": "books",
+      "artistId": "361618116",
+      "artistUrl": "https://books.apple.com/fr/author/platon/id361618116",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/53/92/df/5392df4d-19f5-5d73-6487-dc5de61bb267/9782368410158.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "10047",
+          "name": "Fiction historique",
+          "url": "https://itunes.apple.com/fr/genre/id10047"
+        },
+        {
+          "genreId": "10042",
+          "name": "Classiques",
+          "url": "https://itunes.apple.com/fr/genre/id10042"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/platon-oeuvres-compl%C3%A8tes-les-43-titres/id579922887"
+    }
+  ]
+}

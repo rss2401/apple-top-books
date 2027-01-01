@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,39 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 8,
+      "artistName": "Kathryn Stockett",
+      "id": "6748104998",
+      "name": "The Calamity Club",
+      "releaseDate": "2026-05-05",
+      "kind": "books",
+      "artistId": "304011616",
+      "artistUrl": "https://books.apple.com/gb/author/kathryn-stockett/id304011616",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b5/89/02/b5890271-3ff2-5200-b67e-fc7cb2b767c7/9781405985000.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-calamity-club/id6748104998"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 12,
       "artistName": "Kathryn Stockett",
       "id": "6748104998",
       "name": "The Calamity Club",

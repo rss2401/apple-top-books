@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 25,
+      "artistName": "Brandon Sanderson",
+      "id": "375136180",
+      "name": "Mistborn",
+      "releaseDate": "2010-03-30",
+      "kind": "books",
+      "artistId": "273477616",
+      "artistUrl": "https://books.apple.com/gb/author/brandon-sanderson/id273477616",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1b/25/e6/1b25e66b-97bf-10e5-fe17-ff4199d792fb/9780575097742.jpg/100x154bb.png",
+      "genres": [
+        {
+          "genreId": "10044",
+          "name": "Fantasy",
+          "url": "https://itunes.apple.com/gb/genre/id10044"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9020",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/gb/genre/id9020"
+        },
+        {
+          "genreId": "11002",
+          "name": "Epic Fantasy",
+          "url": "https://itunes.apple.com/gb/genre/id11002"
+        },
+        {
+          "genreId": "11003",
+          "name": "Historical Fantasy",
+          "url": "https://itunes.apple.com/gb/genre/id11003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/mistborn/id375136180"
+    }
+  ]
+}

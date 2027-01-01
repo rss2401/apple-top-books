@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 64,
+      "artistName": "cathleen joann",
+      "id": "6849844608",
+      "name": "MY COWBOY HUSBAND CHOSE ANOTHER WOMAN OVER OUR FAMILY",
+      "releaseDate": "2026-12-20",
+      "kind": "books",
+      "artistId": "6849765428",
+      "artistUrl": "https://books.apple.com/gb/author/cathleen-joann/id6849765428",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/94/83/3a/94833a1a-c951-f3ba-3b95-1aa06fe7a01e/f49b83db-f8dd-42a6-9fde-d39785886329_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10062",
+          "name": "Western Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10062"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/my-cowboy-husband-chose-another-woman-over-our-family/id6849844608"
+    }
+  ]
+}

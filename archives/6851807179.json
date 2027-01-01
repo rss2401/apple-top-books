@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 60,
+      "artistName": "Jörn Slieter",
+      "id": "6851807179",
+      "name": "Dunkle Tide und kalter Küstenmord: Ostfrieslandkrimi",
+      "releaseDate": "2026-12-24",
+      "kind": "books",
+      "artistId": "6780923019",
+      "artistUrl": "https://books.apple.com/de/author/j%C3%B6rn-slieter/id6780923019",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/98/01/bf/9801bf54-1c9b-a09e-0b47-a2186feb892e/9783757254698.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/dunkle-tide-und-kalter-k%C3%BCstenmord-ostfrieslandkrimi/id6851807179"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 2,
+      "artistName": "Vi Keeland",
+      "id": "6817151799",
+      "name": "Pari gagnant",
+      "releaseDate": "2026-12-30",
+      "kind": "books",
+      "artistId": "639401764",
+      "artistUrl": "https://books.apple.com/fr/author/vi-keeland/id639401764",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/11/f8/5c/11f85c43-ef73-d558-b496-c36da1b91c63/0219387a-4029-4b9c-8fd4-b852dae50c65_cover_image.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Romance contemporaine",
+          "url": "https://itunes.apple.com/fr/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/pari-gagnant/id6817151799"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 89,
+      "artistName": "Hermann Hesse",
+      "id": "6837655676",
+      "name": "Siddhartha",
+      "releaseDate": "2026-11-25",
+      "kind": "books",
+      "artistId": "2129358",
+      "artistUrl": "https://books.apple.com/fr/author/hermann-hesse/id2129358",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8a/aa/4c/8aaa4c2f-5eb6-4c65-5771-c9078be783cc/Siddhartha.jpg/100x156bb.png",
+      "genres": [
+        {
+          "genreId": "10042",
+          "name": "Classiques",
+          "url": "https://itunes.apple.com/fr/genre/id10042"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/siddhartha/id6837655676"
+    }
+  ]
+}

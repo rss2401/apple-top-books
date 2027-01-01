@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 16,
+      "artistName": "Lisa Renee Jones",
+      "id": "1372923333",
+      "name": "Dirty Rich One Night Stand",
+      "releaseDate": "2017-10-17",
+      "kind": "books",
+      "artistId": "301302055",
+      "artistUrl": "https://books.apple.com/gb/author/lisa-renee-jones/id301302055",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6a/2f/34/6a2f34bd-3d0a-7e67-aee9-7ea9bbe69fb1/29b8d0f4-5122-4edb-8eb5-60450daa8888_cover_image.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/gb/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/dirty-rich-one-night-stand/id1372923333"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 8,
+      "artistName": "Lisa Renee Jones",
+      "id": "1372923333",
+      "name": "Dirty Rich One Night Stand",
+      "releaseDate": "2017-10-17",
+      "kind": "books",
+      "artistId": "301302055",
+      "artistUrl": "https://books.apple.com/us/author/lisa-renee-jones/id301302055",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6a/2f/34/6a2f34bd-3d0a-7e67-aee9-7ea9bbe69fb1/29b8d0f4-5122-4edb-8eb5-60450daa8888_cover_image.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/dirty-rich-one-night-stand/id1372923333"
+    }
+  ]
+}

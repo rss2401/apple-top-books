@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 73,
+      "artistName": "Graham Greene",
+      "id": "1498696898",
+      "name": "The Quiet American",
+      "releaseDate": "2015-02-11",
+      "kind": "books",
+      "artistId": "7032334",
+      "artistUrl": "https://books.apple.com/us/author/graham-greene/id7032334",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/34/e2/dc/34e2dcc7-365f-7846-7016-e54ed5a8a3c2/Greene_Graham_-_Quiet_American_2.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "10042",
+          "name": "Classics",
+          "url": "https://itunes.apple.com/us/genre/id10042"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-quiet-american/id1498696898"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 89,
+      "artistName": "喜久田ゆい, 由唯 & 椎名咲月",
+      "id": "6851981995",
+      "name": "虫かぶり姫(12)【電子限定描き下ろし付き】",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "876323450",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%96%9C%E4%B9%85%E7%94%B0%E3%82%86%E3%81%84/id876323450",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ce/c9/65/cec965f2-3fda-f8f5-d123-f2ce038af4dd/23708_132436205_001_001_artwork_20261225130702.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000084",
+          "name": "恋愛／ロマンス",
+          "url": "https://itunes.apple.com/jp/genre/id50000084"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E8%99%AB%E3%81%8B%E3%81%B6%E3%82%8A%E5%A7%AB-12-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E6%8F%8F%E3%81%8D%E4%B8%8B%E3%82%8D%E3%81%97%E4%BB%98%E3%81%8D/id6851981995"
+    }
+  ]
+}

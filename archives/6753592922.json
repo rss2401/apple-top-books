@@ -1,5 +1,5 @@
 {
-  "resultCount": 7,
+  "resultCount": 8,
   "results": [
     {
       "month": "202604",
@@ -205,6 +205,39 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 9,
+      "artistName": "Allen Levi",
+      "id": "6753592922",
+      "name": "Theo of Golden",
+      "releaseDate": "2025-10-03",
+      "kind": "books",
+      "artistId": "162449548",
+      "artistUrl": "https://books.apple.com/us/author/allen-levi/id162449548",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/us/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/theo-of-golden/id6753592922"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 11,
       "artistName": "Allen Levi",
       "id": "6753592922",
       "name": "Theo of Golden",

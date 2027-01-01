@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202612",
@@ -65,6 +65,64 @@
       "mediaType": "books",
       "feed": "top-free",
       "rank": 18,
+      "artistName": "Carrie Pulkinen",
+      "id": "6471985482",
+      "name": "Love and Ghosts: A Crescent City Ghost Tours Romance",
+      "releaseDate": "2019-04-24",
+      "kind": "books",
+      "artistId": "412647295",
+      "artistUrl": "https://books.apple.com/us/author/carrie-pulkinen/id412647295",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/36/1f/63/361f6300-309d-e2ee-ef94-e346b5e23fbb/0001205999.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10058",
+          "name": "Paranormal Romance",
+          "url": "https://itunes.apple.com/us/genre/id10058"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "10046",
+          "name": "Ghost Stories",
+          "url": "https://itunes.apple.com/us/genre/id10046"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "10061",
+          "name": "Romantic Suspense",
+          "url": "https://itunes.apple.com/us/genre/id10061"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/love-and-ghosts-a-crescent-city-ghost-tours-romance/id6471985482"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 72,
       "artistName": "Carrie Pulkinen",
       "id": "6471985482",
       "name": "Love and Ghosts: A Crescent City Ghost Tours Romance",

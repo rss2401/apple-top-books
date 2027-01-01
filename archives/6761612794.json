@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 54,
+      "artistName": "Max Bentow",
+      "id": "6761612794",
+      "name": "Puppenherz",
+      "releaseDate": "2026-07-29",
+      "kind": "books",
+      "artistId": "452112363",
+      "artistUrl": "https://books.apple.com/de/author/max-bentow/id452112363",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/83/3d/a2/833da2bd-75c3-7ab5-2c0d-ecfe5dceb858/9783641335014.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/puppenherz/id6761612794"
+    }
+  ]
+}

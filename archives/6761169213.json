@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 4,
+      "artistName": "Jo Spain & Anke Angela Grube",
+      "id": "6761169213",
+      "name": "Das Tal der toten Mädchen",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "1027695922",
+      "artistUrl": "https://books.apple.com/de/author/jo-spain/id1027695922",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/ee/a6/1eeea633-030e-9689-2399-0bb2c50b1968/9783819801112.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "10052",
+          "name": "Polizeiromane",
+          "url": "https://itunes.apple.com/de/genre/id10052"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/das-tal-der-toten-m%C3%A4dchen/id6761169213"
+    }
+  ]
+}

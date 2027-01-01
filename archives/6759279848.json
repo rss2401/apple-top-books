@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,49 @@
       "mediaType": "books",
       "feed": "top-free",
       "rank": 18,
+      "artistName": "蒼葉陽 & 染井由乃",
+      "id": "6759279848",
+      "name": "なりそこない聖女は無自覚ヤンデレお義兄さまに溺愛される 1【電子限定おまけ付き】",
+      "releaseDate": "2026-02-27",
+      "kind": "books",
+      "artistId": "1619897661",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%92%BC%E8%91%89%E9%99%BD/id1619897661",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3d/d5/e9/3dd5e9f8-bd43-3546-0fd0-0e3aa710c754/20427_130420571_001_001_artwork_20260226134758.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "50000074",
+          "name": "ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000074"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%81%AA%E3%82%8A%E3%81%9D%E3%81%93%E3%81%AA%E3%81%84%E8%81%96%E5%A5%B3%E3%81%AF%E7%84%A1%E8%87%AA%E8%A6%9A%E3%83%A4%E3%83%B3%E3%83%87%E3%83%AC%E3%81%8A%E7%BE%A9%E5%85%84%E3%81%95%E3%81%BE%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6759279848"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 39,
       "artistName": "蒼葉陽 & 染井由乃",
       "id": "6759279848",
       "name": "なりそこない聖女は無自覚ヤンデレお義兄さまに溺愛される 1【電子限定おまけ付き】",

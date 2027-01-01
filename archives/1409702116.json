@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 70,
+      "artistName": "Rebecca Yarros",
+      "id": "1409702116",
+      "name": "The Last Letter",
+      "releaseDate": "2019-02-26",
+      "kind": "books",
+      "artistId": "802770747",
+      "artistUrl": "https://books.apple.com/us/author/rebecca-yarros/id802770747",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a1/4f/a1/a14fa1ba-5534-0a77-8667-b3015898a0b0/9781640635340.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/us/genre/id9031"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "10057",
+          "name": "Contemporary Romance",
+          "url": "https://itunes.apple.com/us/genre/id10057"
+        },
+        {
+          "genreId": "11233",
+          "name": "Military Romance",
+          "url": "https://itunes.apple.com/us/genre/id11233"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-last-letter/id1409702116"
+    }
+  ]
+}

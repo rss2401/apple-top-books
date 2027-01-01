@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,44 @@
       "mediaType": "books",
       "feed": "top-free",
       "rank": 22,
+      "artistName": "Robert Gruber",
+      "id": "6852294035",
+      "name": "Dampfmoser und der letzte Stich beim Schafkopf: Alpenkrimi: Kommissar Dampfmoser ermittelt 37",
+      "releaseDate": "2026-12-26",
+      "kind": "books",
+      "artistId": "1051670829",
+      "artistUrl": "https://books.apple.com/de/author/robert-gruber/id1051670829",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e4/70/31/e4703197-80f1-37e3-c0e5-2e9eca664171/9783757254841.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/dampfmoser-und-der-letzte-stich-beim-schafkopf-alpenkrimi/id6852294035"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 38,
       "artistName": "Robert Gruber",
       "id": "6852294035",
       "name": "Dampfmoser und der letzte Stich beim Schafkopf: Alpenkrimi: Kommissar Dampfmoser ermittelt 37",

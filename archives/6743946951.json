@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "Steve Cavanagh",
+      "id": "6743946951",
+      "name": "Kill for Me",
+      "releaseDate": "2026-02-18",
+      "kind": "books",
+      "artistId": "924089499",
+      "artistUrl": "https://books.apple.com/de/author/steve-cavanagh/id924089499",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/0f/b2/dd0fb284-fef7-5f81-e15b-9656d8d1056a/9783641305475.jpg/100x151bb.png",
+      "genres": [
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/kill-for-me/id6743946951"
+    }
+  ]
+}

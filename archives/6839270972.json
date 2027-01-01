@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 57,
+      "artistName": "Michel Martin",
+      "id": "6839270972",
+      "name": "Les 21 raccourcis clavier indispensables",
+      "releaseDate": "2026-11-25",
+      "kind": "books",
+      "artistId": "81480593",
+      "artistUrl": "https://books.apple.com/fr/author/michel-martin/id81480593",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f0/8d/ee/f08dee61-7462-ca39-fa57-56f43511d748/cover.jpg/100x141bb.png",
+      "genres": [
+        {
+          "genreId": "10024",
+          "name": "Logiciels",
+          "url": "https://itunes.apple.com/fr/genre/id10024"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9027",
+          "name": "Informatique et Internet",
+          "url": "https://itunes.apple.com/fr/genre/id9027"
+        },
+        {
+          "genreId": "10022",
+          "name": "Systèmes d’exploitation",
+          "url": "https://itunes.apple.com/fr/genre/id10022"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/les-21-raccourcis-clavier-indispensables/id6839270972"
+    }
+  ]
+}

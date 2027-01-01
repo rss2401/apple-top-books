@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,49 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 96,
+      "artistName": "Kate Foster",
+      "id": "6469348220",
+      "name": "The King's Witches",
+      "releaseDate": "2024-06-06",
+      "kind": "books",
+      "artistId": "973666383",
+      "artistUrl": "https://books.apple.com/gb/author/kate-foster/id973666383",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/70/0e/f2/700ef2ae-7fe4-6318-d442-46ed8f8d256a/9781529091809.jpg/100x161bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "10048",
+          "name": "Horror",
+          "url": "https://itunes.apple.com/gb/genre/id10048"
+        },
+        {
+          "genreId": "9018",
+          "name": "Religion & Spirituality",
+          "url": "https://itunes.apple.com/gb/genre/id9018"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/the-kings-witches/id6469348220"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 93,
       "artistName": "Kate Foster",
       "id": "6469348220",
       "name": "The King's Witches",

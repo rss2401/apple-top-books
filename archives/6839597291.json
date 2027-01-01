@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 19,
+      "artistName": "Lynne Graham",
+      "id": "6839597291",
+      "name": "Le voile de la passion",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "373597250",
+      "artistUrl": "https://books.apple.com/fr/author/lynne-graham/id373597250",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/ab/76/0bab7665-91fa-661d-6067-f7af4b5ae5ea/9782280538466-001-x.jpeg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/le-voile-de-la-passion/id6839597291"
+    }
+  ]
+}

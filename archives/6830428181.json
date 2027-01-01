@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202611",
@@ -45,6 +45,44 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 22,
+      "artistName": "One & 村田雄介",
+      "id": "6830428181",
+      "name": "ワンパンマン 38",
+      "releaseDate": "2026-12-04",
+      "kind": "books",
+      "artistId": "750876950",
+      "artistUrl": "https://books.apple.com/jp/author/one/id750876950",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/37/8e/0e/378e0e23-5b91-124d-2d21-74a533139cba/08X10000000076092000.jpg/100x136bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E3%83%AF%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3-38/id6830428181"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 15,
       "artistName": "One & 村田雄介",
       "id": "6830428181",
       "name": "ワンパンマン 38",

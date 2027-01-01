@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 13,
+      "artistName": "Dani Atkins",
+      "id": "6761787370",
+      "name": "Für ein Leben mit dir",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "662831540",
+      "artistUrl": "https://books.apple.com/de/author/dani-atkins/id662831540",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/91/ef/99/91ef998a-a0a1-d70d-2f09-be17ba1e0f29/1065013839.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "10057",
+          "name": "Zeitgenössische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10057"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Familienbelletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id11050"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/f%C3%BCr-ein-leben-mit-dir/id6761787370"
+    }
+  ]
+}

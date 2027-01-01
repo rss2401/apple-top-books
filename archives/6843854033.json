@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,44 @@
       "mediaType": "books",
       "feed": "top-paid",
       "rank": 50,
+      "artistName": "ウルア, 塩本 & 秋乃える",
+      "id": "6843854033",
+      "name": "家事代行のアルバイトを始めたら学園一の美少女の家族に気に入られちゃいました。(3)",
+      "releaseDate": "2026-12-24",
+      "kind": "books",
+      "artistId": "1734170340",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%82%A6%E3%83%AB%E3%82%A2/id1734170340",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/17/c5/83/17c58355-8b21-c257-f181-7db4fef321c8/04952608A27319200000.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "11051",
+          "name": "学園",
+          "url": "https://itunes.apple.com/jp/genre/id11051"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%AE%B6%E4%BA%8B%E4%BB%A3%E8%A1%8C%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%82%A4%E3%83%88%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%82%89%E5%AD%A6%E5%9C%92%E4%B8%80%E3%81%AE%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%81%AE%E5%AE%B6%E6%97%8F%E3%81%AB%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%89%E3%82%8C%E3%81%A1%E3%82%83%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-3/id6843854033"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 86,
       "artistName": "ウルア, 塩本 & 秋乃える",
       "id": "6843854033",
       "name": "家事代行のアルバイトを始めたら学園一の美少女の家族に気に入られちゃいました。(3)",

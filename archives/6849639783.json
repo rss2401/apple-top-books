@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 4,
   "results": [
     {
       "month": "202612",
@@ -45,6 +45,82 @@
       "mediaType": "books",
       "feed": "top-free",
       "rank": 91,
+      "artistName": "Harriet Wickham",
+      "id": "6849639783",
+      "name": "Murder at Quince Court: A British Senior Sleuths Cozy Mystery",
+      "releaseDate": "2026-12-19",
+      "kind": "books",
+      "artistId": "6834878890",
+      "artistUrl": "https://books.apple.com/us/author/harriet-wickham/id6834878890",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b8/51/6b/b8516b2d-38eb-d141-8fba-fd03feffac53/0004563637.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "11259",
+          "name": "Cozy Mysteries",
+          "url": "https://itunes.apple.com/us/genre/id11259"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Mysteries & Thrillers",
+          "url": "https://itunes.apple.com/us/genre/id9032"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/us/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/murder-at-quince-court-a-british-senior-sleuths/id6849639783"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 61,
+      "artistName": "Harriet Wickham",
+      "id": "6849639783",
+      "name": "Murder at Quince Court: A British Senior Sleuths Cozy Mystery",
+      "releaseDate": "2026-12-19",
+      "kind": "books",
+      "artistId": "6834878890",
+      "artistUrl": "https://books.apple.com/gb/author/harriet-wickham/id6834878890",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b8/51/6b/b8516b2d-38eb-d141-8fba-fd03feffac53/0004563637.jpg/100x160bb.png",
+      "genres": [
+        {
+          "genreId": "11259",
+          "name": "Cosy Mysteries",
+          "url": "https://itunes.apple.com/gb/genre/id11259"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id9032"
+        },
+        {
+          "genreId": "10055",
+          "name": "Women Sleuths",
+          "url": "https://itunes.apple.com/gb/genre/id10055"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/murder-at-quince-court-a-british-senior-sleuths/id6849639783"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 47,
       "artistName": "Harriet Wickham",
       "id": "6849639783",
       "name": "Murder at Quince Court: A British Senior Sleuths Cozy Mystery",

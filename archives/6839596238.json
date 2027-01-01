@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 24,
+      "artistName": "Natalie Anderson",
+      "id": "6839596238",
+      "name": "Obsession ennemie",
+      "releaseDate": "2027-01-01",
+      "kind": "books",
+      "artistId": "294316362",
+      "artistUrl": "https://books.apple.com/fr/author/natalie-anderson/id294316362",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/a8/8c/52a88c47-4ab6-5031-0ebf-668639bb4cb0/9782280538527-001-x.jpeg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id9003"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/obsession-ennemie/id6839596238"
+    }
+  ]
+}

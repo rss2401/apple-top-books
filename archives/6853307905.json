@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 53,
+      "artistName": "Tom Willhaus",
+      "id": "6853307905",
+      "name": "Kalter Nordwind und Windstärke 12: Ostfrieslandkrimi",
+      "releaseDate": "2026-12-28",
+      "kind": "books",
+      "artistId": "1894625026",
+      "artistUrl": "https://books.apple.com/de/author/tom-willhaus/id1894625026",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/43/98/314398ce-fd64-ee03-9222-d89c55e32f83/9783757254995.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10050",
+          "name": "Hard-boiled-Krimis",
+          "url": "https://itunes.apple.com/de/genre/id10050"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9032",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id9032"
+        },
+        {
+          "genreId": "11259",
+          "name": "Cosy Crime",
+          "url": "https://itunes.apple.com/de/genre/id11259"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/kalter-nordwind-und-windst%C3%A4rke-12-ostfrieslandkrimi/id6853307905"
+    }
+  ]
+}

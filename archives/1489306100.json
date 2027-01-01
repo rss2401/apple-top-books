@@ -1,0 +1,68 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 32,
+      "artistName": "Ken Follett, Markus Weber, Dietmar Schmidt & Rainer Schumacher",
+      "id": "1489306100",
+      "name": "Kingsbridge - Der Morgen einer neuen Zeit",
+      "releaseDate": "2020-09-15",
+      "kind": "books",
+      "artistId": "41828779",
+      "artistUrl": "https://books.apple.com/de/author/ken-follett/id41828779",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d9/c9/79/d9c979d4-180a-502c-c1d9-54cecefc7c88/9783732594221.jpg/100x159bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historische Romane",
+          "url": "https://itunes.apple.com/de/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Belletristik und Literatur",
+          "url": "https://itunes.apple.com/de/genre/id9031"
+        },
+        {
+          "genreId": "9003",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id9003"
+        },
+        {
+          "genreId": "10059",
+          "name": "Historische Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id10059"
+        },
+        {
+          "genreId": "9015",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id9015"
+        },
+        {
+          "genreId": "10075",
+          "name": "Europäische Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id10075"
+        },
+        {
+          "genreId": "9029",
+          "name": "Gewerbe und Technik",
+          "url": "https://itunes.apple.com/de/genre/id9029"
+        },
+        {
+          "genreId": "10083",
+          "name": "Rechtswesen",
+          "url": "https://itunes.apple.com/de/genre/id10083"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/kingsbridge-der-morgen-einer-neuen-zeit/id1489306100"
+    }
+  ]
+}

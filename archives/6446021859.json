@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,39 @@
       "mediaType": "books",
       "feed": "top-free",
       "rank": 20,
+      "artistName": "水谷悠珠, かえで透, 真波潜 & さくらもち",
+      "id": "6446021859",
+      "name": "生贄第二皇女の困惑 〜人質の姫君、敵国で知の才媛として大歓迎を受ける〜 2 【電子書店共通特典イラスト付】",
+      "releaseDate": "2023-03-10",
+      "kind": "books",
+      "artistId": "696681323",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%B0%B4%E8%B0%B7%E6%82%A0%E7%8F%A0/id696681323",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/a7/1e/6ba71ef7-5320-fdfd-2558-86b9776f5142/JAMTVAP0000000001031.jpg/100x142bb.png",
+      "genres": [
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E7%94%9F%E8%B4%84%E7%AC%AC%E4%BA%8C%E7%9A%87%E5%A5%B3%E3%81%AE%E5%9B%B0%E6%83%91-%E4%BA%BA%E8%B3%AA%E3%81%AE%E5%A7%AB%E5%90%9B-%E6%95%B5%E5%9B%BD%E3%81%A7%E7%9F%A5%E3%81%AE%E6%89%8D%E5%AA%9B%E3%81%A8%E3%81%97%E3%81%A6%E5%A4%A7%E6%AD%93%E8%BF%8E%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-2-%E9%9B%BB%E5%AD%90%E6%9B%B8%E5%BA%97%E5%85%B1%E9%80%9A%E7%89%B9%E5%85%B8%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E4%BB%98/id6446021859"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 70,
       "artistName": "水谷悠珠, かえで透, 真波潜 & さくらもち",
       "id": "6446021859",
       "name": "生贄第二皇女の困惑 〜人質の姫君、敵国で知の才媛として大歓迎を受ける〜 2 【電子書店共通特典イラスト付】",

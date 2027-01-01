@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 43,
+      "artistName": "Maggie O'Farrell",
+      "id": "1468629191",
+      "name": "Hamnet",
+      "releaseDate": "2020-03-31",
+      "kind": "books",
+      "artistId": "203150427",
+      "artistUrl": "https://books.apple.com/gb/author/maggie-ofarrell/id203150427",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/73/c6/c073c644-1a3a-f20e-884f-347d229d3b64/9781472223814.jpg/100x153bb.png",
+      "genres": [
+        {
+          "genreId": "10047",
+          "name": "Historical Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10047"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id9031"
+        },
+        {
+          "genreId": "11050",
+          "name": "Family Fiction & Literature",
+          "url": "https://itunes.apple.com/gb/genre/id11050"
+        },
+        {
+          "genreId": "10049",
+          "name": "Literary Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id10049"
+        }
+      ],
+      "url": "https://books.apple.com/gb/book/hamnet/id1468629191"
+    }
+  ]
+}

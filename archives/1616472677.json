@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 90,
+      "artistName": "石田スイ",
+      "id": "1616472677",
+      "name": "超人X 3",
+      "releaseDate": "2022-05-18",
+      "kind": "books",
+      "artistId": "680268572",
+      "artistUrl": "https://books.apple.com/jp/author/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/id680268572",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e3/83/e6/e383e61e-d8a6-0550-c616-364c300f1cd1/08X10000000020851800.jpg/100x124bb.png",
+      "genres": [
+        {
+          "genreId": "50000071",
+          "name": "アクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000071"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-3/id1616472677"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 94,
+      "artistName": "魯迅 & 井上紅梅",
+      "id": "566874335",
+      "name": "阿Q正伝",
+      "releaseDate": "1936-11-19",
+      "kind": "books",
+      "artistId": "275305925",
+      "artistUrl": "https://books.apple.com/jp/author/%E9%AD%AF%E8%BF%85/id275305925",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/b9/b9/6d/b9b96df3-314e-1a79-791d-b6f986f77fb5/coverArt.0a85fc.jpg/100x148bb.png",
+      "genres": [
+        {
+          "genreId": "10042",
+          "name": "名作",
+          "url": "https://itunes.apple.com/jp/genre/id10042"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "小説／文学",
+          "url": "https://itunes.apple.com/jp/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E9%98%BFq%E6%AD%A3%E4%BC%9D/id566874335"
+    }
+  ]
+}

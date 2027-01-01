@@ -1,0 +1,48 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 62,
+      "artistName": "藤のよう, booklistaSTUDIO & MUGEN FACTORY",
+      "id": "6803327267",
+      "name": "吸血嬢はズッ友をご所望です(2)",
+      "releaseDate": "2026-09-02",
+      "kind": "books",
+      "artistId": "1454501622",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%97%A4%E3%81%AE%E3%82%88%E3%81%86/id1454501622",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/17/4c/31174ceb-b4ec-7a6b-5a70-0630eddd62e6/21465_131520817_001_001_artwork_20260820113148.jpg/100x144bb.png",
+      "genres": [
+        {
+          "genreId": "11051",
+          "name": "学園",
+          "url": "https://itunes.apple.com/jp/genre/id11051"
+        },
+        {
+          "genreId": "38",
+          "name": "ブック",
+          "url": "https://itunes.apple.com/jp/genre/id38"
+        },
+        {
+          "genreId": "9026",
+          "name": "マンガ／グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id9026"
+        },
+        {
+          "genreId": "10016",
+          "name": "マンガ",
+          "url": "https://itunes.apple.com/jp/genre/id10016"
+        },
+        {
+          "genreId": "10015",
+          "name": "グラフィックノベル",
+          "url": "https://itunes.apple.com/jp/genre/id10015"
+        }
+      ],
+      "url": "https://books.apple.com/jp/book/%E5%90%B8%E8%A1%80%E5%AC%A2%E3%81%AF%E3%82%BA%E3%83%83%E5%8F%8B%E3%82%92%E3%81%94%E6%89%80%E6%9C%9B%E3%81%A7%E3%81%99-2/id6803327267"
+    }
+  ]
+}

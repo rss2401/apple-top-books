@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 38,
+      "artistName": "Hansjörg Kopp",
+      "id": "6784591777",
+      "name": "Termine mit Gott 2027",
+      "releaseDate": "2026-06-29",
+      "kind": "books",
+      "artistId": "1312828562",
+      "artistUrl": "https://books.apple.com/de/author/hansj%C3%B6rg-kopp/id1312828562",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/23/29/852329b0-bdc4-b8ca-76bd-17fa250a4597/1064656547.jpg/100x152bb.png",
+      "genres": [
+        {
+          "genreId": "9018",
+          "name": "Religion und Spiritualität",
+          "url": "https://itunes.apple.com/de/genre/id9018"
+        },
+        {
+          "genreId": "38",
+          "name": "Bücher",
+          "url": "https://itunes.apple.com/de/genre/id38"
+        }
+      ],
+      "url": "https://books.apple.com/de/book/termine-mit-gott-2027/id6784591777"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "books",
+      "feed": "top-free",
+      "rank": 94,
+      "artistName": "Clara Wetherby",
+      "id": "6849201842",
+      "name": "The Duke Who Never Lit The Candles",
+      "releaseDate": "2026-12-18",
+      "kind": "books",
+      "artistId": "1896712526",
+      "artistUrl": "https://books.apple.com/us/author/clara-wetherby/id1896712526",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7d/41/0f/7d410fd0-e2b1-ccdb-39b0-2a0c8719d256/5be70296-96c4-414a-9ee7-f3cfc8ceb90c_cover_image.jpg/100x150bb.png",
+      "genres": [
+        {
+          "genreId": "10059",
+          "name": "Historical Romance",
+          "url": "https://itunes.apple.com/us/genre/id10059"
+        },
+        {
+          "genreId": "38",
+          "name": "Books",
+          "url": "https://itunes.apple.com/us/genre/id38"
+        },
+        {
+          "genreId": "9003",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id9003"
+        },
+        {
+          "genreId": "11231",
+          "name": "Holiday Romance",
+          "url": "https://itunes.apple.com/us/genre/id11231"
+        }
+      ],
+      "url": "https://books.apple.com/us/book/the-duke-who-never-lit-the-candles/id6849201842"
+    }
+  ]
+}

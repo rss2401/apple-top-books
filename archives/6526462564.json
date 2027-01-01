@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "books",
+      "feed": "top-paid",
+      "rank": 86,
+      "artistName": "Sandrine Collette",
+      "id": "6526462564",
+      "name": "Madelaine avant l'aube - Prix Goncourt des lycéens 2024",
+      "releaseDate": "2024-08-21",
+      "kind": "books",
+      "artistId": "589194241",
+      "artistUrl": "https://books.apple.com/fr/author/sandrine-collette/id589194241",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/70/e3/2e70e3c7-d949-9be4-2cb0-354ad72cb29d/cover.jpg/100x158bb.png",
+      "genres": [
+        {
+          "genreId": "10049",
+          "name": "Fiction et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id10049"
+        },
+        {
+          "genreId": "38",
+          "name": "Livres",
+          "url": "https://itunes.apple.com/fr/genre/id38"
+        },
+        {
+          "genreId": "9031",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id9031"
+        }
+      ],
+      "url": "https://books.apple.com/fr/book/madelaine-avant-laube-prix-goncourt-des-lyc%C3%A9ens-2024/id6526462564"
+    }
+  ]
+}
