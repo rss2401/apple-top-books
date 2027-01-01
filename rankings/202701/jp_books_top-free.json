@@ -1,0 +1,3444 @@
+{
+  "feed": {
+    "title": "トップ無料",
+    "id": "https://rss.marketingtools.apple.com/api/v2/jp/books/top-free/100/books.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/jp/books/top-free/100/books.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "jp",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 13:44:54 +0000",
+    "results": [
+      {
+        "artistName": "はのい, 岡村豊蔵 & Parum",
+        "id": "6759278997",
+        "name": "恋愛魔法学院～乙女ゲー世界で最強を目指す～ 1【電子限定おまけ付き】",
+        "releaseDate": "2026-02-27",
+        "kind": "books",
+        "artistId": "1829347194",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%AF%E3%81%AE%E3%81%84/id1829347194",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a1/95/b7/a195b7de-04ea-85aa-093b-460d72e18589/20427_130420565_001_001_artwork_20260226134758.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%81%8B%E6%84%9B%E9%AD%94%E6%B3%95%E5%AD%A6%E9%99%A2-%E4%B9%99%E5%A5%B3%E3%82%B2%E3%83%BC%E4%B8%96%E7%95%8C%E3%81%A7%E6%9C%80%E5%BC%B7%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6759278997"
+      },
+      {
+        "artistName": "クニくん, 樋辻臥命 & かれい",
+        "id": "6758324299",
+        "name": "放課後の迷宮冒険者 THE COMIC 1",
+        "releaseDate": "2026-01-29",
+        "kind": "books",
+        "artistId": "1825029841",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%AF%E3%83%8B%E3%81%8F%E3%82%93/id1825029841",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e5/cd/84/e5cd84a6-5412-ab52-53a7-787e36f371b7/20427_130288615_001_001_artwork_20260127121731.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%94%BE%E8%AA%B2%E5%BE%8C%E3%81%AE%E8%BF%B7%E5%AE%AE%E5%86%92%E9%99%BA%E8%80%85-the-comic-1/id6758324299"
+      },
+      {
+        "artistName": "みしべハマタ, 柊咲 & さかむけ",
+        "id": "6795401014",
+        "name": "人気配信者たちのマネージャーになったら、全員元カノだった THE COMIC 1【電子限定おまけ付き】",
+        "releaseDate": "2026-07-31",
+        "kind": "books",
+        "artistId": "1859533104",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%BF%E3%81%97%E3%81%B9%E3%83%8F%E3%83%9E%E3%82%BF/id1859533104",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d8/a9/18/d8a91825-0122-f785-b188-845c1c5e7c9a/20427_131382828_001_001_artwork_20260728130911.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%BA%BA%E6%B0%97%E9%85%8D%E4%BF%A1%E8%80%85%E3%81%9F%E3%81%A1%E3%81%AE%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89-%E5%85%A8%E5%93%A1%E5%85%83%E3%82%AB%E3%83%8E%E3%81%A0%E3%81%A3%E3%81%9F-the-comic-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6795401014"
+      },
+      {
+        "artistName": "林倉吉 & ルーシャオ",
+        "id": "6805319365",
+        "name": "婚約破棄ですか?はい喜んで。だって僕は姉の代わりですから! 1",
+        "releaseDate": "2026-08-28",
+        "kind": "books",
+        "artistId": "1638045612",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%9E%97%E5%80%89%E5%90%89/id1638045612",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/77/7f/5e/777f5eb2-bca4-59c6-68cd-dab95ccc0314/20427_131577939_001_001_artwork_20260826124610.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A9%9A%E7%B4%84%E7%A0%B4%E6%A3%84%E3%81%A7%E3%81%99%E3%81%8B-%E3%81%AF%E3%81%84%E5%96%9C%E3%82%93%E3%81%A7-%E3%81%A0%E3%81%A3%E3%81%A6%E5%83%95%E3%81%AF%E5%A7%89%E3%81%AE%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%A7%E3%81%99%E3%81%8B%E3%82%89-1/id6805319365"
+      },
+      {
+        "artistName": "苺谷しげる & むらさき葡萄",
+        "id": "6815953733",
+        "name": "媚薬を盛った犯人になった結果、初恋の人に迫られています。 2",
+        "releaseDate": "2026-09-29",
+        "kind": "books",
+        "artistId": "1332996653",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8B%BA%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B/id1332996653",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/39/d4/d1/39d4d131-e450-240d-47c5-438ffa7f8559/20427_131723216_001_001_artwork_20260925125719.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%AA%9A%E8%96%AC%E3%82%92%E7%9B%9B%E3%81%A3%E3%81%9F%E7%8A%AF%E4%BA%BA%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%B5%90%E6%9E%9C-%E5%88%9D%E6%81%8B%E3%81%AE%E4%BA%BA%E3%81%AB%E8%BF%AB%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-2/id6815953733"
+      },
+      {
+        "artistName": "苺谷しげる & むらさき葡萄",
+        "id": "6763484986",
+        "name": "媚薬を盛った犯人になった結果、初恋の人に迫られています。 1",
+        "releaseDate": "2026-04-28",
+        "kind": "books",
+        "artistId": "1332996653",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8B%BA%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B/id1332996653",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/77/84/d5/7784d5eb-6bd9-e407-81f3-31aba550c90d/20427_130836168_001_001_artwork_20260424115907.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%AA%9A%E8%96%AC%E3%82%92%E7%9B%9B%E3%81%A3%E3%81%9F%E7%8A%AF%E4%BA%BA%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%B5%90%E6%9E%9C-%E5%88%9D%E6%81%8B%E3%81%AE%E4%BA%BA%E3%81%AB%E8%BF%AB%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-1/id6763484986"
+      },
+      {
+        "artistName": "太宰治",
+        "id": "566312230",
+        "name": "人間失格",
+        "releaseDate": "1952-06-02",
+        "kind": "books",
+        "artistId": "173331980",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%AA%E5%AE%B0%E6%B2%BB/id173331980",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/19/e9/1b/19e91b1d-591f-4294-5e70-21f098a7ff60/0000000000301.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%BA%BA%E9%96%93%E5%A4%B1%E6%A0%BC/id566312230"
+      },
+      {
+        "artistName": "晴野しゅー, ちんくるり & イセ川ヤスタカ",
+        "id": "6477808304",
+        "name": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ THE COMIC 10",
+        "releaseDate": "2024-02-28",
+        "kind": "books",
+        "artistId": "1190202386",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%99%B4%E9%87%8E%E3%81%97%E3%82%85%E3%83%BC/id1190202386",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e4/0f/06/e40f0660-6692-e8ad-a600-fb3b5c3c4fa4/20427_126481846_001_001_artwork_20240226182036.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AC%E3%83%81%E3%83%A3%E3%82%92%E5%9B%9E%E3%81%97%E3%81%A6%E4%BB%B2%E9%96%93%E3%82%92%E5%A2%97%E3%82%84%E3%81%99-%E6%9C%80%E5%BC%B7%E3%81%AE%E7%BE%8E%E5%B0%91%E5%A5%B3%E8%BB%8D%E5%9B%A3%E3%82%92%E4%BD%9C%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%8D-the-comic-10/id6477808304"
+      },
+      {
+        "artistName": "紺子ゆきめ, 瑪々子 & ぽっとう",
+        "id": "6784104440",
+        "name": "不遇の令嬢は稀代の光魔法使いに見初められ花開く～咲き誇る純愛の花～ 1【電子限定おまけ付き】",
+        "releaseDate": "2026-06-29",
+        "kind": "books",
+        "artistId": "1109941323",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%B4%BA%E5%AD%90%E3%82%86%E3%81%8D%E3%82%81/id1109941323",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/69/5f/f4/695ff4db-0250-19dc-78fa-b61b95fac624/20427_131166817_001_001_artwork_20260625115243.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B8%8D%E9%81%87%E3%81%AE%E4%BB%A4%E5%AC%A2%E3%81%AF%E7%A8%80%E4%BB%A3%E3%81%AE%E5%85%89%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AB%E8%A6%8B%E5%88%9D%E3%82%81%E3%82%89%E3%82%8C%E8%8A%B1%E9%96%8B%E3%81%8F-%E5%92%B2%E3%81%8D%E8%AA%87%E3%82%8B%E7%B4%94%E6%84%9B%E3%81%AE%E8%8A%B1-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6784104440"
+      },
+      {
+        "artistName": "茨木野, Clappers, booklistaSTUDIO & MUGEN FACTORY",
+        "id": "6810507214",
+        "name": "追放された最強の結界師は嫁とのんびり旅したい(1)",
+        "releaseDate": "2026-09-18",
+        "kind": "books",
+        "artistId": "1441625840",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8C%A8%E6%9C%A8%E9%87%8E/id1441625840",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fc/5f/d8/fc5fd868-aef0-f1f6-5bf1-48cec5a3b387/21465_131648590_001_001_artwork_20260910122304.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E6%9C%80%E5%BC%B7%E3%81%AE%E7%B5%90%E7%95%8C%E5%B8%AB%E3%81%AF%E5%AB%81%E3%81%A8%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E6%97%85%E3%81%97%E3%81%9F%E3%81%84-1/id6810507214"
+      },
+      {
+        "artistName": "香月あこ & もり",
+        "id": "6747652061",
+        "name": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 2【電子限定おまけ付き】",
+        "releaseDate": "2025-06-27",
+        "kind": "books",
+        "artistId": "1688671257",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%A6%99%E6%9C%88%E3%81%82%E3%81%93/id1688671257",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1d/dd/61/1ddd6145-3e20-a450-778b-9256b2a74439/20427_128814635_001_001_artwork_20250623114352.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000072",
+            "name": "ギャグ／コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id50000072"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/10%E5%9B%9E%E5%A9%9A%E7%B4%84%E7%A0%B4%E6%A3%84%E3%81%95%E3%82%8C%E3%81%9F%E7%A7%81%E3%81%8C%E5%86%B7%E5%BE%B9%E5%85%AC%E7%88%B5%E6%A7%98%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AA%E3%82%93%E3%81%A6%E7%BD%A0%E3%81%A7%E3%81%99%E3%81%8B-2-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6747652061"
+      },
+      {
+        "artistName": "香月あこ & もり",
+        "id": "6759279843",
+        "name": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 3【電子限定おまけ付き】",
+        "releaseDate": "2026-02-27",
+        "kind": "books",
+        "artistId": "1688671257",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%A6%99%E6%9C%88%E3%81%82%E3%81%93/id1688671257",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/cf/5a/5fcf5a92-13fa-72fe-904d-ff8d27f53eff/20427_130420569_001_001_artwork_20260226134758.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000072",
+            "name": "ギャグ／コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id50000072"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/10%E5%9B%9E%E5%A9%9A%E7%B4%84%E7%A0%B4%E6%A3%84%E3%81%95%E3%82%8C%E3%81%9F%E7%A7%81%E3%81%8C%E5%86%B7%E5%BE%B9%E5%85%AC%E7%88%B5%E6%A7%98%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AA%E3%82%93%E3%81%A6%E7%BD%A0%E3%81%A7%E3%81%99%E3%81%8B-3-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6759279843"
+      },
+      {
+        "artistName": "式部玲 & 紫月音湖",
+        "id": "6763484268",
+        "name": "竜騎士さまとはじめるモフモフ子竜の世話係 2",
+        "releaseDate": "2026-03-31",
+        "kind": "books",
+        "artistId": "1548853417",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%BC%8F%E9%83%A8%E7%8E%B2/id1548853417",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/49/23/ff4923f8-d5bb-400a-c9fc-e53ffb28f50d/20427_130836161_001_001_artwork_20260424115907.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%AB%9C%E9%A8%8E%E5%A3%AB%E3%81%95%E3%81%BE%E3%81%A8%E3%81%AF%E3%81%98%E3%82%81%E3%82%8B%E3%83%A2%E3%83%95%E3%83%A2%E3%83%95%E5%AD%90%E7%AB%9C%E3%81%AE%E4%B8%96%E8%A9%B1%E4%BF%82-2/id6763484268"
+      },
+      {
+        "artistName": "真鍋譲治 & すかいふぁーむ",
+        "id": "6504791054",
+        "name": "脱法テイマーの成り上がり冒険譚～Sランク美少女冒険者が俺の獣魔になっテイマす～ THE COMIC 5",
+        "releaseDate": "2024-06-27",
+        "kind": "books",
+        "artistId": "683210491",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E8%AD%B2%E6%B2%BB/id683210491",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/84/3f/5f/843f5f72-6eb8-8ed5-6b98-3d4ae8835b08/20427_127024025_001_001_artwork_20240625131605.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%84%B1%E6%B3%95%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AE%E6%88%90%E3%82%8A%E4%B8%8A%E3%81%8C%E3%82%8A%E5%86%92%E9%99%BA%E8%AD%9A-s%E3%83%A9%E3%83%B3%E3%82%AF%E7%BE%8E%E5%B0%91%E5%A5%B3%E5%86%92%E9%99%BA%E8%80%85%E3%81%8C%E4%BF%BA%E3%81%AE%E7%8D%A3%E9%AD%94%E3%81%AB%E3%81%AA%E3%81%A3%E3%83%86%E3%82%A4%E3%83%9E%E3%81%99-the-comic-5/id6504791054"
+      },
+      {
+        "artistName": "香月あこ & もり",
+        "id": "6742433986",
+        "name": "10回婚約破棄された私が冷徹公爵様に溺愛されるなんて罠ですか? 1",
+        "releaseDate": "2025-02-27",
+        "kind": "books",
+        "artistId": "1688671257",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%A6%99%E6%9C%88%E3%81%82%E3%81%93/id1688671257",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5f/d8/c5/5fd8c5b8-3aab-1bcb-6f25-7f5bff97adde/20427_128199580_001_001_artwork_20250225122355.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000072",
+            "name": "ギャグ／コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id50000072"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/10%E5%9B%9E%E5%A9%9A%E7%B4%84%E7%A0%B4%E6%A3%84%E3%81%95%E3%82%8C%E3%81%9F%E7%A7%81%E3%81%8C%E5%86%B7%E5%BE%B9%E5%85%AC%E7%88%B5%E6%A7%98%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AA%E3%82%93%E3%81%A6%E7%BD%A0%E3%81%A7%E3%81%99%E3%81%8B-1/id6742433986"
+      },
+      {
+        "artistName": "森みさき & 榊一郎",
+        "id": "6772869630",
+        "name": "エルフ先生と呼ばないで! 1【電子限定おまけ付き】",
+        "releaseDate": "2026-05-28",
+        "kind": "books",
+        "artistId": "688275694",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%A3%AE%E3%81%BF%E3%81%95%E3%81%8D/id688275694",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/fa/00/8bfa00ca-a974-f722-df68-82f63a2612ea/20427_130960137_001_001_artwork_20260525113419.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%A8%E3%83%AB%E3%83%95%E5%85%88%E7%94%9F%E3%81%A8%E5%91%BC%E3%81%B0%E3%81%AA%E3%81%84%E3%81%A7-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6772869630"
+      },
+      {
+        "artistName": "たかたちひろ, スマートゲート & MUGEN FACTORY",
+        "id": "6833403165",
+        "name": "売れ残り聖女の白かったはずの結婚 ～「愛されるはずがない」と妹に虐げられた姉は、年下王太子に「君だけに全てを捧げたい」と溺愛されて幸せを掴む～(1)",
+        "releaseDate": "2026-11-13",
+        "kind": "books",
+        "artistId": "1660704678",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%9F%E3%81%8B%E3%81%9F%E3%81%A1%E3%81%B2%E3%82%8D/id1660704678",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/eb/12/ec/eb12ecc2-1d90-3b68-138e-d14b3e3e2942/21465_131993804_001_001_artwork_20261111175710.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A3%B2%E3%82%8C%E6%AE%8B%E3%82%8A%E8%81%96%E5%A5%B3%E3%81%AE%E7%99%BD%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AF%E3%81%9A%E3%81%AE%E7%B5%90%E5%A9%9A-%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AF%E3%81%9A%E3%81%8C%E3%81%AA%E3%81%84-%E3%81%A8%E5%A6%B9%E3%81%AB%E8%99%90%E3%81%92%E3%82%89%E3%82%8C%E3%81%9F%E5%A7%89%E3%81%AF-%E5%B9%B4%E4%B8%8B%E7%8E%8B%E5%A4%AA%E5%AD%90%E3%81%AB-%E5%90%9B%E3%81%A0%E3%81%91%E3%81%AB%E5%85%A8%E3%81%A6%E3%82%92%E6%8D%A7%E3%81%92%E3%81%9F%E3%81%84/id6833403165"
+      },
+      {
+        "artistName": "茨木野, Clappers, booklistaSTUDIO & MUGEN FACTORY",
+        "id": "6810507548",
+        "name": "追放された最強の結界師は嫁とのんびり旅したい(2)",
+        "releaseDate": "2026-09-18",
+        "kind": "books",
+        "artistId": "1441625840",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8C%A8%E6%9C%A8%E9%87%8E/id1441625840",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/13/cf/d5/13cfd511-0d1f-b33b-028a-fc9bf2f397e1/21465_131648591_001_001_artwork_20260910122304.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E6%9C%80%E5%BC%B7%E3%81%AE%E7%B5%90%E7%95%8C%E5%B8%AB%E3%81%AF%E5%AB%81%E3%81%A8%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E6%97%85%E3%81%97%E3%81%9F%E3%81%84-2/id6810507548"
+      },
+      {
+        "artistName": "茨木野, Clappers, booklistaSTUDIO & MUGEN FACTORY",
+        "id": "6810507503",
+        "name": "追放された最強の結界師は嫁とのんびり旅したい(3)",
+        "releaseDate": "2026-09-18",
+        "kind": "books",
+        "artistId": "1441625840",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8C%A8%E6%9C%A8%E9%87%8E/id1441625840",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/b2/5a/4eb25a7a-fa57-2f3a-7aa4-7989c64df519/21465_131648592_001_001_artwork_20260910122304.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E6%9C%80%E5%BC%B7%E3%81%AE%E7%B5%90%E7%95%8C%E5%B8%AB%E3%81%AF%E5%AB%81%E3%81%A8%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E6%97%85%E3%81%97%E3%81%9F%E3%81%84-3/id6810507503"
+      },
+      {
+        "artistName": "式部玲 & 紫月音湖",
+        "id": "6743467732",
+        "name": "竜騎士さまとはじめるモフモフ子竜の世話係 1【電子限定おまけ付き】",
+        "releaseDate": "2025-03-28",
+        "kind": "books",
+        "artistId": "1548853417",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%BC%8F%E9%83%A8%E7%8E%B2/id1548853417",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e5/62/1a/e5621af2-5ea3-da04-8cfc-48798b9fb29c/20427_128328219_001_001_artwork_20250326123912.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%AB%9C%E9%A8%8E%E5%A3%AB%E3%81%95%E3%81%BE%E3%81%A8%E3%81%AF%E3%81%98%E3%82%81%E3%82%8B%E3%83%A2%E3%83%95%E3%83%A2%E3%83%95%E5%AD%90%E7%AB%9C%E3%81%AE%E4%B8%96%E8%A9%B1%E4%BF%82-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6743467732"
+      },
+      {
+        "artistName": "アルベルト・アインシュタイン & 石原純",
+        "id": "6744514853",
+        "name": "相対性理論",
+        "releaseDate": "2025-04-11",
+        "kind": "books",
+        "artistId": "1635891601",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88-%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3/id1635891601",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/f9/41/be/f941be3d-50bf-fc8a-b5bb-0b9b68d857e9/mza_5434728886908178998.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10112",
+            "name": "化学",
+            "url": "https://itunes.apple.com/jp/genre/id10112"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9019",
+            "name": "科学／自然",
+            "url": "https://itunes.apple.com/jp/genre/id9019"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%9B%B8%E5%AF%BE%E6%80%A7%E7%90%86%E8%AB%96/id6744514853"
+      },
+      {
+        "artistName": "真鍋譲治 & すかいふぁーむ",
+        "id": "6472026396",
+        "name": "脱法テイマーの成り上がり冒険譚～Sランク美少女冒険者が俺の獣魔になっテイマす～ THE COMIC 4",
+        "releaseDate": "2023-11-29",
+        "kind": "books",
+        "artistId": "683210491",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E8%AD%B2%E6%B2%BB/id683210491",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a8/e7/c8/a8e7c8af-b212-2fc9-0793-78672b6afcaf/20427_126154150_001_001_artwork_20231127120911.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%84%B1%E6%B3%95%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AE%E6%88%90%E3%82%8A%E4%B8%8A%E3%81%8C%E3%82%8A%E5%86%92%E9%99%BA%E8%AD%9A-s%E3%83%A9%E3%83%B3%E3%82%AF%E7%BE%8E%E5%B0%91%E5%A5%B3%E5%86%92%E9%99%BA%E8%80%85%E3%81%8C%E4%BF%BA%E3%81%AE%E7%8D%A3%E9%AD%94%E3%81%AB%E3%81%AA%E3%81%A3%E3%83%86%E3%82%A4%E3%83%9E%E3%81%99-the-comic-4/id6472026396"
+      },
+      {
+        "artistName": "たかたちひろ, スマートゲート & MUGEN FACTORY",
+        "id": "6833403509",
+        "name": "売れ残り聖女の白かったはずの結婚 ～「愛されるはずがない」と妹に虐げられた姉は、年下王太子に「君だけに全てを捧げたい」と溺愛されて幸せを掴む～(3)",
+        "releaseDate": "2026-11-13",
+        "kind": "books",
+        "artistId": "1660704678",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%9F%E3%81%8B%E3%81%9F%E3%81%A1%E3%81%B2%E3%82%8D/id1660704678",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d9/7c/05/d97c0557-9731-8c7b-d85f-538f5ddad1fc/21465_131993806_001_001_artwork_20261111175710.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A3%B2%E3%82%8C%E6%AE%8B%E3%82%8A%E8%81%96%E5%A5%B3%E3%81%AE%E7%99%BD%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AF%E3%81%9A%E3%81%AE%E7%B5%90%E5%A9%9A-%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AF%E3%81%9A%E3%81%8C%E3%81%AA%E3%81%84-%E3%81%A8%E5%A6%B9%E3%81%AB%E8%99%90%E3%81%92%E3%82%89%E3%82%8C%E3%81%9F%E5%A7%89%E3%81%AF-%E5%B9%B4%E4%B8%8B%E7%8E%8B%E5%A4%AA%E5%AD%90%E3%81%AB-%E5%90%9B%E3%81%A0%E3%81%91%E3%81%AB%E5%85%A8%E3%81%A6%E3%82%92%E6%8D%A7%E3%81%92%E3%81%9F%E3%81%84/id6833403509"
+      },
+      {
+        "artistName": "たかたちひろ, スマートゲート & MUGEN FACTORY",
+        "id": "6833403242",
+        "name": "売れ残り聖女の白かったはずの結婚 ～「愛されるはずがない」と妹に虐げられた姉は、年下王太子に「君だけに全てを捧げたい」と溺愛されて幸せを掴む～(2)",
+        "releaseDate": "2026-11-13",
+        "kind": "books",
+        "artistId": "1660704678",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%9F%E3%81%8B%E3%81%9F%E3%81%A1%E3%81%B2%E3%82%8D/id1660704678",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/af/78/5c/af785c68-83cb-cbb7-d52f-913da277eaee/21465_131993805_001_001_artwork_20261111175710.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A3%B2%E3%82%8C%E6%AE%8B%E3%82%8A%E8%81%96%E5%A5%B3%E3%81%AE%E7%99%BD%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AF%E3%81%9A%E3%81%AE%E7%B5%90%E5%A9%9A-%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AF%E3%81%9A%E3%81%8C%E3%81%AA%E3%81%84-%E3%81%A8%E5%A6%B9%E3%81%AB%E8%99%90%E3%81%92%E3%82%89%E3%82%8C%E3%81%9F%E5%A7%89%E3%81%AF-%E5%B9%B4%E4%B8%8B%E7%8E%8B%E5%A4%AA%E5%AD%90%E3%81%AB-%E5%90%9B%E3%81%A0%E3%81%91%E3%81%AB%E5%85%A8%E3%81%A6%E3%82%92%E6%8D%A7%E3%81%92%E3%81%9F%E3%81%84/id6833403242"
+      },
+      {
+        "artistName": "夏目漱石",
+        "id": "566365349",
+        "name": "こころ",
+        "releaseDate": "1918-04-02",
+        "kind": "books",
+        "artistId": "121333054",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3/id121333054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/6e/0c/21/6e0c215e-816a-041a-fb4f-3598e08c671f/0000000000773.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%81%93%E3%81%93%E3%82%8D/id566365349"
+      },
+      {
+        "artistName": "春とおる & 伊賀海栗",
+        "id": "6805319486",
+        "name": "死に戻りの伯爵夫人は自由に生きることにした～もしかして夫に溺愛されてました?～ 2【電子限定おまけ付き】",
+        "releaseDate": "2026-08-28",
+        "kind": "books",
+        "artistId": "1769142140",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%98%A5%E3%81%A8%E3%81%8A%E3%82%8B/id1769142140",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ef/7b/01/ef7b018b-24dc-439c-3fc4-a57f8d5435f4/20427_131577940_001_001_artwork_20260826124610.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%AD%BB%E3%81%AB%E6%88%BB%E3%82%8A%E3%81%AE%E4%BC%AF%E7%88%B5%E5%A4%AB%E4%BA%BA%E3%81%AF%E8%87%AA%E7%94%B1%E3%81%AB%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%81%97%E3%81%9F-%E3%82%82%E3%81%97%E3%81%8B%E3%81%97%E3%81%A6%E5%A4%AB%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%97%E3%81%9F-2-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6805319486"
+      },
+      {
+        "artistName": "フョードル・ミハイロヴィッチ・ドストエフスキー & 米川正夫",
+        "id": "6741676015",
+        "name": "罪と罰",
+        "releaseDate": "2025-02-07",
+        "kind": "books",
+        "artistId": "1668789530",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%83%95%E3%83%A7%E3%83%BC%E3%83%89%E3%83%AB-%E3%83%9F%E3%83%8F%E3%82%A4%E3%83%AD%E3%83%B4%E3%82%A3%E3%83%83%E3%83%81-%E3%83%89%E3%82%B9%E3%83%88%E3%82%A8%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC/id1668789530",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/af/0b/d5/af0bd545-c609-a5d0-5a92-2516e17b68dc/mza_16872774688833164774.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%BD%AA%E3%81%A8%E7%BD%B0/id6741676015"
+      },
+      {
+        "artistName": "梁世いづる, 安崎依代 & 縞",
+        "id": "6758324300",
+        "name": "比翼は連理を望まない 1",
+        "releaseDate": "2026-01-29",
+        "kind": "books",
+        "artistId": "1682409543",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%A2%81%E4%B8%96%E3%81%84%E3%81%A5%E3%82%8B/id1682409543",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bf/e8/27/bfe827e5-e777-1fd4-9463-8319d752258a/20427_130288616_001_001_artwork_20260127121731.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%AF%94%E7%BF%BC%E3%81%AF%E9%80%A3%E7%90%86%E3%82%92%E6%9C%9B%E3%81%BE%E3%81%AA%E3%81%84-1/id6758324300"
+      },
+      {
+        "artistName": "江藤俊司, 疾狼, 3rd Ie & Studio No.9",
+        "id": "6755614682",
+        "name": "神血の救世主～0.00000001%を引き当て最強へ～【電子書籍特典付】(6)",
+        "releaseDate": "2025-11-27",
+        "kind": "books",
+        "artistId": "1228559768",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B1%9F%E8%97%A4%E4%BF%8A%E5%8F%B8/id1228559768",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e0/b8/59/e0b859e4-8648-ffa8-eed6-82ab31d53444/BT000158712100600601900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%A5%9E%E8%A1%80%E3%81%AE%E6%95%91%E4%B8%96%E4%B8%BB-0-00000001-%E3%82%92%E5%BC%95%E3%81%8D%E5%BD%93%E3%81%A6%E6%9C%80%E5%BC%B7%E3%81%B8-%E9%9B%BB%E5%AD%90%E6%9B%B8%E7%B1%8D%E7%89%B9%E5%85%B8%E4%BB%98-6/id6755614682"
+      },
+      {
+        "artistName": "アーネスト・ヘミングウェイ & 石波杏",
+        "id": "6748213760",
+        "name": "老人と海",
+        "releaseDate": "2025-07-04",
+        "kind": "books",
+        "artistId": "908670805",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%A2%E3%83%BC%E3%83%8D%E3%82%B9%E3%83%88-%E3%83%98%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%A6%E3%82%A7%E3%82%A4/id908670805",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/d3/9e/c1d39e95-a8bd-8c0e-e8f9-227e23c07b2e/coverArt.e7d661.png/100x148bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%80%81%E4%BA%BA%E3%81%A8%E6%B5%B7/id6748213760"
+      },
+      {
+        "artistName": "真鍋譲治 & すかいふぁーむ",
+        "id": "6442979812",
+        "name": "脱法テイマーの成り上がり冒険譚～Sランク美少女冒険者が俺の獣魔になっテイマす～ THE COMIC 2",
+        "releaseDate": "2022-06-29",
+        "kind": "books",
+        "artistId": "683210491",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E8%AD%B2%E6%B2%BB/id683210491",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/2f/7d/e4/2f7de4cc-b4dd-a8c0-40d9-5059d504e966/20427_124565933_001_001_artwork_20220613150435.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%84%B1%E6%B3%95%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AE%E6%88%90%E3%82%8A%E4%B8%8A%E3%81%8C%E3%82%8A%E5%86%92%E9%99%BA%E8%AD%9A-s%E3%83%A9%E3%83%B3%E3%82%AF%E7%BE%8E%E5%B0%91%E5%A5%B3%E5%86%92%E9%99%BA%E8%80%85%E3%81%8C%E4%BF%BA%E3%81%AE%E7%8D%A3%E9%AD%94%E3%81%AB%E3%81%AA%E3%81%A3%E3%83%86%E3%82%A4%E3%83%9E%E3%81%99-the-comic-2/id6442979812"
+      },
+      {
+        "artistName": "むぎちゃぽよこ, 海野アロイ & 切符",
+        "id": "6447328014",
+        "name": "灼熱の魔女様の楽しい温泉領地経営 ～魔力ゼロで辺境に追放されましたが、災厄級のあたためスキルで温泉帝国つくっちゃいます～ 1",
+        "releaseDate": "2023-04-12",
+        "kind": "books",
+        "artistId": "1550238884",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%80%E3%81%8E%E3%81%A1%E3%82%83%E3%81%BD%E3%82%88%E3%81%93/id1550238884",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/9c/81/6f/9c816fcd-8cd5-f6ee-ff94-c12a1f11f8e8/JAMTVAP0000000001054.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%81%BC%E7%86%B1%E3%81%AE%E9%AD%94%E5%A5%B3%E6%A7%98%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%84%E6%B8%A9%E6%B3%89%E9%A0%98%E5%9C%B0%E7%B5%8C%E5%96%B6-%E9%AD%94%E5%8A%9B%E3%82%BC%E3%83%AD%E3%81%A7%E8%BE%BA%E5%A2%83%E3%81%AB%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C-%E7%81%BD%E5%8E%84%E7%B4%9A%E3%81%AE%E3%81%82%E3%81%9F%E3%81%9F%E3%82%81%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A7%E6%B8%A9%E6%B3%89%E5%B8%9D%E5%9B%BD%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%A1%E3%82%83%E3%81%84%E3%81%BE%E3%81%99/id6447328014"
+      },
+      {
+        "artistName": "真鍋譲治 & すかいふぁーむ",
+        "id": "6445734049",
+        "name": "脱法テイマーの成り上がり冒険譚～Sランク美少女冒険者が俺の獣魔になっテイマす～ THE COMIC 3",
+        "releaseDate": "2023-02-27",
+        "kind": "books",
+        "artistId": "683210491",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E8%AD%B2%E6%B2%BB/id683210491",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/5f/d7/a2/5fd7a2db-8800-7a98-32b5-3819fc426b39/20427_125262051_001_001_artwork_20230216144232.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%84%B1%E6%B3%95%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AE%E6%88%90%E3%82%8A%E4%B8%8A%E3%81%8C%E3%82%8A%E5%86%92%E9%99%BA%E8%AD%9A-s%E3%83%A9%E3%83%B3%E3%82%AF%E7%BE%8E%E5%B0%91%E5%A5%B3%E5%86%92%E9%99%BA%E8%80%85%E3%81%8C%E4%BF%BA%E3%81%AE%E7%8D%A3%E9%AD%94%E3%81%AB%E3%81%AA%E3%81%A3%E3%83%86%E3%82%A4%E3%83%9E%E3%81%99-the-comic-3/id6445734049"
+      },
+      {
+        "artistName": "真鍋譲治 & すかいふぁーむ",
+        "id": "1600602698",
+        "name": "脱法テイマーの成り上がり冒険譚～Sランク美少女冒険者が俺の獣魔になっテイマす～ THE COMIC 1",
+        "releaseDate": "2021-12-25",
+        "kind": "books",
+        "artistId": "683210491",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E8%AD%B2%E6%B2%BB/id683210491",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/b8/31/18/b831185c-9725-769d-56b3-a1b3afc1f6d1/20427_124105962_001_001_artwork_20211224114947.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%84%B1%E6%B3%95%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AE%E6%88%90%E3%82%8A%E4%B8%8A%E3%81%8C%E3%82%8A%E5%86%92%E9%99%BA%E8%AD%9A-s%E3%83%A9%E3%83%B3%E3%82%AF%E7%BE%8E%E5%B0%91%E5%A5%B3%E5%86%92%E9%99%BA%E8%80%85%E3%81%8C%E4%BF%BA%E3%81%AE%E7%8D%A3%E9%AD%94%E3%81%AB%E3%81%AA%E3%81%A3%E3%83%86%E3%82%A4%E3%83%9E%E3%81%99-the-comic-1/id1600602698"
+      },
+      {
+        "artistName": "福部たけい, デンセン & ごろー*",
+        "id": "6763484530",
+        "name": "ハイブルク家三男は小悪魔ショタです THE COMIC 2【電子限定おまけ付き】",
+        "releaseDate": "2026-04-28",
+        "kind": "books",
+        "artistId": "1668802253",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%A6%8F%E9%83%A8%E3%81%9F%E3%81%91%E3%81%84/id1668802253",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/65/03/93/6503939c-7953-dfd3-b313-6f5cac3a0337/20427_130836166_001_001_artwork_20260424115907.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%8F%E3%82%A4%E3%83%96%E3%83%AB%E3%82%AF%E5%AE%B6%E4%B8%89%E7%94%B7%E3%81%AF%E5%B0%8F%E6%82%AA%E9%AD%94%E3%82%B7%E3%83%A7%E3%82%BF%E3%81%A7%E3%81%99-the-comic-2-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6763484530"
+      },
+      {
+        "artistName": "美琴アヤ, タカば & 四葉凪",
+        "id": "6795400588",
+        "name": "クソゲー悪役令嬢 ～滅亡エンドしかない世界に転生したけど、しぶとく生き残ってやりますわ!～ 2【電子限定おまけ付き】",
+        "releaseDate": "2026-07-31",
+        "kind": "books",
+        "artistId": "1739505571",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%BE%8E%E7%90%B4%E3%82%A2%E3%83%A4/id1739505571",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/45/65/e3/4565e354-eea0-4d26-18b6-88abc20f8f8d/20427_131382823_001_001_artwork_20260728130911.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AF%E3%82%BD%E3%82%B2%E3%83%BC%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2-%E6%BB%85%E4%BA%A1%E3%82%A8%E3%83%B3%E3%83%89%E3%81%97%E3%81%8B%E3%81%AA%E3%81%84%E4%B8%96%E7%95%8C%E3%81%AB%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9-%E3%81%97%E3%81%B6%E3%81%A8%E3%81%8F%E7%94%9F%E3%81%8D%E6%AE%8B%E3%81%A3%E3%81%A6%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99%E3%82%8F-2-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6795400588"
+      },
+      {
+        "artistName": "宮沢賢治",
+        "id": "566876061",
+        "name": "注文の多い料理店",
+        "releaseDate": "1928-12-02",
+        "kind": "books",
+        "artistId": "106372375",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%AE%AE%E6%B2%A2%E8%B3%A2%E6%B2%BB/id106372375",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/e0/5c/8f/e05c8fe5-f374-7243-a48e-e048c386990a/0000000043754.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%B3%A8%E6%96%87%E3%81%AE%E5%A4%9A%E3%81%84%E6%96%99%E7%90%86%E5%BA%97/id566876061"
+      },
+      {
+        "artistName": "芥川龍之介",
+        "id": "566312119",
+        "name": "羅生門",
+        "releaseDate": "1919-11-02",
+        "kind": "books",
+        "artistId": "106372604",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8A%A5%E5%B7%9D%E9%BE%8D%E4%B9%8B%E4%BB%8B/id106372604",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d7/83/c5/d783c564-690a-234d-2a1b-e4f31c99a244/0000000000127.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%BE%85%E7%94%9F%E9%96%80/id566312119"
+      },
+      {
+        "artistName": "蒼葉陽 & 染井由乃",
+        "id": "6759279848",
+        "name": "なりそこない聖女は無自覚ヤンデレお義兄さまに溺愛される 1【電子限定おまけ付き】",
+        "releaseDate": "2026-02-27",
+        "kind": "books",
+        "artistId": "1619897661",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%92%BC%E8%91%89%E9%99%BD/id1619897661",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3d/d5/e9/3dd5e9f8-bd43-3546-0fd0-0e3aa710c754/20427_130420571_001_001_artwork_20260226134758.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%81%AA%E3%82%8A%E3%81%9D%E3%81%93%E3%81%AA%E3%81%84%E8%81%96%E5%A5%B3%E3%81%AF%E7%84%A1%E8%87%AA%E8%A6%9A%E3%83%A4%E3%83%B3%E3%83%87%E3%83%AC%E3%81%8A%E7%BE%A9%E5%85%84%E3%81%95%E3%81%BE%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6759279848"
+      },
+      {
+        "artistName": "柊平ハルモ & MUGEN FACTORY",
+        "id": "6815954965",
+        "name": "執愛は聖女を二度殺す(1)",
+        "releaseDate": "2026-10-09",
+        "kind": "books",
+        "artistId": "610291307",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%9F%8A%E5%B9%B3%E3%83%8F%E3%83%AB%E3%83%A2/id610291307",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e4/e4/5e/e4e45eba-3859-f783-b345-9b769a8787eb/21465_131710812_001_001_artwork_20260925125719.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%9F%B7%E6%84%9B%E3%81%AF%E8%81%96%E5%A5%B3%E3%82%92%E4%BA%8C%E5%BA%A6%E6%AE%BA%E3%81%99-1/id6815954965"
+      },
+      {
+        "artistName": "梶井基次郎",
+        "id": "566955589",
+        "name": "檸檬",
+        "releaseDate": "1929-01-02",
+        "kind": "books",
+        "artistId": "207913436",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%A2%B6%E4%BA%95%E5%9F%BA%E6%AC%A1%E9%83%8E/id207913436",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/5d/ed/7a/5ded7aa4-171b-031a-9089-e0ea7556a8b3/0000000046349.jpg/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%AA%B8%E6%AA%AC/id566955589"
+      },
+      {
+        "artistName": "Toho & MUGEN FACTORY",
+        "id": "6840870425",
+        "name": "シャドーマスター -月下の無双劇- 0",
+        "releaseDate": "2026-12-01",
+        "kind": "books",
+        "artistId": "1635917393",
+        "artistUrl": "https://books.apple.com/jp/author/toho/id1635917393",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/48/66/4b/48664b9b-38cd-7224-03b6-dafef4a5ac29/21465_132147911_001_001_artwork_20261130135154.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B7%E3%83%A3%E3%83%89%E3%83%BC%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E6%9C%88%E4%B8%8B%E3%81%AE%E7%84%A1%E5%8F%8C%E5%8A%87-0/id6840870425"
+      },
+      {
+        "artistName": "東野圭吾",
+        "id": "1507917697",
+        "name": "プラチナデータ<ライト版>",
+        "releaseDate": "2020-04-24",
+        "kind": "books",
+        "artistId": "542129495",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%9D%B1%E9%87%8E%E5%9C%AD%E5%90%BE/id542129495",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/c7/aa/88/c7aa88d6-2940-984c-4477-f52be9bcba63/4380000405077.jpg/100x151bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "ミステリー／スリラー",
+            "url": "https://itunes.apple.com/jp/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "10049",
+            "name": "文芸小説",
+            "url": "https://itunes.apple.com/jp/genre/id10049"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%97%E3%83%A9%E3%83%81%E3%83%8A%E3%83%87%E3%83%BC%E3%82%BF-%E3%83%A9%E3%82%A4%E3%83%88%E7%89%88/id1507917697"
+      },
+      {
+        "artistName": "谷崎潤一郎",
+        "id": "6744514765",
+        "name": "細雪",
+        "releaseDate": "2025-04-11",
+        "kind": "books",
+        "artistId": "316201032",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%B0%B7%E5%B4%8E%E6%BD%A4%E4%B8%80%E9%83%8E/id316201032",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/a1/ad/e4/a1ade445-74a1-7bf0-0dba-80f1a54843d4/mza_239202502580388870.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%B4%B0%E9%9B%AA/id6744514765"
+      },
+      {
+        "artistName": "Toho & MUGEN FACTORY",
+        "id": "6840870848",
+        "name": "シャドーマスター -月下の無双劇- 1",
+        "releaseDate": "2026-12-01",
+        "kind": "books",
+        "artistId": "1635917393",
+        "artistUrl": "https://books.apple.com/jp/author/toho/id1635917393",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/33/3a/dc/333adc7b-269f-d3de-a198-1bfbe80c7bcf/21465_132147912_001_001_artwork_20261130135154.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B7%E3%83%A3%E3%83%89%E3%83%BC%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E6%9C%88%E4%B8%8B%E3%81%AE%E7%84%A1%E5%8F%8C%E5%8A%87-1/id6840870848"
+      },
+      {
+        "artistName": "Toho & MUGEN FACTORY",
+        "id": "6840870788",
+        "name": "シャドーマスター -月下の無双劇- 3",
+        "releaseDate": "2026-12-01",
+        "kind": "books",
+        "artistId": "1635917393",
+        "artistUrl": "https://books.apple.com/jp/author/toho/id1635917393",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/6b/45/266b454d-3714-87ce-594a-a2a6ac6d3894/21465_132147914_001_001_artwork_20261130135154.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B7%E3%83%A3%E3%83%89%E3%83%BC%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E6%9C%88%E4%B8%8B%E3%81%AE%E7%84%A1%E5%8F%8C%E5%8A%87-3/id6840870788"
+      },
+      {
+        "artistName": "Toho & MUGEN FACTORY",
+        "id": "6840870648",
+        "name": "シャドーマスター -月下の無双劇- 2",
+        "releaseDate": "2026-12-01",
+        "kind": "books",
+        "artistId": "1635917393",
+        "artistUrl": "https://books.apple.com/jp/author/toho/id1635917393",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/80/9b/98/809b9870-4753-35fa-c91c-6ff29285abaa/21465_132147913_001_001_artwork_20261130135154.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B7%E3%83%A3%E3%83%89%E3%83%BC%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E6%9C%88%E4%B8%8B%E3%81%AE%E7%84%A1%E5%8F%8C%E5%8A%87-2/id6840870648"
+      },
+      {
+        "artistName": "夏目漱石",
+        "id": "566854687",
+        "name": "吾輩は猫である",
+        "releaseDate": "1909-01-01",
+        "kind": "books",
+        "artistId": "121333054",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3/id121333054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/3f/e3/13/3fe3135b-6749-c785-3bf6-f853160d08be/0000000000789.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%90%BE%E8%BC%A9%E3%81%AF%E7%8C%AB%E3%81%A7%E3%81%82%E3%82%8B/id566854687"
+      },
+      {
+        "artistName": "太宰治",
+        "id": "566858008",
+        "name": "斜陽",
+        "releaseDate": "1992-09-28",
+        "kind": "books",
+        "artistId": "173331980",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%AA%E5%AE%B0%E6%B2%BB/id173331980",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/6a/0d/36/6a0d36ee-8fb9-9949-e564-6c8bdc5f34d3/0000000001565.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%96%9C%E9%99%BD/id566858008"
+      },
+      {
+        "artistName": "美琴アヤ, タカば & 四葉凪",
+        "id": "6756906673",
+        "name": "クソゲー悪役令嬢 ～滅亡エンドしかない世界に転生したけど、しぶとく生き残ってやりますわ!～ 1【電子限定おまけ付き】",
+        "releaseDate": "2025-12-25",
+        "kind": "books",
+        "artistId": "1739505571",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%BE%8E%E7%90%B4%E3%82%A2%E3%83%A4/id1739505571",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/18/86/e9/1886e998-458b-f71c-9c24-233363d4d47b/20427_130150377_001_001_artwork_20251223125045.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AF%E3%82%BD%E3%82%B2%E3%83%BC%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2-%E6%BB%85%E4%BA%A1%E3%82%A8%E3%83%B3%E3%83%89%E3%81%97%E3%81%8B%E3%81%AA%E3%81%84%E4%B8%96%E7%95%8C%E3%81%AB%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9-%E3%81%97%E3%81%B6%E3%81%A8%E3%81%8F%E7%94%9F%E3%81%8D%E6%AE%8B%E3%81%A3%E3%81%A6%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99%E3%82%8F-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6756906673"
+      },
+      {
+        "artistName": "晴野しゅー, ちんくるり & イセ川ヤスタカ",
+        "id": "1491279257",
+        "name": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ THE COMIC 3",
+        "releaseDate": "2019-12-26",
+        "kind": "books",
+        "artistId": "1190202386",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%99%B4%E9%87%8E%E3%81%97%E3%82%85%E3%83%BC/id1190202386",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/99/a8/87/99a8874a-c8c3-9677-c963-6ad74f1817a4/20427_122720632_001_001_artwork_20191225130549.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AC%E3%83%81%E3%83%A3%E3%82%92%E5%9B%9E%E3%81%97%E3%81%A6%E4%BB%B2%E9%96%93%E3%82%92%E5%A2%97%E3%82%84%E3%81%99-%E6%9C%80%E5%BC%B7%E3%81%AE%E7%BE%8E%E5%B0%91%E5%A5%B3%E8%BB%8D%E5%9B%A3%E3%82%92%E4%BD%9C%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%8D-the-comic-3/id1491279257"
+      },
+      {
+        "artistName": "江戸川乱歩",
+        "id": "6741676070",
+        "name": "人間椅子",
+        "releaseDate": "2025-02-07",
+        "kind": "books",
+        "artistId": "368035988",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9/id368035988",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/9a/dc/b8/9adcb821-00df-8cb8-a758-5e9e70cad682/mza_1459801077381109776.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%BA%BA%E9%96%93%E6%A4%85%E5%AD%90/id6741676070"
+      },
+      {
+        "artistName": "かじきすい, ゆいレギナ & あかつき聖",
+        "id": "6474945346",
+        "name": "3分聖女の幸せぐーたら生活 「きみを愛することはない」と言う生真面目次期公爵様と演じる3分だけのラブラブ夫婦。あとは自由!やっほい!! 1 【電子書店共通特典イラスト付】",
+        "releaseDate": "2024-01-12",
+        "kind": "books",
+        "artistId": "1530782356",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%8B%E3%81%98%E3%81%8D%E3%81%99%E3%81%84/id1530782356",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/f7/3a/28/f73a286e-b59a-19ec-1420-98774a0365c6/JAMTVAP0000000001201.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/3%E5%88%86%E8%81%96%E5%A5%B3%E3%81%AE%E5%B9%B8%E3%81%9B%E3%81%90%E3%83%BC%E3%81%9F%E3%82%89%E7%94%9F%E6%B4%BB-%E3%81%8D%E3%81%BF%E3%82%92%E6%84%9B%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AF%E3%81%AA%E3%81%84-%E3%81%A8%E8%A8%80%E3%81%86%E7%94%9F%E7%9C%9F%E9%9D%A2%E7%9B%AE%E6%AC%A1%E6%9C%9F%E5%85%AC%E7%88%B5%E6%A7%98%E3%81%A8%E6%BC%94%E3%81%98%E3%82%8B3%E5%88%86%E3%81%A0%E3%81%91%E3%81%AE%E3%83%A9%E3%83%96%E3%83%A9%E3%83%96%E5%A4%AB%E5%A9%A6/id6474945346"
+      },
+      {
+        "artistName": "芥川龍之介",
+        "id": "566847160",
+        "name": "蜘蛛の糸",
+        "releaseDate": "1922-07-02",
+        "kind": "books",
+        "artistId": "106372604",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8A%A5%E5%B7%9D%E9%BE%8D%E4%B9%8B%E4%BB%8B/id106372604",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/d7/67/6b/d7676bff-f334-8675-e3df-ac711875bff1/0000000000092.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%9C%98%E8%9B%9B%E3%81%AE%E7%B3%B8/id566847160"
+      },
+      {
+        "artistName": "柊平ハルモ & MUGEN FACTORY",
+        "id": "6815955292",
+        "name": "執愛は聖女を二度殺す(3)",
+        "releaseDate": "2026-10-09",
+        "kind": "books",
+        "artistId": "610291307",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%9F%8A%E5%B9%B3%E3%83%8F%E3%83%AB%E3%83%A2/id610291307",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c5/99/ef/c599ef72-127d-6474-455a-8cc107f072ab/21465_131710814_001_001_artwork_20260925125719.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%9F%B7%E6%84%9B%E3%81%AF%E8%81%96%E5%A5%B3%E3%82%92%E4%BA%8C%E5%BA%A6%E6%AE%BA%E3%81%99-3/id6815955292"
+      },
+      {
+        "artistName": "柊平ハルモ & MUGEN FACTORY",
+        "id": "6815955113",
+        "name": "執愛は聖女を二度殺す(2)",
+        "releaseDate": "2026-10-09",
+        "kind": "books",
+        "artistId": "610291307",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%9F%8A%E5%B9%B3%E3%83%8F%E3%83%AB%E3%83%A2/id610291307",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f6/b5/69/f6b569a3-a189-4536-a588-fc3e52526772/21465_131710813_001_001_artwork_20260925125719.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%9F%B7%E6%84%9B%E3%81%AF%E8%81%96%E5%A5%B3%E3%82%92%E4%BA%8C%E5%BA%A6%E6%AE%BA%E3%81%99-2/id6815955113"
+      },
+      {
+        "artistName": "江戸川乱歩",
+        "id": "6741675880",
+        "name": "D坂の殺人事件",
+        "releaseDate": "2025-02-07",
+        "kind": "books",
+        "artistId": "368035988",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9/id368035988",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/fe/f8/ce/fef8cee8-34b0-d7ff-d84e-12f48454bb98/mza_5091805453481065278.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/d%E5%9D%82%E3%81%AE%E6%AE%BA%E4%BA%BA%E4%BA%8B%E4%BB%B6/id6741675880"
+      },
+      {
+        "artistName": "晴野しゅー, ちんくるり & イセ川ヤスタカ",
+        "id": "1460771974",
+        "name": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ THE COMIC 2",
+        "releaseDate": "2019-04-27",
+        "kind": "books",
+        "artistId": "1190202386",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%99%B4%E9%87%8E%E3%81%97%E3%82%85%E3%83%BC/id1190202386",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/36/bb/18/36bb18d8-3d5e-f064-4607-73cbc61c794e/20427_122256325_001_001_artwork_20190424150554.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AC%E3%83%81%E3%83%A3%E3%82%92%E5%9B%9E%E3%81%97%E3%81%A6%E4%BB%B2%E9%96%93%E3%82%92%E5%A2%97%E3%82%84%E3%81%99-%E6%9C%80%E5%BC%B7%E3%81%AE%E7%BE%8E%E5%B0%91%E5%A5%B3%E8%BB%8D%E5%9B%A3%E3%82%92%E4%BD%9C%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%8D-the-comic-2/id1460771974"
+      },
+      {
+        "artistName": "春とおる & 伊賀海栗",
+        "id": "6755807116",
+        "name": "死に戻りの伯爵夫人は自由に生きることにした～もしかして夫に溺愛されてました?～ 1【電子限定おまけ付き】",
+        "releaseDate": "2025-11-28",
+        "kind": "books",
+        "artistId": "1769142140",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%98%A5%E3%81%A8%E3%81%8A%E3%82%8B/id1769142140",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e4/58/a1/e458a1d4-bcb7-0317-3321-abc4677c1192/20427_129981603_001_001_artwork_20251127123502.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%AD%BB%E3%81%AB%E6%88%BB%E3%82%8A%E3%81%AE%E4%BC%AF%E7%88%B5%E5%A4%AB%E4%BA%BA%E3%81%AF%E8%87%AA%E7%94%B1%E3%81%AB%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%81%97%E3%81%9F-%E3%82%82%E3%81%97%E3%81%8B%E3%81%97%E3%81%A6%E5%A4%AB%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%97%E3%81%9F-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6755807116"
+      },
+      {
+        "artistName": "夢野久作",
+        "id": "566312372",
+        "name": "ドグラ・マグラ",
+        "releaseDate": "1996-04-23",
+        "kind": "books",
+        "artistId": "171587316",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%A2%E9%87%8E%E4%B9%85%E4%BD%9C/id171587316",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/a5/a3/47/a5a347cc-4118-8ae2-3a2b-0c4804fe9b88/mza_8203373009762596582.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%89%E3%82%B0%E3%83%A9-%E3%83%9E%E3%82%B0%E3%83%A9/id566312372"
+      },
+      {
+        "artistName": "百々地ぱむ & 藍上イオタ",
+        "id": "6795400779",
+        "name": "ひねくれ公爵は呪われ乙女に口説かれる 1【電子限定おまけ付き】",
+        "releaseDate": "2026-07-31",
+        "kind": "books",
+        "artistId": "1853759226",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%99%BE%E3%80%85%E5%9C%B0%E3%81%B1%E3%82%80/id1853759226",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/85/99/df859945-5356-86c7-8ad5-2ad579b0cec4/20427_131382827_001_001_artwork_20260728130911.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%81%B2%E3%81%AD%E3%81%8F%E3%82%8C%E5%85%AC%E7%88%B5%E3%81%AF%E5%91%AA%E3%82%8F%E3%82%8C%E4%B9%99%E5%A5%B3%E3%81%AB%E5%8F%A3%E8%AA%AC%E3%81%8B%E3%82%8C%E3%82%8B-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6795400779"
+      },
+      {
+        "artistName": "藤のよう, booklistaSTUDIO & MUGEN FACTORY",
+        "id": "6803327267",
+        "name": "吸血嬢はズッ友をご所望です(2)",
+        "releaseDate": "2026-09-02",
+        "kind": "books",
+        "artistId": "1454501622",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%97%A4%E3%81%AE%E3%82%88%E3%81%86/id1454501622",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/17/4c/31174ceb-b4ec-7a6b-5a70-0630eddd62e6/21465_131520817_001_001_artwork_20260820113148.jpg/100x144bb.png",
+        "genres": [
+          {
+            "genreId": "11051",
+            "name": "学園",
+            "url": "https://itunes.apple.com/jp/genre/id11051"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%90%B8%E8%A1%80%E5%AC%A2%E3%81%AF%E3%82%BA%E3%83%83%E5%8F%8B%E3%82%92%E3%81%94%E6%89%80%E6%9C%9B%E3%81%A7%E3%81%99-2/id6803327267"
+      },
+      {
+        "artistName": "藤のよう, booklistaSTUDIO & MUGEN FACTORY",
+        "id": "6803327106",
+        "name": "吸血嬢はズッ友をご所望です(1)",
+        "releaseDate": "2026-09-02",
+        "kind": "books",
+        "artistId": "1454501622",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%97%A4%E3%81%AE%E3%82%88%E3%81%86/id1454501622",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/26/84/092684a9-48b7-f643-31b5-e9c99aeae4d7/21465_131520816_001_001_artwork_20260820113148.jpg/100x144bb.png",
+        "genres": [
+          {
+            "genreId": "11051",
+            "name": "学園",
+            "url": "https://itunes.apple.com/jp/genre/id11051"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%90%B8%E8%A1%80%E5%AC%A2%E3%81%AF%E3%82%BA%E3%83%83%E5%8F%8B%E3%82%92%E3%81%94%E6%89%80%E6%9C%9B%E3%81%A7%E3%81%99-1/id6803327106"
+      },
+      {
+        "artistName": "フランツ・カフカ & 原田義人",
+        "id": "566913429",
+        "name": "変身",
+        "releaseDate": "1964-04-11",
+        "kind": "books",
+        "artistId": "17268605",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84-%E3%82%AB%E3%83%95%E3%82%AB/id17268605",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/3d/ee/b9/3deeb9c2-bac8-b90f-9c76-bf8a2f6bf79b/0000000049866.jpg/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A4%89%E8%BA%AB/id566913429"
+      },
+      {
+        "artistName": "米田和佐, 理不尽な孫の手 & シロタカ",
+        "id": "6443290612",
+        "name": "【電子限定版】無職転生 ～異世界行ったら本気だす～ 失意の魔術師編 1",
+        "releaseDate": "2022-08-18",
+        "kind": "books",
+        "artistId": "883150512",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%B1%B3%E7%94%B0%E5%92%8C%E4%BD%90/id883150512",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/fa/17/2d/fa172d35-cf25-0523-517e-d818c350fd22/BT000120145400100101900209.jpg/100x143bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E7%89%88-%E7%84%A1%E8%81%B7%E8%BB%A2%E7%94%9F-%E7%95%B0%E4%B8%96%E7%95%8C%E8%A1%8C%E3%81%A3%E3%81%9F%E3%82%89%E6%9C%AC%E6%B0%97%E3%81%A0%E3%81%99-%E5%A4%B1%E6%84%8F%E3%81%AE%E9%AD%94%E8%A1%93%E5%B8%AB%E7%B7%A8-1/id6443290612"
+      },
+      {
+        "artistName": "アルフレッド・テニソン, 菅野徳助 & 奈倉次郎",
+        "id": "6748213591",
+        "name": "アーサー王物語",
+        "releaseDate": "2025-07-04",
+        "kind": "books",
+        "artistId": "1177904300",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%A2%E3%83%AB%E3%83%95%E3%83%AC%E3%83%83%E3%83%89-%E3%83%86%E3%83%8B%E3%82%BD%E3%83%B3/id1177904300",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/e8/78/ee/e878ee7a-6978-94e7-3fb7-f9375161ddb9/mza_3975372640599257473.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E7%8E%8B%E7%89%A9%E8%AA%9E/id6748213591"
+      },
+      {
+        "artistName": "納都花丸, 藤孝剛志 & 成瀬ちさと",
+        "id": "1478838580",
+        "name": "即死チートが最強すぎて、異世界のやつらがまるで相手にならないんですが。-ΑΩ- 3",
+        "releaseDate": "2019-09-12",
+        "kind": "books",
+        "artistId": "607689371",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%B4%8D%E9%83%BD%E8%8A%B1%E4%B8%B8/id607689371",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/bc/c0/7d/bcc07dd1-10bf-0d6e-cbe3-e4c4eec026c6/JAMTV000000000000532.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "11341",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id11341"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%8D%B3%E6%AD%BB%E3%83%81%E3%83%BC%E3%83%88%E3%81%8C%E6%9C%80%E5%BC%B7%E3%81%99%E3%81%8E%E3%81%A6-%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%84%E3%81%A4%E3%82%89%E3%81%8C%E3%81%BE%E3%82%8B%E3%81%A7%E7%9B%B8%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%81%8C-%CE%B1%CF%89-3/id1478838580"
+      },
+      {
+        "artistName": "藤のよう, booklistaSTUDIO & MUGEN FACTORY",
+        "id": "6803327487",
+        "name": "吸血嬢はズッ友をご所望です(3)",
+        "releaseDate": "2026-09-02",
+        "kind": "books",
+        "artistId": "1454501622",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%97%A4%E3%81%AE%E3%82%88%E3%81%86/id1454501622",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/fb/f2/6c/fbf26c2b-2966-eaac-d225-22454bfe9590/21465_131520818_001_001_artwork_20260820113148.jpg/100x144bb.png",
+        "genres": [
+          {
+            "genreId": "11051",
+            "name": "学園",
+            "url": "https://itunes.apple.com/jp/genre/id11051"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%90%B8%E8%A1%80%E5%AC%A2%E3%81%AF%E3%82%BA%E3%83%83%E5%8F%8B%E3%82%92%E3%81%94%E6%89%80%E6%9C%9B%E3%81%A7%E3%81%99-3/id6803327487"
+      },
+      {
+        "artistName": "鴨長明 & 佐藤春夫",
+        "id": "6744514797",
+        "name": "現代語訳 方丈記",
+        "releaseDate": "2025-04-11",
+        "kind": "books",
+        "artistId": "128329593",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%B4%A8%E9%95%B7%E6%98%8E/id128329593",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/43/ec/45/43ec450c-6944-b9df-b746-6ed88208c7ac/mza_7878953148037797492.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%8F%BE%E4%BB%A3%E8%AA%9E%E8%A8%B3-%E6%96%B9%E4%B8%88%E8%A8%98/id6744514797"
+      },
+      {
+        "artistName": "水谷悠珠, かえで透, 真波潜 & さくらもち",
+        "id": "6446021859",
+        "name": "生贄第二皇女の困惑 〜人質の姫君、敵国で知の才媛として大歓迎を受ける〜 2 【電子書店共通特典イラスト付】",
+        "releaseDate": "2023-03-10",
+        "kind": "books",
+        "artistId": "696681323",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B0%B4%E8%B0%B7%E6%82%A0%E7%8F%A0/id696681323",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/a7/1e/6ba71ef7-5320-fdfd-2558-86b9776f5142/JAMTVAP0000000001031.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%94%9F%E8%B4%84%E7%AC%AC%E4%BA%8C%E7%9A%87%E5%A5%B3%E3%81%AE%E5%9B%B0%E6%83%91-%E4%BA%BA%E8%B3%AA%E3%81%AE%E5%A7%AB%E5%90%9B-%E6%95%B5%E5%9B%BD%E3%81%A7%E7%9F%A5%E3%81%AE%E6%89%8D%E5%AA%9B%E3%81%A8%E3%81%97%E3%81%A6%E5%A4%A7%E6%AD%93%E8%BF%8E%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-2-%E9%9B%BB%E5%AD%90%E6%9B%B8%E5%BA%97%E5%85%B1%E9%80%9A%E7%89%B9%E5%85%B8%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E4%BB%98/id6446021859"
+      },
+      {
+        "artistName": "kaei & pinkvisions",
+        "id": "6756955145",
+        "name": "りんご性活～田舎育ちのエルフま●こは都会ち●ぽと相性抜群!【ソフト版】【フルカラー】【タテヨミ】(1)",
+        "releaseDate": "2025-12-26",
+        "kind": "books",
+        "artistId": "1771984549",
+        "artistUrl": "https://books.apple.com/jp/author/kaei/id1771984549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6f/de/4b/6fde4bba-1821-3bb4-d7e1-fc35e37c8cd9/21542_130148453_001_001_artwork_20251224150823.jpg/100x140bb.png",
+        "genres": [
+          {
+            "genreId": "50000085",
+            "name": "ラブコメディ",
+            "url": "https://itunes.apple.com/jp/genre/id50000085"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%8A%E3%82%93%E3%81%94%E6%80%A7%E6%B4%BB-%E7%94%B0%E8%88%8E%E8%82%B2%E3%81%A1%E3%81%AE%E3%82%A8%E3%83%AB%E3%83%95%E3%81%BE-%E3%81%93%E3%81%AF%E9%83%BD%E4%BC%9A%E3%81%A1-%E3%81%BD%E3%81%A8%E7%9B%B8%E6%80%A7%E6%8A%9C%E7%BE%A4-%E3%82%BD%E3%83%95%E3%83%88%E7%89%88-%E3%83%95%E3%83%AB%E3%82%AB%E3%83%A9%E3%83%BC-%E3%82%BF%E3%83%86%E3%83%A8%E3%83%9F-1/id6756955145"
+      },
+      {
+        "artistName": "福部たけい, デンセン & ごろー*",
+        "id": "6749257020",
+        "name": "ハイブルク家三男は小悪魔ショタです THE COMIC 1【電子限定おまけ付き】",
+        "releaseDate": "2025-07-31",
+        "kind": "books",
+        "artistId": "1668802253",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%A6%8F%E9%83%A8%E3%81%9F%E3%81%91%E3%81%84/id1668802253",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fb/f6/e7/fbf6e744-b342-1d08-8a36-3d105f835629/20427_129257813_001_001_artwork_20250729141413.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%8F%E3%82%A4%E3%83%96%E3%83%AB%E3%82%AF%E5%AE%B6%E4%B8%89%E7%94%B7%E3%81%AF%E5%B0%8F%E6%82%AA%E9%AD%94%E3%82%B7%E3%83%A7%E3%82%BF%E3%81%A7%E3%81%99-the-comic-1-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E3%81%8A%E3%81%BE%E3%81%91%E4%BB%98%E3%81%8D/id6749257020"
+      },
+      {
+        "artistName": "宮沢賢治",
+        "id": "566312203",
+        "name": "銀河鉄道の夜",
+        "releaseDate": "1993-06-16",
+        "kind": "books",
+        "artistId": "106372375",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%AE%AE%E6%B2%A2%E8%B3%A2%E6%B2%BB/id106372375",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/0f/94/6d/0f946dc1-e767-35d3-e59a-c49cc1f02601/0000000000456.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C/id566312203"
+      },
+      {
+        "artistName": "大川賢太郎 & ChatGPT・AI研究所",
+        "id": "6459829150",
+        "name": "仕事で使える「すごい」ChatGPTプロンプト集",
+        "releaseDate": "2023-08-10",
+        "kind": "books",
+        "artistId": "1291218052",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%A7%E5%B7%9D%E8%B3%A2%E5%A4%AA%E9%83%8E/id1291218052",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/84/e8/88/84e88871-5af6-3f7b-b30f-207372bb0696/eBook_8-2.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "10007",
+            "name": "スモールビジネス／起業",
+            "url": "https://itunes.apple.com/jp/genre/id10007"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9009",
+            "name": "ビジネス／マネー",
+            "url": "https://itunes.apple.com/jp/genre/id9009"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%BB%95%E4%BA%8B%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B-%E3%81%99%E3%81%94%E3%81%84-chatgpt%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E9%9B%86/id6459829150"
+      },
+      {
+        "artistName": "江戸川乱歩",
+        "id": "6670192277",
+        "name": "怪人二十面相",
+        "releaseDate": "2024-08-27",
+        "kind": "books",
+        "artistId": "368035988",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9/id368035988",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/ce/eb/09/ceeb09d2-9326-1374-0d70-c37d7bf60969/mza_4100190408225707232.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%80%AA%E4%BA%BA%E4%BA%8C%E5%8D%81%E9%9D%A2%E7%9B%B8/id6670192277"
+      },
+      {
+        "artistName": "晴野しゅー, ちんくるり & イセ川ヤスタカ",
+        "id": "1437869867",
+        "name": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ THE COMIC 1",
+        "releaseDate": "2018-10-02",
+        "kind": "books",
+        "artistId": "1190202386",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%99%B4%E9%87%8E%E3%81%97%E3%82%85%E3%83%BC/id1190202386",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/84/49/0b/84490bbc-5d87-02d4-577c-8a5ea9e3ed3f/20427_121925218_001_001_artwork_20181002114838.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AC%E3%83%81%E3%83%A3%E3%82%92%E5%9B%9E%E3%81%97%E3%81%A6%E4%BB%B2%E9%96%93%E3%82%92%E5%A2%97%E3%82%84%E3%81%99-%E6%9C%80%E5%BC%B7%E3%81%AE%E7%BE%8E%E5%B0%91%E5%A5%B3%E8%BB%8D%E5%9B%A3%E3%82%92%E4%BD%9C%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%8D-the-comic-1/id1437869867"
+      },
+      {
+        "artistName": "夏目漱石",
+        "id": "566312371",
+        "name": "坊っちゃん",
+        "releaseDate": "1906-03-31",
+        "kind": "books",
+        "artistId": "121333054",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3/id121333054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/84/f9/52/84f95240-9f83-5adb-a0fd-6b5347d225ac/0000000000752.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93/id566312371"
+      },
+      {
+        "artistName": "芥川龍之介",
+        "id": "566846976",
+        "name": "鼻",
+        "releaseDate": "1990-09-25",
+        "kind": "books",
+        "artistId": "106372604",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8A%A5%E5%B7%9D%E9%BE%8D%E4%B9%8B%E4%BB%8B/id106372604",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/02/e5/28/02e528d6-d80b-669c-652a-3cda959ab928/0000000000042.jpg/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%BC%BB/id566846976"
+      },
+      {
+        "artistName": "中島敦",
+        "id": "574248045",
+        "name": "山月記",
+        "releaseDate": "2013-02-01",
+        "kind": "books",
+        "artistId": "282049941",
+        "artistUrl": "https://books.apple.com/jp/author/%E4%B8%AD%E5%B3%B6%E6%95%A6/id282049941",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e4/b5/a1/e4b5a159-ca4e-a3db-8bd9-54b8d00aefa6/0000000000623.jpg/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%B1%B1%E6%9C%88%E8%A8%98/id574248045"
+      },
+      {
+        "artistName": "梶井基次郎",
+        "id": "6820027352",
+        "name": "檸檬",
+        "releaseDate": "2026-10-07",
+        "kind": "books",
+        "artistId": "207913436",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%A2%B6%E4%BA%95%E5%9F%BA%E6%AC%A1%E9%83%8E/id207913436",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e6/38/bc/e638bcc2-cb21-8512-b3ae-e2c21b18f6bb/0694ed2d-f107-4c0e-81e5-c38811c3eec6_cover_image.png/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%AA%B8%E6%AA%AC/id6820027352"
+      },
+      {
+        "artistName": "納都花丸, 藤孝剛志 & 成瀬ちさと",
+        "id": "1422587176",
+        "name": "即死チートが最強すぎて、異世界のやつらがまるで相手にならないんですが。-ΑΩ- 1",
+        "releaseDate": "2018-08-16",
+        "kind": "books",
+        "artistId": "607689371",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%B4%8D%E9%83%BD%E8%8A%B1%E4%B8%B8/id607689371",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/c0/d8/fa/c0d8fa13-56e7-a26c-12be-494d4b6e1426/JAMTVAP0000000000429.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11341",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id11341"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%8D%B3%E6%AD%BB%E3%83%81%E3%83%BC%E3%83%88%E3%81%8C%E6%9C%80%E5%BC%B7%E3%81%99%E3%81%8E%E3%81%A6-%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%84%E3%81%A4%E3%82%89%E3%81%8C%E3%81%BE%E3%82%8B%E3%81%A7%E7%9B%B8%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%81%8C-%CE%B1%CF%89-1/id1422587176"
+      },
+      {
+        "artistName": "森下りんご, みわべさくら & 森みさき",
+        "id": "6444249740",
+        "name": "転生前は男だったので逆ハーレムはお断りしております 完璧淑女への道 1",
+        "releaseDate": "2022-11-11",
+        "kind": "books",
+        "artistId": "1493759983",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%A3%AE%E4%B8%8B%E3%82%8A%E3%82%93%E3%81%94/id1493759983",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/bf/9c/e7/bf9ce795-0aa3-1c6e-38b3-886352e8719a/JAMTVAP0000000000975.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%BB%A2%E7%94%9F%E5%89%8D%E3%81%AF%E7%94%B7%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E9%80%86%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%A0%E3%81%AF%E3%81%8A%E6%96%AD%E3%82%8A%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E5%AE%8C%E7%92%A7%E6%B7%91%E5%A5%B3%E3%81%B8%E3%81%AE%E9%81%93-1/id6444249740"
+      },
+      {
+        "artistName": "吉川英治",
+        "id": "6737214241",
+        "name": "三国志",
+        "releaseDate": "2024-10-21",
+        "kind": "books",
+        "artistId": "581175101",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%90%89%E5%B7%9D%E8%8B%B1%E6%B2%BB/id581175101",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/51/3d/79/513d7992-e5bf-18af-1a05-28eccf7bde69/mza_12818253717390014593.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B8%89%E5%9B%BD%E5%BF%97/id6737214241"
+      },
+      {
+        "artistName": "谷崎潤一郎",
+        "id": "6748213527",
+        "name": "陰翳礼讃",
+        "releaseDate": "2025-07-04",
+        "kind": "books",
+        "artistId": "316201032",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%B0%B7%E5%B4%8E%E6%BD%A4%E4%B8%80%E9%83%8E/id316201032",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/0a/fc/05/0afc05fd-4dea-4499-6862-9be372d31046/mza_630315064636066432.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%99%B0%E7%BF%B3%E7%A4%BC%E8%AE%83/id6748213527"
+      },
+      {
+        "artistName": "紺子ゆきめ, 瑪々子 & ぽっとう",
+        "id": "6757894554",
+        "name": "不遇の令嬢は稀代の光魔法使いに見初められ花開く～咲き誇る純愛の花～ 第2話【単話版】",
+        "releaseDate": "2026-01-20",
+        "kind": "books",
+        "artistId": "1109941323",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%B4%BA%E5%AD%90%E3%82%86%E3%81%8D%E3%82%81/id1109941323",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/04/6b/4f/046b4f51-950d-2abb-7219-d5ee2a8af2b8/20427_130216723_001_001_artwork_20260116112109.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B8%8D%E9%81%87%E3%81%AE%E4%BB%A4%E5%AC%A2%E3%81%AF%E7%A8%80%E4%BB%A3%E3%81%AE%E5%85%89%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AB%E8%A6%8B%E5%88%9D%E3%82%81%E3%82%89%E3%82%8C%E8%8A%B1%E9%96%8B%E3%81%8F-%E5%92%B2%E3%81%8D%E8%AA%87%E3%82%8B%E7%B4%94%E6%84%9B%E3%81%AE%E8%8A%B1-%E7%AC%AC2%E8%A9%B1-%E5%8D%98%E8%A9%B1%E7%89%88/id6757894554"
+      },
+      {
+        "artistName": "紫式部",
+        "id": "6738304710",
+        "name": "源氏物語 本文 全冊",
+        "releaseDate": "2024-11-16",
+        "kind": "books",
+        "artistId": "566871999",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%B4%AB%E5%BC%8F%E9%83%A8/id566871999",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e0/04/31/e004314e-29d1-a5df-1965-b84b03470320/41752cbe-9472-4f60-8534-b81869b3ba69_cover_image.png/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E-%E6%9C%AC%E6%96%87-%E5%85%A8%E5%86%8A/id6738304710"
+      },
+      {
+        "artistName": "風都ノリ, 黒留ハガネ & かやはら",
+        "id": "6760802505",
+        "name": "崩壊世界の魔法杖職人【分冊版】 1",
+        "releaseDate": "2026-03-26",
+        "kind": "books",
+        "artistId": "598289452",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%A2%A8%E9%83%BD%E3%83%8E%E3%83%AA/id598289452",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/86/36/7a/86367a59-b1f9-a45c-ac5e-39cf24191518/04000000A25599300000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%B4%A9%E5%A3%8A%E4%B8%96%E7%95%8C%E3%81%AE%E9%AD%94%E6%B3%95%E6%9D%96%E8%81%B7%E4%BA%BA-%E5%88%86%E5%86%8A%E7%89%88-1/id6760802505"
+      },
+      {
+        "artistName": "森下りんご, みわべさくら & 森みさき",
+        "id": "6448618712",
+        "name": "転生前は男だったので逆ハーレムはお断りしております 完璧淑女への道 2",
+        "releaseDate": "2023-05-12",
+        "kind": "books",
+        "artistId": "1493759983",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%A3%AE%E4%B8%8B%E3%82%8A%E3%82%93%E3%81%94/id1493759983",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/67/fe/c0/67fec037-75c4-bdc4-8626-9c8788500adb/JAMTVAP0000000001069.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%BB%A2%E7%94%9F%E5%89%8D%E3%81%AF%E7%94%B7%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E9%80%86%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%A0%E3%81%AF%E3%81%8A%E6%96%AD%E3%82%8A%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E5%AE%8C%E7%92%A7%E6%B7%91%E5%A5%B3%E3%81%B8%E3%81%AE%E9%81%93-2/id6448618712"
+      },
+      {
+        "artistName": "谷崎潤一郎",
+        "id": "6748213756",
+        "name": "刺青",
+        "releaseDate": "2025-07-04",
+        "kind": "books",
+        "artistId": "316201032",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%B0%B7%E5%B4%8E%E6%BD%A4%E4%B8%80%E9%83%8E/id316201032",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/87/bf/d2/87bfd2f7-9405-28b6-60e5-cd352e6630f0/mza_807769356758374415.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%88%BA%E9%9D%92/id6748213756"
+      },
+      {
+        "artistName": "納都花丸, 藤孝剛志 & 成瀬ちさと",
+        "id": "1455802914",
+        "name": "即死チートが最強すぎて、異世界のやつらがまるで相手にならないんですが。-ΑΩ- 2",
+        "releaseDate": "2019-03-12",
+        "kind": "books",
+        "artistId": "607689371",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%B4%8D%E9%83%BD%E8%8A%B1%E4%B8%B8/id607689371",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/0f/71/e7/0f71e7ef-d79a-ec19-38d6-a202499fe9a6/JAMTVAP0000000000477.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "11341",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id11341"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%8D%B3%E6%AD%BB%E3%83%81%E3%83%BC%E3%83%88%E3%81%8C%E6%9C%80%E5%BC%B7%E3%81%99%E3%81%8E%E3%81%A6-%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%84%E3%81%A4%E3%82%89%E3%81%8C%E3%81%BE%E3%82%8B%E3%81%A7%E7%9B%B8%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%81%8C-%CE%B1%CF%89-2/id1455802914"
+      },
+      {
+        "artistName": "稗田阿禮, 太安萬侶 & 武田祐吉",
+        "id": "566904003",
+        "name": "古事記",
+        "releaseDate": "1960-05-21",
+        "kind": "books",
+        "artistId": "1604487208",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%A8%97%E7%94%B0%E9%98%BF%E7%A6%AE/id1604487208",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/85/2d/12/852d1252-d188-b5fd-2c2b-fdf2befba060/mza_3392801238028235497.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "9015",
+            "name": "歴史",
+            "url": "https://itunes.apple.com/jp/genre/id9015"
+          },
+          {
+            "genreId": "10073",
+            "name": "アジア史",
+            "url": "https://itunes.apple.com/jp/genre/id10073"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%8F%A4%E4%BA%8B%E8%A8%98/id566904003"
+      },
+      {
+        "artistName": "山川杏",
+        "id": "6822869066",
+        "name": "復讐マネージャー 1",
+        "releaseDate": "2026-11-27",
+        "kind": "books",
+        "artistId": "6822860906",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B1%B1%E5%B7%9D%E6%9D%8F/id6822860906",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dc/29/88/dc2988aa-5631-845b-2d2a-7f5c11b0d491/BT000247781900100101900209.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000081",
+            "name": "ミステリー",
+            "url": "https://itunes.apple.com/jp/genre/id50000081"
+          },
+          {
+            "genreId": "11051",
+            "name": "学園",
+            "url": "https://itunes.apple.com/jp/genre/id11051"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%BE%A9%E8%AE%90%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC-1/id6822869066"
+      },
+      {
+        "artistName": "村壱雀, 岡崎圭 & 月待紫雲",
+        "id": "6822866895",
+        "name": "ソロ冒険者レニー 1",
+        "releaseDate": "2026-11-27",
+        "kind": "books",
+        "artistId": "1706782869",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%9D%91%E5%A3%B1%E9%9B%80/id1706782869",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ca/4c/4e/ca4c4eb6-d58d-e5ca-4acf-ec3b8cf60824/BT000247782000100101900209.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%BD%E3%83%AD%E5%86%92%E9%99%BA%E8%80%85%E3%83%AC%E3%83%8B%E3%83%BC-1/id6822866895"
+      },
+      {
+        "artistName": "魯迅 & 井上紅梅",
+        "id": "566874335",
+        "name": "阿Q正伝",
+        "releaseDate": "1936-11-19",
+        "kind": "books",
+        "artistId": "275305925",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%AD%AF%E8%BF%85/id275305925",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/b9/b9/6d/b9b96df3-314e-1a79-791d-b6f986f77fb5/coverArt.0a85fc.jpg/100x148bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%98%BFq%E6%AD%A3%E4%BC%9D/id566874335"
+      },
+      {
+        "artistName": "江藤俊司, フウワイ, 土田健太, 3rd Ie, maruco & Studio No.9",
+        "id": "6749238525",
+        "name": "俺だけ最強超越者～全世界のチート師匠に認められた～【単行本】(1)",
+        "releaseDate": "2025-08-08",
+        "kind": "books",
+        "artistId": "1228559768",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B1%9F%E8%97%A4%E4%BF%8A%E5%8F%B8/id1228559768",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/69/7d/0a/697d0aa6-449f-f283-49d4-f69d77ca3af2/BT000195401000100101900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%BF%BA%E3%81%A0%E3%81%91%E6%9C%80%E5%BC%B7%E8%B6%85%E8%B6%8A%E8%80%85-%E5%85%A8%E4%B8%96%E7%95%8C%E3%81%AE%E3%83%81%E3%83%BC%E3%83%88%E5%B8%AB%E5%8C%A0%E3%81%AB%E8%AA%8D%E3%82%81%E3%82%89%E3%82%8C%E3%81%9F-%E5%8D%98%E8%A1%8C%E6%9C%AC-1/id6749238525"
+      },
+      {
+        "artistName": "青辺マヒト, 十夜 & chibi",
+        "id": "1506879365",
+        "name": "転生した大聖女は、聖女であることをひた隠す A Tale of The Great Saint 1",
+        "releaseDate": "2020-04-11",
+        "kind": "books",
+        "artistId": "944172942",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%9D%92%E8%BE%BA%E3%83%9E%E3%83%92%E3%83%88/id944172942",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/e1/42/5e/e1425e66-118d-189f-c9fe-a8688a96f204/JAMTVAP0000000000601.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "11341",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id11341"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E5%A4%A7%E8%81%96%E5%A5%B3%E3%81%AF-%E8%81%96%E5%A5%B3%E3%81%A7%E3%81%82%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E3%81%B2%E3%81%9F%E9%9A%A0%E3%81%99-a-tale-of-the-great-saint-1/id1506879365"
+      },
+      {
+        "artistName": "風都ノリ, 黒留ハガネ & かやはら",
+        "id": "6760802808",
+        "name": "崩壊世界の魔法杖職人【分冊版】 2",
+        "releaseDate": "2026-03-26",
+        "kind": "books",
+        "artistId": "598289452",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%A2%A8%E9%83%BD%E3%83%8E%E3%83%AA/id598289452",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/95/a8/ce/95a8ceb7-4d85-76ae-c37d-6ed1b545af4e/04000000A25599400000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%B4%A9%E5%A3%8A%E4%B8%96%E7%95%8C%E3%81%AE%E9%AD%94%E6%B3%95%E6%9D%96%E8%81%B7%E4%BA%BA-%E5%88%86%E5%86%8A%E7%89%88-2/id6760802808"
+      },
+      {
+        "artistName": "風都ノリ, 黒留ハガネ & かやはら",
+        "id": "6760802105",
+        "name": "崩壊世界の魔法杖職人【分冊版】 3",
+        "releaseDate": "2026-03-26",
+        "kind": "books",
+        "artistId": "598289452",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%A2%A8%E9%83%BD%E3%83%8E%E3%83%AA/id598289452",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fc/56/85/fc56851c-6812-77fc-2d84-dedda3ff1608/04000000A25599500000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%B4%A9%E5%A3%8A%E4%B8%96%E7%95%8C%E3%81%AE%E9%AD%94%E6%B3%95%E6%9D%96%E8%81%B7%E4%BA%BA-%E5%88%86%E5%86%8A%E7%89%88-3/id6760802105"
+      },
+      {
+        "artistName": "江戸川乱歩",
+        "id": "6744514573",
+        "name": "孤島の鬼",
+        "releaseDate": "2025-04-11",
+        "kind": "books",
+        "artistId": "368035988",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9/id368035988",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/82/08/57/82085779-77c8-b757-b617-fa8e6d827de5/mza_9263750577461910421.png/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%AD%A4%E5%B3%B6%E3%81%AE%E9%AC%BC/id6744514573"
+      },
+      {
+        "artistName": "森鴎外",
+        "id": "566869108",
+        "name": "舞姫",
+        "releaseDate": "1889-12-31",
+        "kind": "books",
+        "artistId": "128338013",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%A3%AE%E9%B4%8E%E5%A4%96/id128338013",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/6b/59/9d/6b599dd2-2caa-e357-de16-e594d30f0da7/coverArt.904925.jpg/100x148bb.png",
+        "genres": [
+          {
+            "genreId": "10042",
+            "name": "名作",
+            "url": "https://itunes.apple.com/jp/genre/id10042"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "小説／文学",
+            "url": "https://itunes.apple.com/jp/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%88%9E%E5%A7%AB/id566869108"
+      }
+    ]
+  }
+}

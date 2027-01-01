@@ -1,0 +1,2910 @@
+{
+  "feed": {
+    "title": "Livres payants",
+    "id": "https://rss.marketingtools.apple.com/api/v2/fr/books/top-paid/100/books.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/fr/books/top-paid/100/books.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "fr",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 13:44:55 +0000",
+    "results": [
+      {
+        "artistName": "Valérie Perrin",
+        "id": "1340352428",
+        "name": "Changer l'eau des fleurs",
+        "releaseDate": "2018-03-01",
+        "kind": "books",
+        "artistId": "920245437",
+        "artistUrl": "https://books.apple.com/fr/author/val%C3%A9rie-perrin/id920245437",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/b0/46/bcb04616-31eb-6893-b76c-68a5d5efab73/9782226429537.jpg/100x146bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/changer-leau-des-fleurs/id1340352428"
+      },
+      {
+        "artistName": "Vi Keeland",
+        "id": "6817151799",
+        "name": "Pari gagnant",
+        "releaseDate": "2026-12-30",
+        "kind": "books",
+        "artistId": "639401764",
+        "artistUrl": "https://books.apple.com/fr/author/vi-keeland/id639401764",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/11/f8/5c/11f85c43-ef73-d558-b496-c36da1b91c63/0219387a-4029-4b9c-8fd4-b852dae50c65_cover_image.jpg/100x160bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/pari-gagnant/id6817151799"
+      },
+      {
+        "artistName": "Liv Stone",
+        "id": "6819651023",
+        "name": "Witch and God - Les dieux du temps - Tome 3",
+        "releaseDate": "2026-12-30",
+        "kind": "books",
+        "artistId": "410731721",
+        "artistUrl": "https://books.apple.com/fr/author/liv-stone/id410731721",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/9d/3f/839d3f78-19f1-e9ee-4669-0f95b028d383/9782017219064-001-x.jpeg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/witch-and-god-les-dieux-du-temps-tome-3/id6819651023"
+      },
+      {
+        "artistName": "Frank Herbert",
+        "id": "1531039307",
+        "name": "Dune - Tome 1",
+        "releaseDate": "2020-09-24",
+        "kind": "books",
+        "artistId": "296898111",
+        "artistUrl": "https://books.apple.com/fr/author/frank-herbert/id296898111",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/eb/25/74/eb2574fd-be3b-1bff-cc40-7c9bab9bc6bc/9782221127483.jpg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "10063",
+            "name": "Science-fiction",
+            "url": "https://itunes.apple.com/fr/genre/id10063"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/dune-tome-1/id1531039307"
+      },
+      {
+        "artistName": "Vero Heath",
+        "id": "6773450080",
+        "name": "Les Péchés du Serpent",
+        "releaseDate": "2026-12-30",
+        "kind": "books",
+        "artistId": "1701832360",
+        "artistUrl": "https://books.apple.com/fr/author/vero-heath/id1701832360",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/32/25/e7322599-b898-4cef-e12e-aa475c66d7d5/0004280407.jpg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10061",
+            "name": "Thriller romantique",
+            "url": "https://itunes.apple.com/fr/genre/id10061"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-p%C3%A9ch%C3%A9s-du-serpent/id6773450080"
+      },
+      {
+        "artistName": "J.K. Rowling & Jean-François Ménard",
+        "id": "1037198273",
+        "name": "Harry Potter à L'école des Sorciers (Enhanced Edition)",
+        "releaseDate": "2015-11-20",
+        "kind": "books",
+        "artistId": "79595314",
+        "artistUrl": "https://books.apple.com/fr/author/j-k-rowling/id79595314",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2e/f9/30/2ef9305d-ed76-78c8-7619-415667064083/9781781105986.jpg/100x131bb.png",
+        "genres": [
+          {
+            "genreId": "11113",
+            "name": "Action et aventure pour enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11113"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "11086",
+            "name": "Enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11086"
+          },
+          {
+            "genreId": "11112",
+            "name": "Fiction pour enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11112"
+          },
+          {
+            "genreId": "11165",
+            "name": "Jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11165"
+          },
+          {
+            "genreId": "11177",
+            "name": "Fiction pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11177"
+          },
+          {
+            "genreId": "11178",
+            "name": "Action et aventure pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11178"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          },
+          {
+            "genreId": "10044",
+            "name": "Fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id10044"
+          },
+          {
+            "genreId": "11119",
+            "name": "Fantasy pour enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11119"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "10039",
+            "name": "Action et aventure",
+            "url": "https://itunes.apple.com/fr/genre/id10039"
+          },
+          {
+            "genreId": "11185",
+            "name": "Fantasy pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11185"
+          },
+          {
+            "genreId": "11001",
+            "name": "Contemporain",
+            "url": "https://itunes.apple.com/fr/genre/id11001"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/harry-potter-%C3%A0-l%C3%A9cole-des-sorciers-enhanced-edition/id1037198273"
+      },
+      {
+        "artistName": "Sarah Knafo",
+        "id": "6795193017",
+        "name": "Le Casse du siècle",
+        "releaseDate": "2026-09-02",
+        "kind": "books",
+        "artistId": "6795193019",
+        "artistUrl": "https://books.apple.com/fr/author/sarah-knafo/id6795193019",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a7/16/b6/a716b629-b982-9c1f-6148-dd42b084a388/9782213732329-001-x.jpeg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "9034",
+            "name": "Politique et actualité",
+            "url": "https://itunes.apple.com/fr/genre/id9034"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-casse-du-si%C3%A8cle/id6795193017"
+      },
+      {
+        "artistName": "Azra Reed",
+        "id": "6822232626",
+        "name": "Saga Legacy - Ghost, Acte 1 : Genesis",
+        "releaseDate": "2026-12-17",
+        "kind": "books",
+        "artistId": "1753254111",
+        "artistUrl": "https://books.apple.com/fr/author/azra-reed/id1753254111",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3d/59/3c/3d593c31-77a9-0684-bbc7-b544ac5b00c4/9782017904090-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/saga-legacy-ghost-acte-1-genesis/id6822232626"
+      },
+      {
+        "artistName": "Willa Everwick",
+        "id": "6816668796",
+        "name": "Tout sauf te perdre",
+        "releaseDate": "2026-09-27",
+        "kind": "books",
+        "artistId": "6817010427",
+        "artistUrl": "https://books.apple.com/fr/author/willa-everwick/id6817010427",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/95/58/c19558e8-e2d1-383a-6b0b-3564cf775124/0004441071.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "10056",
+            "name": "Romance érotique",
+            "url": "https://itunes.apple.com/fr/genre/id10056"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/tout-sauf-te-perdre/id6816668796"
+      },
+      {
+        "artistName": "Trondheim",
+        "id": "6791098609",
+        "name": "Gaston - Tome 23 - Des Boum et des Paf",
+        "releaseDate": "2026-10-21",
+        "kind": "books",
+        "artistId": "514998134",
+        "artistUrl": "https://books.apple.com/fr/author/trondheim/id514998134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/23/18/c7/2318c758-0bc6-9471-1410-a420031aa69d/9782808519892.jpg/100x138bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "BD et mangas",
+            "url": "https://itunes.apple.com/fr/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/gaston-tome-23-des-boum-et-des-paf/id6791098609"
+      },
+      {
+        "artistName": "Philippe Jaenada",
+        "id": "6769685932",
+        "name": "L'inconnue du quai de Javel",
+        "releaseDate": "2026-08-12",
+        "kind": "books",
+        "artistId": "373366107",
+        "artistUrl": "https://books.apple.com/fr/author/philippe-jaenada/id373366107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/68/0a/7f/680a7f44-82f0-de43-f84b-c417565a9869/9782080490902.jpg/100x152bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9002",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id9002"
+          },
+          {
+            "genreId": "10149",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id10149"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/linconnue-du-quai-de-javel/id6769685932"
+      },
+      {
+        "artistName": "Willa Everwick",
+        "id": "6816716226",
+        "name": "Tout sauf faire semblant",
+        "releaseDate": "2026-10-09",
+        "kind": "books",
+        "artistId": "6817010427",
+        "artistUrl": "https://books.apple.com/fr/author/willa-everwick/id6817010427",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/46/13/cc/4613cc59-668a-6196-3154-b89a06da3f4a/0004441366.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10056",
+            "name": "Romance érotique",
+            "url": "https://itunes.apple.com/fr/genre/id10056"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/tout-sauf-faire-semblant/id6816716226"
+      },
+      {
+        "artistName": "Lucinda Riley & Harry Whittaker",
+        "id": "6759993392",
+        "name": "Orlando",
+        "releaseDate": "2026-11-05",
+        "kind": "books",
+        "artistId": "401210503",
+        "artistUrl": "https://books.apple.com/fr/author/lucinda-riley/id401210503",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1a/a7/db/1aa7db2e-56cb-ad5b-a25f-c138fa8b6a16/9782385298326.jpg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "10049",
+            "name": "Fiction et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id10049"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/orlando/id6759993392"
+      },
+      {
+        "artistName": "Julien Sandrel",
+        "id": "6748218780",
+        "name": "Le jour où Rose a disparu",
+        "releaseDate": "2025-10-01",
+        "kind": "books",
+        "artistId": "1356140736",
+        "artistUrl": "https://books.apple.com/fr/author/julien-sandrel/id1356140736",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ae/5a/62/ae5a6237-61a9-3077-1762-ab38b7711b55/9791033921233-001-x.jpeg/100x166bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-jour-o%C3%B9-rose-a-disparu/id6748218780"
+      },
+      {
+        "artistName": "Willa Everwick",
+        "id": "6834376566",
+        "name": "Tout sauf t’aimer",
+        "releaseDate": "2026-11-13",
+        "kind": "books",
+        "artistId": "6817010427",
+        "artistUrl": "https://books.apple.com/fr/author/willa-everwick/id6817010427",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/0c/16/950c169f-30c2-9639-60a8-9f730601d41d/0004506585.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/tout-sauf-taimer/id6834376566"
+      },
+      {
+        "artistName": "Justine Lewis",
+        "id": "6839596944",
+        "name": "Cet ardent désir",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "929818805",
+        "artistUrl": "https://books.apple.com/fr/author/justine-lewis/id929818805",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/38/80/9f38809e-f3f5-243a-00bf-c8ef1dbcea0e/9782280538541-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/cet-ardent-d%C3%A9sir/id6839596944"
+      },
+      {
+        "artistName": "Tara Pammi",
+        "id": "6839595869",
+        "name": "La maîtresse d'Alessandro",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "678365311",
+        "artistUrl": "https://books.apple.com/fr/author/tara-pammi/id678365311",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/47/b0/5447b00e-27c0-2f22-14b3-aa824b1afd1d/9782280538558-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-ma%C3%AEtresse-dalessandro/id6839595869"
+      },
+      {
+        "artistName": "Millie Adams",
+        "id": "6839596381",
+        "name": "Princesse et prisonnière",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "694677154",
+        "artistUrl": "https://books.apple.com/fr/author/millie-adams/id694677154",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/85/99/5b/85995b35-65a0-12d1-2487-91b0dfeb609d/9782280538534-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/princesse-et-prisonni%C3%A8re/id6839596381"
+      },
+      {
+        "artistName": "Lynne Graham",
+        "id": "6839597291",
+        "name": "Le voile de la passion",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "373597250",
+        "artistUrl": "https://books.apple.com/fr/author/lynne-graham/id373597250",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/ab/76/0bab7665-91fa-661d-6067-f7af4b5ae5ea/9782280538466-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-voile-de-la-passion/id6839597291"
+      },
+      {
+        "artistName": "Maya Blake",
+        "id": "6839597249",
+        "name": "Le secret d'une vengeance",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "573560497",
+        "artistUrl": "https://books.apple.com/fr/author/maya-blake/id573560497",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/7e/a5/477ea5c6-4982-b98f-7bab-ef5309735444/9782280538480-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-secret-dune-vengeance/id6839597249"
+      },
+      {
+        "artistName": "Michelle Douglas",
+        "id": "6839596627",
+        "name": "Mariée à un milliardaire",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "403477602",
+        "artistUrl": "https://books.apple.com/fr/author/michelle-douglas/id403477602",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/1a/97/3d1a979e-b778-61cf-4b75-77b80e17d847/9782280538503-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/mari%C3%A9e-%C3%A0-un-milliardaire/id6839596627"
+      },
+      {
+        "artistName": "Cathy Williams",
+        "id": "6839596494",
+        "name": "La tentation d'un patron",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "118437203",
+        "artistUrl": "https://books.apple.com/fr/author/cathy-williams/id118437203",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c0/8c/39/c08c3959-4201-f6e3-5110-3651135278f5/9782280538473-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-tentation-dun-patron/id6839596494"
+      },
+      {
+        "artistName": "Susan Meier",
+        "id": "6839596354",
+        "name": "Idylle avec un roi",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "383833991",
+        "artistUrl": "https://books.apple.com/fr/author/susan-meier/id383833991",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5b/5e/63/5b5e63f3-10ce-53fe-df19-fcfb3f5f2f11/9782280538510-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/idylle-avec-un-roi/id6839596354"
+      },
+      {
+        "artistName": "Natalie Anderson",
+        "id": "6839596238",
+        "name": "Obsession ennemie",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "294316362",
+        "artistUrl": "https://books.apple.com/fr/author/natalie-anderson/id294316362",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/a8/8c/52a88c47-4ab6-5031-0ebf-668639bb4cb0/9782280538527-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/obsession-ennemie/id6839596238"
+      },
+      {
+        "artistName": "Caitlin Crews",
+        "id": "6839595795",
+        "name": "Héritier de la haine",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "392625423",
+        "artistUrl": "https://books.apple.com/fr/author/caitlin-crews/id392625423",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/56/fc/ec56fcdf-f7f9-4ff2-fa03-cfbd7c17e657/9782280538497-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/h%C3%A9ritier-de-la-haine/id6839595795"
+      },
+      {
+        "artistName": "Lily Morton",
+        "id": "6842211442",
+        "name": "Les opposés s’attirent… ou pas - L'intégrale",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "1459902131",
+        "artistUrl": "https://books.apple.com/fr/author/lily-morton/id1459902131",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7e/ff/a0/7effa037-10df-7b9a-d52a-456cb685f8b7/9791038155725.jpg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-oppos%C3%A9s-sattirent-ou-pas-lint%C3%A9grale/id6842211442"
+      },
+      {
+        "artistName": "Pierre Lemaitre",
+        "id": "6755719803",
+        "name": "Les Belles Promesses",
+        "releaseDate": "2026-01-06",
+        "kind": "books",
+        "artistId": "373392577",
+        "artistUrl": "https://books.apple.com/fr/author/pierre-lemaitre/id373392577",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/13/a2/0913a210-d55c-7e63-5866-90672127ac0e/9782702191965-001-x.jpeg/100x152bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-belles-promesses/id6755719803"
+      },
+      {
+        "artistName": "Lucinda Riley & Fabienne Duvigneau",
+        "id": "6445599073",
+        "name": "Les sept sœurs",
+        "releaseDate": "2015-05-05",
+        "kind": "books",
+        "artistId": "401210503",
+        "artistUrl": "https://books.apple.com/fr/author/lucinda-riley/id401210503",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/57/48/de/5748de56-7bdb-15fb-d04c-9855e49242c7/9782368120804.jpg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-sept-s%C5%93urs/id6445599073"
+      },
+      {
+        "artistName": "Catherine Bardon",
+        "id": "1359457503",
+        "name": "Les déracinés",
+        "releaseDate": "2018-05-03",
+        "kind": "books",
+        "artistId": "490461235",
+        "artistUrl": "https://books.apple.com/fr/author/catherine-bardon/id490461235",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/bf/89/d4/bf89d405-d4dc-33e9-7054-c96e8804c836/9782365693936.jpg/100x161bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-d%C3%A9racin%C3%A9s/id1359457503"
+      },
+      {
+        "artistName": "Emma Landas",
+        "id": "6804621490",
+        "name": "Once upon a trip en Alaska",
+        "releaseDate": "2026-11-26",
+        "kind": "books",
+        "artistId": "1282140046",
+        "artistUrl": "https://books.apple.com/fr/author/emma-landas/id1282140046",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ff/ae/6b/ffae6b4c-a3bc-d6ed-a755-593439f5b54a/cover.jpg/100x153bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/once-upon-a-trip-en-alaska/id6804621490"
+      },
+      {
+        "artistName": "Valérie Perrin",
+        "id": "6572282303",
+        "name": "Tata",
+        "releaseDate": "2026-04-01",
+        "kind": "books",
+        "artistId": "920245437",
+        "artistUrl": "https://books.apple.com/fr/author/val%C3%A9rie-perrin/id920245437",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a0/e8/4a/a0e84a2c-1275-acdc-0ce2-60293640b77e/9782226496430.jpg/100x147bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10049",
+            "name": "Fiction et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id10049"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/tata/id6572282303"
+      },
+      {
+        "artistName": "Virginie Grimaldi",
+        "id": "6479639181",
+        "name": "Plus grand que le ciel",
+        "releaseDate": "2024-05-01",
+        "kind": "books",
+        "artistId": "958093226",
+        "artistUrl": "https://books.apple.com/fr/author/virginie-grimaldi/id958093226",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/e9/57/8d/e9578dcb-04dc-f134-a877-3cb553a22567/9782080452788.jpg/100x156bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/plus-grand-que-le-ciel/id6479639181"
+      },
+      {
+        "artistName": "Sarah J. Maas",
+        "id": "6761760614",
+        "name": "ACOTAR - Tome 2 - Un Palais de colère et de brume",
+        "releaseDate": "2026-06-05",
+        "kind": "books",
+        "artistId": "535404063",
+        "artistUrl": "https://books.apple.com/fr/author/sarah-j-maas/id535404063",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4f/d8/d1/4fd8d1c4-e186-13fb-20b1-ecb6a75ff6c7/9791040127857.jpg/100x148bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          },
+          {
+            "genreId": "10044",
+            "name": "Fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id10044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/acotar-tome-2-un-palais-de-col%C3%A8re-et-de-brume/id6761760614"
+      },
+      {
+        "artistName": "Nicolas Beuglet",
+        "id": "1480199084",
+        "name": "L'île du Diable",
+        "releaseDate": "2019-09-19",
+        "kind": "books",
+        "artistId": "1152383438",
+        "artistUrl": "https://books.apple.com/fr/author/nicolas-beuglet/id1152383438",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cf/0c/be/cf0cbe69-ff15-9744-a2ff-8a62b0fb6214/9782374481357.jpg/100x157bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/l%C3%AEle-du-diable/id1480199084"
+      },
+      {
+        "artistName": "Liz Tomforde",
+        "id": "6751998321",
+        "name": "Windy City # 4 - Play Along - Tome 4",
+        "releaseDate": "2025-10-09",
+        "kind": "books",
+        "artistId": "1664931985",
+        "artistUrl": "https://books.apple.com/fr/author/liz-tomforde/id1664931985",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/06/9c/7d/069c7d97-fe2e-3fcd-871b-b4c94afd9810/9782385790486.jpg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "11040",
+            "name": "Romance jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/windy-city-4-play-along-tome-4/id6751998321"
+      },
+      {
+        "artistName": "Riley Sager",
+        "id": "6767224898",
+        "name": "Celle qui sait",
+        "releaseDate": "2026-07-03",
+        "kind": "books",
+        "artistId": "1167845991",
+        "artistUrl": "https://books.apple.com/fr/author/riley-sager/id1167845991",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f2/fe/96/f2fe96da-6ba8-b11d-a2ff-58d79df1668a/9782386433474.jpg/100x147bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/celle-qui-sait/id6767224898"
+      },
+      {
+        "artistName": "Emily Blaine",
+        "id": "6465208108",
+        "name": "J'irai voler ton coeur à Noël",
+        "releaseDate": "2023-10-18",
+        "kind": "books",
+        "artistId": "648368655",
+        "artistUrl": "https://books.apple.com/fr/author/emily-blaine/id648368655",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/29/53/a9/2953a91d-ac67-2413-a28b-a6b407a898ab/9782280501880-001-x.jpeg/100x167bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "10049",
+            "name": "Fiction et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id10049"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/jirai-voler-ton-coeur-%C3%A0-no%C3%ABl/id6465208108"
+      },
+      {
+        "artistName": "Camilla Läckberg",
+        "id": "6793048352",
+        "name": "La Pleureuse",
+        "releaseDate": "2026-10-07",
+        "kind": "books",
+        "artistId": "271415883",
+        "artistUrl": "https://books.apple.com/fr/author/camilla-l%C3%A4ckberg/id271415883",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4c/2a/b8/4c2ab8d9-f7fc-b5e2-b514-03c16efaa1e2/9782330226282.jpg/100x166bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-pleureuse/id6793048352"
+      },
+      {
+        "artistName": "Rebecca Yarros",
+        "id": "6474303567",
+        "name": "Fourth Wing - Version française",
+        "releaseDate": "2024-02-07",
+        "kind": "books",
+        "artistId": "802770747",
+        "artistUrl": "https://books.apple.com/fr/author/rebecca-yarros/id802770747",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/14/cd/59/14cd594a-dd90-ec8f-ae3b-049575aa977b/9782755673081-001-x.jpeg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/fourth-wing-version-fran%C3%A7aise/id6474303567"
+      },
+      {
+        "artistName": "Marie Vareille",
+        "id": "6758699641",
+        "name": "Nous qui avons connu Solange",
+        "releaseDate": "2026-03-11",
+        "kind": "books",
+        "artistId": "884947563",
+        "artistUrl": "https://books.apple.com/fr/author/marie-vareille/id884947563",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/72/a1/8472a14e-c557-a0fe-9744-0e7a283e7999/9782080476616.png/100x152bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "11050",
+            "name": "Famille",
+            "url": "https://itunes.apple.com/fr/genre/id11050"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/nous-qui-avons-connu-solange/id6758699641"
+      },
+      {
+        "artistName": "John Banville",
+        "id": "6810041027",
+        "name": "Brumes sur Venise",
+        "releaseDate": "2026-10-22",
+        "kind": "books",
+        "artistId": "74199428",
+        "artistUrl": "https://books.apple.com/fr/author/john-banville/id74199428",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/af/15/cd/af15cdcb-f849-00b9-03cf-fbc46a5745ab/9782221277027.jpg/100x157bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/brumes-sur-venise/id6810041027"
+      },
+      {
+        "artistName": "Mila Marelli",
+        "id": "6758016240",
+        "name": "Dive with me",
+        "releaseDate": "2026-02-18",
+        "kind": "books",
+        "artistId": "1448159313",
+        "artistUrl": "https://books.apple.com/fr/author/mila-marelli/id1448159313",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/0b/2f/6b0b2fea-9342-9c41-df77-80889b973322/cover.jpg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "11040",
+            "name": "Romance jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/dive-with-me/id6758016240"
+      },
+      {
+        "artistName": "Sophie Cousens & Nathalie Guillaume",
+        "id": "6476973769",
+        "name": "Même jour même heure",
+        "releaseDate": "2022-11-02",
+        "kind": "books",
+        "artistId": "1000855500",
+        "artistUrl": "https://books.apple.com/fr/author/sophie-cousens/id1000855500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/df/12/cb/df12cb4e-47d0-cea3-01d0-306d0c011282/9782381225777-001-x.jpeg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/m%C3%AAme-jour-m%C3%AAme-heure/id6476973769"
+      },
+      {
+        "artistName": "Allie Therin",
+        "id": "6842211700",
+        "name": "Magie à Manhattan - L'intégrale",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "1450077941",
+        "artistUrl": "https://books.apple.com/fr/author/allie-therin/id1450077941",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/49/58/1f/49581f76-d8ca-b955-1a31-24071fd1f59d/9791038155732.jpg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "10058",
+            "name": "Romance paranormale",
+            "url": "https://itunes.apple.com/fr/genre/id10058"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/magie-%C3%A0-manhattan-lint%C3%A9grale/id6842211700"
+      },
+      {
+        "artistName": "Michael Connelly",
+        "id": "6745879023",
+        "name": "Sous les eaux d'Avalon",
+        "releaseDate": "2025-06-11",
+        "kind": "books",
+        "artistId": "2087642",
+        "artistUrl": "https://books.apple.com/fr/author/michael-connelly/id2087642",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/5c/4c/c05c4c86-d6ca-55d5-a4ac-50a14d0be18f/9782702194836-001-x.jpeg/100x162bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/sous-les-eaux-davalon/id6745879023"
+      },
+      {
+        "artistName": "Rebecca Yarros",
+        "id": "6476491343",
+        "name": "Iron Flame - Version française",
+        "releaseDate": "2024-06-05",
+        "kind": "books",
+        "artistId": "802770747",
+        "artistUrl": "https://books.apple.com/fr/author/rebecca-yarros/id802770747",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/76/d3/38/76d3384e-61fd-908d-360a-461cd5a7f003/9782755673098-001-x.jpeg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/iron-flame-version-fran%C3%A7aise/id6476491343"
+      },
+      {
+        "artistName": "Alessa Steel",
+        "id": "6831133611",
+        "name": "Artur: Mafia et Dark Romance",
+        "releaseDate": "2026-11-02",
+        "kind": "books",
+        "artistId": "1734145425",
+        "artistUrl": "https://books.apple.com/fr/author/alessa-steel/id1734145425",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ca/40/6e/ca406e3d-d479-ffde-e907-73e4fb74e4a8/6610001518417.jpg/100x146bb.png",
+        "genres": [
+          {
+            "genreId": "10061",
+            "name": "Thriller romantique",
+            "url": "https://itunes.apple.com/fr/genre/id10061"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/artur-mafia-et-dark-romance/id6831133611"
+      },
+      {
+        "artistName": "Olivier Norek",
+        "id": "6504665255",
+        "name": "Les Guerriers de l'Hiver : prix Renaudot des lycéens 2024 - prix Jean Giono 2024",
+        "releaseDate": "2024-08-29",
+        "kind": "books",
+        "artistId": "504818729",
+        "artistUrl": "https://books.apple.com/fr/author/olivier-norek/id504818729",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4f/2f/34/4f2f341b-ef33-4f1b-1b1b-ad4bb966dbb1/9782749959672.jpg/100x161bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-guerriers-de-lhiver-prix-renaudot-des-lyc%C3%A9ens/id6504665255"
+      },
+      {
+        "artistName": "Maxime Chattam",
+        "id": "6796863677",
+        "name": "Morsures",
+        "releaseDate": "2026-10-28",
+        "kind": "books",
+        "artistId": "212351758",
+        "artistUrl": "https://books.apple.com/fr/author/maxime-chattam/id212351758",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4f/12/ed/4f12ed6f-3085-5e77-e704-899d5125fcbb/9782226517692.jpg/100x148bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/morsures/id6796863677"
+      },
+      {
+        "artistName": "Willa Everwick",
+        "id": "6837672626",
+        "name": "L'amour sous alias",
+        "releaseDate": "2026-11-21",
+        "kind": "books",
+        "artistId": "6817010427",
+        "artistUrl": "https://books.apple.com/fr/author/willa-everwick/id6817010427",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/33/ba/fe/33bafea6-0c17-26f2-d321-b83e9811b141/0004518638.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "11040",
+            "name": "Romance jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11040"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "11042",
+            "name": "Comédies romantiques",
+            "url": "https://itunes.apple.com/fr/genre/id11042"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/lamour-sous-alias/id6837672626"
+      },
+      {
+        "artistName": "Emilie Lanez",
+        "id": "6833294303",
+        "name": "Monsieur et les siens",
+        "releaseDate": "2026-11-19",
+        "kind": "books",
+        "artistId": "954003176",
+        "artistUrl": "https://books.apple.com/fr/author/emilie-lanez/id954003176",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/68/b1/02/68b10288-b28e-b80a-77a4-5046aa5f67e7/9782489488029.jpg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "10120",
+            "name": "Sciences sociales",
+            "url": "https://itunes.apple.com/fr/genre/id10120"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9002",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id9002"
+          },
+          {
+            "genreId": "11327",
+            "name": "Sociologie",
+            "url": "https://itunes.apple.com/fr/genre/id11327"
+          },
+          {
+            "genreId": "11076",
+            "name": "Société",
+            "url": "https://itunes.apple.com/fr/genre/id11076"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/monsieur-et-les-siens/id6833294303"
+      },
+      {
+        "artistName": "Jean-Baptiste Andrea",
+        "id": "6451291491",
+        "name": "Veiller sur elle - Prix Goncourt 2023",
+        "releaseDate": "2023-08-17",
+        "kind": "books",
+        "artistId": "342687837",
+        "artistUrl": "https://books.apple.com/fr/author/jean-baptiste-andrea/id342687837",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/f4/b9/ca/f4b9ca80-061e-5796-23e6-3176964c222a/9782378803933.jpg/100x138bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/veiller-sur-elle-prix-goncourt-2023/id6451291491"
+      },
+      {
+        "artistName": "Lucinda Riley & Marie-Axelle de la Rochefoucauld",
+        "id": "6445600115",
+        "name": "La sœur de la tempête",
+        "releaseDate": "2016-04-08",
+        "kind": "books",
+        "artistId": "401210503",
+        "artistUrl": "https://books.apple.com/fr/author/lucinda-riley/id401210503",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bb/20/68/bb206857-c1a4-56d3-891a-b63a88c79753/9782368122204.jpg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-s%C5%93ur-de-la-temp%C3%AAte/id6445600115"
+      },
+      {
+        "artistName": "Morgane Moncomble",
+        "id": "6758663001",
+        "name": "La Révolte de la reine",
+        "releaseDate": "2026-03-04",
+        "kind": "books",
+        "artistId": "1258351396",
+        "artistUrl": "https://books.apple.com/fr/author/morgane-moncomble/id1258351396",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/da/31/8b/da318b1a-fe38-0855-d46f-5876e1b8dee8/9791042905842-001-x.jpeg/100x158bb.png",
+        "genres": [
+          {
+            "genreId": "10059",
+            "name": "Romance historique",
+            "url": "https://itunes.apple.com/fr/genre/id10059"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-r%C3%A9volte-de-la-reine/id6758663001"
+      },
+      {
+        "artistName": "Freida McFadden",
+        "id": "6467242209",
+        "name": "Les secrets de la femme de ménage",
+        "releaseDate": "2023-10-04",
+        "kind": "books",
+        "artistId": "1101564107",
+        "artistUrl": "https://books.apple.com/fr/author/freida-mcfadden/id1101564107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/45/33/0e/45330e25-3feb-712a-9152-76a0c9ada433/9782824638416-001-x.jpeg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-secrets-de-la-femme-de-m%C3%A9nage/id6467242209"
+      },
+      {
+        "artistName": "Alice Kellen & Nathalie Nédélec-Courtès",
+        "id": "6473903575",
+        "name": "Tout ce que nous n'avons jamais été - Tome 2 - Tout ce que nous serons un jour",
+        "releaseDate": "2024-04-10",
+        "kind": "books",
+        "artistId": "935239008",
+        "artistUrl": "https://books.apple.com/fr/author/alice-kellen/id935239008",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/b3/60/58/b3605825-7d7e-d8ac-e711-5e4ca70aeb7a/9782017219347-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "11177",
+            "name": "Fiction pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11177"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "11165",
+            "name": "Jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11165"
+          },
+          {
+            "genreId": "11194",
+            "name": "Romance pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11194"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/tout-ce-que-nous-navons-jamais-%C3%A9t%C3%A9-tome-2-tout-ce-que/id6473903575"
+      },
+      {
+        "artistName": "Willa Everwick",
+        "id": "6837339339",
+        "name": "Une idylle à prix d’or",
+        "releaseDate": "2026-11-20",
+        "kind": "books",
+        "artistId": "6817010427",
+        "artistUrl": "https://books.apple.com/fr/author/willa-everwick/id6817010427",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/05/8a/0d/058a0da7-aec9-0e26-bfaf-02f967ac6cd1/0004517390.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "11040",
+            "name": "Romance jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/une-idylle-%C3%A0-prix-dor/id6837339339"
+      },
+      {
+        "artistName": "Kristan Higgins",
+        "id": "1579308054",
+        "name": "Confidences au bord de l'eau",
+        "releaseDate": "2021-10-13",
+        "kind": "books",
+        "artistId": "383756811",
+        "artistUrl": "https://books.apple.com/fr/author/kristan-higgins/id383756811",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/58/61/68/586168b4-2a72-f989-7615-34a96635e656/9791033909835-001-x.jpeg/100x166bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/confidences-au-bord-de-leau/id1579308054"
+      },
+      {
+        "artistName": "Alain Bauer",
+        "id": "6833089135",
+        "name": "Tempête dans le Pacifique, une mission de l'agence Mozart, tome 5",
+        "releaseDate": "2026-11-19",
+        "kind": "books",
+        "artistId": "432984487",
+        "artistUrl": "https://books.apple.com/fr/author/alain-bauer/id432984487",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/df/cc/74/dfcc74ac-5387-4368-7854-73328701768b/9782412111390.jpg/100x164bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/temp%C3%AAte-dans-le-pacifique-une-mission-de-lagence/id6833089135"
+      },
+      {
+        "artistName": "Laura Ezrena",
+        "id": "6747059369",
+        "name": "Douce folie meurtrière",
+        "releaseDate": "2025-06-27",
+        "kind": "books",
+        "artistId": "1788878034",
+        "artistUrl": "https://books.apple.com/fr/author/laura-ezrena/id1788878034",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/57/f1/9d/57f19d4a-8bf1-3f9b-9b8c-37a318d88db0/cover.jpg/100x151bb.png",
+        "genres": [
+          {
+            "genreId": "10061",
+            "name": "Thriller romantique",
+            "url": "https://itunes.apple.com/fr/genre/id10061"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/douce-folie-meurtri%C3%A8re/id6747059369"
+      },
+      {
+        "artistName": "Claire Norton",
+        "id": "6780698453",
+        "name": "Les Enracinés - Tome 1 Des Racines et des Armes",
+        "releaseDate": "2026-08-13",
+        "kind": "books",
+        "artistId": "531122103",
+        "artistUrl": "https://books.apple.com/fr/author/claire-norton/id531122103",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/57/eb/9a/57eb9a4d-0908-314a-4ab1-d0a0eb60f14e/9782221288627.jpg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-enracin%C3%A9s-tome-1-des-racines-et-des-armes/id6780698453"
+      },
+      {
+        "artistName": "Marc Levy",
+        "id": "6804833197",
+        "name": "Les Évadées - Partie 1",
+        "releaseDate": "2026-09-22",
+        "kind": "books",
+        "artistId": "286592678",
+        "artistUrl": "https://books.apple.com/fr/author/marc-levy/id286592678",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6c/bc/15/6cbc15c4-aeae-acae-85ee-a841ed43322f/9782361324964.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-%C3%A9vad%C3%A9es-partie-1/id6804833197"
+      },
+      {
+        "artistName": "Sarah Rivens",
+        "id": "6463405987",
+        "name": "Lakestone - tome 1",
+        "releaseDate": "2023-12-01",
+        "kind": "books",
+        "artistId": "1616472564",
+        "artistUrl": "https://books.apple.com/fr/author/sarah-rivens/id1616472564",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e4/6e/0c/e46e0ccd-c3ea-6245-b5be-a23ab26ab1c7/9782017207801-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/lakestone-tome-1/id6463405987"
+      },
+      {
+        "artistName": "Roxane Dambre",
+        "id": "6831374052",
+        "name": "Le Calendrier de l'Avent des Scorpi",
+        "releaseDate": "2026-11-20",
+        "kind": "books",
+        "artistId": "588128978",
+        "artistUrl": "https://books.apple.com/fr/author/roxane-dambre/id588128978",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/56/c9/f956c9f4-cc2e-a0a2-bb4a-241f63704fc3/0004495934.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "11001",
+            "name": "Contemporain",
+            "url": "https://itunes.apple.com/fr/genre/id11001"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          },
+          {
+            "genreId": "10044",
+            "name": "Fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id10044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-calendrier-de-lavent-des-scorpi/id6831374052"
+      },
+      {
+        "artistName": "David Foenkinos",
+        "id": "6761260117",
+        "name": "Tout le monde aime Clara",
+        "releaseDate": "2026-05-14",
+        "kind": "books",
+        "artistId": "423337296",
+        "artistUrl": "https://books.apple.com/fr/author/david-foenkinos/id423337296",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/92/07/b2/9207b23a-f5e0-b327-2be5-a7d52dd83ce6/9782073135148.jpg/100x165bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/tout-le-monde-aime-clara/id6761260117"
+      },
+      {
+        "artistName": "Freida McFadden",
+        "id": "6756112410",
+        "name": "La locataire",
+        "releaseDate": "2026-02-11",
+        "kind": "books",
+        "artistId": "1101564107",
+        "artistUrl": "https://books.apple.com/fr/author/freida-mcfadden/id1101564107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/b1/ff/26b1ff92-18d3-3db5-acd4-0e29577c81e1/9782824625539-001-x.jpeg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-locataire/id6756112410"
+      },
+      {
+        "artistName": "Jérôme Fourquet & Ruben Rabinovitch",
+        "id": "6805807669",
+        "name": "Homo occidentalis",
+        "releaseDate": "2026-10-02",
+        "kind": "books",
+        "artistId": "1054920914",
+        "artistUrl": "https://books.apple.com/fr/author/j%C3%A9r%C3%B4me-fourquet/id1054920914",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/5f/db/d55fdb51-e0f9-d4f2-3e2f-b671a2d185ef/9782021619720.jpg/100x157bb.png",
+        "genres": [
+          {
+            "genreId": "10120",
+            "name": "Sciences sociales",
+            "url": "https://itunes.apple.com/fr/genre/id10120"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9002",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id9002"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/homo-occidentalis/id6805807669"
+      },
+      {
+        "artistName": "Freida McFadden",
+        "id": "6789093525",
+        "name": "Chère Debbie",
+        "releaseDate": "2026-10-07",
+        "kind": "books",
+        "artistId": "1101564107",
+        "artistUrl": "https://books.apple.com/fr/author/freida-mcfadden/id1101564107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5e/9b/aa/5e9baac5-54ff-ba08-469b-2cd409fc153a/9782824622026-001-x.jpeg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/ch%C3%A8re-debbie/id6789093525"
+      },
+      {
+        "artistName": "Catherine Nay",
+        "id": "6829990210",
+        "name": "Ce pays dont le prince est un enfant",
+        "releaseDate": "2026-11-12",
+        "kind": "books",
+        "artistId": "373788807",
+        "artistUrl": "https://books.apple.com/fr/author/catherine-nay/id373788807",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ef/ed/c8/efedc834-1209-ab11-9360-0f9167a0dbc7/9782259326964.jpg/100x161bb.png",
+        "genres": [
+          {
+            "genreId": "9034",
+            "name": "Politique et actualité",
+            "url": "https://itunes.apple.com/fr/genre/id9034"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9008",
+            "name": "Biographies et mémoires",
+            "url": "https://itunes.apple.com/fr/genre/id9008"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/ce-pays-dont-le-prince-est-un-enfant/id6829990210"
+      },
+      {
+        "artistName": "Charlie Dark",
+        "id": "6808265322",
+        "name": "Try",
+        "releaseDate": "2026-11-30",
+        "kind": "books",
+        "artistId": "3868565",
+        "artistUrl": "https://books.apple.com/fr/author/charlie-dark/id3868565",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/76/5d/3b/765d3bf0-2ded-2948-b54e-45746b830f16/cover.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "11043",
+            "name": "Romance LGBTQIA+",
+            "url": "https://itunes.apple.com/fr/genre/id11043"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/try/id6808265322"
+      },
+      {
+        "artistName": "David Lisnard & Romain Marsily",
+        "id": "6814433508",
+        "name": "Les robots, le Pape, l'IA et nous",
+        "releaseDate": "2026-10-28",
+        "kind": "books",
+        "artistId": "1450188554",
+        "artistUrl": "https://books.apple.com/fr/author/david-lisnard/id1450188554",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cb/0d/43/cb0d433e-bdab-3b84-3285-82d1ab645cea/9782213737553-001-x.jpeg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "10120",
+            "name": "Sciences sociales",
+            "url": "https://itunes.apple.com/fr/genre/id10120"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9002",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id9002"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-robots-le-pape-lia-et-nous/id6814433508"
+      },
+      {
+        "artistName": "Yasmina Khadra",
+        "id": "603652005",
+        "name": "Ce que le jour doit à la nuit",
+        "releaseDate": "2013-02-21",
+        "kind": "books",
+        "artistId": "152810177",
+        "artistUrl": "https://books.apple.com/fr/author/yasmina-khadra/id152810177",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/20/6b/9a/206b9ab5-f97f-2338-f4a8-cdd009b04f7c/9782260019237.jpg/100x163bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/ce-que-le-jour-doit-%C3%A0-la-nuit/id603652005"
+      },
+      {
+        "artistName": "Chloe Walsh",
+        "id": "6744206729",
+        "name": "Boys of Tommen #2 : Keeping 13",
+        "releaseDate": "2025-04-17",
+        "kind": "books",
+        "artistId": "826056162",
+        "artistUrl": "https://books.apple.com/fr/author/chloe-walsh/id826056162",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0c/59/50/0c59509a-db5b-a5a6-f08b-1c2e84dbff74/9782385790097.jpg/100x161bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "11040",
+            "name": "Romance jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/boys-of-tommen-2-keeping-13/id6744206729"
+      },
+      {
+        "artistName": "Allen Carr",
+        "id": "1599666962",
+        "name": "La Méthode simple pour en finir avec la cigarette",
+        "releaseDate": "2022-01-06",
+        "kind": "books",
+        "artistId": "134881193",
+        "artistUrl": "https://books.apple.com/fr/author/allen-carr/id134881193",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/0d/8b/2d/0d8b2d21-4863-40e3-e0ec-60bf4f20e3d9/9782823886924.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9025",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id9025"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-m%C3%A9thode-simple-pour-en-finir-avec-la-cigarette/id1599666962"
+      },
+      {
+        "artistName": "Alessa Steel",
+        "id": "6834194958",
+        "name": "Nero: Mafia et Dark Romance",
+        "releaseDate": "2026-11-11",
+        "kind": "books",
+        "artistId": "1734145425",
+        "artistUrl": "https://books.apple.com/fr/author/alessa-steel/id1734145425",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/49/48/c2494867-128f-02e6-1368-0854c907b927/6610001535032.jpg/100x146bb.png",
+        "genres": [
+          {
+            "genreId": "10061",
+            "name": "Thriller romantique",
+            "url": "https://itunes.apple.com/fr/genre/id10061"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/nero-mafia-et-dark-romance/id6834194958"
+      },
+      {
+        "artistName": "Ana Huang",
+        "id": "6761269066",
+        "name": "Kings of sin - tome 06",
+        "releaseDate": "2026-09-10",
+        "kind": "books",
+        "artistId": "1001710589",
+        "artistUrl": "https://books.apple.com/fr/author/ana-huang/id1001710589",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5b/6c/78/5b6c78d9-7b0f-05f6-86e7-6ad284c4667b/9791042906023-001-x.jpeg/100x158bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/kings-of-sin-tome-06/id6761269066"
+      },
+      {
+        "artistName": "Julien Sandrel",
+        "id": "1608333435",
+        "name": "Merci, Grazie, Thank you",
+        "releaseDate": "2022-03-02",
+        "kind": "books",
+        "artistId": "1356140736",
+        "artistUrl": "https://books.apple.com/fr/author/julien-sandrel/id1356140736",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/81/96/54/81965411-47e0-a13e-3af8-e2b0f3fd573b/9782702183762-001-x.jpeg/100x166bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/merci-grazie-thank-you/id1608333435"
+      },
+      {
+        "artistName": "Jul",
+        "id": "6822662388",
+        "name": "Les Aventures de Lucky Luke d'après Morris - Tome 12 - Saint Lucky Luke",
+        "releaseDate": "2026-11-06",
+        "kind": "books",
+        "artistId": "895119728",
+        "artistUrl": "https://books.apple.com/fr/author/jul/id895119728",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/01/ae/f0/01aef0f9-dce0-d88b-67c5-bcb58ca70fda/9782889880157.jpg/100x131bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "BD et mangas",
+            "url": "https://itunes.apple.com/fr/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-aventures-de-lucky-luke-dapr%C3%A8s-morris-tome-12/id6822662388"
+      },
+      {
+        "artistName": "Anna Triss",
+        "id": "6761003030",
+        "name": "Hellstone Academy, Tome 2 : Our Dark Queen",
+        "releaseDate": "2026-04-23",
+        "kind": "books",
+        "artistId": "1461447481",
+        "artistUrl": "https://books.apple.com/fr/author/anna-triss/id1461447481",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/11/2c/f9/112cf9f5-6a08-707d-2a1a-4976c1ff343c/9782017330301-001-x.jpeg/100x162bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/hellstone-academy-tome-2-our-dark-queen/id6761003030"
+      },
+      {
+        "artistName": "Bernard Minier",
+        "id": "6758762488",
+        "name": "Ruptures",
+        "releaseDate": "2026-03-26",
+        "kind": "books",
+        "artistId": "502704575",
+        "artistUrl": "https://books.apple.com/fr/author/bernard-minier/id502704575",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/53/e3/cf/53e3cfb8-6eb1-9900-772b-d56cab57b07b/72de3540-ed70-4bc4-b59a-03f8891f3b7b_cover_image.jpg/100x155bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/ruptures/id6758762488"
+      },
+      {
+        "artistName": "Sarah J. Maas",
+        "id": "6747173311",
+        "name": "Throne of Glass - Tome 3",
+        "releaseDate": "2025-06-06",
+        "kind": "books",
+        "artistId": "535404063",
+        "artistUrl": "https://books.apple.com/fr/author/sarah-j-maas/id535404063",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d3/51/35/d35135b1-e146-8211-4a05-9239ae282a2c/9791040122760.jpg/100x146bb.png",
+        "genres": [
+          {
+            "genreId": "11177",
+            "name": "Fiction pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11177"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "11165",
+            "name": "Jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11165"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          },
+          {
+            "genreId": "10044",
+            "name": "Fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id10044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/throne-of-glass-tome-3/id6747173311"
+      },
+      {
+        "artistName": "Camille Pascal",
+        "id": "6786520199",
+        "name": "Le Bal des foudroyés",
+        "releaseDate": "2026-08-27",
+        "kind": "books",
+        "artistId": "568613195",
+        "artistUrl": "https://books.apple.com/fr/author/camille-pascal/id568613195",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b7/75/6a/b7756a83-acc7-e950-12ec-003173552af0/9782221280270.jpg/100x157bb.png",
+        "genres": [
+          {
+            "genreId": "10047",
+            "name": "Fiction historique",
+            "url": "https://itunes.apple.com/fr/genre/id10047"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-bal-des-foudroy%C3%A9s/id6786520199"
+      },
+      {
+        "artistName": "Olivier Pérou & Charlotte Belaïch",
+        "id": "6745562318",
+        "name": "La Meute. Enquête sur la France Insoumise de Jean-Luc Mélenchon",
+        "releaseDate": "2025-05-07",
+        "kind": "books",
+        "artistId": "1648276159",
+        "artistUrl": "https://books.apple.com/fr/author/olivier-p%C3%A9rou/id1648276159",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/94/09/7a/94097a73-67ec-ce26-e1e2-9db5a7e07f94/9782080428752.jpg/100x158bb.png",
+        "genres": [
+          {
+            "genreId": "11264",
+            "name": "Science politique",
+            "url": "https://itunes.apple.com/fr/genre/id11264"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9034",
+            "name": "Politique et actualité",
+            "url": "https://itunes.apple.com/fr/genre/id9034"
+          },
+          {
+            "genreId": "9029",
+            "name": "Professionnel et technique",
+            "url": "https://itunes.apple.com/fr/genre/id9029"
+          },
+          {
+            "genreId": "10083",
+            "name": "Droit",
+            "url": "https://itunes.apple.com/fr/genre/id10083"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/la-meute-enqu%C3%AAte-sur-la-france-insoumise-de-jean-luc/id6745562318"
+      },
+      {
+        "artistName": "Lisa Jewell & Adèle Rolland-le Dem",
+        "id": "6785872479",
+        "name": "Ça aurait pu être elle",
+        "releaseDate": "2026-11-04",
+        "kind": "books",
+        "artistId": "262725607",
+        "artistUrl": "https://books.apple.com/fr/author/lisa-jewell/id262725607",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/39/77/4f/39774f58-8fa2-0e6c-9d9a-e7d1c4c3d18d/9782381227993-001-x.jpeg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/%C3%A7a-aurait-pu-%C3%AAtre-elle/id6785872479"
+      },
+      {
+        "artistName": "Platon",
+        "id": "579922887",
+        "name": "Platon: Oeuvres Complètes- Les 43 titres",
+        "releaseDate": "2020-10-28",
+        "kind": "books",
+        "artistId": "361618116",
+        "artistUrl": "https://books.apple.com/fr/author/platon/id361618116",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/53/92/df/5392df4d-19f5-5d73-6487-dc5de61bb267/9782368410158.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10047",
+            "name": "Fiction historique",
+            "url": "https://itunes.apple.com/fr/genre/id10047"
+          },
+          {
+            "genreId": "10042",
+            "name": "Classiques",
+            "url": "https://itunes.apple.com/fr/genre/id10042"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/platon-oeuvres-compl%C3%A8tes-les-43-titres/id579922887"
+      },
+      {
+        "artistName": "Sandrine Collette",
+        "id": "6526462564",
+        "name": "Madelaine avant l'aube - Prix Goncourt des lycéens 2024",
+        "releaseDate": "2024-08-21",
+        "kind": "books",
+        "artistId": "589194241",
+        "artistUrl": "https://books.apple.com/fr/author/sandrine-collette/id589194241",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/70/e3/2e70e3c7-d949-9be4-2cb0-354ad72cb29d/cover.jpg/100x158bb.png",
+        "genres": [
+          {
+            "genreId": "10049",
+            "name": "Fiction et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id10049"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/madelaine-avant-laube-prix-goncourt-des-lyc%C3%A9ens-2024/id6526462564"
+      },
+      {
+        "artistName": "Michael Connelly",
+        "id": "6759185806",
+        "name": "The Hollow",
+        "releaseDate": "2026-10-27",
+        "kind": "books",
+        "artistId": "2087642",
+        "artistUrl": "https://books.apple.com/fr/author/michael-connelly/id2087642",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dc/db/35/dcdb3590-5d69-2df8-b5d9-a11e2e276f3a/9781398719149.jpg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "11050",
+            "name": "Famille",
+            "url": "https://itunes.apple.com/fr/genre/id11050"
+          },
+          {
+            "genreId": "9002",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id9002"
+          },
+          {
+            "genreId": "10120",
+            "name": "Sciences sociales",
+            "url": "https://itunes.apple.com/fr/genre/id10120"
+          },
+          {
+            "genreId": "10038",
+            "name": "Famille et relations",
+            "url": "https://itunes.apple.com/fr/genre/id10038"
+          },
+          {
+            "genreId": "11075",
+            "name": "Assistance sociale",
+            "url": "https://itunes.apple.com/fr/genre/id11075"
+          },
+          {
+            "genreId": "10052",
+            "name": "Procédures policières",
+            "url": "https://itunes.apple.com/fr/genre/id10052"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/the-hollow/id6759185806"
+      },
+      {
+        "artistName": "Philippe Pelaez",
+        "id": "6463117270",
+        "name": "Hiver à l'opéra",
+        "releaseDate": "2023-10-11",
+        "kind": "books",
+        "artistId": "1120305796",
+        "artistUrl": "https://books.apple.com/fr/author/philippe-pelaez/id1120305796",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/80/c1/a7/80c1a70b-f3f6-9442-3ef9-98826dc4239a/9791041105021.jpg/100x132bb.png",
+        "genres": [
+          {
+            "genreId": "9026",
+            "name": "BD et mangas",
+            "url": "https://itunes.apple.com/fr/genre/id9026"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/hiver-%C3%A0-lop%C3%A9ra/id6463117270"
+      },
+      {
+        "artistName": "Aria R. Blue",
+        "id": "6847041029",
+        "name": "Hunted by the Prince: Une romance mafieuse avec un bébé secret",
+        "releaseDate": "2026-12-14",
+        "kind": "books",
+        "artistId": "1845342705",
+        "artistUrl": "https://books.apple.com/fr/author/aria-r-blue/id1845342705",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a6/4c/3a/a64c3a8f-0f15-41d0-1369-9629d9a79e27/0004554026.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "10061",
+            "name": "Thriller romantique",
+            "url": "https://itunes.apple.com/fr/genre/id10061"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/hunted-by-the-prince-une-romance-mafieuse-avec-un/id6847041029"
+      },
+      {
+        "artistName": "Atome",
+        "id": "6852703850",
+        "name": "L’Académie des mages ( Tome 5 )",
+        "releaseDate": "2026-12-27",
+        "kind": "books",
+        "artistId": "334226741",
+        "artistUrl": "https://books.apple.com/fr/author/atome/id334226741",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/be/5b/06/be5b0638-6780-038c-fd18-05624b4800f8/0004576180.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10044",
+            "name": "Fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id10044"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/lacad%C3%A9mie-des-mages-tome-5/id6852703850"
+      },
+      {
+        "artistName": "J.K. Rowling & Jean-François Ménard",
+        "id": "1037198574",
+        "name": "Harry Potter et la Coupe de Feu (Enhanced Edition)",
+        "releaseDate": "2015-11-20",
+        "kind": "books",
+        "artistId": "79595314",
+        "artistUrl": "https://books.apple.com/fr/author/j-k-rowling/id79595314",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8c/42/b7/8c42b72e-4258-bace-a444-a993ba721a67/9781781106013.jpg/100x131bb.png",
+        "genres": [
+          {
+            "genreId": "11113",
+            "name": "Action et aventure pour enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11113"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "11086",
+            "name": "Enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11086"
+          },
+          {
+            "genreId": "11112",
+            "name": "Fiction pour enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11112"
+          },
+          {
+            "genreId": "11165",
+            "name": "Jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11165"
+          },
+          {
+            "genreId": "11177",
+            "name": "Fiction pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11177"
+          },
+          {
+            "genreId": "11178",
+            "name": "Action et aventure pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11178"
+          },
+          {
+            "genreId": "11119",
+            "name": "Fantasy pour enfants",
+            "url": "https://itunes.apple.com/fr/genre/id11119"
+          },
+          {
+            "genreId": "11185",
+            "name": "Fantasy pour jeunes adultes",
+            "url": "https://itunes.apple.com/fr/genre/id11185"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          },
+          {
+            "genreId": "10039",
+            "name": "Action et aventure",
+            "url": "https://itunes.apple.com/fr/genre/id10039"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          },
+          {
+            "genreId": "10044",
+            "name": "Fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id10044"
+          },
+          {
+            "genreId": "11001",
+            "name": "Contemporain",
+            "url": "https://itunes.apple.com/fr/genre/id11001"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/harry-potter-et-la-coupe-de-feu-enhanced-edition/id1037198574"
+      },
+      {
+        "artistName": "Jean-Christophe Grangé",
+        "id": "6792920597",
+        "name": "Tokyorama",
+        "releaseDate": "2026-09-30",
+        "kind": "books",
+        "artistId": "269443337",
+        "artistUrl": "https://books.apple.com/fr/author/jean-christophe-grang%C3%A9/id269443337",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3b/e3/dc/3be3dca0-55bf-2702-84b2-6fce795a289e/9782226516749.jpg/100x147bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/tokyorama/id6792920597"
+      },
+      {
+        "artistName": "Lise Bourbeau",
+        "id": "596490919",
+        "name": "Les 5 blessures qui empêchent d'être soi -même",
+        "releaseDate": "2013-01-01",
+        "kind": "books",
+        "artistId": "251611686",
+        "artistUrl": "https://books.apple.com/fr/author/lise-bourbeau/id251611686",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/99/0f/b6/990fb664-f4e4-2971-2ba1-ca7a340ba884/9782920932432.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "10119",
+            "name": "Développement personnel",
+            "url": "https://itunes.apple.com/fr/genre/id10119"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/les-5-blessures-qui-emp%C3%AAchent-d%C3%AAtre-soi-m%C3%AAme/id596490919"
+      },
+      {
+        "artistName": "Freida McFadden",
+        "id": "6775776681",
+        "name": "Le dîner",
+        "releaseDate": "2026-07-01",
+        "kind": "books",
+        "artistId": "1101564107",
+        "artistUrl": "https://books.apple.com/fr/author/freida-mcfadden/id1101564107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/14/b3/b9/14b3b984-d34f-6e8a-4448-531e67e40d80/9782824624471-001-x.jpeg/100x162bb.png",
+        "genres": [
+          {
+            "genreId": "9032",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id9032"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9031",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id9031"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-d%C3%AEner/id6775776681"
+      },
+      {
+        "artistName": "Alessa Steel",
+        "id": "6830601596",
+        "name": "Kazar: Mafia et Dark Romance",
+        "releaseDate": "2026-11-02",
+        "kind": "books",
+        "artistId": "1734145425",
+        "artistUrl": "https://books.apple.com/fr/author/alessa-steel/id1734145425",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a3/61/e9/a361e9e2-abcd-30c6-786d-ec5d8d643773/6610001514006.jpg/100x146bb.png",
+        "genres": [
+          {
+            "genreId": "10061",
+            "name": "Thriller romantique",
+            "url": "https://itunes.apple.com/fr/genre/id10061"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/kazar-mafia-et-dark-romance/id6830601596"
+      },
+      {
+        "artistName": "Parker S. Huntington",
+        "id": "6841016378",
+        "name": "Niccolaio Andretti (version française)",
+        "releaseDate": "2027-03-25",
+        "kind": "books",
+        "artistId": "1261945580",
+        "artistUrl": "https://books.apple.com/fr/author/parker-s-huntington/id1261945580",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/46/fc/32/46fc3231-fc42-45e8-2f3f-579906db3922/cover.jpg/100x151bb.png",
+        "genres": [
+          {
+            "genreId": "10061",
+            "name": "Thriller romantique",
+            "url": "https://itunes.apple.com/fr/genre/id10061"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/niccolaio-andretti-version-fran%C3%A7aise/id6841016378"
+      },
+      {
+        "artistName": "SenLinYu",
+        "id": "6741068480",
+        "name": "Alchemised (Édition française)",
+        "releaseDate": "2025-09-23",
+        "kind": "books",
+        "artistId": "1790784847",
+        "artistUrl": "https://books.apple.com/fr/author/senlinyu/id1790784847",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/02/6e/b7/026eb724-4296-8877-8bfc-69d5b57ae783/9782017307112-001-x.jpeg/100x159bb.png",
+        "genres": [
+          {
+            "genreId": "10044",
+            "name": "Fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id10044"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9020",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id9020"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/alchemised-%C3%A9dition-fran%C3%A7aise/id6741068480"
+      },
+      {
+        "artistName": "Joyce Kitten",
+        "id": "6474303614",
+        "name": "Borderline - Tome 01",
+        "releaseDate": "2024-01-10",
+        "kind": "books",
+        "artistId": "1721333564",
+        "artistUrl": "https://books.apple.com/fr/author/joyce-kitten/id1721333564",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bf/df/a0/bfdfa03c-a625-a271-a048-c19d15bcc802/9782755675382-001-x.jpeg/100x158bb.png",
+        "genres": [
+          {
+            "genreId": "10057",
+            "name": "Romance contemporaine",
+            "url": "https://itunes.apple.com/fr/genre/id10057"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/borderline-tome-01/id6474303614"
+      },
+      {
+        "artistName": "Bon Pote",
+        "id": "6813077119",
+        "name": "Le RN contre les Français",
+        "releaseDate": "2026-10-07",
+        "kind": "books",
+        "artistId": "6813077121",
+        "artistUrl": "https://books.apple.com/fr/author/bon-pote/id6813077121",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3e/73/47/3e734703-88e3-d83c-b6df-b46eea261044/9782228942959.jpg/100x154bb.png",
+        "genres": [
+          {
+            "genreId": "10120",
+            "name": "Sciences sociales",
+            "url": "https://itunes.apple.com/fr/genre/id10120"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          },
+          {
+            "genreId": "9002",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id9002"
+          },
+          {
+            "genreId": "9034",
+            "name": "Politique et actualité",
+            "url": "https://itunes.apple.com/fr/genre/id9034"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/le-rn-contre-les-fran%C3%A7ais/id6813077119"
+      },
+      {
+        "artistName": "Rebecca Yarros",
+        "id": "6740267936",
+        "name": "Onyx Storm - Version française",
+        "releaseDate": "2025-06-18",
+        "kind": "books",
+        "artistId": "802770747",
+        "artistUrl": "https://books.apple.com/fr/author/rebecca-yarros/id802770747",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a9/3a/e4/a93ae4b1-757b-2dc6-67ea-f9c12a4ec174/9782755673104-001-x.jpeg/100x153bb.png",
+        "genres": [
+          {
+            "genreId": "9003",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id9003"
+          },
+          {
+            "genreId": "38",
+            "name": "Livres",
+            "url": "https://itunes.apple.com/fr/genre/id38"
+          }
+        ],
+        "url": "https://books.apple.com/fr/book/onyx-storm-version-fran%C3%A7aise/id6740267936"
+      }
+    ]
+  }
+}

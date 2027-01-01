@@ -1,0 +1,3492 @@
+{
+  "feed": {
+    "title": "トップ有料",
+    "id": "https://rss.marketingtools.apple.com/api/v2/jp/books/top-paid/100/books.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/jp/books/top-paid/100/books.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "jp",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 13:44:55 +0000",
+    "results": [
+      {
+        "artistName": "真鍋昌平",
+        "id": "6851154133",
+        "name": "九条の大罪(18)",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/ab/32/34ab3201-0934-d9a2-4217-8417776dd162/BT000091178801801801900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA-18/id6851154133"
+      },
+      {
+        "artistName": "外薗健",
+        "id": "6842267862",
+        "name": "カグラバチ 13",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "1722986958",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%96%E8%96%97%E5%81%A5/id1722986958",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2c/0a/1f/2c0a1f64-4667-9a4b-30b4-b1bc74ae38a9/08X10000000076893700.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AB%E3%82%B0%E3%83%A9%E3%83%90%E3%83%81-13/id6842267862"
+      },
+      {
+        "artistName": "小林有吾",
+        "id": "6850644449",
+        "name": "アオアシ ブラザーフット(4)",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "1003698216",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B0%8F%E6%9E%97%E6%9C%89%E5%90%BE/id1003698216",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/8d/36/208d36ec-62a8-dde5-9fa9-e1f86fcedc5e/BT000099711800400401900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000087",
+            "name": "スポーツ",
+            "url": "https://itunes.apple.com/jp/genre/id50000087"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%83%95%E3%83%83%E3%83%88-4/id6850644449"
+      },
+      {
+        "artistName": "小林有吾",
+        "id": "6850640420",
+        "name": "アオアシ シアターズ ～アオアシ スピンオフ集～",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "1003698216",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B0%8F%E6%9E%97%E6%9C%89%E5%90%BE/id1003698216",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/ed/e5/04ede509-ee93-2726-e29b-3e0ab0020a5d/BT000255712200100101900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000087",
+            "name": "スポーツ",
+            "url": "https://itunes.apple.com/jp/genre/id50000087"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%82%BA-%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%B7-%E3%82%B9%E3%83%94%E3%83%B3%E3%82%AA%E3%83%95%E9%9B%86/id6850640420"
+      },
+      {
+        "artistName": "硬梨菜 & 不二涼介",
+        "id": "6852038999",
+        "name": "シャングリラ・フロンティア(29) ～クソゲーハンター、神ゲーに挑まんとす～",
+        "releaseDate": "2027-01-15",
+        "kind": "books",
+        "artistId": "1523269347",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%A1%AC%E6%A2%A8%E8%8F%9C/id1523269347",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/51/5c/4c/515c4c60-27a2-d9ca-da26-975cec9af962/BT000085522302902901900206.jpg/100x127bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%A9-%E3%83%95%E3%83%AD%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2-29-%E3%82%AF%E3%82%BD%E3%82%B2%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC-%E7%A5%9E%E3%82%B2%E3%83%BC%E3%81%AB%E6%8C%91%E3%81%BE%E3%82%93%E3%81%A8%E3%81%99/id6852038999"
+      },
+      {
+        "artistName": "山森森木 & 湯葉",
+        "id": "6839919555",
+        "name": "「魔王倒したし帰るか」 1",
+        "releaseDate": "2026-12-24",
+        "kind": "books",
+        "artistId": "1740455981",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B1%B1%E6%A3%AE%E6%A3%AE%E6%9C%A8/id1740455981",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/05/24/89/0524896e-9827-c9ec-d739-e1862f75745d/27313_132214750_001_001_artwork_20261222134321.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%AD%94%E7%8E%8B%E5%80%92%E3%81%97%E3%81%9F%E3%81%97%E5%B8%B0%E3%82%8B%E3%81%8B-1/id6839919555"
+      },
+      {
+        "artistName": "真鍋昌平",
+        "id": "1553041546",
+        "name": "九条の大罪(1)",
+        "releaseDate": "2021-02-26",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/06/07/1f/06071f4b-6f59-4e9f-e714-204538b8ddda/BT000091178800100101900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA-1/id1553041546"
+      },
+      {
+        "artistName": "はのい, 岡村豊蔵 & Parum",
+        "id": "6850548940",
+        "name": "恋愛魔法学院～乙女ゲー世界で最強を目指す～ 2",
+        "releaseDate": "2026-12-24",
+        "kind": "books",
+        "artistId": "1829347194",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%AF%E3%81%AE%E3%81%84/id1829347194",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/50/bd/3e/50bd3e21-b8bb-e92e-adb5-b197750db499/20427_132406730_001_001_artwork_20261222134321.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E6%81%8B%E6%84%9B%E9%AD%94%E6%B3%95%E5%AD%A6%E9%99%A2-%E4%B9%99%E5%A5%B3%E3%82%B2%E3%83%BC%E4%B8%96%E7%95%8C%E3%81%A7%E6%9C%80%E5%BC%B7%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99-2/id6850548940"
+      },
+      {
+        "artistName": "真鍋昌平 & 山崎童々",
+        "id": "6851660973",
+        "name": "少年院ウシジマくん(9)",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4e/3a/62/4e3a6208-8fc9-ad5c-976c-f78a8897d7fd/BT000136783900900901900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%B0%91%E5%B9%B4%E9%99%A2%E3%82%A6%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%8F%E3%82%93-9/id6851660973"
+      },
+      {
+        "artistName": "金城宗幸 & ノ村優介",
+        "id": "6852039283",
+        "name": "ブルーロック(42)",
+        "releaseDate": "2027-01-15",
+        "kind": "books",
+        "artistId": "608703982",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%87%91%E5%9F%8E%E5%AE%97%E5%B9%B8/id608703982",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ec/20/ab/ec20ab2c-e5ac-07c5-d56a-039a6c67b66a/BT000056109604204201900206.jpg/100x132bb.png",
+        "genres": [
+          {
+            "genreId": "50000087",
+            "name": "スポーツ",
+            "url": "https://itunes.apple.com/jp/genre/id50000087"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF-42/id6852039283"
+      },
+      {
+        "artistName": "尾田栄一郎",
+        "id": "6830427675",
+        "name": "ONE PIECE モノクロ版 116",
+        "releaseDate": "2026-12-04",
+        "kind": "books",
+        "artistId": "567389844",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B0%BE%E7%94%B0%E6%A0%84%E4%B8%80%E9%83%8E/id567389844",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/ca/ac/d5caace6-beac-a9d0-2292-22930f73877f/08X10000000076036900.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/one-piece-%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E7%89%88-116/id6830427675"
+      },
+      {
+        "artistName": "真造圭伍",
+        "id": "6850639484",
+        "name": "ひらやすみ(11)",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "694548456",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%80%A0%E5%9C%AD%E4%BC%8D/id694548456",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d0/d0/9e/d0d09e9e-ff84-d4cc-b7b3-548b50dccb0d/BT000100320801101101900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%81%B2%E3%82%89%E3%82%84%E3%81%99%E3%81%BF-11/id6850639484"
+      },
+      {
+        "artistName": "港川一臣, 美紅 & 桑島黎音",
+        "id": "6843855119",
+        "name": "異世界でチート能力を手にした俺は、現実世界をも無双する 8 ～レベルアップは人生を変えた～",
+        "releaseDate": "2026-12-24",
+        "kind": "books",
+        "artistId": "981463824",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B8%AF%E5%B7%9D%E4%B8%80%E8%87%A3/id981463824",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d7/f5/2a/d7f52a42-7678-2572-7285-e7aa23f632ac/04952578A27113800000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%A7%E3%83%81%E3%83%BC%E3%83%88%E8%83%BD%E5%8A%9B%E3%82%92%E6%89%8B%E3%81%AB%E3%81%97%E3%81%9F%E4%BF%BA%E3%81%AF-%E7%8F%BE%E5%AE%9F%E4%B8%96%E7%95%8C%E3%82%92%E3%82%82%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B-8-%E3%83%AC%E3%83%99%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97%E3%81%AF%E4%BA%BA%E7%94%9F%E3%82%92%E5%A4%89%E3%81%88%E3%81%9F/id6843855119"
+      },
+      {
+        "artistName": "原泰久",
+        "id": "6819136803",
+        "name": "キングダム 81",
+        "releaseDate": "2026-11-18",
+        "kind": "books",
+        "artistId": "588433399",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%8E%9F%E6%B3%B0%E4%B9%85/id588433399",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/74/58/22/7458228e-542c-86d5-60fa-42444552659d/08X10000000075277100.jpg/100x124bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0-81/id6819136803"
+      },
+      {
+        "artistName": "One & 村田雄介",
+        "id": "6830428181",
+        "name": "ワンパンマン 38",
+        "releaseDate": "2026-12-04",
+        "kind": "books",
+        "artistId": "750876950",
+        "artistUrl": "https://books.apple.com/jp/author/one/id750876950",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/37/8e/0e/378e0e23-5b91-124d-2d21-74a533139cba/08X10000000076092000.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%AF%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3-38/id6830428181"
+      },
+      {
+        "artistName": "大武ユキ",
+        "id": "6850639473",
+        "name": "フットボールネーション(21)",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "694550213",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%A7%E6%AD%A6%E3%83%A6%E3%82%AD/id694550213",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0a/9d/5c/0a9d5c50-91cf-9bb2-b552-31230262b0a0/BT000020863902102101900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000087",
+            "name": "スポーツ",
+            "url": "https://itunes.apple.com/jp/genre/id50000087"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%95%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-21/id6850639473"
+      },
+      {
+        "artistName": "まるせい, 春夏冬唯人 & 珀石碧",
+        "id": "6848527575",
+        "name": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで4",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "1491272649",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%BE%E3%82%8B%E3%81%9B%E3%81%84/id1491272649",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/db/7b/e0/db7be099-fc56-df38-2111-6119829735ae/BT000178090300400401900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A5%B3%E7%A5%9E%E3%81%8B%E3%82%89-%E5%AD%B5%E5%8C%96-%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E6%8E%88%E3%81%8B%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C-%E3%81%AA%E3%81%9C%E3%81%8B%E5%B9%BB%E7%8D%A3%E3%82%84%E7%A5%9E%E7%8D%A3%E3%82%92%E5%BE%93%E3%81%88%E3%82%8B%E6%9C%80%E5%BC%B7%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A74/id6848527575"
+      },
+      {
+        "artistName": "杉浦次郎 & うめ丸",
+        "id": "6843854991",
+        "name": "ニセモノの錬金術師 6",
+        "releaseDate": "2026-12-23",
+        "kind": "books",
+        "artistId": "1498155236",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%9D%89%E6%B5%A6%E6%AC%A1%E9%83%8E/id1498155236",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2a/04/fd/2a04fd54-22af-21f8-240d-b9f74cac0b05/04660816A27020300000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8E%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB-6/id6843854991"
+      },
+      {
+        "artistName": "江藤俊司, 疾狼, 3rd Ie & Studio No.9",
+        "id": "6838848258",
+        "name": "神血の救世主～0.00000001%を引き当て最強へ～【電子書籍特典付】  (27)",
+        "releaseDate": "2027-01-01",
+        "kind": "books",
+        "artistId": "1228559768",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%B1%9F%E8%97%A4%E4%BF%8A%E5%8F%B8/id1228559768",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/47/f1/03/47f103db-e9f9-65f1-aff2-212296db7a4d/BT000158712102702701900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%A5%9E%E8%A1%80%E3%81%AE%E6%95%91%E4%B8%96%E4%B8%BB-0-00000001-%E3%82%92%E5%BC%95%E3%81%8D%E5%BD%93%E3%81%A6%E6%9C%80%E5%BC%B7%E3%81%B8-%E9%9B%BB%E5%AD%90%E6%9B%B8%E7%B1%8D%E7%89%B9%E5%85%B8%E4%BB%98-27/id6838848258"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841305563",
+        "name": "ジョジョの奇妙な冒険 13",
+        "releaseDate": "1989-12-05",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0c/65/42/0c65427c-adbe-465c-4438-d51675b18c14/08X10000000075427200.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-13/id6841305563"
+      },
+      {
+        "artistName": "ヤミーゴ, シュガースプーン。 & なたーしゃ",
+        "id": "6844816325",
+        "name": "願ってもない追放後からのスローライフ? ～引退したはずが成り行きで美少女ギャルの師匠になったらなぜかめちゃくちゃ懐かれた～ 4",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "1192713168",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%83%A4%E3%83%9F%E3%83%BC%E3%82%B4/id1192713168",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3f/93/67/3f936749-5691-fd3f-85d2-3083b8d9e8f8/04972368A27320800000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%A1%98%E3%81%A3%E3%81%A6%E3%82%82%E3%81%AA%E3%81%84%E8%BF%BD%E6%94%BE%E5%BE%8C%E3%81%8B%E3%82%89%E3%81%AE%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95-%E5%BC%95%E9%80%80%E3%81%97%E3%81%9F%E3%81%AF%E3%81%9A%E3%81%8C%E6%88%90%E3%82%8A%E8%A1%8C%E3%81%8D%E3%81%A7%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%AE%E5%B8%AB%E5%8C%A0%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E3%81%AA%E3%81%9C%E3%81%8B%E3%82%81%E3%81%A1%E3%82%83%E3%81%8F%E3%81%A1%E3%82%83%E6%87%90%E3%81%8B%E3%82%8C%E3%81%9F/id6844816325"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841304598",
+        "name": "ジョジョの奇妙な冒険 12",
+        "releaseDate": "1989-10-09",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/de/4c/1b/de4c1b79-3b85-bb11-4aff-a5b354b783ac/08X10000000075427100.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-12/id6841304598"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841298688",
+        "name": "ジョジョの奇妙な冒険 6",
+        "releaseDate": "1988-10-07",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/b9/77/78b977e6-2693-9886-8c0c-62046e6e7eae/08X10000000075426500.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-6/id6841298688"
+      },
+      {
+        "artistName": "アラカワシン & 戸倉儚",
+        "id": "6848481880",
+        "name": "雑用付与術師が自分の最強に気付くまで(コミック) : 13",
+        "releaseDate": "2026-12-23",
+        "kind": "books",
+        "artistId": "922882684",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%A2%E3%83%A9%E3%82%AB%E3%83%AF%E3%82%B7%E3%83%B3/id922882684",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fa/4b/95/fa4b95a1-cc32-dd47-6e12-1450267650de/20011_132399341_001_001_artwork_20261217134240.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E9%9B%91%E7%94%A8%E4%BB%98%E4%B8%8E%E8%A1%93%E5%B8%AB%E3%81%8C%E8%87%AA%E5%88%86%E3%81%AE%E6%9C%80%E5%BC%B7%E3%81%AB%E6%B0%97%E4%BB%98%E3%81%8F%E3%81%BE%E3%81%A7-%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF-13/id6848481880"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841304337",
+        "name": "ジョジョの奇妙な冒険 11",
+        "releaseDate": "1989-08-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/da/79/e1da7992-b3a7-d79b-940a-58843980a90a/08X10000000075427000.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-11/id6841304337"
+      },
+      {
+        "artistName": "龍幸伸",
+        "id": "6842265990",
+        "name": "ダンダダン 27",
+        "releaseDate": "2027-01-04",
+        "kind": "books",
+        "artistId": "1574135320",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%BE%8D%E5%B9%B8%E4%BC%B8/id1574135320",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6a/f3/1d/6af31d24-8d3a-2aed-dd1e-031b04ac1284/08X10000000076895600.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%80%E3%83%B3%E3%83%80%E3%83%80%E3%83%B3-27/id6842265990"
+      },
+      {
+        "artistName": "山口つばさ",
+        "id": "6845443172",
+        "name": "ブルーピリオド(20)",
+        "releaseDate": "2026-12-22",
+        "kind": "books",
+        "artistId": "982118845",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B1%B1%E5%8F%A3%E3%81%A4%E3%81%B0%E3%81%95/id982118845",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b8/62/f4/b862f4b0-1eb2-88a4-2a95-2e4d0bee2548/BT000048067502002001900206.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%94%E3%83%AA%E3%82%AA%E3%83%89-20/id6845443172"
+      },
+      {
+        "artistName": "モティカ & 福寿草真",
+        "id": "6842800823",
+        "name": "異世界エステ ～元社畜が最強チートスキル『エステ』で女性たちをマッサージしていたら無自覚にハーレムができて、いつの間にか裏社会を支配する異世界の帝王に成り上がる物語～1",
+        "releaseDate": "2026-12-26",
+        "kind": "books",
+        "artistId": "1377514728",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%83%A2%E3%83%86%E3%82%A3%E3%82%AB/id1377514728",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/13/85/ed/1385ed2a-5fa0-88d2-2420-0bf552bee2b0/28698_132256247_001_001_artwork_20261204130000.jpg/100x145bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%95%B0%E4%B8%96%E7%95%8C%E3%82%A8%E3%82%B9%E3%83%86-%E5%85%83%E7%A4%BE%E7%95%9C%E3%81%8C%E6%9C%80%E5%BC%B7%E3%83%81%E3%83%BC%E3%83%88%E3%82%B9%E3%82%AD%E3%83%AB-%E3%82%A8%E3%82%B9%E3%83%86-%E3%81%A7%E5%A5%B3%E6%80%A7%E3%81%9F%E3%81%A1%E3%82%92%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%82%89%E7%84%A1%E8%87%AA%E8%A6%9A%E3%81%AB%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%A0%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%A6/id6842800823"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6840900514",
+        "name": "ジョジョの奇妙な冒険 3",
+        "releaseDate": "1988-04-08",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/53/29/1c/53291c50-c281-d8d7-3029-4e28fb92e699/08X10000000075426200.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-3/id6840900514"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6840904697",
+        "name": "ジョジョの奇妙な冒険 5",
+        "releaseDate": "1988-08-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c1/e3/19/c1e319fc-68aa-b979-078a-8cf04b0c6481/08X10000000075426400.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-5/id6840904697"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841313699",
+        "name": "ジョジョの奇妙な冒険 20",
+        "releaseDate": "1991-02-08",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f8/0f/e6/f80fe646-6d86-39cb-02b9-f11730ceb9c1/08X10000000075427900.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-20/id6841313699"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055862",
+        "name": "ゲッターズ飯田の五星三心占い2027 銀のイルカ座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/d8/9d/33d89de3-fde9-9099-8239-5534a0b98359/02252212111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%8A%80%E3%81%AE%E3%82%A4%E3%83%AB%E3%82%AB%E5%BA%A7/id6784055862"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6840902746",
+        "name": "ジョジョの奇妙な冒険 4",
+        "releaseDate": "1988-06-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cb/19/b9/cb19b963-0547-3030-a2e5-7abd8a4f0b2d/08X10000000075426300.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-4/id6840902746"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841313220",
+        "name": "ジョジョの奇妙な冒険 19",
+        "releaseDate": "1990-12-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e7/a6/3b/e7a63ba7-311d-83fd-6b46-d9f5a642b3bb/08X10000000075427800.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-19/id6841313220"
+      },
+      {
+        "artistName": "小菊えりか, ごーわん & エイトデザイン株式会社",
+        "id": "6828323507",
+        "name": "古民家ギャルとリノベ暮らし 1巻",
+        "releaseDate": "2026-12-25",
+        "kind": "books",
+        "artistId": "1767528130",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B0%8F%E8%8F%8A%E3%81%88%E3%82%8A%E3%81%8B/id1767528130",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5e/0b/4e/5e0b4ecd-e74a-c688-6f84-6e412fb9b440/BT000250938300100101900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "50000085",
+            "name": "ラブコメディ",
+            "url": "https://itunes.apple.com/jp/genre/id50000085"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%8F%A4%E6%B0%91%E5%AE%B6%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%A8%E3%83%AA%E3%83%8E%E3%83%99%E6%9A%AE%E3%82%89%E3%81%97-1%E5%B7%BB/id6828323507"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055355",
+        "name": "ゲッターズ飯田の五星三心占い2027 銀の羅針盤座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/47/d1/2b/47d12bef-0ea4-a642-6856-76d1f87d4a73/02252202111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%8A%80%E3%81%AE%E7%BE%85%E9%87%9D%E7%9B%A4%E5%BA%A7/id6784055355"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841311296",
+        "name": "ジョジョの奇妙な冒険 18",
+        "releaseDate": "1990-10-08",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/63/71/066371cd-495b-a804-77e3-7cef138c6b24/08X10000000075427700.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-18/id6841311296"
+      },
+      {
+        "artistName": "尾野凛, たかた & 日向あずり",
+        "id": "6844815044",
+        "name": "クラスで2番目に可愛い女の子と友だちになった 9",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "1558785752",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%B0%BE%E9%87%8E%E5%87%9B/id1558785752",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/53/dd/48/53dd4813-3a92-51dd-0c76-a17fe21ac503/04972329A27023900000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000084",
+            "name": "恋愛／ロマンス",
+            "url": "https://itunes.apple.com/jp/genre/id50000084"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%A72%E7%95%AA%E7%9B%AE%E3%81%AB%E5%8F%AF%E6%84%9B%E3%81%84%E5%A5%B3%E3%81%AE%E5%AD%90%E3%81%A8%E5%8F%8B%E3%81%A0%E3%81%A1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F-9/id6844815044"
+      },
+      {
+        "artistName": "真鍋昌平",
+        "id": "1566547952",
+        "name": "九条の大罪(2)",
+        "releaseDate": "2021-05-28",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/26/fb/c9/26fbc988-9bd5-8c1e-4843-db6e5d872eb5/BT000091178800200201900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA-2/id1566547952"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6840909180",
+        "name": "ジョジョの奇妙な冒険 10",
+        "releaseDate": "1989-06-09",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/d6/0c/20d60c7f-f1c7-0b89-2c11-9391d43bad19/08X10000000075426900.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-10/id6840909180"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841302619",
+        "name": "ジョジョの奇妙な冒険 9",
+        "releaseDate": "1989-04-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/e8/e1/bce8e185-59a6-6472-9c06-72c1fb0a755e/08X10000000075426800.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-9/id6841302619"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055633",
+        "name": "ゲッターズ飯田の五星三心占い2027 金の時計座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/99/75/2f/99752fd0-7203-5a32-3898-3a1bd586d05f/02252207111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%87%91%E3%81%AE%E6%99%82%E8%A8%88%E5%BA%A7/id6784055633"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841315670",
+        "name": "ジョジョの奇妙な冒険 22",
+        "releaseDate": "1991-07-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/dd/74/c1dd7467-542d-53fc-dbbc-eeb7d2584cc2/08X10000000075428100.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-22/id6841315670"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841307878",
+        "name": "ジョジョの奇妙な冒険 15",
+        "releaseDate": "1990-04-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/87/9e/5a/879e5a95-36d7-699d-7b50-b465c2581c52/08X10000000075427400.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-15/id6841307878"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841316519",
+        "name": "ジョジョの奇妙な冒険 23",
+        "releaseDate": "1991-09-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/13/42/1a/13421a8e-be3f-07e5-fb71-90f3264702f9/08X10000000075428200.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-23/id6841316519"
+      },
+      {
+        "artistName": "奏ヨシキ, 徳川レモン & riritto",
+        "id": "6843854579",
+        "name": "経験値貯蓄でのんびり傷心旅行 9 ～勇者と恋人に追放された戦士の無自覚ざまぁ～",
+        "releaseDate": "2026-12-24",
+        "kind": "books",
+        "artistId": "1484772842",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A5%8F%E3%83%A8%E3%82%B7%E3%82%AD/id1484772842",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8a/ef/3f/8aef3f36-fa38-0a46-04f8-bc4f0e3bd2b9/04952574A27113100000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%B5%8C%E9%A8%93%E5%80%A4%E8%B2%AF%E8%93%84%E3%81%A7%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E5%82%B7%E5%BF%83%E6%97%85%E8%A1%8C-9-%E5%8B%87%E8%80%85%E3%81%A8%E6%81%8B%E4%BA%BA%E3%81%AB%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E6%88%A6%E5%A3%AB%E3%81%AE%E7%84%A1%E8%87%AA%E8%A6%9A%E3%81%96%E3%81%BE%E3%81%81/id6843854579"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841314795",
+        "name": "ジョジョの奇妙な冒険 21",
+        "releaseDate": "1991-05-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9b/19/a0/9b19a0e5-4dd3-ac0b-2cac-b52b7f62f09a/08X10000000075428000.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-21/id6841314795"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841306564",
+        "name": "ジョジョの奇妙な冒険 14",
+        "releaseDate": "1990-02-09",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/23/f1/69/23f169e2-6ec2-ddc8-c003-3670ef17401d/08X10000000075427300.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-14/id6841306564"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841310341",
+        "name": "ジョジョの奇妙な冒険 17",
+        "releaseDate": "1990-08-08",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/59/5d/34595d55-74ab-5659-a457-4336e3a7e96a/08X10000000075427600.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-17/id6841310341"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6840897147",
+        "name": "ジョジョの奇妙な冒険 2",
+        "releaseDate": "1988-01-08",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fb/f8/cd/fbf8cd04-67f9-f4f2-dcea-dc6f732fb45a/08X10000000075426100.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-2/id6840897147"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6840894888",
+        "name": "ジョジョの奇妙な冒険 1",
+        "releaseDate": "1987-08-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c8/a1/bf/c8a1bfa1-b427-b43c-26e3-3c150024cec6/08X10000000075426000.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-1/id6840894888"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841308998",
+        "name": "ジョジョの奇妙な冒険 16",
+        "releaseDate": "1990-06-08",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7f/50/29/7f502948-5a09-021f-4a85-054225811a24/08X10000000075427500.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-16/id6841308998"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841299839",
+        "name": "ジョジョの奇妙な冒険 7",
+        "releaseDate": "1988-12-06",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/ea/ed/bceaed85-6c6c-afe0-bca9-6278b0a9e685/08X10000000075426600.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-7/id6841299839"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841318083",
+        "name": "ジョジョの奇妙な冒険 24",
+        "releaseDate": "1991-11-08",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/10/5e/41/105e41ef-7c95-f7e4-a6f2-249b384eac76/08X10000000075428300.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-24/id6841318083"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055793",
+        "name": "ゲッターズ飯田の五星三心占い2027 銀のカメレオン座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/be/58/52be58c8-0560-944e-4940-947d9706c76c/02252210111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%8A%80%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%AC%E3%82%AA%E3%83%B3%E5%BA%A7/id6784055793"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841335502",
+        "name": "ジョジョの奇妙な冒険 39",
+        "releaseDate": "1994-11-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/62/70/16/62701613-e054-760d-b798-35dbeeed074a/08X10000000075429800.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-39/id6841335502"
+      },
+      {
+        "artistName": "双龍",
+        "id": "1564879815",
+        "name": "こういうのがいい 1",
+        "releaseDate": "2021-05-19",
+        "kind": "books",
+        "artistId": "292629498",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%8F%8C%E9%BE%8D/id292629498",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/63/62/db/6362db4a-1ea1-08c1-a385-8afcb6eab030/08X10000000014395900.jpg/100x124bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000084",
+            "name": "恋愛／ロマンス",
+            "url": "https://itunes.apple.com/jp/genre/id50000084"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84-1/id1564879815"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841301531",
+        "name": "ジョジョの奇妙な冒険 8",
+        "releaseDate": "1989-02-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/69/ec/3569ec99-7e48-29de-388f-018a873522be/08X10000000075426700.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-8/id6841301531"
+      },
+      {
+        "artistName": "真鍋昌平",
+        "id": "1580750156",
+        "name": "九条の大罪(3)",
+        "releaseDate": "2021-08-30",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/eb/ae/b5/ebaeb54e-5a75-adeb-ba1e-a76b6a57df09/BT000091178800300301900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA-3/id1580750156"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841324543",
+        "name": "ジョジョの奇妙な冒険 28",
+        "releaseDate": "1992-08-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/b0/d2/bcb0d2c6-9223-4435-78d9-cc58d84765fa/08X10000000075428700.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-28/id6841324543"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841319204",
+        "name": "ジョジョの奇妙な冒険 25",
+        "releaseDate": "1992-02-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/f9/54/4af95432-85d9-1df1-e24e-6f1cc0ef8982/08X10000000075428400.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-25/id6841319204"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841320895",
+        "name": "ジョジョの奇妙な冒険 26",
+        "releaseDate": "1992-04-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6b/06/72/6b06729e-e86f-6654-996d-04aef28f3c4d/08X10000000075428500.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-26/id6841320895"
+      },
+      {
+        "artistName": "真鍋昌平",
+        "id": "1594857435",
+        "name": "九条の大罪(4)",
+        "releaseDate": "2021-11-30",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d5/a0/6f/d5a06fd1-d987-98a3-f3b3-8345e435dfeb/BT000091178800400401900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA-4/id1594857435"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841327051",
+        "name": "ジョジョの奇妙な冒険 30",
+        "releaseDate": "1993-01-07",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3b/2b/c3/3b2bc361-eab0-0a24-b97a-cf5db94c7d6a/08X10000000075428900.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-30/id6841327051"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841333896",
+        "name": "ジョジョの奇妙な冒険 38",
+        "releaseDate": "1994-08-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/16/43/3a/16433a55-e63c-0437-c7c2-c7b0e58e658b/08X10000000075429700.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-38/id6841333896"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841322153",
+        "name": "ジョジョの奇妙な冒険 27",
+        "releaseDate": "1992-06-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1f/3d/46/1f3d4635-5c7a-7bdb-05c5-3bdc5e6706da/08X10000000075428600.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-27/id6841322153"
+      },
+      {
+        "artistName": "真鍋昌平",
+        "id": "1613916514",
+        "name": "九条の大罪(5)",
+        "releaseDate": "2022-03-30",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/e0/81/2c/e0812cc6-ca8a-ee96-bae4-ba7d9e875840/BT000091178800500501900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA-5/id1613916514"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841336835",
+        "name": "ジョジョの奇妙な冒険 40",
+        "releaseDate": "1995-01-11",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/94/33/c1/9433c10b-d0b5-c40b-87f8-49cff15ec063/08X10000000075429900.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-40/id6841336835"
+      },
+      {
+        "artistName": "双龍",
+        "id": "1597896243",
+        "name": "こういうのがいい 2",
+        "releaseDate": "2021-12-17",
+        "kind": "books",
+        "artistId": "292629498",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%8F%8C%E9%BE%8D/id292629498",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a4/f8/cf/a4f8cf08-a8ec-1482-f8a4-1bbc63c8b93c/08X10000000018962400.jpg/100x124bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000084",
+            "name": "恋愛／ロマンス",
+            "url": "https://itunes.apple.com/jp/genre/id50000084"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84-2/id1597896243"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841330657",
+        "name": "ジョジョの奇妙な冒険 35",
+        "releaseDate": "1993-11-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/61/c6/7b61c6d8-e930-e55b-c37b-b1f471807b6b/08X10000000075429400.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-35/id6841330657"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841332090",
+        "name": "ジョジョの奇妙な冒険 37",
+        "releaseDate": "1994-05-02",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/6a/ea/f36aeaab-2f8a-38b3-006b-d0ab019c7492/08X10000000075429600.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-37/id6841332090"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841326185",
+        "name": "ジョジョの奇妙な冒険 29",
+        "releaseDate": "1992-11-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ce/d2/97/ced29743-b048-60e4-583d-bb683bfb08c9/08X10000000075428800.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-29/id6841326185"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841329954",
+        "name": "ジョジョの奇妙な冒険 34",
+        "releaseDate": "1993-09-03",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cd/fc/f1/cdfcf12a-08b7-5ccf-a1b3-f8d514b0d236/08X10000000075429300.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-34/id6841329954"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841329005",
+        "name": "ジョジョの奇妙な冒険 32",
+        "releaseDate": "1993-05-10",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/42/4f/aa/424faa2c-22e6-02f9-4836-a2d12b8999db/08X10000000075429100.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-32/id6841329005"
+      },
+      {
+        "artistName": "むちまろ",
+        "id": "6843970283",
+        "name": "生徒会にも穴はある!(14)",
+        "releaseDate": "2026-12-16",
+        "kind": "books",
+        "artistId": "1475066086",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%80%E3%81%A1%E3%81%BE%E3%82%8D/id1475066086",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/7b/01/337b019c-4481-3327-4491-67119a88ce4d/BT000121134801401401900206.jpg/100x127bb.png",
+        "genres": [
+          {
+            "genreId": "50000072",
+            "name": "ギャグ／コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id50000072"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000085",
+            "name": "ラブコメディ",
+            "url": "https://itunes.apple.com/jp/genre/id50000085"
+          },
+          {
+            "genreId": "11051",
+            "name": "学園",
+            "url": "https://itunes.apple.com/jp/genre/id11051"
+          },
+          {
+            "genreId": "50000073",
+            "name": "アダルト",
+            "url": "https://itunes.apple.com/jp/genre/id50000073"
+          },
+          {
+            "genreId": "50000075",
+            "name": "４コマ",
+            "url": "https://itunes.apple.com/jp/genre/id50000075"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%94%9F%E5%BE%92%E4%BC%9A%E3%81%AB%E3%82%82%E7%A9%B4%E3%81%AF%E3%81%82%E3%82%8B-14/id6843970283"
+      },
+      {
+        "artistName": "たーし",
+        "id": "6830978100",
+        "name": "ドンケツ第2章(19)",
+        "releaseDate": "2026-12-25",
+        "kind": "books",
+        "artistId": "605549392",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%9F%E3%83%BC%E3%81%97/id605549392",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e5/2e/91/e52e91c6-12f7-e107-9d8e-a64e5d44c727/20036_132014104_001_001_artwork_20261222134321.jpg/100x141bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%89%E3%83%B3%E3%82%B1%E3%83%84%E7%AC%AC2%E7%AB%A0-19/id6830978100"
+      },
+      {
+        "artistName": "夜州, nini & 藻",
+        "id": "6851092092",
+        "name": "転生貴族の異世界冒険録(16)",
+        "releaseDate": "2027-01-14",
+        "kind": "books",
+        "artistId": "1256404302",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%A4%9C%E5%B7%9E/id1256404302",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/26/cd/2b/26cd2bd8-b01c-844a-6117-cd95b4d6c00c/23013_132395639_001_001_artwork_20261228133322.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%BB%A2%E7%94%9F%E8%B2%B4%E6%97%8F%E3%81%AE%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%99%BA%E9%8C%B2-16/id6851092092"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841331290",
+        "name": "ジョジョの奇妙な冒険 36",
+        "releaseDate": "1994-02-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9d/28/92/9d2892fc-964a-151f-8adf-d26cb9fa702b/08X10000000075429500.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-36/id6841331290"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841329503",
+        "name": "ジョジョの奇妙な冒険 33",
+        "releaseDate": "1993-07-02",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a6/4c/76/a64c76a5-aa12-d6cc-9100-3471a02748b4/08X10000000075429200.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-33/id6841329503"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055077",
+        "name": "ゲッターズ飯田の五星三心占い2027 金の羅針盤座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b0/27/3d/b0273dda-4d35-0e61-ae3e-b1ce4d4166d2/02252201111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%87%91%E3%81%AE%E7%BE%85%E9%87%9D%E7%9B%A4%E5%BA%A7/id6784055077"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055233",
+        "name": "ゲッターズ飯田の五星三心占い2027 金のカメレオン座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b5/d6/2e/b5d62e92-e7a1-7b14-9330-0ecc352695d3/02252209111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%87%91%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%AC%E3%82%AA%E3%83%B3%E5%BA%A7/id6784055233"
+      },
+      {
+        "artistName": "荒木飛呂彦",
+        "id": "6841328319",
+        "name": "ジョジョの奇妙な冒険 31",
+        "releaseDate": "1993-03-04",
+        "kind": "books",
+        "artistId": "588126500",
+        "artistUrl": "https://books.apple.com/jp/author/%E8%8D%92%E6%9C%A8%E9%A3%9B%E5%91%82%E5%BD%A6/id588126500",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/50/4c/12504c95-1e7a-2b29-a310-73fc2527aa7a/08X10000000075429000.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%AE%E5%A5%87%E5%A6%99%E3%81%AA%E5%86%92%E9%99%BA-31/id6841328319"
+      },
+      {
+        "artistName": "おだやか, クレハ & ボダックス",
+        "id": "6844813479",
+        "name": "結界師の一輪華 9",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "1435861787",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%8A%E3%81%A0%E3%82%84%E3%81%8B/id1435861787",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/20/99/46/209946d4-9b14-4bed-6042-615126a30440/04500378A27405200000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000084",
+            "name": "恋愛／ロマンス",
+            "url": "https://itunes.apple.com/jp/genre/id50000084"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E7%B5%90%E7%95%8C%E5%B8%AB%E3%81%AE%E4%B8%80%E8%BC%AA%E8%8F%AF-9/id6844813479"
+      },
+      {
+        "artistName": "双龍",
+        "id": "1621028954",
+        "name": "こういうのがいい 3",
+        "releaseDate": "2022-06-17",
+        "kind": "books",
+        "artistId": "292629498",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%8F%8C%E9%BE%8D/id292629498",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/49/2a/46/492a46a9-3c70-8ea9-36b8-a82e11b21a9c/08X10000000021556500.jpg/100x124bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000084",
+            "name": "恋愛／ロマンス",
+            "url": "https://itunes.apple.com/jp/genre/id50000084"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84-3/id1621028954"
+      },
+      {
+        "artistName": "日向夏(ヒーロー文庫/イマジカインフォス), ねこクラゲ, 七緒一綺 & しのとうこ",
+        "id": "6851578044",
+        "name": "薬屋のひとりごと 18巻",
+        "releaseDate": "2027-02-25",
+        "kind": "books",
+        "artistId": "1689601474",
+        "artistUrl": "https://books.apple.com/jp/author/%E6%97%A5%E5%90%91%E5%A4%8F-%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E6%96%87%E5%BA%AB-%E3%82%A4%E3%83%9E%E3%82%B8%E3%82%AB%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A9%E3%82%B9/id1689601474",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/96/54/25/9654256b-5a78-31f0-af87-f28a0f30f596/coverArt.5192d6.png/100x148bb.png",
+        "genres": [
+          {
+            "genreId": "50000081",
+            "name": "ミステリー",
+            "url": "https://itunes.apple.com/jp/genre/id50000081"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11339",
+            "name": "少女",
+            "url": "https://itunes.apple.com/jp/genre/id11339"
+          },
+          {
+            "genreId": "50000079",
+            "name": "歴史",
+            "url": "https://itunes.apple.com/jp/genre/id50000079"
+          },
+          {
+            "genreId": "11347",
+            "name": "メディア化",
+            "url": "https://itunes.apple.com/jp/genre/id11347"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8-18%E5%B7%BB/id6851578044"
+      },
+      {
+        "artistName": "ウルア, 塩本 & 秋乃える",
+        "id": "6843854033",
+        "name": "家事代行のアルバイトを始めたら学園一の美少女の家族に気に入られちゃいました。(3)",
+        "releaseDate": "2026-12-24",
+        "kind": "books",
+        "artistId": "1734170340",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%A6%E3%83%AB%E3%82%A2/id1734170340",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/17/c5/83/17c58355-8b21-c257-f181-7db4fef321c8/04952608A27319200000.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11051",
+            "name": "学園",
+            "url": "https://itunes.apple.com/jp/genre/id11051"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%AE%B6%E4%BA%8B%E4%BB%A3%E8%A1%8C%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%82%A4%E3%83%88%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%82%89%E5%AD%A6%E5%9C%92%E4%B8%80%E3%81%AE%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%81%AE%E5%AE%B6%E6%97%8F%E3%81%AB%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%89%E3%82%8C%E3%81%A1%E3%82%83%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-3/id6843854033"
+      },
+      {
+        "artistName": "真鍋昌平",
+        "id": "6443145666",
+        "name": "九条の大罪(6)",
+        "releaseDate": "2022-07-29",
+        "kind": "books",
+        "artistId": "605546583",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9C%9F%E9%8D%8B%E6%98%8C%E5%B9%B3/id605546583",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/5b/ac/cd/5baccdeb-c314-432b-5ea3-ba2433ef4265/BT000091178800600601900203.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11052",
+            "name": "ヒューマンドラマ",
+            "url": "https://itunes.apple.com/jp/genre/id11052"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA-6/id6443145666"
+      },
+      {
+        "artistName": "金城宗幸 & ノ村優介",
+        "id": "6833392768",
+        "name": "ブルーロック(41)",
+        "releaseDate": "2026-11-17",
+        "kind": "books",
+        "artistId": "608703982",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%87%91%E5%9F%8E%E5%AE%97%E5%B9%B8/id608703982",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4d/1b/ed/4d1bed93-ba8a-4646-4125-7ff09263c482/BT000056109604104101900206.jpg/100x132bb.png",
+        "genres": [
+          {
+            "genreId": "50000087",
+            "name": "スポーツ",
+            "url": "https://itunes.apple.com/jp/genre/id50000087"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF-41/id6833392768"
+      },
+      {
+        "artistName": "喜久田ゆい, 由唯 & 椎名咲月",
+        "id": "6851981995",
+        "name": "虫かぶり姫(12)【電子限定描き下ろし付き】",
+        "releaseDate": "2026-12-28",
+        "kind": "books",
+        "artistId": "876323450",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%96%9C%E4%B9%85%E7%94%B0%E3%82%86%E3%81%84/id876323450",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ce/c9/65/cec965f2-3fda-f8f5-d123-f2ce038af4dd/23708_132436205_001_001_artwork_20261225130702.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000084",
+            "name": "恋愛／ロマンス",
+            "url": "https://itunes.apple.com/jp/genre/id50000084"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "10015",
+            "name": "グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id10015"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%99%AB%E3%81%8B%E3%81%B6%E3%82%8A%E5%A7%AB-12-%E9%9B%BB%E5%AD%90%E9%99%90%E5%AE%9A%E6%8F%8F%E3%81%8D%E4%B8%8B%E3%82%8D%E3%81%97%E4%BB%98%E3%81%8D/id6851981995"
+      },
+      {
+        "artistName": "石田スイ",
+        "id": "1616472677",
+        "name": "超人X 3",
+        "releaseDate": "2022-05-18",
+        "kind": "books",
+        "artistId": "680268572",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/id680268572",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e3/83/e6/e383e61e-d8a6-0550-c616-364c300f1cd1/08X10000000020851800.jpg/100x124bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-3/id1616472677"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055217",
+        "name": "ゲッターズ飯田の五星三心占い2027 銀の鳳凰座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/91/60/03/91600307-20de-e713-79a6-6e41484dea1d/02252206111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%8A%80%E3%81%AE%E9%B3%B3%E5%87%B0%E5%BA%A7/id6784055217"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055531",
+        "name": "ゲッターズ飯田の五星三心占い2027 銀の時計座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5a/42/57/5a4257b8-cb1b-1047-6a4d-4c6537c51f37/02252208111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%8A%80%E3%81%AE%E6%99%82%E8%A8%88%E5%BA%A7/id6784055531"
+      },
+      {
+        "artistName": "鈴木祐斗",
+        "id": "6842265760",
+        "name": "SAKAMOTO DAYS 30",
+        "releaseDate": "2027-01-04",
+        "kind": "books",
+        "artistId": "1555659730",
+        "artistUrl": "https://books.apple.com/jp/author/%E9%88%B4%E6%9C%A8%E7%A5%90%E6%96%97/id1555659730",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8a/31/66/8a3166ed-8b63-f3d4-2009-868c019d0153/08X10000000076893600.jpg/100x136bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/sakamoto-days-30/id6842265760"
+      },
+      {
+        "artistName": "ゲッターズ飯田",
+        "id": "6784055566",
+        "name": "ゲッターズ飯田の五星三心占い2027 金の鳳凰座",
+        "releaseDate": "2026-09-11",
+        "kind": "books",
+        "artistId": "617968467",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0/id617968467",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/55/0d/82/550d8284-59f9-2b84-eeac-8e81dbaf5442/02252205111210010000.jpg/100x150bb.png",
+        "genres": [
+          {
+            "genreId": "10004",
+            "name": "スピリチュアル",
+            "url": "https://itunes.apple.com/jp/genre/id10004"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9025",
+            "name": "健康／心と体",
+            "url": "https://itunes.apple.com/jp/genre/id9025"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%AE%E4%BA%94%E6%98%9F%E4%B8%89%E5%BF%83%E5%8D%A0%E3%81%842027-%E9%87%91%E3%81%AE%E9%B3%B3%E5%87%B0%E5%BA%A7/id6784055566"
+      },
+      {
+        "artistName": "まるせい, 春夏冬唯人 & 珀石碧",
+        "id": "6748809695",
+        "name": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで2",
+        "releaseDate": "2025-08-01",
+        "kind": "books",
+        "artistId": "1491272649",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%BE%E3%82%8B%E3%81%9B%E3%81%84/id1491272649",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f7/b3/be/f7b3bebf-6473-7704-04fe-40beb2827c6a/BT000178090300200201900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A5%B3%E7%A5%9E%E3%81%8B%E3%82%89-%E5%AD%B5%E5%8C%96-%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E6%8E%88%E3%81%8B%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C-%E3%81%AA%E3%81%9C%E3%81%8B%E5%B9%BB%E7%8D%A3%E3%82%84%E7%A5%9E%E7%8D%A3%E3%82%92%E5%BE%93%E3%81%88%E3%82%8B%E6%9C%80%E5%BC%B7%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A72/id6748809695"
+      },
+      {
+        "artistName": "まるせい, 春夏冬唯人 & 珀石碧",
+        "id": "6740689394",
+        "name": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで1",
+        "releaseDate": "2025-02-03",
+        "kind": "books",
+        "artistId": "1491272649",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%BE%E3%82%8B%E3%81%9B%E3%81%84/id1491272649",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/0c/28/d50c2868-29e1-10ab-732a-0590c31251f6/BT000178090300100101900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A5%B3%E7%A5%9E%E3%81%8B%E3%82%89-%E5%AD%B5%E5%8C%96-%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E6%8E%88%E3%81%8B%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C-%E3%81%AA%E3%81%9C%E3%81%8B%E5%B9%BB%E7%8D%A3%E3%82%84%E7%A5%9E%E7%8D%A3%E3%82%92%E5%BE%93%E3%81%88%E3%82%8B%E6%9C%80%E5%BC%B7%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A71/id6740689394"
+      },
+      {
+        "artistName": "石田スイ",
+        "id": "1597897217",
+        "name": "超人X 2",
+        "releaseDate": "2021-12-17",
+        "kind": "books",
+        "artistId": "680268572",
+        "artistUrl": "https://books.apple.com/jp/author/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4/id680268572",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/4d/03/39/4d03393b-cea2-e950-c6b5-266e98c5af79/08X10000000019072500.jpg/100x124bb.png",
+        "genres": [
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E8%B6%85%E4%BA%BAx-2/id1597897217"
+      },
+      {
+        "artistName": "宮島礼吏",
+        "id": "6852040758",
+        "name": "彼女、お借りします(49)",
+        "releaseDate": "2027-01-15",
+        "kind": "books",
+        "artistId": "608747319",
+        "artistUrl": "https://books.apple.com/jp/author/%E5%AE%AE%E5%B3%B6%E7%A4%BC%E5%90%8F/id608747319",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d3/cb/fd/d3cbfd3b-f583-7376-5777-f57246891858/BT000047028304904901900206.jpg/100x132bb.png",
+        "genres": [
+          {
+            "genreId": "50000084",
+            "name": "恋愛／ロマンス",
+            "url": "https://itunes.apple.com/jp/genre/id50000084"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%BD%BC%E5%A5%B3-%E3%81%8A%E5%80%9F%E3%82%8A%E3%81%97%E3%81%BE%E3%81%99-49/id6852040758"
+      },
+      {
+        "artistName": "まるせい, 春夏冬唯人 & 珀石碧",
+        "id": "6759241928",
+        "name": "女神から『孵化』のスキルを授かった俺が、なぜか幻獣や神獣を従える最強テイマーになるまで3",
+        "releaseDate": "2026-03-02",
+        "kind": "books",
+        "artistId": "1491272649",
+        "artistUrl": "https://books.apple.com/jp/author/%E3%81%BE%E3%82%8B%E3%81%9B%E3%81%84/id1491272649",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/de/26/19/de2619dc-2484-eb0b-d3a1-959b7598f6f8/BT000178090300300301900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "11338",
+            "name": "青年",
+            "url": "https://itunes.apple.com/jp/genre/id11338"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E5%A5%B3%E7%A5%9E%E3%81%8B%E3%82%89-%E5%AD%B5%E5%8C%96-%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E6%8E%88%E3%81%8B%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C-%E3%81%AA%E3%81%9C%E3%81%8B%E5%B9%BB%E7%8D%A3%E3%82%84%E7%A5%9E%E7%8D%A3%E3%82%92%E5%BE%93%E3%81%88%E3%82%8B%E6%9C%80%E5%BC%B7%E3%83%86%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A73/id6759241928"
+      },
+      {
+        "artistName": "中文字, 奥英樹 & 岩崎美奈子",
+        "id": "6837177093",
+        "name": "ミリモス・サーガ-末弟王子の転生戦記 (14)",
+        "releaseDate": "2026-12-27",
+        "kind": "books",
+        "artistId": "1012808631",
+        "artistUrl": "https://books.apple.com/jp/author/%E4%B8%AD%E6%96%87%E5%AD%97/id1012808631",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/91/0f/24910f9d-812d-33c1-98ca-905a7cb09cfb/BT000093836001401401900209.jpg/100x142bb.png",
+        "genres": [
+          {
+            "genreId": "50000074",
+            "name": "ファンタジー",
+            "url": "https://itunes.apple.com/jp/genre/id50000074"
+          },
+          {
+            "genreId": "38",
+            "name": "ブック",
+            "url": "https://itunes.apple.com/jp/genre/id38"
+          },
+          {
+            "genreId": "9026",
+            "name": "マンガ／グラフィックノベル",
+            "url": "https://itunes.apple.com/jp/genre/id9026"
+          },
+          {
+            "genreId": "10016",
+            "name": "マンガ",
+            "url": "https://itunes.apple.com/jp/genre/id10016"
+          },
+          {
+            "genreId": "11345",
+            "name": "異世界",
+            "url": "https://itunes.apple.com/jp/genre/id11345"
+          },
+          {
+            "genreId": "11337",
+            "name": "少年",
+            "url": "https://itunes.apple.com/jp/genre/id11337"
+          },
+          {
+            "genreId": "50000071",
+            "name": "アクション",
+            "url": "https://itunes.apple.com/jp/genre/id50000071"
+          }
+        ],
+        "url": "https://books.apple.com/jp/book/%E3%83%9F%E3%83%AA%E3%83%A2%E3%82%B9-%E3%82%B5%E3%83%BC%E3%82%AC-%E6%9C%AB%E5%BC%9F%E7%8E%8B%E5%AD%90%E3%81%AE%E8%BB%A2%E7%94%9F%E6%88%A6%E8%A8%98-14/id6837177093"
+      }
+    ]
+  }
+}
